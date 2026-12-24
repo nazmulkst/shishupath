@@ -35,6 +35,13 @@ class StaffResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'name';
 
+    protected static ?int $navigationSort = 8;
+
+    public static function getNavigationGroup(): string
+    {
+        return __('admin.nav.people');
+    }
+
     public static function getModelLabel(): string
     {
         return __('admin.staff.label');

@@ -5,7 +5,7 @@ namespace App\Enums;
 use Filament\Support\Contracts\HasLabel;
 
 /**
- * Staff roles. Users without a role (parents, from Phase 10) are not staff.
+ * Staff roles. Users without a role (parents, from Phase 11) are not staff.
  */
 enum UserRole: string implements HasLabel
 {

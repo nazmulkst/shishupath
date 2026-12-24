@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Actions\Lessons\PublishLesson;
 use App\Enums\BlockType;
 use App\Enums\LessonStatus;
 use App\Models\Chapter;
@@ -29,7 +30,7 @@ class SampleMultiplicationChapterSeeder extends Seeder
             [
                 'title' => 'গুণ',
                 'summary' => 'সমান সমান দল থেকে শুরু করে বড় সংখ্যার গুণ, আর গুণ কেন কাজ করে তা বুঝে নেওয়া।',
-                'position' => 1,
+                'position' => 3,
             ],
         );
 
@@ -42,15 +43,11 @@ class SampleMultiplicationChapterSeeder extends Seeder
      */
     private function lesson(Chapter $chapter, string $slug, string $title, int $position, array $blocks): void
     {
-        $lesson = Lesson::updateOrCreate(
+        $lesson = Lesson::firstOrCreate(
             ['chapter_id' => $chapter->id, 'slug' => $slug],
-            [
-                'title' => $title,
-                'position' => $position,
-                'status' => LessonStatus::Published,
-                'published_at' => now(),
-            ],
+            ['title' => $title, 'position' => $position, 'status' => LessonStatus::Draft],
         );
+        $lesson->update(['title' => $title, 'position' => $position]);
 
         foreach ($blocks as $index => [$type, $content]) {
             $lesson->blocks()->updateOrCreate(
@@ -60,6 +57,11 @@ class SampleMultiplicationChapterSeeder extends Seeder
         }
 
         $lesson->blocks()->where('position', '>', count($blocks))->delete();
+
+        // Publish once; running the seeder again keeps version 1 live.
+        if (! $lesson->isLive()) {
+            app(PublishLesson::class)->asSystem($lesson);
+        }
     }
 
     /**

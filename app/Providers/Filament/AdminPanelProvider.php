@@ -3,6 +3,7 @@
 namespace App\Providers\Filament;
 
 use App\Filament\AvatarProviders\InitialsAvatarProvider;
+use App\Http\Controllers\Admin\LessonPreviewController;
 use App\Http\Middleware\EnsureMfaForPublishers;
 use Filament\Auth\MultiFactor\App\AppAuthentication;
 use Filament\Http\Middleware\Authenticate;
@@ -19,6 +20,7 @@ use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Routing\Middleware\SubstituteBindings;
 use Illuminate\Session\Middleware\StartSession;
+use Illuminate\Support\Facades\Route;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 
 class AdminPanelProvider extends PanelProvider
@@ -39,6 +41,11 @@ class AdminPanelProvider extends PanelProvider
             // Only reviewers and admins are forced to set it up; see the middleware.
             ->multiFactorAuthenticationRequiredMiddlewareName(EnsureMfaForPublishers::class)
             ->defaultAvatarProvider(InitialsAvatarProvider::class)
+            ->authenticatedRoutes(function (): void {
+                Route::get('lessons/{lesson}/preview', LessonPreviewController::class)
+                    ->middleware(EnsureMfaForPublishers::class)
+                    ->name('lessons.preview');
+            })
             ->colors([
                 'primary' => Color::Emerald,
             ])

@@ -11,8 +11,19 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Carbon;
 
-#[Fillable(['chapter_id', 'slug', 'title', 'position', 'status', 'published_at'])]
+/**
+ * A lesson. Its blocks are the working copy that staff edit; children see
+ * the published version (publishedVersion) only.
+ *
+ * @property LessonStatus $status
+ * @property Carbon|null $published_at
+ * @property int|null $created_by
+ * @property int|null $updated_by
+ * @property int|null $published_version_id
+ */
+#[Fillable(['chapter_id', 'slug', 'title', 'position', 'status', 'published_at', 'created_by', 'updated_by', 'published_version_id'])]
 class Lesson extends Model
 {
     /** @use HasFactory<LessonFactory> */
@@ -35,12 +46,59 @@ class Lesson extends Model
     }
 
     /**
+     * @return HasMany<LessonVersion, $this>
+     */
+    public function versions(): HasMany
+    {
+        return $this->hasMany(LessonVersion::class)->orderBy('version');
+    }
+
+    /**
+     * @return BelongsTo<LessonVersion, $this>
+     */
+    public function publishedVersion(): BelongsTo
+    {
+        return $this->belongsTo(LessonVersion::class, 'published_version_id');
+    }
+
+    /**
+     * @return HasMany<ContentReview, $this>
+     */
+    public function reviews(): HasMany
+    {
+        return $this->hasMany(ContentReview::class)->latest('id');
+    }
+
+    /**
+     * @return BelongsTo<User, $this>
+     */
+    public function creator(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'created_by');
+    }
+
+    /**
+     * @return BelongsTo<User, $this>
+     */
+    public function editor(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'updated_by');
+    }
+
+    public function isLive(): bool
+    {
+        return $this->published_version_id !== null;
+    }
+
+    /**
+     * Lessons children can see: those with a published version.
+     *
      * @param  Builder<Lesson>  $query
      */
     #[Scope]
-    protected function published(Builder $query): void
+    protected function live(Builder $query): void
     {
-        $query->where('status', LessonStatus::Published);
+        $query->whereNotNull('published_version_id');
     }
 
     /**

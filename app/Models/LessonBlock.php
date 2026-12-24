@@ -9,6 +9,11 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+/**
+ * @property BlockType $type
+ * @property array<string, mixed> $content
+ * @property int|null $media_id
+ */
 #[Fillable(['lesson_id', 'type', 'position', 'content', 'media_id'])]
 class LessonBlock extends Model
 {
