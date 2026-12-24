@@ -1,0 +1,27 @@
+{
+    "permissions": {
+        "deny": [
+            "Read(./.env)",
+            "Read(./.env.production)",
+            "Edit(./.env)"
+        ],
+        "ask": [
+            "Bash(git push*)",
+            "Bash(php artisan migrate:fresh*)",
+            "Bash(php artisan db:wipe*)"
+        ]
+    },
+    "hooks": {
+        "PostToolUse": [
+            {
+                "matcher": "Edit|Write",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "f=$(jq -r '.tool_input.file_path // empty'); case \"$f\" in *.php) \"$CLAUDE_PROJECT_DIR\"/vendor/bin/pint --quiet \"$f\" ;; esac; exit 0"
+                    }
+                ]
+            }
+        ]
+    }
+}

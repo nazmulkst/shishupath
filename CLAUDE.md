@@ -1,3 +1,37 @@
+# Shishupath project rules
+Read docs/PLAN.md before planning any phase. Work on one phase only.
+
+## Commands
+- Run the site: composer run dev
+- All checks before a commit: composer check
+- One test: php artisan test --filter=TestName
+
+## Content
+- Write original explanations, stories and questions. Never copy or
+  closely reword NCTB textbook text or pictures.
+- Store content by curriculum year, class, subject, chapter, lesson.
+- Interface text is Bangla and lives in lang/bn, never in views.
+  English lesson content stays in English.
+
+## Children and privacy
+- Children have no login. Only parents and staff have accounts.
+- For a child store only: nickname, avatar, class, learning progress.
+- No chat, ads, outside analytics or outside tracking scripts.
+- Never write personal data to logs.
+
+## Pages
+- Public pages use Blade with very little JavaScript. No React.
+- Lesson first load stays under 150 KB without audio.
+- Design for a 360 px wide phone first. Tap targets at least 48 px.
+- No fonts, scripts or images from other websites.
+
+## Code
+- Tests run on PostgreSQL, never SQLite.
+- Never edit a migration that is already on main. Add a new one.
+- Every permission is checked on the server and has a test.
+- Never write the domain in code. Use config('app.url').
+- Ask before adding any package.
+
 <laravel-boost-guidelines>
 # Laravel Application
 
