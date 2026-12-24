@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Actions\Lessons\PublishLesson;
 use App\Enums\LessonStatus;
 use App\Models\Chapter;
 use App\Models\Lesson;
@@ -27,11 +28,18 @@ class LessonFactory extends Factory
         ];
     }
 
+    public function inReview(): static
+    {
+        return $this->state(fn (): array => ['status' => LessonStatus::InReview]);
+    }
+
+    /**
+     * A live lesson: published as version 1.
+     */
     public function published(): static
     {
-        return $this->state(fn (): array => [
-            'status' => LessonStatus::Published,
-            'published_at' => now(),
-        ]);
+        return $this->afterCreating(function (Lesson $lesson): void {
+            app(PublishLesson::class)->asSystem($lesson);
+        });
     }
 }

@@ -4,6 +4,7 @@ namespace Tests\Feature\Content;
 
 use App\Enums\BlockType;
 use App\Models\Course;
+use App\Models\Lesson;
 use App\Models\LessonBlock;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -29,6 +30,7 @@ class SampleChapterLoadsTest extends TestCase
 
         $chapter = $course->chapters->sole();
         $this->assertSame('গুণ', $chapter->title);
+        $this->assertSame(3, $chapter->position);
 
         $lessons = $chapter->lessons;
         $this->assertSame(['equal-groups', '24-times-3'], $lessons->pluck('slug')->all());
@@ -41,6 +43,18 @@ class SampleChapterLoadsTest extends TestCase
             ['objectives', 'story', 'methods', 'explanation', 'mistake', 'summary'],
             $lessons[1]->blocks->map(fn (LessonBlock $block) => $block->type->value)->all(),
         );
+    }
+
+    public function test_sample_lessons_are_live_at_version_one(): void
+    {
+        $this->seed(DatabaseSeeder::class);
+        $this->seed(DatabaseSeeder::class);
+
+        foreach (Lesson::all() as $lesson) {
+            $this->assertTrue($lesson->isLive());
+            $this->assertSame(1, $lesson->publishedVersion?->version);
+            $this->assertSame($lesson->blocks()->count(), count($lesson->publishedVersion->blocks));
+        }
     }
 
     public function test_every_sample_block_has_valid_content(): void

@@ -47,11 +47,11 @@ class CurriculumRulesTest extends TestCase
         $this->assertSame(0, LessonBlock::count());
     }
 
-    public function test_published_scope_leaves_out_unpublished_lessons(): void
+    public function test_live_scope_leaves_out_lessons_without_a_published_version(): void
     {
         $published = Lesson::factory()->published()->create();
         Lesson::factory()->create();
 
-        $this->assertSame([$published->id], Lesson::published()->pluck('id')->all());
+        $this->assertSame([$published->id], Lesson::live()->pluck('id')->all());
     }
 }

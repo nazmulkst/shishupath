@@ -1,0 +1,100 @@
+# NCTB Class 4 textbooks: Math (Bangla version) and English for Today
+
+Checked 2026-12-25 on nctb.gov.bd. The site's certificate fails strict TLS checks, so pages were fetched with curl `-k`.
+
+## Edition status: 2026 is the newest edition online (no 2027 edition yet)
+
+- The nctb.gov.bd textbook menu lists "২০২৬ শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক" as the newest entry. There is **no 2027 textbook page**, and the word "2027" does not appear on the home page or the 2026 list page.
+- News reports (unofficial, not on nctb.gov.bd) say two **new** Class 4 books are coming for the 2027 academic year: খেলাধুলা and বাংলাদেশের সংস্কৃতি. These reports do not mention new Math or English books. Whether the 2027 Math and English books will match the 2026 ones is **unverified**. They are probably revisions of the same 2025-revised curriculum.
+  - Unofficial sources: [Daily Star Bangla](https://bangla.thedailystar.net/top-news/news-3974246), [Ittefaq](https://www.ittefaq.com.bd/816967/), [Bangla Tribune](https://www.banglatribune.com/educations/958130/), [teachers.gov.bd blog](https://teachers.gov.bd/index.php/blog/details/852720) (a government site, but a teacher-written blog post).
+
+## Official page chain
+
+1. 2026 list of textbooks for all levels: https://nctb.gov.bd/pages/static-pages/695b97ffc4774958d7b70329
+2. Pre-primary and primary level: https://nctb.gov.bd/pages/static-pages/695b9b7cc4774958d7b70a12
+3. **2026 primary Class 4 textbooks** ("২০২৬ শিক্ষাবর্ষের প্রাথমিক স্তরের চতুর্থ শ্রেণির পাঠ্যপুস্তক"): https://nctb.gov.bd/pages/static-pages/695b99ccc4774958d7b70680
+
+Each book has link 1 on Google Drive (linked from NCTB) and link 2 on the government cloud drive.egovcloud.gov.bd.
+
+---
+
+## 1. প্রাথমিক গণিত, Class 4, Bangla version, academic year 2026
+
+- **PDF (gov mirror):** https://drive.egovcloud.gov.bd/index.php/s/UNNwYpHO9KeZiCU (direct file: add `/download`)
+- **PDF (Google Drive, linked from NCTB):** https://drive.google.com/file/d/1xF9mIw5rJce8_5D-lC6kepBms-ZwLxp6/view
+- English-version Math (same page): https://drive.egovcloud.gov.bd/index.php/s/TzwHt2gGa8i7Tuc and https://drive.google.com/file/d/1ACMCZw6qi8cC-K8n7Q7Na7jiFEKHzmiY/view
+- File facts: 47.5 MB, 182 PDF pages, 174 printed book pages. PDF title is "Math_G4_Bangla_AY-2026", dated 24.09.25. The back cover reads "২০২৬ শিক্ষাবর্ষের জন্য, চতুর্থ শ্রেণি–গণিত". The text is drawn as outlines, so it cannot be copied as text. I read the pages as images. Book page N = PDF page N+7.
+
+### Table of contents (verified from the সূচিপত্র page)
+
+| অধ্যায় | বিষয়বস্তু | Book pages | Approx. pages |
+|---|---|---|---|
+| ১ | সংখ্যা ও স্থানীয় মান | 1–22 | 22 |
+| ২ | যোগ ও বিয়োগ | 23–40 | 18 |
+| ৩ | গুণ | 41–48 | 8 |
+| ৪ | ভাগ | 49–66 | 18 |
+| ৫ | গাণিতিক বাক্য | 67–80 | 14 |
+| ৬ | গুণিতক ও গুণনীয়ক | 81–96 | 16 |
+| ৭ | সাধারণ ভগ্নাংশ | 97–110 | 14 |
+| ৮ | দশমিক ভগ্নাংশ | 111–120 | 10 |
+| ৯ | পরিমাপ | 121–142 | 22 |
+| ১০ | জ্যামিতি | 143–168 | 26 |
+| ১১ | উপাত্ত সংগ্রহ ও বিন্যস্তকরণ | 169–174 | 6 |
+
+### Sub-topics per chapter (from the section headings inside the chapters)
+
+The contents page lists chapters only. The headings below are read from the chapter pages. Items marked (topic) have no printed heading: they describe what those pages cover. Almost every chapter ends with "দেখি পারি কি না" (a self-check) and "নিজে করি" (exercises).
+
+- **১ সংখ্যা ও স্থানীয় মান:** সংখ্যা গণনা (p1; up to নিযুত/কোটি) · দেশীয় ও আন্তর্জাতিক গণনা রীতির তুলনা (p5) · 'কমা'-র ব্যবহার (p7) · সংখ্যার তুলনা (p8) · (topic) making the largest and smallest numbers from given digits (p13–15) · সংখ্যা প্যাটার্ন (p16) · দেখি পারি কি না (p20) · নিজে করি (p21)
+- **২ যোগ ও বিয়োগ:** যোগ (p23) · বিয়োগ (p30) · যোগ ও বিয়োগের সম্পর্ক (p35) · দেখি পারি কি না (p38) · নিজে করি (p39)
+- **৩ গুণ:** (topic) multi-digit multiplication: column method, multiplying by 10/100/1000, easy methods, word problems (p41–45) · দেখি পারি কি না (p46) · নিজে করি (p47)
+- **৪ ভাগ:** (topic) long division with 1- and 2-digit divisors, estimating quotients (p49–59) · ভাজ্য, ভাজক, ভাগফল ও ভাগশেষের মধ্যে সম্পর্ক (p60) · (topic) relation of multiplication and division (p61–63) · দেখি পারি কি না (p64) · নিজে করি (p65)
+- **৫ গাণিতিক বাক্য:** গাণিতিক প্রতীক (p67; brackets, relation symbols, unknowns) · (topic) whether a number sentence is true or false (p72–73) · গাণিতিক বাক্য তৈরির খেলা (p74) · হিসাবের ধারাবাহিকতা (p75; order of operations) · দেখি পারি কি না (p79) · নিজে করি (p80)
+- **৬ গুণিতক ও গুণনীয়ক:** গুণিতক (p81) · গুণনীয়ক (p84) · মৌলিক সংখ্যা (p87) · (topic) prime factors and prime factorisation (p89–91) · ২ দিয়ে বিভাজ্যতা (p92) · ৫ দিয়ে বিভাজ্যতা (p93) · ১০ দিয়ে বিভাজ্যতা (p94) · দেখি পারি কি না (p95) · নিজে করি (p96)
+- **৭ সাধারণ ভগ্নাংশ:** (topic) review; proper, improper and mixed fractions (p97–99) · সমতুল ভগ্নাংশ (p100) · (topic) lowest terms (লঘিষ্ঠ আকার) (p102) · ভগ্নাংশের তুলনা (p103) · ভগ্নাংশের যোগ ও বিয়োগ (p104; like denominators) · দেখি পারি কি না (p108) · নিজে করি (p109)
+- **৮ দশমিক ভগ্নাংশ:** (topic) tenths, decimal point, place value (p111–112) · (topic) decimals in length and weight (cm/mm, kg/g) (p113–114) · (topic) number line and comparing decimals (p115–116) · দশমিক ভগ্নাংশের যোগ এবং বিয়োগ (p117) · দেখি পারি কি না (p119) · নিজে করি (p120)
+- **৯ পরিমাপ:** দৈর্ঘ্য (p121) · পরিসীমা (p125) · ওজন (p126) · তরল পদার্থের আয়তন (p129) · ক্ষেত্রফল (p130; square cm, square m, rectangle and square formulas) · সময় (p136) · (topic) dates and calendar (p139) · দেখি পারি কি না (p140) · নিজে করি (p141)
+- **১০ জ্যামিতি:** কোণ পরিমাপ (p143; protractor; acute, right, obtuse and straight angles) · লম্বরেখা (p150) · সমান্তরাল রেখা (p152) · দেখি পারি কি না (p156) · ত্রিভুজ (p157) · বাহুভেদে ত্রিভুজ (p158) · কোণভেদে ত্রিভুজ (p159) · (topic) drawing triangles (p160–162) · আয়ত ও বর্গ (p163) · দেখি পারি কি না (p165) · জ্যামিতিক প্যাটার্ন (p166) · নিজে করি (p168)
+- **১১ উপাত্ত সংগ্রহ ও বিন্যস্তকরণ:** সারণি তৈরি (p169; tally marks) · স্তম্ভলেখ (p171; bar graphs) · নিজে করি (p174)
+
+---
+
+## 2. English for Today, Class Four, academic year 2026
+
+- **PDF (gov mirror):** https://drive.egovcloud.gov.bd/index.php/s/5UGmR1vSkxM0dU0 (direct file: add `/download`)
+- **PDF (Google Drive, linked from NCTB):** https://drive.google.com/file/d/1uDrBEoEo2DNbVnTIrMTTqr4pTsaGml-4/view
+- File facts: 30.6 MB, 98 PDF pages, 91 printed book pages (the last unit ends on p91 with "The End"). The title page says "Prescribed by the National Curriculum and Textbook Board, Bangladesh as a textbook for Class Four from the academic year 2026", "(Experimental edition)", "First print: September 2025". The back cover reads "Academic Year 2026, Class Four–English". The text is drawn as outlines; I read the pages as images.
+- How each unit is laid out, per the book's usage note: activities 1.1 (pre-reading), 2.1 (comprehension), 3.1 "Language Focus" (grammar), 4.1 (writing or project work), and sometimes 5.1.
+
+### Table of contents (verified from the Contents page)
+
+| Unit | Title | Start page | Approx. pages |
+|---|---|---|---|
+| 1 | Introducing One Another | 1 | 3 |
+| 2 | Have a Great Day | 4 | 2 |
+| 3 | My School Assembly | 6 | 3 |
+| 4 | Enjoying Annual Sports | 9 | 3 |
+| 5 | The Little Doctor | 12 | 6 |
+| 6 | Sounds and Numbers | 18 | 4 |
+| 7 | Telling the Time | 22 | 5 |
+| 8 | My Family | 27 | 7 |
+| 9 | Gardening | 34 | 7 |
+| 10 | A Letter to a Friend | 41 | 5 |
+| 11 | A Holiday Trip | 46 | 5 |
+| 12 | Making Friends | 51 | 6 |
+| 13 | Planning to Visit the Book Fair | 57 | 7 |
+| 14 | Poem: Tears of the Earth | 64 | 3 |
+| 15 | Environment Pollution | 67 | 4 |
+| 16 | Talking with a Nepalese Boy | 71 | 6 |
+| 17 | The Land of Mountains | 77 | 5 |
+| 18 | Caring for Others | 82 | 10 (to p91) |
+
+Sub-topics: the Contents page lists unit titles only. I verified only one unit's grammar topic: Unit 18's is "3.1 Language Focus: Past Continuous Tense". I did not read the Language Focus topics of the other units (English is planned for later). The same PDF can be read for them when needed.
+
+---
+
+## Notes
+
+- Each official page links to the PDFs. I took all chapter and unit titles from the books' own contents pages, as images, and none are guessed.
+- 2027 editions: check https://nctb.gov.bd again around late Dec 2026 to Jan 2027, when NCTB usually posts the new year's list page.
+- Third-party "2026/2027 PDF" sites showed up in search (for example allresultbd.com and admissionwar.com). They are unofficial, and I did not use them.
