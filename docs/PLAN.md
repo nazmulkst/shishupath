@@ -1,0 +1,83 @@
+# শিশুপাঠ (Shishupath): approved plan
+
+Approved on 25 December 2026. Change this file only when the owner agrees.
+
+## Product
+
+- Free learning website for Class 4 children in Bangladesh.
+- Math and English first, following the topics of the NCTB 2027 textbooks. More subjects and classes later.
+- Bangla interface. English lessons with English audio.
+- Users: children, parents, content editors, reviewers, admin.
+- Devices: low-cost Android phones on slow internet.
+- Final domain: shishupath.com. Test site: a subdomain of lendenerp.com.
+
+## MVP scope
+
+Included:
+
+- One Math chapter and one English chapter, complete.
+- Each chapter: real-life story or problem, simple explanation, worked examples, practice with instant feedback, short quiz.
+- Lessons are open to all without an account.
+- Guest progress stays on the phone and moves to the account if a parent signs up.
+- Parents have accounts. A child has no login, only a profile under the parent: nickname, avatar and class.
+- Editors write drafts. Only a reviewer or admin publishes.
+- AI voice audio: generated once, checked by a person, stored as small files.
+- A chapter can be saved for offline use.
+
+Not included: payment, chat, ads, leaderboards, teacher accounts, native apps, outside analytics.
+
+## Technology
+
+- Laravel 13, PHP 8.5, PostgreSQL 18, Tailwind CSS.
+- Public pages: Blade with very little JavaScript. No React.
+- Admin panel: Filament 5.
+- Target: under 150 KB for a lesson's first load, without audio.
+
+## Sign-in
+
+- Phase 10: email + password, and Google.
+- Phase 12: mobile number + password, and mobile number + SMS code.
+
+## Database design
+
+| Group | Tables | Purpose |
+|---|---|---|
+| Curriculum | curriculum_years, classes, subjects, courses | A course is one year + class + subject |
+| Content | chapters, lessons, lesson_blocks, media | Blocks: story, explanation, example, audio |
+| Questions | questions, question_options | Practice or quiz, with feedback text |
+| People | users, social_accounts, child_profiles, consents | Parents and staff log in; children do not |
+| Progress | lesson_progress, quiz_attempts, attempt_answers | Belongs to a child profile |
+| Control | content_reviews, audit_logs | Who changed, approved and published |
+
+Rules:
+
+- Each quiz attempt has a unique ID made on the phone, so a retry is never saved twice.
+- Number answers accept Bangla digits (৫) and English digits (5).
+- Deleting a child profile deletes its progress.
+- A course can be copied to the next curriculum year.
+
+## Hosting
+
+- Coolify on the existing Contabo server, which also runs live sites behind Nginx.
+- Nginx stays in front on ports 80 and 443. The Coolify proxy is set to Custom (None).
+- Server snapshot before any change. Memory limits on builds and containers. Coolify dashboard ports are not public.
+- Move to shishupath.com before the PWA is offered to the public, because an installed PWA belongs to one domain.
+
+## Phases
+
+| # | Phase | Works when |
+|---|---|---|
+| 1 | Project, CLAUDE.md, tests, GitHub | App runs and tests pass |
+| 2 | Curriculum and content tables | Sample chapter loads |
+| 3 | Staff login, roles and admin panel | An editor cannot publish |
+| 4 | Lesson entry, preview, review, publish | A lesson goes from draft to live |
+| 5 | Public lesson pages in Bangla | Reads well on a cheap phone |
+| 6 | Test site on Coolify, with backups | A backup is restored successfully |
+| 7 | English audio | Plays on tap, on slow internet |
+| 8 | Practice with instant feedback | Right and wrong answers both teach |
+| 9 | Chapter quiz | Score is calculated on the server |
+| 10 | Parent accounts, consent, child profiles | Parent A cannot see Parent B's child |
+| 11 | Progress tracking | Guest progress moves to the account |
+| 12 | Mobile number and SMS sign-in | Code limits stop abuse |
+| 13 | PWA and offline chapters | A saved lesson opens without internet |
+| 14 | Security review, trial with children, launch | All checks pass |
