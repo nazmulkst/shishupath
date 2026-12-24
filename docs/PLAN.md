@@ -28,7 +28,7 @@ Not included: payment, chat, ads, leaderboards, teacher accounts, native apps, o
 
 ## Technology
 
-- Laravel 13, PHP 8.5, PostgreSQL 18, Tailwind CSS.
+- Laravel 13, PHP 8.4, PostgreSQL 18, Tailwind CSS.
 - Public pages: Blade with very little JavaScript. No React.
 - Admin panel: Filament 5.
 - Target: under 150 KB for a lesson's first load, without audio.
