@@ -15,7 +15,7 @@ Approved on 25 December 2026. Change this file only when the owner agrees.
 
 Included:
 
-- One Math chapter and one English chapter, complete.
+- One Math chapter, complete, first. One English chapter after the Math chapter works end to end.
 - Each chapter: real-life story or problem, simple explanation, worked examples, practice with instant feedback, short quiz.
 - Lessons are open to all without an account.
 - Guest progress stays on the phone and moves to the account if a parent signs up.
