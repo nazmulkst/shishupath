@@ -15,7 +15,7 @@ Approved on 25 December 2026. Change this file only when the owner agrees.
 
 Included:
 
-- One Math chapter and one English chapter, complete.
+- One Math chapter, complete, first. One English chapter after the Math chapter works end to end.
 - Each chapter: real-life story or problem, simple explanation, worked examples, practice with instant feedback, short quiz.
 - Lessons are open to all without an account.
 - Guest progress stays on the phone and moves to the account if a parent signs up.
@@ -35,8 +35,8 @@ Not included: payment, chat, ads, leaderboards, teacher accounts, native apps, o
 
 ## Sign-in
 
-- Phase 10: email + password, and Google.
-- Phase 12: mobile number + password, and mobile number + SMS code.
+- Phase 11: email + password, and Google.
+- Phase 13: mobile number + password, and mobile number + SMS code.
 
 ## Database design
 
@@ -76,8 +76,9 @@ Rules:
 | 7 | English audio | Plays on tap, on slow internet |
 | 8 | Practice with instant feedback | Right and wrong answers both teach |
 | 9 | Chapter quiz | Score is calculated on the server |
-| 10 | Parent accounts, consent, child profiles | Parent A cannot see Parent B's child |
-| 11 | Progress tracking | Guest progress moves to the account |
-| 12 | Mobile number and SMS sign-in | Code limits stop abuse |
-| 13 | PWA and offline chapters | A saved lesson opens without internet |
-| 14 | Security review, trial with children, launch | All checks pass |
+| 10 | All Math chapters | Every topic in the NCTB Class 4 Math book's contents (2027 edition when online) has a published lesson with story, explanation, examples, practice and quiz |
+| 11 | Parent accounts, consent, child profiles | Parent A cannot see Parent B's child |
+| 12 | Progress tracking | Guest progress moves to the account |
+| 13 | Mobile number and SMS sign-in | Code limits stop abuse |
+| 14 | PWA and offline chapters | A saved lesson opens without internet |
+| 15 | Security review, trial with children, launch | All checks pass |

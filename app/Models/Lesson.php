@@ -1,0 +1,114 @@
+<?php
+
+namespace App\Models;
+
+use App\Enums\LessonStatus;
+use Database\Factories\LessonFactory;
+use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Attributes\Scope;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Carbon;
+
+/**
+ * A lesson. Its blocks are the working copy that staff edit; children see
+ * the published version (publishedVersion) only.
+ *
+ * @property LessonStatus $status
+ * @property Carbon|null $published_at
+ * @property int|null $created_by
+ * @property int|null $updated_by
+ * @property int|null $published_version_id
+ */
+#[Fillable(['chapter_id', 'slug', 'title', 'position', 'status', 'published_at', 'created_by', 'updated_by', 'published_version_id'])]
+class Lesson extends Model
+{
+    /** @use HasFactory<LessonFactory> */
+    use HasFactory;
+
+    /**
+     * @return BelongsTo<Chapter, $this>
+     */
+    public function chapter(): BelongsTo
+    {
+        return $this->belongsTo(Chapter::class);
+    }
+
+    /**
+     * @return HasMany<LessonBlock, $this>
+     */
+    public function blocks(): HasMany
+    {
+        return $this->hasMany(LessonBlock::class)->orderBy('position');
+    }
+
+    /**
+     * @return HasMany<LessonVersion, $this>
+     */
+    public function versions(): HasMany
+    {
+        return $this->hasMany(LessonVersion::class)->orderBy('version');
+    }
+
+    /**
+     * @return BelongsTo<LessonVersion, $this>
+     */
+    public function publishedVersion(): BelongsTo
+    {
+        return $this->belongsTo(LessonVersion::class, 'published_version_id');
+    }
+
+    /**
+     * @return HasMany<ContentReview, $this>
+     */
+    public function reviews(): HasMany
+    {
+        return $this->hasMany(ContentReview::class)->latest('id');
+    }
+
+    /**
+     * @return BelongsTo<User, $this>
+     */
+    public function creator(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'created_by');
+    }
+
+    /**
+     * @return BelongsTo<User, $this>
+     */
+    public function editor(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'updated_by');
+    }
+
+    public function isLive(): bool
+    {
+        return $this->published_version_id !== null;
+    }
+
+    /**
+     * Lessons children can see: those with a published version.
+     *
+     * @param  Builder<Lesson>  $query
+     */
+    #[Scope]
+    protected function live(Builder $query): void
+    {
+        $query->whereNotNull('published_version_id');
+    }
+
+    /**
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return [
+            'status' => LessonStatus::class,
+            'published_at' => 'datetime',
+        ];
+    }
+}

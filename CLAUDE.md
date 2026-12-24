@@ -31,6 +31,9 @@ Read docs/PLAN.md before planning any phase. Work on one phase only.
 - Every permission is checked on the server and has a test.
 - Never write the domain in code. Use config('app.url').
 - Ask before adding any package.
+- Never use Filament's spreadsheet import. composer.json ignores one
+  openspout advisory (PKSA-fzw3-cjhk-3239) only because we never read
+  spreadsheets; remove that ignore once Filament allows openspout 5.17+.
 
 <laravel-boost-guidelines>
 # Laravel Application
