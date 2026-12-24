@@ -1,7 +1,7 @@
 @component('lessons.blocks._card', ['type' => 'summary', 'content' => $content])
-    <ul class="list-disc space-y-1 ps-6">
+    <ul class="space-y-2">
         @foreach ($content['items'] as $item)
-            <li>{{ $item }}</li>
+            <li class="flex gap-2"><span aria-hidden="true" class="text-sky-600">✔</span><span>{{ $item }}</span></li>
         @endforeach
     </ul>
 @endcomponent

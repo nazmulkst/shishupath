@@ -1,10 +1,10 @@
 @component('lessons.blocks._card', ['type' => 'methods', 'content' => $content])
-    <p><span class="font-semibold">{{ __('lesson.problem') }}:</span> {{ $content['problem'] }}</p>
+    <p class="rounded-xl bg-amber-50 p-3 text-center text-2xl font-bold">{{ $content['problem'] }}</p>
     @foreach ($content['methods'] as $method)
-        <div class="rounded-xl bg-emerald-50 p-3">
-            <h3 class="font-semibold text-emerald-900">{{ $method['name'] }}</h3>
+        <div class="rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
+            <h3 class="mb-3 font-bold text-emerald-900">{{ \App\Support\BanglaDigits::convert($loop->iteration) }}. {{ $method['name'] }}</h3>
             @include('lessons.blocks._steps', ['steps' => $method['steps']])
         </div>
     @endforeach
-    <p><span class="font-semibold">{{ __('lesson.answer') }}:</span> {{ $content['answer'] }}</p>
+    <p class="rounded-xl bg-emerald-100 p-3 font-bold text-emerald-900">{{ __('lesson.answer') }}: {{ $content['answer'] }}</p>
 @endcomponent

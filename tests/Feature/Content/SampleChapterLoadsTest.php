@@ -28,7 +28,9 @@ class SampleChapterLoadsTest extends TestCase
 
         $this->assertSame('bn', $course->content_locale);
 
-        $chapter = $course->chapters->sole();
+        $this->assertCount(11, $course->chapters);
+        $chapter = $course->chapters->firstWhere('slug', 'multiplication');
+        $this->assertNotNull($chapter);
         $this->assertSame('গুণ', $chapter->title);
         $this->assertSame(3, $chapter->position);
 

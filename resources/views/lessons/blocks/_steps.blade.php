@@ -1,10 +1,13 @@
-<ol class="list-decimal space-y-2 ps-6">
+<ol class="space-y-3">
     @foreach ($steps as $step)
-        <li>
-            {{ $step['text'] }}
-            @if (! empty($step['math']))
-                <span class="mt-1 block font-semibold">{{ $step['math'] }}</span>
-            @endif
+        <li class="flex gap-3">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-600 font-bold text-white">{{ \App\Support\BanglaDigits::convert($loop->iteration) }}</span>
+            <div>
+                <p>{{ $step['text'] }}</p>
+                @if (! empty($step['math']))
+                    <p class="mt-1 inline-block rounded-lg bg-white px-3 py-1 text-lg font-bold tracking-wide text-slate-900">{{ $step['math'] }}</p>
+                @endif
+            </div>
         </li>
     @endforeach
 </ol>

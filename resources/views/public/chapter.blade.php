@@ -1,0 +1,31 @@
+@php
+    $courseName = $course->subject->name.' · '.$course->schoolClass->name;
+    $number = __('public.chapter_number', ['number' => \App\Support\BanglaDigits::convert($chapter->position)]);
+@endphp
+<x-layouts.public :title="$chapter->title" :description="$chapter->summary">
+    <x-breadcrumbs :items="[
+        __('public.home') => route('home'),
+        $courseName => route('course', [$course->schoolClass->level, $course->subject->slug]),
+        $chapter->title => null,
+    ]" />
+    <p class="font-semibold text-emerald-700">{{ $number }}</p>
+    <h1 class="text-3xl font-bold text-emerald-800">{{ $chapter->title }}</h1>
+    @if ($chapter->summary)
+        <div class="mt-4 flex items-start gap-3">
+            <x-baghu />
+            <p class="rounded-2xl bg-white p-4 shadow-sm">{{ $chapter->summary }}</p>
+        </div>
+    @endif
+    <h2 class="mt-8 text-xl font-bold">{{ __('public.lessons') }}</h2>
+    <ol class="mt-3 space-y-3">
+        @foreach ($lessons as $lesson)
+            <li>
+                <a href="{{ route('lesson', [$course->schoolClass->level, $course->subject->slug, $chapter->slug, $lesson->slug]) }}"
+                   class="flex min-h-16 items-center gap-4 rounded-2xl border-2 border-emerald-300 bg-white p-4 shadow-sm focus-visible:outline-4 focus-visible:outline-amber-400">
+                    <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-400 text-lg font-bold text-amber-950">{{ \App\Support\BanglaDigits::convert($loop->iteration) }}</span>
+                    <span class="text-xl font-bold">{{ $lesson->publishedVersion->title }}</span>
+                </a>
+            </li>
+        @endforeach
+    </ol>
+</x-layouts.public>
