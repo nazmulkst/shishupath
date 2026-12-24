@@ -1,7 +1,7 @@
-@import 'tailwindcss';
+@import 'tailwindcss' source(none);
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+/* Only our own views: keeps admin (Filament) classes out of the public CSS. */
+@source '../views';
 
 @theme {
     --font-sans: 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',

@@ -1,16 +1,19 @@
 @php
     $groups = (int) $content['diagram']['groups'];
     $perGroup = (int) $content['diagram']['per_group'];
+    $icon = \App\Support\ItemIcon::for($content['diagram']['item']);
+    // Even rows: up to 5 per row, so "4 in each" reads as 4.
+    $columns = min($perGroup, $perGroup === 6 ? 3 : 5);
 @endphp
 @component('lessons.blocks._card', ['type' => 'visual', 'content' => $content])
-    <div class="flex flex-wrap gap-3" role="img" aria-label="{{ $content['caption'] }}">
+    <div class="flex flex-wrap justify-center gap-3" role="img" aria-label="{{ $content['caption'] }}">
         @for ($g = 0; $g < $groups; $g++)
-            <div class="flex flex-wrap gap-1 rounded-xl border-2 border-amber-300 bg-amber-100 p-2">
+            <div class="grid gap-1 rounded-2xl border-2 border-dashed border-amber-400 bg-amber-50 p-2" style="grid-template-columns: repeat({{ $columns }}, 2rem)">
                 @for ($i = 0; $i < $perGroup; $i++)
-                    <svg class="h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="9" fill="#f59e0b"/><path d="M12 4c1-2 3-3 5-3" stroke="#15803d" stroke-width="2" fill="none"/></svg>
+                    <svg class="h-8 w-8" aria-hidden="true"><use href="#{{ $icon }}"/></svg>
                 @endfor
             </div>
         @endfor
     </div>
-    <p class="text-sm">{{ $content['caption'] }}</p>
+    <p class="text-center font-semibold">{{ $content['caption'] }}</p>
 @endcomponent
