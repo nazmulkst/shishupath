@@ -1,0 +1,165 @@
+{
+  "title": "Famous Places in Bangladesh",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "বাংলাদেশের কয়েকটি বিখ্যাত জায়গার নাম আর পরিচয় জানব: Paharpur, Sreemangal, Kuakata, Ratargul।",
+          "একটি জায়গা নিয়ে দুই-তিনটি গোছানো বাক্য লিখতে পারব।",
+          "লেখায় adjective, capital letter আর full stop ঠিকভাবে ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Nepal has beautiful places. Bangladesh does too! Please read your sentences.\nHasan: Kuakata is a long sea beach. You can see both sunrise and sunset there.\nKeya: Sreemangal is in Moulvibazar. It has green tea gardens.\nSabbir: Ratargul is a swamp forest near Sylhet. It is very beautiful.\nMoni: Paharpur is in Naogaon. It has the ruins of a very old Buddhist monastery.\nMs Dola: Well done! Every sentence starts with a capital letter and ends with a full stop."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নতুন শব্দ: sea beach সমুদ্রসৈকত, sunrise সূর্যোদয়, sunset সূর্যাস্ত, tea garden চা-বাগান, swamp forest জলাবন, ruins ধ্বংসাবশেষ, monastery বিহার (যেখানে ভিক্ষুরা থাকতেন)।\nএকটি জায়গা নিয়ে লেখার সহজ উপায়:\n১. প্রথম বাক্যে জায়গার নাম আর সেটি কোথায় বা কী: Sreemangal is in Moulvibazar.\n২. দ্বিতীয় বাক্যে সেখানে কী আছে, একটি adjective দিয়ে: It has green tea gardens.\n৩. চাইলে তৃতীয় বাক্যে তোমার নিজের কথা: I want to visit it.\nমনে রাখো: জায়গার নামের প্রথম অক্ষর বড় হাতের, প্রতিটি বাক্যের শেষে full stop। একটি বাক্যে একটি কথা বলো।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Kuakata নিয়ে তিনটি বাক্য লেখো। তথ্য: সমুদ্রসৈকত, সেখান থেকে সূর্যোদয় আর সূর্যাস্ত দুটোই দেখা যায়।",
+        "steps": [
+          {
+            "text": "প্রথম বাক্যে জায়গার নাম আর সেটি কী। একটি adjective যোগ করি: long।",
+            "math": "Kuakata is a long sea beach."
+          },
+          {
+            "text": "দ্বিতীয় বাক্যে সেখানে কী দেখা যায়। both মানে দুটোই।",
+            "math": "You can see both sunrise and sunset there."
+          },
+          {
+            "text": "তৃতীয় বাক্যে নিজের কথা। শেষে full stop দিতে ভুলি না।",
+            "math": "I want to visit Kuakata one day."
+          }
+        ],
+        "answer": "Kuakata is a long sea beach. You can see both sunrise and sunset there. I want to visit Kuakata one day.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ সব কথা এক টানে লিখল: ratargul is a swamp forest it is near sylhet it is beautiful",
+        "why": "এখানে তিনটি আলাদা কথা কোনো full stop ছাড়া জুড়ে গেছে, তাই পড়তে কষ্ট হয়। আবার Ratargul আর Sylhet জায়গার নাম হলেও ছোট হাতের অক্ষরে লেখা।",
+        "fix": "প্রতিটি কথা আলাদা বাক্যে, শুরুতে বড় হাতের অক্ষর আর শেষে full stop দাও: Ratargul is a swamp forest. It is near Sylhet. It is beautiful.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Jamal চা-বাগান দেখতে যেতে চায়। বাংলাদেশের কোন জায়গাটি চা-বাগানের জন্য বিখ্যাত? (Sreemangal, Kuakata, Paharpur)",
+            "options": [
+              {
+                "text": "Kuakata",
+                "correct": false,
+                "feedback": "Kuakata একটি সমুদ্রসৈকত। Jamal চা-বাগান দেখতে চায়।"
+              },
+              {
+                "text": "Paharpur",
+                "correct": false,
+                "feedback": "Paharpur-এ আছে পুরোনো বৌদ্ধ বিহারের ধ্বংসাবশেষ। Jamal চা-বাগান খুঁজছে।"
+              },
+              {
+                "text": "Sreemangal",
+                "correct": true,
+                "feedback": "ঠিক! Moulvibazar-এর Sreemangal-এ সবুজ চা-বাগান আছে। Jamal সেখানে যেতে পারে।"
+              }
+            ],
+            "explain": "Sreemangal is in Moulvibazar. It has green tea gardens."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Paharpur নিয়ে কোন বাক্যটির তথ্য আর punctuation দুটোই ঠিক?",
+            "options": [
+              {
+                "text": "Paharpur has the ruins of an old Buddhist monastery.",
+                "correct": true,
+                "feedback": "ঠিক! তথ্য সঠিক, নামের প্রথম অক্ষর বড় হাতের, আর শেষে full stop।"
+              },
+              {
+                "text": "paharpur has the ruins of an old Buddhist monastery.",
+                "correct": false,
+                "feedback": "তথ্য ঠিক আছে, কিন্তু paharpur জায়গার নাম আর বাক্যের প্রথম শব্দ। P বড় হাতের হবে।"
+              },
+              {
+                "text": "Paharpur is a long sea beach.",
+                "correct": false,
+                "feedback": "punctuation ঠিক আছে, কিন্তু তথ্য ভুল। Paharpur সমুদ্রসৈকত নয়, সেখানে পুরোনো বিহারের ধ্বংসাবশেষ আছে।"
+              }
+            ],
+            "explain": "Paharpur Naogaon-এ। সেখানে খুব পুরোনো একটি বৌদ্ধ বিহারের ধ্বংসাবশেষ আছে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla Ratargul নিয়ে লিখছে: Ratargul is a ___ forest near Sylhet. ফাঁকা ঘরে কোন শব্দটি বসবে?",
+            "options": [
+              {
+                "text": "tea",
+                "correct": false,
+                "feedback": "tea garden আছে Sreemangal-এ। Shapla যে বনের কথা লিখছে, সেটি একটি জলাবন।"
+              },
+              {
+                "text": "swamp",
+                "correct": true,
+                "feedback": "ঠিক! Shapla লিখবে Ratargul is a swamp forest near Sylhet. swamp forest মানে জলাবন।"
+              },
+              {
+                "text": "sandy",
+                "correct": false,
+                "feedback": "sandy মানে বালুময়, সমুদ্রসৈকতের সাথে মানায়। Shapla-র লেখার Ratargul একটি জলাবন।"
+              }
+            ],
+            "explain": "Ratargul is a swamp forest near Sylhet. swamp forest মানে জলাবন।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu Kuakata নিয়ে দুটি বাক্য লিখতে চায়। কোন লেখাটি ঠিকভাবে দুটি বাক্যে ভাগ করা?",
+            "options": [
+              {
+                "text": "Kuakata is a sea beach you can see sunrise and sunset there.",
+                "correct": false,
+                "feedback": "Dipu-র লেখায় দুটি কথা একসাথে জুড়ে গেছে। beach-এর পরে full stop দিয়ে নতুন বাক্য শুরু করো।"
+              },
+              {
+                "text": "Kuakata is a sea beach. you can see sunrise and sunset there.",
+                "correct": false,
+                "feedback": "Dipu full stop ঠিক দিয়েছে, কিন্তু নতুন বাক্যের প্রথম শব্দ you ছোট হাতের রয়ে গেছে। Y বড় হাতের হবে।"
+              },
+              {
+                "text": "Kuakata is a sea beach. You can see sunrise and sunset there.",
+                "correct": true,
+                "feedback": "ঠিক! Dipu-র লেখায় প্রথম বাক্যের শেষে full stop, আর দ্বিতীয় বাক্য শুরু হয়েছে বড় হাতের You দিয়ে।"
+              }
+            ],
+            "explain": "একটি বাক্যে একটি কথা। বাক্য শেষে full stop, আর নতুন বাক্য শুরু হয় বড় হাতের অক্ষরে।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "Kuakata সমুদ্রসৈকত, সেখানে সূর্যোদয় আর সূর্যাস্ত দুটোই দেখা যায়।",
+          "Sreemangal-এ চা-বাগান, Ratargul জলাবন, Paharpur-এ পুরোনো বৌদ্ধ বিহারের ধ্বংসাবশেষ।",
+          "লেখার ধাপ: জায়গার নাম ও পরিচয়, সেখানে কী আছে, তারপর নিজের কথা।",
+          "প্রতিটি বাক্য বড় হাতের অক্ষরে শুরু, শেষে full stop।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "title": "A Promise to the Earth",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কোন কাজে পৃথিবী ভালো থাকে আর কোন কাজে ক্ষতি হয়, English-এ বলতে পারব।",
+          "I will দিয়ে প্রতিজ্ঞা (promise) লিখতে পারব: I will plant a tree.",
+          "I will not দিয়ে না করার প্রতিজ্ঞা লিখতে পারব: I will not throw rubbish in the river."
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Today our class is making a big green poster. Its name is \"Our Promise to the Earth\".\nMs Dola gives each of us a paper leaf. \"Write one promise on your leaf,\" she says.\nSabbir writes, \"I will plant a tree.\"\nMoni writes, \"I will not throw rubbish in the river.\"\nJoy writes, \"I will turn off the tap.\"\nTisha writes, \"I will not burn plastic.\"\nWe stick all the leaves on the poster. Now it looks like a happy green tree!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু কাজে পৃথিবী ভালো থাকে, যেন খুশি হয়। যেমন: planting trees (গাছ লাগানো), using a dustbin (ময়লার ঝুড়ি ব্যবহার করা), saving water (পানি বাঁচানো), using a cloth bag (কাপড়ের ব্যাগ নেওয়া)।\nআবার কিছু কাজে পৃথিবীর ক্ষতি হয়। যেমন: throwing plastic (প্লাস্টিক ফেলে দেওয়া), burning rubbish (ময়লা পোড়ানো), cutting trees (গাছ কাটা), leaving the tap open (কল খুলে রাখা)।\nপ্রতিজ্ঞা বা promise মানে \"আমি করব\" বলে কথা দেওয়া। এর জন্য লিখি I will + কাজের মূল রূপ: I will plant a tree।\nকোনো কাজ করব না, এমন কথা দিতে will-এর পরে not বসাই: I will not cut trees। ছোট করে বলা যায় I won't cut trees।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Keya আগে চিপসের প্যাকেট খালে ছুড়ে ফেলত। এখন সে আর তা করবে না। তার প্রতিজ্ঞাটি English-এ লেখো।",
+        "steps": [
+          {
+            "text": "কাজটি কী? প্যাকেট খালে ছুড়ে ফেলা। English-এ throw packets in the canal।",
+            "math": "throw packets in the canal"
+          },
+          {
+            "text": "এটি পৃথিবীর জন্য ক্ষতির কাজ। তাই \"করব না\" বলতে হবে: I will not।",
+            "math": "I will not"
+          },
+          {
+            "text": "I will not-এর পরে কাজের মূল রূপ throw বসিয়ে বাক্য পুরো করি।",
+            "math": "I will not throw packets in the canal."
+          }
+        ],
+        "answer": "I will not throw packets in the canal.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Ratul ঠিক করেছে, এখন থেকে সে বাজারে কাপড়ের ব্যাগ নিয়ে যাবে। তার প্রতিজ্ঞাটি English-এ লেখো।",
+        "steps": [
+          {
+            "text": "কাজটি কী? বাজারে কাপড়ের ব্যাগ নেওয়া। English-এ take a cloth bag to the market।",
+            "math": "take a cloth bag to the market"
+          },
+          {
+            "text": "এটি ভালো কাজ, Ratul এটি করবে। তাই শুরু করি I will দিয়ে।",
+            "math": "I will"
+          },
+          {
+            "text": "will-এর পরে মূল রূপ take বসাই, takes বা taking নয়।",
+            "math": "I will take a cloth bag to the market."
+          }
+        ],
+        "answer": "I will take a cloth bag to the market.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I will plants a tree. আরেকজন লিখল: I will not to burn rubbish.",
+        "why": "will-এর পরে কাজের শুধু মূল রূপ বসে। সেখানে s যোগ হয় না, আর to-ও বসে না।",
+        "fix": "will বা will not-এর পরে সরাসরি মূল রূপ লেখো: I will plant a tree. I will not burn rubbish.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই কাজগুলোর কোনটিতে পৃথিবী ভালো থাকে? burning rubbish, planting trees, leaving the tap open",
+            "options": [
+              {
+                "text": "burning rubbish",
+                "correct": false,
+                "feedback": "ময়লা পোড়ালে ধোঁয়ায় বাতাস নোংরা হয়। এটি ক্ষতির কাজ।"
+              },
+              {
+                "text": "leaving the tap open",
+                "correct": false,
+                "feedback": "কল খুলে রাখলে অনেক পানি নষ্ট হয়। এটিও ক্ষতির কাজ।"
+              },
+              {
+                "text": "planting trees",
+                "correct": true,
+                "feedback": "ঠিক! গাছ বাতাস পরিষ্কার রাখে, পাখিদের ঘর দেয়, ছায়াও দেয়।"
+              }
+            ],
+            "explain": "planting trees পৃথিবীর জন্য ভালো। burning rubbish আর leaving the tap open পৃথিবীর ক্ষতি করে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর পোস্টারের পাতায় ফাঁকা ঘরে কোনটি বসবে? I will ___ a mango tree in our yard.",
+            "options": [
+              {
+                "text": "plant",
+                "correct": true,
+                "feedback": "ঠিক! will-এর পরে কাজের মূল রূপ plant বসে।"
+              },
+              {
+                "text": "plants",
+                "correct": false,
+                "feedback": "will-এর পরে কাজের সাথে s বসে না। শুধু মূল রূপটি লেখো।"
+              },
+              {
+                "text": "planting",
+                "correct": false,
+                "feedback": "will-এর পরে -ing রূপ বসে না। will-এর পরে আসে মূল রূপ।"
+              }
+            ],
+            "explain": "I will + কাজের মূল রূপ: I will plant a mango tree in our yard."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon দাঁত মাজার সময় কল খুলে রাখত। এখন সে পানি বাঁচাতে চায়। তার প্রতিজ্ঞা কোনটি হবে?",
+            "options": [
+              {
+                "text": "I will leave the tap open.",
+                "correct": false,
+                "feedback": "এর মানে Sumon কল খুলেই রাখবে। এতে পানি নষ্ট হবে। এখানে not দরকার।"
+              },
+              {
+                "text": "I not will leave the tap open.",
+                "correct": false,
+                "feedback": "not বসে will-এর পরে, আগে নয়। Sumon-এর বাক্যে will not একসাথে লাগবে।"
+              },
+              {
+                "text": "I will not leave the tap open.",
+                "correct": true,
+                "feedback": "ঠিক! Sumon কথা দিচ্ছে কল খুলে রাখবে না। will-এর পরে not, তারপর leave।"
+              }
+            ],
+            "explain": "না করার প্রতিজ্ঞা: I will not + কাজের মূল রূপ। not বসে will-এর ঠিক পরে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima বাজারে প্লাস্টিকের ব্যাগ নিতে চায় না। কোন প্রতিজ্ঞাটি তার জন্য মানানসই ও ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "I will takes a plastic bag.",
+                "correct": false,
+                "feedback": "Lima প্লাস্টিক নিতে চায় না, অথচ এখানে বলা হয়েছে নেবে। আর will-এর পরে takes নয়, take বসে।"
+              },
+              {
+                "text": "I will not take a plastic bag.",
+                "correct": true,
+                "feedback": "ঠিক! Lima কথা দিচ্ছে প্লাস্টিকের ব্যাগ নেবে না। will not-এর পরে মূল রূপ take।"
+              },
+              {
+                "text": "I will not to take a plastic bag.",
+                "correct": false,
+                "feedback": "মানে ঠিক আছে, কিন্তু will not-এর পরে to বসে না। to বাদ দাও।"
+              },
+              {
+                "text": "I will take a plastic bag.",
+                "correct": false,
+                "feedback": "এর মানে Lima প্লাস্টিকের ব্যাগ নেবে। কিন্তু সে তো নিতে চায় না।"
+              }
+            ],
+            "explain": "কী করবে না, তা বলতে I will not + মূল রূপ: I will not take a plastic bag."
+          },
+          {
+            "kind": "number",
+            "prompt": "সবুজ পোস্টারের গল্পে কয়জন শিশু নিজের কাগজের পাতায় promise লিখেছে? অঙ্কে লেখো।",
+            "answer": "4",
+            "hint": "writes শব্দটি গল্পে কয়বার আছে, আর প্রতিবার কে লিখছে, খোঁজো।",
+            "explain": "Sabbir, Moni, Joy আর Tisha, এই ৪ জন নিজের promise লিখেছে। Ms Dola শিক্ষক, তিনি শুধু পাতা দিয়েছেন।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "Ms Dola-কে গুনো না। তিনি পাতা দিয়েছেন, নিজে promise লেখেননি।"
+              },
+              {
+                "value": "2",
+                "feedback": "শুধু I will not-এর বাক্য দুটি নয়, I will-এর বাক্যগুলোও promise। সব নাম গুনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "পৃথিবীর জন্য ভালো: planting trees, using a dustbin, saving water, using a cloth bag।",
+          "পৃথিবীর ক্ষতি করে: throwing plastic, burning rubbish, cutting trees, leaving the tap open।",
+          "প্রতিজ্ঞা: I will + মূল রূপ। I will plant a tree.",
+          "না করার প্রতিজ্ঞা: I will not বা I won't + মূল রূপ। I will not throw rubbish in the river."
+        ]
+      }
+    }
+  ]
+}

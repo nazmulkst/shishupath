@@ -1,0 +1,194 @@
+{
+  "title": "The Pond Behind Our School",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি নোংরা পুকুর নিয়ে ছোট একটি লেখা পড়ে বুঝতে পারব।",
+          "pollution, rubbish, waste, smoke, smell, dustbin, environment-এর মতো নতুন শব্দের মানে জানব।",
+          "লেখা থেকে উত্তর খুঁজে পুরো বাক্যে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "My name is Shapla.\nThere is a big pond behind our village school. Ducks swim in it, and people wash clothes there. But today the pond looks sad. Some people throw rubbish and plastic bags into it. Waste from a tea stall goes into the water too. Now the water has a bad smell. Near the pond, a man is burning dry leaves, and black smoke is rising into the sky.\nMr Karim is talking to our class. \"This is pollution,\" he says. \"Dirty water and smoke harm our environment.\"\nNow we are putting a dustbin beside the pond. We want a clean and healthy pond again."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "লেখাটির নতুন শব্দগুলো শিখে নিই।\npond মানে পুকুর। rubbish মানে ময়লা-আবর্জনা। waste মানে ফেলে দেওয়া জিনিস বা বর্জ্য।\nplastic মানে প্লাস্টিক। smell মানে গন্ধ। bad smell মানে দুর্গন্ধ।\nsmoke মানে ধোঁয়া। burn মানে পোড়ানো।\npollution মানে দূষণ: পানি, বাতাস বা মাটি নোংরা হয়ে যাওয়া।\nenvironment মানে পরিবেশ, মানে আমাদের চারপাশের পানি, বাতাস, মাটি, গাছপালা আর প্রাণী।\ndustbin মানে ময়লা ফেলার ঝুড়ি। healthy মানে সুস্থ, ভালো অবস্থায় থাকা।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "লেখাটিতে দুই রকম বাক্য আছে।\nযা রোজ বা সবসময় হয়, তা বলতে present simple: Ducks swim in it. People wash clothes there.\nযা ঠিক এখন ঘটছে, তা বলতে present continuous: A man is burning dry leaves. We are putting a dustbin beside the pond.\nতাই প্রশ্নে is ... doing থাকলে উত্তরেও is + -ing দিয়ে লিখি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "লেখা থেকে উত্তর খুঁজে বের করো: What is the man near the pond doing?",
+        "steps": [
+          {
+            "text": "প্রশ্নের মূল কথা the man near the pond। লেখায় Near the pond, a man কোথায় আছে, খুঁজি।",
+            "math": "Near the pond, a man is burning dry leaves."
+          },
+          {
+            "text": "প্রশ্নে is ... doing আছে, মানে এখন কী করছে। তাই উত্তরে is burning রাখি।",
+            "math": "is burning"
+          },
+          {
+            "text": "the man-এর বদলে He লিখে পুরো বাক্যে উত্তর দিই।",
+            "math": "He is burning dry leaves."
+          }
+        ],
+        "answer": "He is burning dry leaves.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "প্রশ্ন ছিল Why does the water have a bad smell? কেউ উত্তর লিখল: Because ducks swim in it.",
+        "why": "হাঁস তো রোজই পুকুরে সাঁতার কাটে, এতে পানিতে দুর্গন্ধ হয় না। লেখায় দুর্গন্ধের ঠিক আগের বাক্যগুলোতে কারণ আছে: rubbish, plastic bags আর tea stall-এর waste পানিতে পড়ে।",
+        "fix": "Why-এর উত্তর খুঁজতে ঘটনার ঠিক আগের বাক্যগুলো পড়ো: Because people throw rubbish, plastic and waste into it.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Shapla-র লেখা অনুযায়ী বড় পুকুরটি কোথায়? (Where is the big pond?)",
+            "options": [
+              {
+                "text": "Behind the village school",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে There is a big pond behind our village school।"
+              },
+              {
+                "text": "Beside the tea stall",
+                "correct": false,
+                "feedback": "tea stall লেখায় আছে, কিন্তু সেখান থেকে waste আসে। পুকুরটি কোথায়, তা আছে দ্বিতীয় লাইনে।"
+              },
+              {
+                "text": "In the middle of the market",
+                "correct": false,
+                "feedback": "Shapla-র লেখায় বাজারের কথা নেই। পুকুরটি স্কুলের পেছনে।"
+              }
+            ],
+            "explain": "There is a big pond behind our village school. behind মানে পেছনে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla-র লেখায় আকাশে কালো ধোঁয়া (black smoke) উঠছে কেন?",
+            "options": [
+              {
+                "text": "Because a bus is passing by.",
+                "correct": false,
+                "feedback": "Shapla-র লেখায় বাসের কথা নেই। পুকুরের কাছে একজন লোক কী করছে, খোঁজো।"
+              },
+              {
+                "text": "Because people are cooking rice.",
+                "correct": false,
+                "feedback": "রান্নার কথা লেখায় নেই। ধোঁয়ার বাক্যটির প্রথম অংশ আবার পড়ো।"
+              },
+              {
+                "text": "Because a man is burning dry leaves.",
+                "correct": true,
+                "feedback": "ঠিক! a man is burning dry leaves, and black smoke is rising into the sky।"
+              }
+            ],
+            "explain": "একজন লোক শুকনো পাতা পোড়াচ্ছে, তাই কালো ধোঁয়া আকাশে উঠছে। ধোঁয়া বাতাস নোংরা করে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim নোংরা পানি আর ধোঁয়াকে কী বললেন? (\"This is ___.\")",
+            "options": [
+              {
+                "text": "environment",
+                "correct": false,
+                "feedback": "environment মানে পরিবেশ। Mr Karim বলেছেন, নোংরা পানি আর ধোঁয়া environment-এর ক্ষতি করে।"
+              },
+              {
+                "text": "pollution",
+                "correct": true,
+                "feedback": "ঠিক! Mr Karim বললেন This is pollution। pollution মানে দূষণ।"
+              },
+              {
+                "text": "rubbish",
+                "correct": false,
+                "feedback": "rubbish মানে ময়লা, যা পুকুরে ফেলা হয়। কিন্তু Mr Karim পুরো ব্যাপারটিকে অন্য একটি নাম দিয়েছেন।"
+              }
+            ],
+            "explain": "Mr Karim বললেন: This is pollution. Dirty water and smoke harm our environment."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla-র ক্লাস এখন পুকুরের পাশে কী রাখছে? (What are they putting beside the pond?)",
+            "options": [
+              {
+                "text": "A bench",
+                "correct": false,
+                "feedback": "বসার বেঞ্চের কথা লেখায় নেই। শেষের আগের বাক্যটি পড়ো: we are putting a ...।"
+              },
+              {
+                "text": "Some ducks",
+                "correct": false,
+                "feedback": "হাঁস তো আগে থেকেই পুকুরে আছে। Shapla-রা ময়লা ফেলার একটি জিনিস রাখছে।"
+              },
+              {
+                "text": "A dustbin",
+                "correct": true,
+                "feedback": "ঠিক! Now we are putting a dustbin beside the pond। তাহলে কেউ আর পুকুরে ময়লা ফেলবে না।"
+              }
+            ],
+            "explain": "dustbin মানে ময়লার ঝুড়ি। ময়লা ঝুড়িতে ফেললে পুকুর পরিষ্কার আর healthy থাকে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla-র লেখায় The water has a bad smell বাক্যে bad smell মানে কী?",
+            "options": [
+              {
+                "text": "দুর্গন্ধ",
+                "correct": true,
+                "feedback": "ঠিক! smell মানে গন্ধ, bad smell মানে খারাপ গন্ধ বা দুর্গন্ধ।"
+              },
+              {
+                "text": "ঘোলা রং",
+                "correct": false,
+                "feedback": "রং দেখা যায় চোখে, কিন্তু smell টের পাই নাক দিয়ে। smell মানে গন্ধ।"
+              },
+              {
+                "text": "অনেক শব্দ",
+                "correct": false,
+                "feedback": "শব্দকে English-এ বলি sound বা noise। smell মানে গন্ধ।"
+              }
+            ],
+            "explain": "smell মানে গন্ধ। ময়লা পচে পানিতে bad smell, মানে দুর্গন্ধ হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "pollution দূষণ, environment পরিবেশ, rubbish ময়লা, waste বর্জ্য।",
+          "smoke ধোঁয়া, smell গন্ধ, dustbin ময়লার ঝুড়ি, healthy সুস্থ।",
+          "রোজ যা হয় তার জন্য present simple: Ducks swim in it. এখন যা ঘটছে তার জন্য is বা are + -ing: A man is burning dry leaves.",
+          "Why-এর উত্তর খুঁজতে ঘটনার ঠিক আগের বাক্যগুলো পড়ি।"
+        ]
+      }
+    }
+  ]
+}

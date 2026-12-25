@@ -1,0 +1,208 @@
+{
+  "title": "Kinds of Pollution",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "water pollution, air pollution, sound pollution আর land pollution চিনতে পারব।",
+          "কোন কাজে কোন ধরনের দূষণ হয়, মিলিয়ে বলতে পারব।",
+          "দূষণ কমাতে আমরা কী করতে পারি, English-এ বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Anik and Uncle Hasan are walking through the market lane.\nAnik: Uncle, why is that drain so dirty?\nUncle Hasan: People throw plastic and fish waste into it. The drain takes the waste to the river. That is water pollution.\nAnik: Look! That old truck is puffing black smoke.\nUncle Hasan: Smoke makes air pollution. It is bad for our chest.\nAnik: And the horns are so loud. Beep, beep!\nUncle Hasan: That is sound pollution. Drivers should not honk without need.\nAnik: What can we do, Uncle?\nUncle Hasan: We can use a dustbin, walk or cycle, and plant trees."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দূষণ বা pollution কয়েক রকমের।\n১. water pollution (পানিদূষণ): নদী, খাল, পুকুরের পানি নোংরা হওয়া। কারণ: ময়লা, প্লাস্টিক, কারখানার নোংরা পানি পানিতে ফেলা।\n২. air pollution (বায়ুদূষণ): বাতাস নোংরা হওয়া। কারণ: গাড়ি আর কারখানার ধোঁয়া, ময়লা বা প্লাস্টিক পোড়ানো।\n৩. sound pollution (শব্দদূষণ): অনেক জোরে আর অকারণে শব্দ। কারণ: বারবার horn বাজানো, অনেক জোরে মাইক বা গান বাজানো।\n৪. land pollution (মাটিদূষণ): মাটি নোংরা হওয়া। কারণ: যেখানে-সেখানে ময়লা আর প্লাস্টিক ফেলা। প্লাস্টিক মাটিতে বহু বছর পচে না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "কোন ধরনের দূষণ? A factory pours dirty water into the river.",
+        "steps": [
+          {
+            "text": "কী নোংরা হচ্ছে? নদীর পানি।",
+            "math": "the river"
+          },
+          {
+            "text": "পানি নোংরা হলে সেটি পানিদূষণ।",
+            "math": "water pollution"
+          }
+        ],
+        "answer": "This is water pollution.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "কোন ধরনের দূষণ? A neighbour plays very loud music late at night.",
+        "steps": [
+          {
+            "text": "এখানে ধোঁয়া বা ময়লা নেই। আছে অনেক জোরে আওয়াজ।",
+            "math": "very loud music"
+          },
+          {
+            "text": "জোরে আর অকারণে আওয়াজ মানে শব্দদূষণ। এতে ঘুমের ক্ষতি হয়।",
+            "math": "sound pollution"
+          }
+        ],
+        "answer": "This is sound pollution.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দূষণ কমাতে আমরাও কাজ করতে পারি।\nUse a dustbin. ময়লা ঝুড়িতে ফেলো, পানিতে বা রাস্তায় নয়।\nWalk or cycle. কাছে কোথাও গেলে হেঁটে বা সাইকেলে যাও। এতে ধোঁয়া কম হয়।\nDo not honk without need. অকারণে horn বাজাতে নেই। বড়দের এ কথা মনে করিয়ে দিতে পারো।\nPlant trees. গাছ বাতাস পরিষ্কার রাখে।\nUse a cloth bag. প্লাস্টিকের ব্যাগের বদলে কাপড়ের ব্যাগ নাও।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল: Buses honk all day. This is air pollution.",
+        "why": "horn থেকে ধোঁয়া বের হয় না, বের হয় আওয়াজ। আওয়াজ বাতাসে ছড়ায় ঠিকই, কিন্তু বাতাস নোংরা হয় না, কান আর মাথার কষ্ট হয়।",
+        "fix": "অতিরিক্ত আওয়াজ হলো শব্দদূষণ: Buses honk all day. This is sound pollution. বাসের কালো ধোঁয়া হলে তবেই air pollution।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "কোন ধরনের দূষণ? A brick kiln sends thick smoke into the sky. (brick kiln মানে ইটের ভাটা)",
+            "options": [
+              {
+                "text": "sound pollution",
+                "correct": false,
+                "feedback": "ইটের ভাটার সমস্যা আওয়াজ নয়, ধোঁয়া। ধোঁয়া কী নোংরা করে, ভাবো।"
+              },
+              {
+                "text": "air pollution",
+                "correct": true,
+                "feedback": "ঠিক! ভাটার ধোঁয়া বাতাস নোংরা করে। এটি বায়ুদূষণ।"
+              },
+              {
+                "text": "water pollution",
+                "correct": false,
+                "feedback": "এখানে পানির কথা নেই। ধোঁয়া যায় আকাশে, মানে বাতাসে।"
+              }
+            ],
+            "explain": "ধোঁয়া বাতাস নোংরা করে, তাই এটি air pollution।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন ধরনের দূষণ? People wash cows and throw rubbish in the village canal.",
+            "options": [
+              {
+                "text": "water pollution",
+                "correct": true,
+                "feedback": "ঠিক! খালের পানি নোংরা হচ্ছে, এটি পানিদূষণ।"
+              },
+              {
+                "text": "air pollution",
+                "correct": false,
+                "feedback": "এখানে কিছু পোড়ানো হচ্ছে না, ধোঁয়াও নেই। নোংরা হচ্ছে খালের পানি।"
+              },
+              {
+                "text": "sound pollution",
+                "correct": false,
+                "feedback": "এখানে জোরে আওয়াজের কথা নেই। ময়লা পড়ছে খালের পানিতে।"
+              }
+            ],
+            "explain": "খাল, নদী বা পুকুরের পানিতে ময়লা পড়লে হয় water pollution।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন ধরনের দূষণ? Plastic bags and broken toys lie on the empty field for many years.",
+            "options": [
+              {
+                "text": "sound pollution",
+                "correct": false,
+                "feedback": "প্লাস্টিক মাঠে পড়ে থাকলে আওয়াজ হয় না। নোংরা হয় মাঠের মাটি।"
+              },
+              {
+                "text": "water pollution",
+                "correct": false,
+                "feedback": "এখানে পানির কথা নেই। জিনিসগুলো পড়ে আছে মাঠে, মানে মাটির ওপর।"
+              },
+              {
+                "text": "land pollution",
+                "correct": true,
+                "feedback": "ঠিক! প্লাস্টিক মাটিতে বহু বছর পচে না, তাই মাটি নোংরা হয়। এটি মাটিদূষণ।"
+              }
+            ],
+            "explain": "মাটিতে যেখানে-সেখানে ময়লা আর প্লাস্টিক পড়ে থাকলে হয় land pollution।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik-এর স্কুল বাড়ি থেকে মাত্র দশ মিনিটের হাঁটা পথ। বায়ুদূষণ কমাতে Anik কোন কাজটি করতে পারে?",
+            "options": [
+              {
+                "text": "Go to school by car every day.",
+                "correct": false,
+                "feedback": "গাড়ি ধোঁয়া ছাড়ে। Anik-এর স্কুল কাছে, তাই গাড়ির দরকার নেই।"
+              },
+              {
+                "text": "Walk or cycle to school.",
+                "correct": true,
+                "feedback": "ঠিক! হেঁটে বা সাইকেলে গেলে কোনো ধোঁয়া হয় না। Anik-এর শরীরও ভালো থাকবে।"
+              },
+              {
+                "text": "Burn the dry leaves in the yard.",
+                "correct": false,
+                "feedback": "পাতা পোড়ালে ধোঁয়া হয়, এতে বায়ুদূষণ বাড়ে, কমে না।"
+              }
+            ],
+            "explain": "Walk or cycle. কাছে কোথাও যেতে হেঁটে বা সাইকেলে গেলে বাতাসে ধোঁয়া কম হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বাজারের গলিতে Uncle Hasan শব্দদূষণ কমাতে চালকদের কী করতে বলেছেন?",
+            "options": [
+              {
+                "text": "Drive very fast.",
+                "correct": false,
+                "feedback": "জোরে গাড়ি চালানো বিপদের, আর Uncle Hasan এমন কথা বলেননি।"
+              },
+              {
+                "text": "Plant trees beside the drain.",
+                "correct": false,
+                "feedback": "গাছ লাগানোর কথা Uncle Hasan শেষে সবার জন্য বলেছেন। চালকদের জন্য তিনি horn নিয়ে কথা বলেছেন।"
+              },
+              {
+                "text": "Do not honk without need.",
+                "correct": true,
+                "feedback": "ঠিক! Uncle Hasan বলেছেন Drivers should not honk without need।"
+              }
+            ],
+            "explain": "অকারণে horn বাজালে শব্দদূষণ হয়। তাই দরকার ছাড়া horn বাজাতে নেই।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "water pollution: পানিতে ময়লা, প্লাস্টিক বা কারখানার নোংরা পানি।",
+          "air pollution: গাড়ি, কারখানা বা কিছু পোড়ানোর ধোঁয়া।",
+          "sound pollution: অকারণে horn, খুব জোরে মাইক বা গান। land pollution: মাটিতে ময়লা আর প্লাস্টিক।",
+          "আমরা যা করতে পারি: use a dustbin, walk or cycle, do not honk without need, plant trees।"
+        ]
+      }
+    }
+  ]
+}

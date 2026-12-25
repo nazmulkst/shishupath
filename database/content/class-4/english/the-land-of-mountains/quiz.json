@@ -1,0 +1,127 @@
+{
+  "title": "Unit 17 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "নেপালের লেখাটি মনে করো। Why is Nepal called a land of mountains? কোন উত্তরটি লেখার সাথে সবচেয়ে ভালো মেলে?",
+            "options": [
+              {
+                "text": "Because people in Nepal love momo and dal bhat.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে, কিন্তু খাবারের সাথে পর্বতের দেশ হওয়ার কোনো সম্পর্ক নেই।"
+              },
+              {
+                "text": "Because Kathmandu is the capital of Nepal.",
+                "correct": false,
+                "feedback": "এটিও সত্য, কিন্তু রাজধানীর নাম দিয়ে বোঝা যায় না কেন দেশটি পর্বতের দেশ।"
+              },
+              {
+                "text": "Because the Himalayas are there, and many mountain tops are white with snow.",
+                "correct": true,
+                "feedback": "ঠিক! নেপালে হিমালয় আছে, আর অনেক পর্বতচূড়া তুষারে সাদা। তাই এটি পর্বতের দেশ।"
+              }
+            ],
+            "explain": "Why প্রশ্নের উত্তরে কারণ দিই, Because দিয়ে। কারণটি প্রশ্নের সাথে মিলতে হবে: পর্বতের দেশ, কারণ সেখানে হিমালয় আছে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Rumi তার খাতায় চাচার নেপাল ভ্রমণ নিয়ে লিখল। কোন লাইনে capital letter, comma আর শেষের চিহ্ন সবই ঠিক?",
+            "options": [
+              {
+                "text": "In October, my uncle bought caps, shawls and lamps in Kathmandu.",
+                "correct": true,
+                "feedback": "ঠিক! Rumi-র লাইনে October আর Kathmandu বড় হাতের, তালিকায় comma আর and, শেষে full stop।"
+              },
+              {
+                "text": "In October, my uncle bought caps shawls and lamps in kathmandu.",
+                "correct": false,
+                "feedback": "Rumi-র লাইনে দুটি ভুল: caps-এর পরে comma নেই, আর kathmandu জায়গার নাম, তাই K বড় হাতের হবে।"
+              },
+              {
+                "text": "In october, my uncle bought caps, shawls and lamps in Kathmandu?",
+                "correct": false,
+                "feedback": "Rumi-র লাইনে october মাসের নাম, O বড় হাতের হবে। আর এটি প্রশ্ন নয়, তাই শেষে ? নয়, full stop।"
+              },
+              {
+                "text": "In October, my uncle bought, caps, shawls, and, lamps in Kathmandu.",
+                "correct": false,
+                "feedback": "Rumi-র লাইনে বেশি comma বসেছে: bought-এর পরে আর and-এর দুই পাশে comma লাগে না।"
+              }
+            ],
+            "explain": "মাস আর জায়গার নাম বড় হাতের অক্ষরে। তালিকায় জিনিসগুলোর মাঝে comma, শেষটির আগে and। সাধারণ বাক্যের শেষে full stop।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma লিখল: Kuakata is a sea beach in Bangladesh. এর পরে কোন বাক্যটি জুড়লে Kuakata সম্পর্কে ঠিক তথ্য থাকবে?",
+            "options": [
+              {
+                "text": "It has green tea gardens on the hills.",
+                "correct": false,
+                "feedback": "চা-বাগানের জন্য বিখ্যাত Sreemangal। Toma লিখছে সমুদ্রসৈকত Kuakata নিয়ে।"
+              },
+              {
+                "text": "You can see both sunrise and sunset there.",
+                "correct": true,
+                "feedback": "ঠিক! Kuakata থেকে সূর্যোদয় আর সূর্যাস্ত দুটোই দেখা যায়। Toma-র দ্বিতীয় বাক্য হিসেবে এটি মানায়।"
+              },
+              {
+                "text": "It has the ruins of an old monastery.",
+                "correct": false,
+                "feedback": "পুরোনো বিহারের ধ্বংসাবশেষ আছে Paharpur-এ। Toma-র লেখা Kuakata নিয়ে।"
+              }
+            ],
+            "explain": "Kuakata is a sea beach. You can see both sunrise and sunset there. প্রতিটি জায়গার নিজের পরিচয় মনে রাখো।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখাটি ঠিক করতে কয়টি full stop লাগবে, গুনে লেখো: sreemangal is in moulvibazar it has tea gardens my aunt lives there",
+            "answer": "3",
+            "hint": "লেখাটিতে কয়টি আলাদা কথা আছে, খুঁজে দেখো। প্রতিটি কথা একটি বাক্য, আর প্রতিটি বাক্যের শেষে একটি full stop।",
+            "explain": "Sreemangal is in Moulvibazar. It has tea gardens. My aunt lives there. তিনটি বাক্য, তাই ৩টি full stop।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "শেষ বাক্যটির শেষেও full stop লাগবে। লেখার একদম শেষটা দেখো।"
+              },
+              {
+                "value": "1",
+                "feedback": "লেখাটিতে তিনটি আলাদা কথা আছে। প্রতিটির শেষে full stop দিতে হবে, শুধু একদম শেষে নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lumbini নিয়ে কোন প্রশ্নটি ঠিকভাবে লেখা, যার উত্তর নেপালের লেখায় পাওয়া যায়?",
+            "options": [
+              {
+                "text": "who was born in Lumbini?",
+                "correct": false,
+                "feedback": "প্রশ্নটি ঠিক, কিন্তু প্রথম শব্দ who ছোট হাতের। বাক্যের শুরুতে W বড় হাতের হবে।"
+              },
+              {
+                "text": "Who was born in Lumbini.",
+                "correct": false,
+                "feedback": "Who দিয়ে শুরু, তাই এটি প্রশ্ন। প্রশ্নের শেষে full stop নয়, question mark বসে।"
+              },
+              {
+                "text": "Who was born in Lumbini?",
+                "correct": true,
+                "feedback": "ঠিক! বড় হাতের Who দিয়ে শুরু, শেষে ?। লেখায় উত্তর আছে: Gautama Buddha was born there."
+              },
+              {
+                "text": "Who was born in lumbini?",
+                "correct": false,
+                "feedback": "lumbini একটি জায়গার নাম, তাই L বড় হাতের হবে।"
+              }
+            ],
+            "explain": "প্রশ্নের শুরুতে বড় হাতের অক্ষর, জায়গার নামেও বড় হাতের অক্ষর, আর শেষে question mark।"
+          }
+        ]
+      }
+    }
+  ]
+}

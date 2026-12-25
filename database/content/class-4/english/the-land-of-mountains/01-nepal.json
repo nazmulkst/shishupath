@@ -1,0 +1,182 @@
+{
+  "title": "All About Nepal",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "নেপাল নিয়ে একটি ছোট লেখা পড়ে বুঝতে পারব।",
+          "লেখা থেকে খুঁজে প্রশ্নের উত্তর দিতে পারব।",
+          "Who, Where, Which প্রশ্নের উত্তরে কোন ধরনের তথ্য লাগে, তা বুঝব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nepal is a country to the north of Bangladesh. India is between the two countries.\nNepal is a land of mountains. The Himalayas are there, and many mountain tops are white with snow. Mount Everest is the highest mountain in the world. It is 8,849 metres high. It is on the border of Nepal and China.\nKathmandu is the capital of Nepal. Lumbini is in Nepal too. Gautama Buddha was born there.\nPeople in Nepal speak Nepali. They love momo and dal bhat. In autumn, they enjoy Tihar, a festival of lights. Big, hairy yaks live high in the mountains."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "লেখাটির কিছু নতুন শব্দ:\nnorth মানে উত্তর দিক। border মানে দুই দেশের সীমানা।\nhighest মানে সবচেয়ে উঁচু। snow মানে বরফের মতো তুষার। hairy মানে লোমশ।\nwas born মানে জন্ম হয়েছিল: Gautama Buddha was born in Lumbini.\nলেখা থেকে উত্তর খোঁজার উপায়: প্রশ্নের মূল শব্দটি (যেমন capital বা Lumbini) লেখায় খুঁজি। সেই বাক্যটি ভালো করে পড়লেই উত্তর পাওয়া যায়।\nপ্রশ্নের শব্দও খেয়াল করি: Who-এর উত্তরে মানুষ, Where-এর উত্তরে জায়গা, Which-এর উত্তরে কয়েকটির মধ্যে একটি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "লেখাটি পড়ে উত্তর দাও: Who was born in Lumbini?",
+        "steps": [
+          {
+            "text": "প্রশ্নের মূল শব্দ Lumbini। লেখায় Lumbini খুঁজি।",
+            "math": "Lumbini is in Nepal too."
+          },
+          {
+            "text": "ঠিক পরের বাক্যে there মানে Lumbini-তে। সেখানে কার জন্ম হয়েছিল, লেখা আছে।",
+            "math": "Gautama Buddha was born there."
+          },
+          {
+            "text": "প্রশ্ন Who দিয়ে, তাই উত্তরে একজন মানুষের নাম দিই, পুরো বাক্যে।",
+            "math": "Gautama Buddha was born in Lumbini."
+          }
+        ],
+        "answer": "Gautama Buddha was born in Lumbini.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "প্রশ্ন ছিল Where is Mount Everest? কেউ উত্তর দিল: It is the highest mountain in the world.",
+        "why": "কথাটি সত্যি, লেখাতেও আছে। কিন্তু Where দিয়ে জানতে চাওয়া হয়েছে পর্বতটি কোথায়, সেটি কেমন তা নয়।",
+        "fix": "জায়গাটি বলো: It is on the border of Nepal and China.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "নেপালের লেখাটি পড়ে উত্তর দাও: What is the capital of Nepal?",
+            "options": [
+              {
+                "text": "Lumbini is the capital of Nepal.",
+                "correct": false,
+                "feedback": "Lumbini নেপালে আছে, কিন্তু লেখায় বলা আছে সেখানে Gautama Buddha-র জন্ম হয়েছিল। capital শব্দটি লেখায় খোঁজো।"
+              },
+              {
+                "text": "Kathmandu is the capital of Nepal.",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: Kathmandu is the capital of Nepal."
+              },
+              {
+                "text": "Dhaka is the capital of Nepal.",
+                "correct": false,
+                "feedback": "Dhaka আমাদের বাংলাদেশের রাজধানী, নেপালের নয়।"
+              }
+            ],
+            "explain": "প্রশ্নের মূল শব্দ capital লেখায় খুঁজলেই পাই: Kathmandu is the capital of Nepal."
+          },
+          {
+            "kind": "choice",
+            "prompt": "নেপালের লেখাটি পড়ে উত্তর দাও: Which animal lives high in the mountains?",
+            "options": [
+              {
+                "text": "Big, hairy yaks live there.",
+                "correct": true,
+                "feedback": "ঠিক! লেখার শেষ বাক্যে আছে: Big, hairy yaks live high in the mountains."
+              },
+              {
+                "text": "Crows live there.",
+                "correct": false,
+                "feedback": "লেখায় পর্বতে কোন প্রাণী থাকে, তা আছে শেষ বাক্যে। সেখানে কাকের কথা নেই।"
+              },
+              {
+                "text": "Tigers live there.",
+                "correct": false,
+                "feedback": "লেখায় বাঘের কথা নেই। শেষ বাক্যে high in the mountains কথাটি খোঁজো।"
+              }
+            ],
+            "explain": "high in the mountains কথাটি লেখায় খুঁজলে পাই: Big, hairy yaks live high in the mountains."
+          },
+          {
+            "kind": "choice",
+            "prompt": "নেপালের লেখাটি অনুযায়ী Nepal আর Bangladesh-এর মাঝখানে কোন দেশ আছে?",
+            "options": [
+              {
+                "text": "China",
+                "correct": false,
+                "feedback": "China-র কথা লেখায় আছে Mount Everest-এর সীমানা নিয়ে। দুই দেশের মাঝখানে কোন দেশ, তা প্রথম অংশে খোঁজো।"
+              },
+              {
+                "text": "Nepal",
+                "correct": false,
+                "feedback": "Nepal নিজেই একটি দেশ, তার মাঝখানে নিজে থাকতে পারে না। লেখার দ্বিতীয় বাক্যটি দেখো।"
+              },
+              {
+                "text": "India",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: India is between the two countries."
+              }
+            ],
+            "explain": "between মানে মাঝখানে। লেখায় আছে India is between the two countries."
+          },
+          {
+            "kind": "number",
+            "prompt": "নেপালের লেখাটি পড়ে অঙ্কে লেখো: Mount Everest কত metres উঁচু?",
+            "answer": "8849",
+            "hint": "লেখায় high শব্দটি খোঁজো। তার আগে একটি বড় সংখ্যা আছে।",
+            "explain": "লেখায় আছে: It is 8,849 metres high. মানে আট হাজার আটশো উনপঞ্চাশ মিটার।",
+            "mistakes": [
+              {
+                "value": "8489",
+                "feedback": "অঙ্কগুলোর ক্রম উল্টে গেছে। লেখায় আবার দেখো: 8,849।"
+              },
+              {
+                "value": "849",
+                "feedback": "শুরুর 8 আর কমাটি বাদ পড়েছে। পুরো সংখ্যাটি হলো 8,849।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "নেপালের লেখাটি অনুযায়ী কোন বাক্যটি সত্য নয়?",
+            "options": [
+              {
+                "text": "People in Nepal speak Nepali.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে, তাই সত্য। যে বাক্যটি লেখার সাথে মেলে না, সেটি খোঁজো।"
+              },
+              {
+                "text": "Tihar is a festival of lights in spring.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! লেখায় আছে In autumn, they enjoy Tihar. বসন্তে নয়, শরতে।"
+              },
+              {
+                "text": "Mount Everest is on the border of Nepal and China.",
+                "correct": false,
+                "feedback": "এটিও লেখায় আছে, তাই সত্য। Tihar কোন ঋতুতে হয়, লেখায় দেখো।"
+              }
+            ],
+            "explain": "প্রতিটি বাক্য লেখার সাথে মিলিয়ে দেখি। লেখায় আছে Tihar হয় autumn-এ, spring-এ নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "Nepal বাংলাদেশের উত্তরে, মাঝখানে India। রাজধানী Kathmandu।",
+          "Mount Everest পৃথিবীর সবচেয়ে উঁচু পর্বত, Nepal আর China-র সীমানায়।",
+          "Lumbini-তে Gautama Buddha-র জন্ম। Tihar আলোর উৎসব।",
+          "উত্তর খুঁজতে প্রশ্নের মূল শব্দটি লেখায় খুঁজি, তারপর পুরো বাক্যে উত্তর দিই।"
+        ]
+      }
+    }
+  ]
+}

@@ -34,6 +34,12 @@ class EnglishLessonFilesTest extends TestCase
         'a-letter-to-a-friend' => ['parts-of-a-letter', 'writing-a-letter', 'addressing-an-envelope'],
         'a-holiday-trip' => ['our-trip', 'present-perfect', 'planning-a-trip'],
         'making-friends' => ['a-new-friend', 'making-plans', 'a-good-friend'],
+        'visiting-the-book-fair' => ['book-fair-plans', 'telling-the-sequence', 'filling-in-a-form'],
+        'tears-of-the-earth' => ['our-earth-poem', 'rhyming-words', 'a-promise-to-the-earth'],
+        'environment-pollution' => ['a-dirty-pond', 'kinds-of-pollution', 'happening-now'],
+        'talking-with-a-nepalese-boy' => ['a-visitor-from-nepal', 'adjectives', 'making-questions'],
+        'the-land-of-mountains' => ['nepal', 'punctuation', 'places-in-bangladesh'],
+        'caring-for-others' => ['helping-people-in-need', 'a-kind-heart', 'past-continuous'],
     ];
 
     /**
@@ -47,6 +53,11 @@ class EnglishLessonFilesTest extends TestCase
         'Taslima', 'Monir', 'Mamun', 'Hasib', 'Malek', 'Tarek', 'Rubel', 'Rajib', 'Biplob', 'Anika',
         'Parvin', 'Nipa', 'Joseph', 'Taposi',
         'Kazipara', 'Savar', 'Buriganga', 'Aftabnagar', 'Badda', 'Garjantali', 'Ramgarh', 'Khagrachari', 'Lalbagh',
+        // Units 13 to 18.
+        'Kaniz', 'Sajal', 'Konica', 'Sharmin', 'Nusair', 'Samin', 'Zarin', 'Biraj', 'Thapa', 'Udoy', 'Masud',
+        'Shanta', 'Lily', 'Abid', 'Neelima', 'Abdul',
+        'Mirpur', 'Rampura', 'Armanitola', 'Pokhara', 'Phewa', 'Chitwan', 'Annapurna', 'Manaslu', 'Dhaulagiri',
+        'Dashain', 'Ahsan', 'Gambuj', 'Bandarban', 'Sundarbans', 'khichuri',
     ];
 
     /**

@@ -1,0 +1,216 @@
+{
+  "title": "Our Green Home",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "আমাদের চারপাশ নিয়ে লেখা ছোট একটি English কবিতা পড়ে মানে বুঝতে পারব।",
+          "canal, plastic, float, lonely, save-এর মতো নতুন শব্দের মানে জানব।",
+          "কবি কী দেখেন আর আমাদের কী করতে বলেন, কবিতা থেকে খুঁজে বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Our Green Home\nI walk beside the canal each day,\nAnd see old bottles float away.\nThe plastic bags float on and on,\nThe happy little fish are gone.\nThe buses puff out clouds of grey,\nI cough and cannot run and play.\nOne lonely tree stands near the wall,\nNo birds are singing there at all.\nCome, friends, let's help! We'll plant a tree,\nWe'll save the water, wait and see.\nWe'll pick up plastic, keep it clean,\nAnd make our home so fresh and green!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কবিতাটির নাম Our Green Home, মানে \"আমাদের সবুজ ঘর\"। এখানে home বলতে শুধু বাড়ি নয়, আমাদের পুরো চারপাশ, আমাদের পৃথিবী।\nকবিতায় ১২টি লাইন আছে। প্রতি ৪টি লাইন মিলে একটি স্তবক (stanza)। তাই এখানে ৩টি স্তবক।\nপ্রথম স্তবক: কবি একটি শিশু। সে রোজ খালের পাশ দিয়ে হাঁটে। খালে পুরোনো বোতল আর প্লাস্টিকের ব্যাগ ভাসছে। তাই খুশি ছোট মাছগুলো আর নেই।\nদ্বিতীয় স্তবক: বাস থেকে ধূসর ধোঁয়া বের হয়। শিশুটি কাশে, দৌড়াতে-খেলতে পারে না। দেয়ালের পাশে একটিমাত্র একলা গাছ, সেখানে কোনো পাখি গান গায় না।\nতৃতীয় স্তবক: এবার আশার কথা। শিশুটি বন্ধুদের ডাকে: চলো গাছ লাগাই, পানি বাঁচাই, প্লাস্টিক তুলে ফেলি। তাহলে আমাদের ঘর আবার তাজা আর সবুজ হবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নতুন শব্দগুলো শিখে নিই।\ncanal মানে খাল। bottle মানে বোতল। float মানে পানিতে ভাসা। float away মানে ভেসে দূরে চলে যাওয়া।\non and on মানে চলতেই থাকে, থামে না। gone মানে নেই, চলে গেছে।\npuff out মানে ভকভক করে বের করা। clouds of grey মানে ধূসর মেঘের মতো ধোঁয়া। cough মানে কাশি দেওয়া।\nlonely মানে একা, নিঃসঙ্গ। wall মানে দেয়াল।\nplant মানে গাছ লাগানো। save মানে বাঁচানো বা নষ্ট না করা। fresh মানে তাজা, নির্মল।\nWe'll হলো We will-এর ছোট রূপ। এর মানে \"আমরা করব\"।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "কবিতা থেকে উত্তর খুঁজে বের করো: What does the poet see in the canal?",
+        "steps": [
+          {
+            "text": "প্রশ্নের মূল শব্দ canal। কবিতায় canal শব্দটি প্রথম লাইনেই আছে।",
+            "math": "I walk beside the canal each day,"
+          },
+          {
+            "text": "পরের লাইনগুলোতে কবি কী দেখেন, পড়ি। সেখানে আছে বোতল আর প্লাস্টিকের ব্যাগ।",
+            "math": "old bottles, plastic bags"
+          },
+          {
+            "text": "পুরো বাক্যে উত্তর লিখি। poet একজন, তাই see-এর সাথে s বসে: sees।",
+            "math": "The poet sees old bottles and plastic bags."
+          }
+        ],
+        "answer": "The poet sees old bottles and plastic bags in the canal.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "কবিতা থেকে উত্তর খুঁজে বের করো: What does the poet want us to do?",
+        "steps": [
+          {
+            "text": "কবি কী চান, তা আছে শেষ স্তবকে। সেখানে বারবার We'll এসেছে, মানে \"আমরা করব\"।",
+            "math": "We'll plant a tree, We'll save the water, We'll pick up plastic"
+          },
+          {
+            "text": "কাজগুলো একটি বাক্যে জুড়ে দিই। শেষ দুটি কাজের মাঝে and বসাই।",
+            "math": "plant trees, save water and pick up plastic"
+          }
+        ],
+        "answer": "The poet wants us to plant trees, save water and pick up plastic.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ The happy little fish are gone লাইনটি পড়ে ভাবল, মাছগুলো খুশি হয়ে খেলতে চলে গেছে।",
+        "why": "এখানে gone মানে আর নেই। আগের লাইনেই আছে খালে প্লাস্টিকের ব্যাগ ভাসছে। নোংরা পানিতে মাছ বাঁচতে পারে না, তাই খুশি মাছগুলো আর দেখা যায় না।",
+        "fix": "লাইনটির মানে আগের লাইনের সাথে মিলিয়ে বোঝো: পানি নোংরা, তাই The happy little fish are gone, মানে খুশি মাছগুলো আর নেই।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতায় কবি রোজ কোথা দিয়ে হাঁটেন? (Where does the poet walk each day?)",
+            "options": [
+              {
+                "text": "Beside the river",
+                "correct": false,
+                "feedback": "কবিতায় river শব্দটি নেই। প্রথম লাইনটি আবার পড়ো: beside the ...।"
+              },
+              {
+                "text": "Beside the canal",
+                "correct": true,
+                "feedback": "ঠিক! প্রথম লাইনেই আছে I walk beside the canal each day।"
+              },
+              {
+                "text": "Through the market",
+                "correct": false,
+                "feedback": "কবিতায় বাজারের কথা নেই। কবি হাঁটেন খালের পাশ দিয়ে।"
+              }
+            ],
+            "explain": "প্রথম লাইন: I walk beside the canal each day. canal মানে খাল।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতার দ্বিতীয় স্তবকে কবি কাশি দেন কেন? (Why does the poet cough?)",
+            "options": [
+              {
+                "text": "Because the poet eats ice cream.",
+                "correct": false,
+                "feedback": "কবিতায় আইসক্রিমের কথা নেই। কাশির ঠিক আগের লাইনটি পড়ো: The buses puff out ...।"
+              },
+              {
+                "text": "Because the poet runs too fast.",
+                "correct": false,
+                "feedback": "কবিতায় আছে I cannot run, মানে কবি দৌড়াতেই পারেন না। কাশির কারণ বাসের ধোঁয়া।"
+              },
+              {
+                "text": "Because the buses puff out grey smoke.",
+                "correct": true,
+                "feedback": "ঠিক! বাস ধূসর ধোঁয়া ছাড়ে, সেই বাতাসে শ্বাস নিয়ে কবি কাশেন।"
+              }
+            ],
+            "explain": "The buses puff out clouds of grey, I cough ...। বাসের ধোঁয়া বাতাস নোংরা করে, তাই কাশি হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতায় দেয়ালের পাশের গাছটি কেমন? (What is the tree near the wall like?)",
+            "options": [
+              {
+                "text": "It is lonely, and no birds sing there.",
+                "correct": true,
+                "feedback": "ঠিক! One lonely tree, আর No birds are singing there at all।"
+              },
+              {
+                "text": "It is tall, and many birds sing there.",
+                "correct": false,
+                "feedback": "কবিতায় আছে No birds are singing there at all, মানে সেখানে একটি পাখিও গান গায় না।"
+              },
+              {
+                "text": "It is full of red flowers.",
+                "correct": false,
+                "feedback": "কবিতায় ফুলের কথা নেই। গাছটি সম্পর্কে বলা হয়েছে lonely, মানে একা।"
+              }
+            ],
+            "explain": "One lonely tree stands near the wall, No birds are singing there at all. lonely মানে একা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতায় কবি বন্ধুদের কোন কাজটি করতে বলেননি?",
+            "options": [
+              {
+                "text": "Plant a tree",
+                "correct": false,
+                "feedback": "এটি কবি বলেছেন: We'll plant a tree। এমন কাজ খোঁজো যা কবিতায় নেই।"
+              },
+              {
+                "text": "Pick up plastic",
+                "correct": false,
+                "feedback": "এটিও কবিতায় আছে: We'll pick up plastic। আরেকবার মিলিয়ে দেখো।"
+              },
+              {
+                "text": "Save the water",
+                "correct": false,
+                "feedback": "এটিও আছে: We'll save the water। যে কাজটি কবিতায় নেই, সেটি বেছে নাও।"
+              },
+              {
+                "text": "Buy new bottles",
+                "correct": true,
+                "feedback": "ঠিক! নতুন বোতল কেনার কথা কবিতায় নেই। বরং পুরোনো বোতলই খালে ভাসছে।"
+              }
+            ],
+            "explain": "শেষ স্তবকে কবি তিনটি কাজের কথা বলেছেন: plant a tree, save the water, pick up plastic।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Our Green Home কবিতায় (নাম বাদে) মোট কয়টি লাইন আছে? অঙ্কে লেখো।",
+            "answer": "12",
+            "hint": "প্রতিটি স্তবকে ৪টি লাইন, আর স্তবক আছে ৩টি।",
+            "explain": "৩টি স্তবক, প্রতিটিতে ৪টি লাইন। ৪ + ৪ + ৪ = ১২টি লাইন।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "৩ হলো স্তবকের সংখ্যা। প্রশ্নটি লাইনের সংখ্যা জানতে চেয়েছে।"
+              },
+              {
+                "value": "4",
+                "feedback": "৪টি লাইন থাকে একটি স্তবকে। পুরো কবিতায় এমন ৩টি স্তবক আছে।"
+              },
+              {
+                "value": "13",
+                "feedback": "কবিতার নাম Our Green Home লাইন হিসেবে গোনা হয় না। নাম বাদ দিয়ে গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "Our Green Home কবিতায় একটি শিশু দেখে খালে প্লাস্টিক, বাতাসে ধোঁয়া আর একলা একটি গাছ।",
+          "শেষে আশার কথা: We'll plant a tree, save the water, pick up plastic।",
+          "canal খাল, float ভাসা, lonely একা, save বাঁচানো, fresh তাজা।",
+          "৪টি লাইন মিলে একটি stanza বা স্তবক। উত্তর খুঁজতে আগে ঠিক স্তবকটি খুঁজি।"
+        ]
+      }
+    }
+  ]
+}

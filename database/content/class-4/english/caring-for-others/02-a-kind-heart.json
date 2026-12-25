@@ -1,0 +1,190 @@
+{
+  "title": "A Kind Heart",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "দয়ার একটি ছোট গল্প পড়ে বুঝতে পারব।",
+          "kind, kindness, thirsty, tired, smile, thank, share শব্দগুলোর মানে বলতে পারব।",
+          "গল্প থেকে প্রশ্নের উত্তর ইংরেজি বাক্যে লিখতে পারব।",
+          "What would you do? প্রশ্নের উত্তর I would ... দিয়ে বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "One morning, Sabbir was walking to school. The sun was very hot. Near the school, an old man was carrying a heavy bag of rice. He was walking very slowly. He looked tired and thirsty.\nSabbir stopped. \"Can I help you, Grandpa?\" he asked. The old man's house was next to the school. Sabbir carried the bag to his gate. He shared his water bottle too. The old man gave him a big smile. \"Thank you, my boy,\" he said.\nTwo days later, Lima came to class with a box of pitha. \"My grandfather met a kind boy from our school,\" she said. \"The boy had a red bag, like Sabbir's.\" Sabbir smiled shyly. It was him! Lima and Sabbir shared the pitha with the whole class."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "গল্পে Sabbir স্কুলে যাচ্ছিল। পথে দেখল, একজন বুড়ো মানুষ ভারী চালের বস্তা নিয়ে খুব ধীরে হাঁটছেন। Sabbir থামল, ব্যাগটি তাঁর বাড়ির গেট পর্যন্ত বয়ে দিল, আর নিজের পানির বোতল থেকে পানি খেতে দিল। পরে জানা গেল, তিনি Lima-র দাদা। তিনি Sabbir-এর জন্য পিঠা পাঠালেন।\nনতুন শব্দগুলো:\nkind: দয়ালু। kindness: দয়া।\nthirsty: তৃষ্ণার্ত, পানি খেতে ইচ্ছে করছে। tired: ক্লান্ত।\nsmile: হাসি বা হাসা। thank: ধন্যবাদ দেওয়া। share: ভাগ করে নেওয়া।\nখেয়াল করো: kind দিয়ে বলি মানুষটি কেমন (a kind boy)। kindness হলো সেই গুণটি (His kindness made the old man happy)।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "গল্প থেকে উত্তর লেখো: What was the old man carrying?",
+        "steps": [
+          {
+            "text": "প্রশ্নে আছে was carrying। তাই গল্পে carrying শব্দটি খুঁজি।",
+            "math": "an old man was carrying a heavy bag of rice"
+          },
+          {
+            "text": "the old man-এর বদলে he লিখি, কারণ প্রশ্নে তাঁর কথা আগেই বলা হয়েছে।",
+            "math": "He was carrying"
+          },
+          {
+            "text": "কী বহন করছিলেন, সেটি যোগ করে পুরো বাক্য লিখি।",
+            "math": "He was carrying a heavy bag of rice."
+          }
+        ],
+        "answer": "He was carrying a heavy bag of rice.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "What would you do? মানে \"তুমি হলে কী করতে?\" এর উত্তর দিই I would ... দিয়ে, তারপর verb-এর মূল রূপ।\nযেমন: I would help him. I would share my umbrella. I would tell my teacher.\nদয়ার কাজ বড় হতে হয় না। একটু সাহায্য, একটি হাসি, একটু ভাগ করে নেওয়া, এগুলোই kindness।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Sabbir is a kindness boy.",
+        "why": "kindness হলো গুণটির নাম (noun)। কোনো মানুষ কেমন, তা বোঝাতে লাগে kind।",
+        "fix": "লেখো: Sabbir is a kind boy. আর গুণটির কথা বললে: Sabbir showed kindness.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর গল্প থেকে উত্তর দাও: What did Sabbir share with the old man?",
+            "options": [
+              {
+                "text": "his tiffin",
+                "correct": false,
+                "feedback": "গল্পে Sabbir-এর টিফিনের কথা নেই। বুড়ো মানুষটি thirsty ছিলেন, সেটি মনে করো।"
+              },
+              {
+                "text": "his umbrella",
+                "correct": false,
+                "feedback": "গল্পে রোদ ছিল, কিন্তু Sabbir ছাতা দেয়নি। He shared his ... too বাক্যটি খোঁজো।"
+              },
+              {
+                "text": "his water bottle",
+                "correct": true,
+                "feedback": "ঠিক! গল্পে আছে: He shared his water bottle too."
+              }
+            ],
+            "explain": "বুড়ো মানুষটি তৃষ্ণার্ত ছিলেন। তাই Sabbir তাঁর সাথে নিজের পানির বোতল share করল।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "He looked tired and thirsty. এই বাক্যে thirsty শব্দের মানে কী?",
+            "options": [
+              {
+                "text": "তৃষ্ণার্ত",
+                "correct": true,
+                "feedback": "ঠিক! thirsty মানে পানি খেতে ইচ্ছে করছে, তৃষ্ণার্ত।"
+              },
+              {
+                "text": "ক্ষুধার্ত",
+                "correct": false,
+                "feedback": "ক্ষুধার্তকে বলে hungry। Sabbir তাঁকে পানি দিল, খাবার নয়। তাহলে thirsty মানে কী?"
+              },
+              {
+                "text": "রাগান্বিত",
+                "correct": false,
+                "feedback": "রাগান্বিতকে বলে angry। গল্পে মানুষটি রাগ করেননি, তিনি পানি চাইছিলেন।"
+              }
+            ],
+            "explain": "thirsty মানে তৃষ্ণার্ত, hungry মানে ক্ষুধার্ত, tired মানে ক্লান্ত।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে kind না kindness বসবে? Nila helped a lost kitten find its home. Everyone talked about her ___.",
+            "options": [
+              {
+                "text": "kind",
+                "correct": false,
+                "feedback": "kind দিয়ে বলি Nila কেমন মানুষ: Nila is kind. কিন্তু এখানে her-এর পরে গুণটির নাম লাগবে।"
+              },
+              {
+                "text": "kindness",
+                "correct": true,
+                "feedback": "ঠিক! her kindness মানে Nila-র দয়া, গুণটির নাম।"
+              }
+            ],
+            "explain": "kind হলো মানুষটি কেমন (a kind girl)। kindness হলো গুণটির নাম (her kindness)।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "স্কুলের বারান্দায় তোমার ছোট সহপাঠী Babu-র সব বই মাটিতে পড়ে গেল। What would you do? সবচেয়ে ভালো উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "I would laugh at him.",
+                "correct": false,
+                "feedback": "হাসলে Babu কষ্ট পাবে। দয়ালু বন্ধু অন্যের বিপদে হাসে না, সাহায্য করে।"
+              },
+              {
+                "text": "I would walk away.",
+                "correct": false,
+                "feedback": "চলে গেলে Babu একা একা বই তুলবে। তুমি কীভাবে তাকে সাহায্য করতে পারো, ভাবো।"
+              },
+              {
+                "text": "I would help him pick up his books.",
+                "correct": true,
+                "feedback": "ঠিক! Babu-কে বই তুলতে সাহায্য করাই দয়ার কাজ।"
+              }
+            ],
+            "explain": "What would you do? প্রশ্নের উত্তর দিই I would + verb-এর মূল রূপ দিয়ে। দয়ালু মানুষ অন্যকে সাহায্য করে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর গল্পে Lima-র দাদা ধন্যবাদ জানাতে Sabbir-এর জন্য কী পাঠালেন?",
+            "options": [
+              {
+                "text": "a red bag",
+                "correct": false,
+                "feedback": "লাল ব্যাগটি তো Sabbir-এর নিজের। সেটি দেখেই দাদা তাকে চিনেছিলেন।"
+              },
+              {
+                "text": "a box of pitha",
+                "correct": true,
+                "feedback": "ঠিক! Lima ক্লাসে a box of pitha নিয়ে এসেছিল, দাদা পাঠিয়েছিলেন।"
+              },
+              {
+                "text": "a bag of rice",
+                "correct": false,
+                "feedback": "চালের বস্তাটি দাদা নিজে বহন করছিলেন। পরে Lima ক্লাসে কী এনেছিল, মনে করো।"
+              }
+            ],
+            "explain": "গল্পে আছে: Lima came to class with a box of pitha. দয়ার ফল হিসেবে সবাই মিলে পিঠা খেল।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "Sabbir একজন ক্লান্ত, তৃষ্ণার্ত বুড়ো মানুষকে সাহায্য করল, আর পরে তার দয়া ফিরে এল।",
+          "kind মানে দয়ালু, kindness মানে দয়া।",
+          "thirsty মানে তৃষ্ণার্ত, tired মানে ক্লান্ত।",
+          "What would you do? প্রশ্নের উত্তর দিই I would ... দিয়ে।"
+        ]
+      }
+    }
+  ]
+}

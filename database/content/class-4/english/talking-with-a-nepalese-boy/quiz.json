@@ -1,0 +1,122 @@
+{
+  "title": "Unit 16 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sujan-এর স্কুল দেখার গল্পটি মনে করো। কোন বাক্যটি গল্পের সাথে মেলে না?",
+            "options": [
+              {
+                "text": "Sujan climbs small hills with his father.",
+                "correct": false,
+                "feedback": "এটি গল্পে আছে: Sujan বলেছিল I climb small hills with my father. তাই এটি মেলে।"
+              },
+              {
+                "text": "Sujan's favourite festival is Tihar.",
+                "correct": false,
+                "feedback": "এটিও গল্পে আছে। Sujan-এর প্রিয় উৎসব Tihar, তাই এটি মেলে।"
+              },
+              {
+                "text": "Sujan can climb very big mountains.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি মেলে না। পর্বতে উঠতে পারে কি না জানতে চাইলে Sujan বলেছিল Not a big one!"
+              }
+            ],
+            "explain": "গল্পে Sujan বলেছিল Not a big one! I climb small hills with my father. তাই বড় পর্বতে ওঠার কথাটি গল্পের সাথে মেলে না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan নেপাল নিয়ে একটি বাক্য লিখল। কোন বাক্যে adjective-গুলো ঠিকভাবে বসেছে? (cold, beautiful)",
+            "options": [
+              {
+                "text": "Nepal has colds winters and beautifuls mountains.",
+                "correct": false,
+                "feedback": "Hasan-এর বাক্যে adjective-এর সাথে s বসেছে। s বসে শুধু noun-এ, adjective-এ নয়।"
+              },
+              {
+                "text": "Nepal has cold winters and beautiful mountains.",
+                "correct": true,
+                "feedback": "ঠিক! Hasan-এর বাক্যে দুটি adjective-ই noun-এর আগে বসেছে, আর এদের সাথে s নেই।"
+              },
+              {
+                "text": "Nepal has winters cold and mountains beautiful.",
+                "correct": false,
+                "feedback": "Hasan adjective দুটি noun-এর পরে বসিয়েছে, মাঝে is বা are ছাড়া। adjective noun-এর আগে বসাও।"
+              }
+            ],
+            "explain": "adjective noun-এর আগে বসে, আর অনেক জিনিস হলেও adjective-এর সাথে s বসে না: cold winters, beautiful mountains।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "উত্তর: My friend Sujan made this lamp. এই উত্তরের জন্য কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "Who made this lamp?",
+                "correct": true,
+                "feedback": "ঠিক! উত্তরে একজন মানুষের কথা বলা হয়েছে। মানুষ জানতে প্রশ্ন শুরু হয় Who দিয়ে।"
+              },
+              {
+                "text": "Which lamp did Sujan make?",
+                "correct": false,
+                "feedback": "এর উত্তরে কোন বাতিটি, তা বলতে হতো। কিন্তু উত্তরে আছে বাতিটি কে বানিয়েছে।"
+              },
+              {
+                "text": "When did Sujan make this lamp?",
+                "correct": false,
+                "feedback": "When দিয়ে সময় জানতে চাই। উত্তরে কোনো সময়ের কথা নেই।"
+              },
+              {
+                "text": "Did Sujan make this lamp?",
+                "correct": false,
+                "feedback": "এটি Yes/No প্রশ্ন, এর উত্তর হতো Yes, he did. উত্তরে কে বানিয়েছে, সেই তথ্য আছে।"
+              }
+            ],
+            "explain": "উত্তরে কোন তথ্য আছে, তা দেখে Wh- শব্দ বাছি। মানুষ হলে Who, সময় হলে When, বেছে নেওয়া হলে Which।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima নেপাল থেকে আসা এক অতিথির কাছে জানতে চায়, ঢাকা তার কেমন লাগছে। Lima-র কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "How do you like Dhaka?",
+                "correct": true,
+                "feedback": "ঠিক! Lima-র প্রশ্ন How দিয়ে, মানে কেমন লাগছে। তারপর do you like।"
+              },
+              {
+                "text": "How you like Dhaka?",
+                "correct": false,
+                "feedback": "Lima-র প্রশ্নে do বাদ পড়েছে। How-এর পরে do বসাতে হবে।"
+              },
+              {
+                "text": "How are you like Dhaka?",
+                "correct": false,
+                "feedback": "like একটি সাধারণ verb, তাই Lima-র প্রশ্নে are নয়, do বসবে।"
+              }
+            ],
+            "explain": "কেমন লাগছে জানতে বলি How do you like …? সাধারণ verb থাকলে Wh- শব্দের পরে do বা does বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি adjective আছে, গুনে লেখো: Sujan has a kind uncle. His uncle sells warm caps and colourful bags in a busy market.",
+            "answer": "4",
+            "hint": "uncle, caps, bags আর market, প্রতিটি noun-এর ঠিক আগের শব্দটি দেখো। সেটি কি noun-টি কেমন, তা বলে?",
+            "explain": "kind uncle, warm caps, colourful bags, busy market: kind, warm, colourful আর busy, মোট ৪টি adjective। His কোনো বর্ণনা দেয় না, এটি বলে কার।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। বাজারটি কেমন, তা বলছে market-এর আগের শব্দ busy। এটিও adjective।"
+              },
+              {
+                "value": "5",
+                "feedback": "His গুনে ফেলেছ? His বলে কার, জিনিসটি কেমন তা বলে না। শুধু বর্ণনার শব্দ গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
