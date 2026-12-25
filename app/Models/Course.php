@@ -52,11 +52,11 @@ class Course extends Model
     }
 
     /**
-     * The English book is in units, not chapters.
+     * The English courses are in units, not chapters.
      */
     public function inUnits(): bool
     {
-        return $this->subject->slug === 'english';
+        return in_array($this->subject->slug, ['english', 'english-grammar'], true);
     }
 
     /**

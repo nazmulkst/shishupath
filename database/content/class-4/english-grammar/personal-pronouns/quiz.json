@@ -1,0 +1,132 @@
+{
+  "title": "Unit 8 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim পুরো ক্লাসকে বলছেন: All of you must bring a pencil tomorrow. এখানে you কোন person আর কোন number?",
+            "options": [
+              {
+                "text": "second person, singular",
+                "correct": false,
+                "feedback": "you second person ঠিক। কিন্তু Mr Karim পুরো ক্লাসকে বলছেন, তাই একজন নয়, অনেকজন।"
+              },
+              {
+                "text": "third person, plural",
+                "correct": false,
+                "feedback": "অনেকজন ঠিক। কিন্তু Mr Karim তাদের সাথেই কথা বলছেন, তাদের সম্পর্কে নয়। তাই third person নয়।"
+              },
+              {
+                "text": "second person, plural",
+                "correct": true,
+                "feedback": "ঠিক! Mr Karim যাদের সাথে কথা বলছেন (second person), তারা অনেকজন (plural)।"
+              }
+            ],
+            "explain": "you একজন হোক বা অনেকজন, সবসময় second person। কতজন, তা বোঝা যায় কথা থেকে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila তার প্রতিবেশী Sumon আর Sumon-এর ভাইয়ের কথা লিখছে। কোন বাক্যে সব pronoun ঠিক বসেছে?",
+            "options": [
+              {
+                "text": "Him and his brother play with us.",
+                "correct": false,
+                "feedback": "with us ঠিক। কিন্তু Sumon নিজে খেলছে, subject, তাই Him নয়, He।"
+              },
+              {
+                "text": "He and his brother play with we.",
+                "correct": false,
+                "feedback": "He ঠিক। কিন্তু with-এর পরে we হয় us।"
+              },
+              {
+                "text": "He and him brother play with us.",
+                "correct": false,
+                "feedback": "He আর us ঠিক। কিন্তু Sumon-এর ভাই বোঝাতে him নয়, his brother।"
+              },
+              {
+                "text": "He and his brother play with us.",
+                "correct": true,
+                "feedback": "ঠিক! Sumon = He (subject), তার ভাই = his brother, with-এর পরে us।"
+              }
+            ],
+            "explain": "verb-এর আগে subject রূপ (he), noun-এর আগে possessive (his), preposition-এর পরে object রূপ (us)।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বৃষ্টির দিনে বিড়ালটি তার বাক্সে বসে আছে। কোন বাক্যটি ঠিক লেখা?",
+            "options": [
+              {
+                "text": "Its raining, so the cat stays in it's box.",
+                "correct": false,
+                "feedback": "দুটোই উল্টো হয়েছে। it is বোঝাতে it's, আর বিড়ালের বাক্স বোঝাতে its।"
+              },
+              {
+                "text": "It's raining, so the cat stays in it's box.",
+                "correct": false,
+                "feedback": "It's raining ঠিক। কিন্তু বিড়ালের নিজের বাক্স, তাই its box, apostrophe ছাড়া।"
+              },
+              {
+                "text": "It's raining, so the cat stays in its box.",
+                "correct": true,
+                "feedback": "ঠিক! It's = It is, আর its box = বিড়ালের বাক্স।"
+              },
+              {
+                "text": "Its raining, so the cat stays in its box.",
+                "correct": false,
+                "feedback": "its box ঠিক। কিন্তু প্রথমে বলতে চাই It is raining, তাই It's লাগবে।"
+              }
+            ],
+            "explain": "it's = it is; its = এর বা তার (জিনিস বা প্রাণীর)।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় first person pronoun কয়টি? Ratul said, \"I will wait for you here. Then we can walk home together. Mother is waiting for us, and she will be happy to see me.\"",
+            "answer": "4",
+            "hint": "যে কথা বলছে (Ratul), তাকে বা তাকে-সহ দলকে বোঝানো সব রূপ খোঁজো, subject আর object দুটোই।",
+            "explain": "first person চারটি: I, we, us, me। you হলো second person, she third person।",
+            "mistakes": [
+              {
+                "value": "6",
+                "feedback": "তুমি you আর she-ও গুনেছ। you second person, she third person।"
+              },
+              {
+                "value": "2",
+                "feedback": "তুমি শুধু I আর we গুনেছ। us আর me-ও first person, এরা object রূপ।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya আর Toma এই কার্ডগুলো নিজেরা বানিয়েছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "These cards are their.",
+                "correct": false,
+                "feedback": "their-এর পরে noun লাগে, যেমন their cards। Priya আর Toma-র কথা বাক্যের শেষে একা বসলে অন্য রূপ লাগবে।"
+              },
+              {
+                "text": "These cards are their's.",
+                "correct": false,
+                "feedback": "Priya আর Toma-র জন্য ঠিক শব্দটিতে কখনো apostrophe বসে না।"
+              },
+              {
+                "text": "These are theirs cards.",
+                "correct": false,
+                "feedback": "theirs একা বসে, পরে noun থাকে না। Priya আর Toma-র কার্ড বলতে noun-এর আগে their বসে।"
+              },
+              {
+                "text": "These cards are theirs.",
+                "correct": true,
+                "feedback": "ঠিক! পরে noun নেই, তাই Priya আর Toma-র জন্য theirs, apostrophe ছাড়া।"
+              }
+            ],
+            "explain": "noun-এর আগে their, একা বসলে theirs; এতে apostrophe নেই।"
+          }
+        ]
+      }
+    }
+  ]
+}

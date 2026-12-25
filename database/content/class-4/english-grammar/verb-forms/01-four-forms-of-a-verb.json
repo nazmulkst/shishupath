@@ -1,0 +1,199 @@
+{
+  "title": "Four Forms of a Verb",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "verb (ক্রিয়া) কী, তা বলতে পারব।",
+          "একটি verb-এর চারটি রূপ চিনতে পারব: base form, -s/-es form, -ing form আর past form।",
+          "-s, -ing আর -ed যোগ করার বানানের নিয়ম মেনে ঠিক বানানে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Every Friday, Babu goes to the town market with his grandfather. Grandfather buys fish, and Babu carries the bag.\nLast Friday, it rained hard. They waited under a tin roof. Babu watched the raindrops on the river.\nNow it is Friday again. Babu is putting on his sandals. Grandfather is looking for the big umbrella.\n\"We will stay dry today,\" Babu says with a smile."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে শব্দ কোনো কাজ বোঝায়, তাকে বলে verb (ক্রিয়া)। যেমন go, buy, carry, wait, watch।\nএকটি verb বাক্যে নানা রূপে বসে। গল্পে go শব্দটি দেখো: Babu goes to the market. আবার carry দেখো: Babu carries the bag.\nপ্রতিটি verb-এর চারটি রূপ মনে রাখো:\n১. base form (মূল রূপ): play, go, watch, study\n২. -s/-es form: plays, goes, watches, studies\n৩. -ing form: playing, going, watching, studying\n৪. past form (অতীত রূপ): played, went, watched, studied\nbase form বসে I, you, we, they-এর পরে আর will-এর পরে। -s/-es form বসে he, she, it বা একজনের নামের পরে, বর্তমানের রোজকার কাজের কথায়। -ing form বসে am, is, are-এর মতো শব্দের পরে। past form বসে আগে শেষ হয়ে যাওয়া কাজের কথায়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "carry শব্দটির চারটি রূপ লেখো।",
+        "steps": [
+          {
+            "text": "base form হলো শব্দটি নিজেই।",
+            "math": "carry"
+          },
+          {
+            "text": "carry-র শেষে y, আর তার আগে r, যা স্বরবর্ণ (vowel) নয়। তাই y বদলে ies বসাই।",
+            "math": "carries"
+          },
+          {
+            "text": "-ing যোগ করার সময় y বদলায় না। শুধু -ing জুড়ে দিই।",
+            "math": "carrying"
+          },
+          {
+            "text": "past form-এ আবার y বদলে ied বসাই।",
+            "math": "carried"
+          }
+        ],
+        "answer": "carry, carries, carrying, carried",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "বানানের নিয়মগুলো এক জায়গায় দেখে নাও।\n-s/-es যোগ করার নিয়ম: বেশিরভাগ verb-এ শুধু -s বসে: play থেকে plays। শেষে s, sh, ch, x বা o থাকলে বসে -es: wash থেকে washes, watch থেকে watches, fix থেকে fixes, go থেকে goes। শেষে consonant আর y থাকলে y বদলে -ies: cry থেকে cries। কিন্তু y-এর আগে vowel থাকলে শুধু -s: play থেকে plays।\n-ing যোগ করার নিয়ম: শেষে নীরব e থাকলে e বাদ দিই: make থেকে making, write থেকে writing। ছোট শব্দে একটি vowel-এর পরে একটি consonant থাকলে শেষ অক্ষরটি দুবার লিখি: run থেকে running, sit থেকে sitting, swim থেকে swimming। তবে শেষে w, x বা y থাকলে দুবার লিখি না: play থেকে playing, fix থেকে fixing। see-র মতো ee থাকলে e বাদ যায় না: seeing।\n-ed যোগ করার নিয়ম: বেশিরভাগ verb-এ -ed বসে: wait থেকে waited। শেষে e থাকলে শুধু -d: like থেকে liked। consonant আর y থাকলে y বদলে -ied: study থেকে studied। ছোট শব্দে শেষ অক্ষর দুবার: stop থেকে stopped।\nকিছু verb-এর past form নিয়ম মানে না, এগুলো মুখস্থ করতে হয়: go থেকে went, eat থেকে ate, see থেকে saw, buy থেকে bought, write থেকে wrote।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Tisha studys every evening.",
+        "why": "study-র শেষে y, আর তার আগে d, যা vowel নয়। এমন হলে শুধু -s বসালে বানান ভুল হয়।",
+        "fix": "y বদলে ies বসাও: Tisha studies every evening.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "watch শব্দের -s/-es রূপ দিয়ে বাক্যটি শেষ করো: Dipu ___ the boats on the river every evening.",
+            "options": [
+              {
+                "text": "watchs",
+                "correct": false,
+                "feedback": "watch-এর শেষে ch আছে। ch-এর পরে শুধু -s বসে না, তাহলে বলতেও কষ্ট হয়।"
+              },
+              {
+                "text": "watches",
+                "correct": true,
+                "feedback": "ঠিক! শেষে ch থাকলে -es বসে, তাই Dipu watches the boats."
+              },
+              {
+                "text": "watchies",
+                "correct": false,
+                "feedback": "ies বসে শুধু তখন, যখন শব্দের শেষে consonant আর y থাকে। watch-এর শেষে y নেই।"
+              }
+            ],
+            "explain": "শেষে s, sh, ch, x বা o থাকলে -es বসে: watches, washes, goes।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "make শব্দের -ing রূপের ঠিক বানান কোনটি? (Moni is ___ a paper boat.)",
+            "options": [
+              {
+                "text": "makeing",
+                "correct": false,
+                "feedback": "make-এর শেষের e নীরব, পড়া হয় না। -ing যোগ করার সময় এই e বাদ দিতে হয়।"
+              },
+              {
+                "text": "makking",
+                "correct": false,
+                "feedback": "make-এর শেষ অক্ষর k নয়, e। এখানে কোনো অক্ষর দুবার লিখতে হয় না।"
+              },
+              {
+                "text": "making",
+                "correct": true,
+                "feedback": "ঠিক! নীরব e বাদ দিয়ে -ing বসেছে: Moni is making a paper boat."
+              }
+            ],
+            "explain": "শেষে নীরব e থাকলে e বাদ দিয়ে -ing যোগ করি: make থেকে making, ride থেকে riding।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "plan শব্দের past রূপের ঠিক বানান কোনটি? (Last week, Sabbir ___ a picnic with his cousins.)",
+            "options": [
+              {
+                "text": "planned",
+                "correct": true,
+                "feedback": "ঠিক! plan ছোট শব্দ, শেষে একটি vowel আর একটি consonant। তাই n দুবার লিখে -ed: Sabbir planned a picnic."
+              },
+              {
+                "text": "planed",
+                "correct": false,
+                "feedback": "plan-এ একটি vowel-এর পরে একটি consonant n আছে। এমন ছোট শব্দে n দুবার লিখতে হয়।"
+              },
+              {
+                "text": "planied",
+                "correct": false,
+                "feedback": "ied বসে শুধু consonant আর y দিয়ে শেষ হওয়া শব্দে, যেমন study। plan-এর শেষে y নেই।"
+              }
+            ],
+            "explain": "ছোট শব্দে একটি vowel-এর পরে একটি consonant থাকলে শেষ অক্ষর দুবার লিখে -ed বা -ing বসাই: planned, stopped, running।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "-ing দিয়ে শেষ হয় এমন চারটি শব্দ: swimming, sitting, morning, getting। কোনটি verb-এর -ing form নয়?",
+            "options": [
+              {
+                "text": "swimming",
+                "correct": false,
+                "feedback": "swimming আসলে swim (সাঁতার কাটা) verb-এর -ing form। m দুবার লেখা হয়েছে।"
+              },
+              {
+                "text": "sitting",
+                "correct": false,
+                "feedback": "sitting আসলে sit (বসা) verb-এর -ing form। t দুবার লেখা হয়েছে।"
+              },
+              {
+                "text": "getting",
+                "correct": false,
+                "feedback": "getting আসলে get (পাওয়া) verb-এর -ing form। t দুবার লেখা হয়েছে।"
+              },
+              {
+                "text": "morning",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! morning মানে সকাল, এটি একটি সময়ের নাম। এটি কোনো কাজ নয়, তাই verb-এর -ing form নয়।"
+              }
+            ],
+            "explain": "শেষে ing থাকলেই শব্দটি verb হয় না। দেখো, শব্দটি থেকে ing সরালে কোনো কাজ বোঝায় কি না: swim, sit, get।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় past form-এর verb কয়টি, গুনে লেখো: Keya woke up early. She washed her face and ate a roti. Now she is reading. Her brother plays outside.",
+            "answer": "3",
+            "hint": "আগে শেষ হয়ে যাওয়া কাজগুলো খোঁজো। মনে রাখো, কিছু past form-এ -ed থাকে না।",
+            "explain": "past form তিনটি: woke (wake থেকে), washed (wash থেকে), ate (eat থেকে)। reading হলো -ing form, আর plays হলো -s form।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "woke আর ate-এর শেষে -ed নেই, কিন্তু এরাও past form: wake থেকে woke, eat থেকে ate। আবার গোনো।"
+              },
+              {
+                "value": "4",
+                "feedback": "plays বা reading গুনে ফেলেছ? plays হলো -s form, reading হলো -ing form। এরা past form নয়।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "verb (ক্রিয়া) হলো কাজ বোঝানো শব্দ।",
+          "প্রতিটি verb-এর চারটি রূপ: base (play), -s/-es (plays), -ing (playing), past (played)।",
+          "-es বসে s, sh, ch, x, o-এর পরে; consonant আর y থাকলে y বদলে -ies বা -ied।",
+          "নীরব e বাদ দিয়ে -ing: writing; ছোট শব্দে শেষ অক্ষর দুবার: running, stopped।",
+          "কিছু past form মুখস্থ করতে হয়: went, ate, saw, bought, wrote।"
+        ]
+      }
+    }
+  ]
+}

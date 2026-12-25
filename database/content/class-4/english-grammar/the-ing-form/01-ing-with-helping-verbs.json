@@ -1,0 +1,212 @@
+{
+  "title": "Helping Verbs and -ing",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "helping verb (সাহায্যকারী ক্রিয়া) আর main verb (মূল ক্রিয়া) চিনতে পারব।",
+          "বুঝব যে শুধু -ing শব্দ দিয়ে বাক্য হয় না, তার আগে helping verb লাগে।",
+          "helping verb দিয়ে প্রশ্ন আর না-বোধক (negative) বাক্য বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Tisha: Hello, Grandma! Are you resting?\nGrandma: No, dear. I am picking beans in the garden. What are you doing?\nTisha: I am not doing much. It is raining here in Sylhet.\nGrandma: Is Babu playing with his toy cars?\nTisha: No, he is sleeping. He was running around all morning.\nGrandma: And your mother?\nTisha: She is cooking. We will be visiting you next week!\nGrandma: Wonderful! I will be waiting at the gate."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "I am picking beans. এই বাক্যে দুটি verb কাজ করছে। picking বলে কী কাজ হচ্ছে, এটি main verb (মূল ক্রিয়া)। am কাজটি করতে সাহায্য করছে, এটি helping verb (সাহায্যকারী ক্রিয়া)।\n-ing form একা বাক্যের verb হতে পারে না। He sleeping বললে বাক্য অসম্পূর্ণ থাকে। তাই সবসময় আগে একটি helping verb বসাতে হয়: He is sleeping.\nকে কাজ করছে আর কখন, তা দেখে helping verb বাছো:\nI-এর সাথে: am, was, will be\nhe, she, it বা একজনের সাথে: is, was, will be\nwe, you, they বা অনেকের সাথে: are, were, will be\nhelping verb-ই বলে দেয় সময়: is মানে এখন, was মানে আগে, will be মানে পরে। -ing শব্দটি একই থাকে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটি ঠিক করো: She running to the bus stop.",
+        "steps": [
+          {
+            "text": "-ing শব্দটি খুঁজি: running। এর আগে কোনো helping verb নেই, তাই বাক্যটি অসম্পূর্ণ।",
+            "math": "running"
+          },
+          {
+            "text": "কে দৌড়াচ্ছে? She, মানে একজন। কাজটি এখন চলছে, তাই is।",
+            "math": "She is"
+          },
+          {
+            "text": "helping verb আর -ing একসাথে বসাই।",
+            "math": "She is running to the bus stop."
+          }
+        ],
+        "answer": "She is running to the bus stop.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটিকে প্রশ্ন বানাও: The ducks are swimming in the pond.",
+        "steps": [
+          {
+            "text": "helping verb খুঁজি: are।",
+            "math": "are"
+          },
+          {
+            "text": "প্রশ্ন বানাতে helping verb-কে বাক্যের শুরুতে আনি। বড় হাতের অক্ষরে লিখি।",
+            "math": "Are the ducks"
+          },
+          {
+            "text": "বাকি অংশ লিখে শেষে প্রশ্নবোধক চিহ্ন (?) দিই।",
+            "math": "Are the ducks swimming in the pond?"
+          }
+        ],
+        "answer": "Are the ducks swimming in the pond?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "না-বোধক (negative) বাক্য বানাতে helping verb-এর ঠিক পরে not বসাই: I am not doing much. He was not sleeping.\nছোট রূপ (short form): is not থেকে isn't, are not থেকে aren't, was not থেকে wasn't, were not থেকে weren't, will not থেকে won't। কিন্তু am আর not একসাথে জোড়া লাগে না, তাই I-এর সাথে বলি I'm not।\nfuture-এ not বসে will-এর পরে: We will not be visiting. মানে We won't be visiting.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ প্রশ্ন লিখল: Is the boys playing in the field?",
+        "why": "the boys মানে অনেকজন। অনেকের সাথে is বসে না। প্রশ্নেও helping verb-কে মিলতে হয় তাদের সাথে, যারা কাজটি করছে।",
+        "fix": "অনেকের সাথে are বসাও: Are the boys playing in the field?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে helping verb কোনটি? The goats were eating grass near the pond.",
+            "options": [
+              {
+                "text": "goats",
+                "correct": false,
+                "feedback": "goats হলো ছাগলগুলোর নাম, মানে noun। এটি কোনো verb নয়।"
+              },
+              {
+                "text": "eating",
+                "correct": false,
+                "feedback": "eating বলে কী কাজ হচ্ছিল। এটি main verb, helping verb নয়।"
+              },
+              {
+                "text": "were",
+                "correct": true,
+                "feedback": "ঠিক! were কাজটিতে সাহায্য করছে আর বলছে কাজটি অতীতে চলছিল।"
+              }
+            ],
+            "explain": "am, is, are, was, were আর will be হলো helping verb। এরা -ing শব্দের আগে বসে সময় বোঝায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik এখন মাঠে ঘুড়ি ওড়াচ্ছে। কোন বাক্যটি সম্পূর্ণ ও ঠিক? (Anik, fly a kite)",
+            "options": [
+              {
+                "text": "Anik is flying a kite.",
+                "correct": true,
+                "feedback": "ঠিক! Anik একজন, কাজটি এখন চলছে, তাই is আর flying।"
+              },
+              {
+                "text": "Anik flying a kite.",
+                "correct": false,
+                "feedback": "এখানে কোনো helping verb নেই। শুধু -ing দিয়ে বাক্য সম্পূর্ণ হয় না।"
+              },
+              {
+                "text": "Anik are flying a kite.",
+                "correct": false,
+                "feedback": "are বসে অনেকের সাথে বা you-এর সাথে। Anik একজন।"
+              }
+            ],
+            "explain": "-ing form-এর আগে সবসময় helping verb লাগে। একজনের সাথে এখনকার কাজে is বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "প্রশ্ন বানাও: The farmers are cutting the rice. কোনটি ঠিক প্রশ্ন?",
+            "options": [
+              {
+                "text": "The farmers cutting the rice?",
+                "correct": false,
+                "feedback": "এখানে helping verb are হারিয়ে গেছে। প্রশ্নেও helping verb লাগে।"
+              },
+              {
+                "text": "Is the farmers cutting the rice?",
+                "correct": false,
+                "feedback": "the farmers মানে অনেকজন। অনেকের সাথে is বসে না।"
+              },
+              {
+                "text": "Are the farmers cutting the rice?",
+                "correct": true,
+                "feedback": "ঠিক! helping verb are বাক্যের শুরুতে এসেছে, আর শেষে প্রশ্নবোধক চিহ্ন।"
+              }
+            ],
+            "explain": "প্রশ্ন বানাতে helping verb-কে বাক্যের শুরুতে আনি: Are the farmers cutting the rice?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গত রাত দশটায় Lima ঘুমাচ্ছিল না। কোন না-বোধক বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Lima not was sleeping at ten o'clock last night.",
+                "correct": false,
+                "feedback": "not বসে helping verb-এর পরে, আগে নয়। হবে was not।"
+              },
+              {
+                "text": "Lima were not sleeping at ten o'clock last night.",
+                "correct": false,
+                "feedback": "Lima একজন। একজনের সাথে were নয়, was বসে।"
+              },
+              {
+                "text": "Lima was not sleeping at ten o'clock last night.",
+                "correct": true,
+                "feedback": "ঠিক! Lima একজন, তাই was, আর তার ঠিক পরে not।"
+              }
+            ],
+            "explain": "না-বোধক বাক্যে helping verb-এর ঠিক পরে not বসে: was not sleeping।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি helping verb আছে, গুনে লেখো: Mr Karim is teaching. The children are listening. Ratul was talking before. Now he is writing quietly.",
+            "answer": "4",
+            "hint": "প্রতিটি -ing শব্দের ঠিক আগের শব্দটি দেখো।",
+            "explain": "চারটি helping verb: is (teaching), are (listening), was (talking), is (writing)।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "is দুবার এসেছে, দুটোই আলাদা করে গুনতে হবে: is teaching আর is writing।"
+              },
+              {
+                "value": "8",
+                "feedback": "তুমি -ing শব্দগুলোও গুনেছ। teaching, listening-এর মতো শব্দ main verb, helping verb নয়।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "main verb বলে কী কাজ; helping verb কাজটিতে সাহায্য করে আর সময় বোঝায়।",
+          "-ing form একা বাক্যের verb হয় না: She is running, She running নয়।",
+          "I: am, was; একজন: is, was; অনেকে ও you: are, were; ভবিষ্যৎ: will be।",
+          "প্রশ্নে helping verb শুরুতে: Are the ducks swimming?",
+          "না-বোধক বাক্যে helping verb-এর পরে not: He was not sleeping."
+        ]
+      }
+    }
+  ]
+}

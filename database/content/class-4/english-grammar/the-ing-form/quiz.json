@@ -1,0 +1,127 @@
+{
+  "title": "Unit 4 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Joy-এর বাবা এখন বাজারে মাছ কিনছেন। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Joy's father buying fish at the market.",
+                "correct": false,
+                "feedback": "এখানে helping verb নেই। শুধু -ing দিয়ে বাক্য সম্পূর্ণ হয় না।"
+              },
+              {
+                "text": "Joy's father are buying fish at the market.",
+                "correct": false,
+                "feedback": "Joy's father একজন। একজনের সাথে are নয়, is বসে।"
+              },
+              {
+                "text": "Joy's father is buying fish at the market.",
+                "correct": true,
+                "feedback": "ঠিক! Joy-এর বাবা একজন, কাজটি এখন চলছে, তাই is buying।"
+              }
+            ],
+            "explain": "এখন চলছে এমন কাজে একজনের সাথে is আর -ing বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গতকাল বিকেল চারটায় Keya আর Toma ছবি আঁকছিল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Keya and Toma was drawing pictures at four o'clock yesterday.",
+                "correct": false,
+                "feedback": "Keya and Toma দুজন। দুজনের সাথে was নয়, were বসে।"
+              },
+              {
+                "text": "Keya and Toma were drawing pictures at four o'clock yesterday.",
+                "correct": true,
+                "feedback": "ঠিক! দুজন, আর কাজটি অতীতে চলছিল, তাই were drawing।"
+              },
+              {
+                "text": "Keya and Toma drawing pictures at four o'clock yesterday.",
+                "correct": false,
+                "feedback": "এখানে helping verb নেই, তাই বাক্যটি অসম্পূর্ণ।"
+              },
+              {
+                "text": "Keya and Toma will be drawing pictures at four o'clock yesterday.",
+                "correct": false,
+                "feedback": "will be ভবিষ্যৎ বোঝায়, কিন্তু yesterday অতীত।"
+              }
+            ],
+            "explain": "অনেকের অতীতে চলতে থাকা কাজে were আর -ing বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "দুটি বাক্যের shining শব্দটি দেখো: (ক) The sun is shining. (খ) Look at the shining stars. কোন কথাটি ঠিক?",
+            "options": [
+              {
+                "text": "দুটিতেই shining verb-এর অংশ।",
+                "correct": false,
+                "feedback": "(খ)-তে shining-এর আগে কোনো helping verb নেই। এটি stars-এর আগে বসে তাদের বর্ণনা করছে।"
+              },
+              {
+                "text": "(ক)-তে describing word, (খ)-তে verb-এর অংশ।",
+                "correct": false,
+                "feedback": "উল্টো হয়ে গেছে। (ক)-তে is আছে, তাই সেখানে shining কাজ বোঝায়।"
+              },
+              {
+                "text": "দুটিতেই shining describing word।",
+                "correct": false,
+                "feedback": "(ক)-তে is shining মিলে বলছে সূর্য কী করছে। এটি verb-এর অংশ।"
+              },
+              {
+                "text": "(ক)-তে verb-এর অংশ, (খ)-তে describing word।",
+                "correct": true,
+                "feedback": "ঠিক! (ক)-তে is shining মানে present continuous। (খ)-তে shining বসেছে stars-এর আগে।"
+              }
+            ],
+            "explain": "একই -ing শব্দ helping verb-এর পরে verb-এর অংশ, আর noun-এর আগে describing word হতে পারে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই প্রশ্নে ভুল আছে: Is Rumi and Sabbir playing carrom? ঠিক প্রশ্নটি কোনটি?",
+            "options": [
+              {
+                "text": "Are Rumi and Sabbir playing carrom?",
+                "correct": true,
+                "feedback": "ঠিক! Rumi and Sabbir দুজন, তাই are, আর প্রশ্নে are বাক্যের শুরুতে বসেছে।"
+              },
+              {
+                "text": "Rumi and Sabbir are playing carrom?",
+                "correct": false,
+                "feedback": "এখানে are ঠিক আছে, কিন্তু প্রশ্নে helping verb-কে বাক্যের শুরুতে আনতে হয়।"
+              },
+              {
+                "text": "Is Rumi and Sabbir play carrom?",
+                "correct": false,
+                "feedback": "দুজনের সাথে is বসে না, আর helping verb-এর পরে -ing form লাগে।"
+              }
+            ],
+            "explain": "প্রশ্ন বানাতে ঠিক helping verb বাক্যের শুরুতে বসাই। দুজন বা অনেকের সাথে are।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি -ing শব্দ verb-এর অংশ হিসেবে বসেছে, গুনে লেখো: The little girl was holding a burning candle. Her brother is carrying a sleeping puppy. Their grandfather will be telling a story tonight. A cooling breeze is blowing outside.",
+            "answer": "4",
+            "hint": "যে -ing শব্দের আগে was, is বা will be আছে, সেগুলো গোনো। noun-এর আগে বসাগুলো বাদ দাও।",
+            "explain": "চারটি verb-এর অংশ: was holding, is carrying, will be telling, is blowing। burning, sleeping আর cooling noun-এর আগে বসে describing word।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "তুমি describing word-গুলো গুনেছ: burning, sleeping, cooling। প্রশ্নটি verb-এর অংশ নিয়ে।"
+              },
+              {
+                "value": "7",
+                "feedback": "তুমি সব -ing শব্দ গুনেছ। burning, sleeping আর cooling noun-এর আগে বসেছে, এরা describing word।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

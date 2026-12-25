@@ -1,0 +1,189 @@
+{
+  "title": "Words That Stand In",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "pronoun (সর্বনাম) কী কাজ করে, তা বলতে পারব।",
+          "একটি pronoun কোন noun বা কোন শব্দগুচ্ছের বদলে বসেছে, তা খুঁজে বের করতে পারব।",
+          "একই নাম বারবার না লিখে pronoun দিয়ে ছোট লেখা নতুন করে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Tisha got a new red bag on her birthday. She took it to school on Sunday. Her friends Lima and Toma saw it at once. They said, \"What a lovely bag!\" Tisha smiled at them.\nIn the evening, Tisha's little brother Babu looked at the bag. He asked, \"Can I carry it, please?\" Tisha gave it to him. Babu held it with both hands and walked around the room. He felt very proud."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "noun (বিশেষ্য) মানে কোনো মানুষ, জায়গা, প্রাণী বা জিনিসের নাম। noun-এর বদলে যে শব্দ বসে, তাকে বলে pronoun (সর্বনাম)। pronoun থাকলে একই নাম বারবার বলতে হয় না।\nগল্পে দেখো: Tisha got a new red bag. She took it to school. এখানে She বসেছে Tisha-র বদলে, আর it বসেছে a new red bag-এর বদলে।\nখেয়াল করো, it একাই চারটি শব্দের কাজ করছে: a new red bag। pronoun শুধু একটি শব্দ নয়, পুরো একটি শব্দগুচ্ছের বদলেও বসতে পারে। Lima and Toma-র বদলে বসেছে একটি শব্দ: They।\npronoun কার বদলে বসেছে, তা জানতে আগের বাক্যে ফিরে তাকাও। নামটি সাধারণত আগেই একবার বলা থাকে। তবে I আর you-এর বেলায় আগে নাম লাগে না, কারণ কে বলছে আর কাকে বলছে, তা আমরা জানি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "একই কথা বারবার না লিখে pronoun দিয়ে লেখো: Nila has a small brown cat. Nila feeds the small brown cat every morning. The small brown cat loves Nila.",
+        "steps": [
+          {
+            "text": "প্রথম বাক্যে নাম আর বিড়ালের কথা একবার বলা থাকুক। পরের বাক্যে Nila কাজটি করছে, আর Nila একজন মেয়ে। তাই Nila-র বদলে She।",
+            "math": "She feeds the small brown cat every morning."
+          },
+          {
+            "text": "the small brown cat চারটি শব্দ, কিন্তু একটি প্রাণী। এর বদলে একটি শব্দ it-ই যথেষ্ট।",
+            "math": "She feeds it every morning."
+          },
+          {
+            "text": "শেষ বাক্যে বিড়ালটি কাজ করছে, তাই The small brown cat হয় It। আর loves-এর পরে Nila হয় her।",
+            "math": "It loves her."
+          }
+        ],
+        "answer": "Nila has a small brown cat. She feeds it every morning. It loves her.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোন noun-এর বদলে কোন pronoun বসে, মনে রাখো:\nএকজন ছেলে বা পুরুষ (Babu, my uncle) → he\nএকজন মেয়ে বা নারী (Tisha, Ms Dola) → she\nএকটি জিনিস বা প্রাণী (a bag, the small brown cat) → it\nঅনেকজন বা অনেকগুলো (Lima and Toma, the mangoes) → they\nনিজেকে নিয়ে → I, নিজেকে আর অন্যদের নিয়ে → we, যার সাথে কথা বলি → you\nকাজের পরে কয়েকটির রূপ বদলায়: he → him, she → her, they → them; it থাকে it। যেমন: Tisha gave it to him.\nপোষা প্রাণী ছেলে না মেয়ে জানা থাকলে অনেকে he বা she-ও বলে: Our cat has three kittens. She feeds them. না জানলে it বলাই ঠিক।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: My brother he goes to school by bus.",
+        "why": "pronoun বসে noun-এর বদলে, noun-এর সাথে নয়। এখানে My brother আর he একই মানুষ, তাই একই কথা দুবার বলা হলো।",
+        "fix": "যেকোনো একটি রাখো: My brother goes to school by bus. অথবা আগে নাম বলা থাকলে: He goes to school by bus.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন pronoun বসবে? Arif bought some bananas at the market. He shared ___ with Sabbir.",
+            "options": [
+              {
+                "text": "it",
+                "correct": false,
+                "feedback": "it বসে একটি জিনিসের বদলে। Arif কিনেছে কয়েকটি কলা, মানে অনেকগুলো।"
+              },
+              {
+                "text": "them",
+                "correct": true,
+                "feedback": "ঠিক! some bananas অনেকগুলো, আর shared-এর পরে বসে them।"
+              },
+              {
+                "text": "him",
+                "correct": false,
+                "feedback": "him বসে একজন ছেলের বদলে। Arif যা ভাগ করল, তা কলা, কোনো মানুষ নয়।"
+              }
+            ],
+            "explain": "অনেকগুলো জিনিসের বদলে কাজের পরে them বসে, একটির বদলে it।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই লেখায় it কোন কথাটির বদলে বসেছে? Moni and her cousin made a paper boat. They put it in the pond.",
+            "options": [
+              {
+                "text": "the pond",
+                "correct": false,
+                "feedback": "the pond তো সেই জায়গা, যেখানে কিছু রাখা হলো। Moni আর তার cousin পুকুরে কী রাখল, সেটি খোঁজো।"
+              },
+              {
+                "text": "Moni",
+                "correct": false,
+                "feedback": "Moni একজন মেয়ে, তার জন্য বসত she বা her। it বসে জিনিস বা প্রাণীর বদলে।"
+              },
+              {
+                "text": "a paper boat",
+                "correct": true,
+                "feedback": "ঠিক! Moni আর তার cousin কাগজের নৌকাটি পুকুরে রাখল। তিনটি শব্দের বদলে একটি it।"
+              }
+            ],
+            "explain": "pronoun কার বদলে বসেছে, জানতে আগের বাক্যে ফিরে দেখো। এখানে it = a paper boat।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি pronoun আছে? Joy met Ms Dola at the gate. She smiled at him, and he gave her a flower.",
+            "answer": "4",
+            "hint": "নাম দুটি (Joy, Ms Dola) বাদ দাও। শুধু নামের বদলে বসা শব্দগুলো গোনো।",
+            "explain": "pronoun চারটি: She (Ms Dola), him (Joy), he (Joy), her (Ms Dola)।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। him আর he দুটোই Joy-এর বদলে বসেছে, দুটোই গুনতে হবে।"
+              },
+              {
+                "value": "6",
+                "feedback": "তুমি সম্ভবত Joy আর Ms Dola-কেও গুনেছ। ওরা নাম, মানে noun। pronoun বসে নামের বদলে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "একই কথা বারবার না বলে Keya-র দ্বিতীয় বাক্যটি কীভাবে লিখবে? Keya washed the big steel plates. Keya put the big steel plates on the shelf.",
+            "options": [
+              {
+                "text": "She put it on the shelf.",
+                "correct": false,
+                "feedback": "She ঠিক আছে। কিন্তু Keya অনেকগুলো থালা রেখেছে, তাই it নয়, them।"
+              },
+              {
+                "text": "Keya she put them on the shelf.",
+                "correct": false,
+                "feedback": "Keya আর she একই মানুষ। নাম আর pronoun একসাথে বসে না, যেকোনো একটি রাখো।"
+              },
+              {
+                "text": "She put them on the shelf.",
+                "correct": true,
+                "feedback": "ঠিক! Keya = She, আর the big steel plates = them।"
+              }
+            ],
+            "explain": "একটি মেয়ের বদলে she; অনেকগুলো জিনিসের বদলে কাজের পরে them।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu তার চাচার কাজ নিয়ে একটি বাক্য লিখতে চায়। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "My uncle he drives a bus.",
+                "correct": false,
+                "feedback": "Dipu-র এই বাক্যে My uncle আর he একই মানুষ। একই কথা দুবার বলা হয়েছে।"
+              },
+              {
+                "text": "My uncle him drives a bus.",
+                "correct": false,
+                "feedback": "Dipu-র এই বাক্যে নামের সাথে আবার pronoun বসেছে, তার ওপর him বসে কাজের পরে, শুরুতে নয়।"
+              },
+              {
+                "text": "My uncle drives a bus.",
+                "correct": true,
+                "feedback": "ঠিক! Dipu শুধু My uncle লিখেছে, বাড়তি pronoun নেই।"
+              }
+            ],
+            "explain": "pronoun noun-এর বদলে বসে, noun-এর পাশে নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "pronoun বসে noun-এর বদলে, যাতে একই নাম বারবার বলতে না হয়।",
+          "একটি pronoun পুরো শব্দগুচ্ছের বদলেও বসে: my new red bag → it।",
+          "pronoun কার বদলে বসেছে, তা জানতে আগের বাক্যে তাকাও।",
+          "নাম আর pronoun একসাথে লিখি না: My brother goes, My brother he goes নয়।"
+        ]
+      }
+    }
+  ]
+}

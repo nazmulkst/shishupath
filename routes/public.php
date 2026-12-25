@@ -19,7 +19,7 @@ Route::get('/service-worker', [OfflineController::class, 'worker'])
     ->name('offline.worker');
 Route::get('/offline/class-{level}/{subject}/{chapter}', [OfflineController::class, 'chapter'])
     ->whereNumber('level')
-    ->where(['subject' => '[a-z]+', 'chapter' => '[a-z0-9-]+'])
+    ->where(['subject' => '[a-z]+(?:-[a-z]+)*', 'chapter' => '[a-z0-9-]+'])
     ->name('offline.chapter');
 
 Route::get('/audio/{sha256}.mp3', AudioController::class)
@@ -28,7 +28,7 @@ Route::get('/audio/{sha256}.mp3', AudioController::class)
 
 Route::prefix('class-{level}/{subject}')
     ->whereNumber('level')
-    ->where(['subject' => '[a-z]+'])
+    ->where(['subject' => '[a-z]+(?:-[a-z]+)*'])
     ->controller(CatalogController::class)
     ->group(function (): void {
         Route::get('/', 'course')->name('course');

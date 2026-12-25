@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             CurriculumSeeder::class,
             Class4MathChaptersSeeder::class,
             Class4EnglishUnitsSeeder::class,
+            Class4GrammarUnitsSeeder::class,
             SampleMultiplicationChapterSeeder::class,
         ]);
     }

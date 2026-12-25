@@ -1,0 +1,117 @@
+{
+  "title": "Unit 1 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Keya-র ডায়েরির কোন বাক্যে মাস, শহর আর উৎসবের নাম সবই ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "In april we went to Khulna for Pohela Boishakh.",
+                "correct": false,
+                "feedback": "Keya-র এই বাক্যে মাসের নাম april ছোট হাতের a দিয়ে শুরু। মাসের নাম proper noun, তাই বড় হাতের A লাগবে।"
+              },
+              {
+                "text": "In April we went to Khulna for Pohela Boishakh.",
+                "correct": true,
+                "feedback": "ঠিক! April, Khulna আর Pohela Boishakh তিনটিই proper noun, তাই সবই capital letter দিয়ে শুরু।"
+              },
+              {
+                "text": "In April we went to khulna for Pohela Boishakh.",
+                "correct": false,
+                "feedback": "Keya-র এই বাক্যে শহরের নাম khulna ছোট হাতের k দিয়ে লেখা। শহরের নাম proper noun।"
+              }
+            ],
+            "explain": "মাস, শহর, নদী, দিন আর উৎসবের নাম proper noun, তাই সবসময় capital letter দিয়ে শুরু হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif ছবির বইতে হাতির দল দেখল। ঠিক শব্দটি বসাও: A ___ of elephants walked across the field.",
+            "options": [
+              {
+                "text": "herd",
+                "correct": true,
+                "feedback": "ঠিক! হাতি, গরু বা মহিষের পালকে বলে herd।"
+              },
+              {
+                "text": "swarm",
+                "correct": false,
+                "feedback": "swarm বলি মৌমাছি বা পোকার ঝাঁকের জন্য। Arif দেখছে হাতির দল।"
+              },
+              {
+                "text": "bunch",
+                "correct": false,
+                "feedback": "bunch বলি ফুল বা কলার মতো জিনিসের জন্য, প্রাণীর দলের জন্য নয়।"
+              }
+            ],
+            "explain": "বড় প্রাণীর পাল, যেমন হাতি বা গরু, বোঝাতে collective noun herd।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি compound noun আছে? My grandfather sat on a bench at the bus stop. He read a newspaper and watched a fire engine go by.",
+            "answer": "4",
+            "hint": "প্রতিটি noun ভেঙে দেখো: দুটি শব্দ জুড়ে তৈরি কি না। এক শব্দে, দুই শব্দে দুটোই গোনো।",
+            "explain": "compound noun চারটি: grandfather (grand + father), bus stop, newspaper (news + paper), fire engine। bench একটিমাত্র শব্দ।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। grandfather-ও grand আর father জুড়ে তৈরি, এক শব্দে লেখা compound noun।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত bench-কেও গুনেছ। bench দুটি শব্দ জুড়ে তৈরি নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন সারির তিনটি শব্দই abstract noun?",
+            "options": [
+              {
+                "text": "kindness, pillow, joy",
+                "correct": false,
+                "feedback": "kindness আর joy abstract, কিন্তু pillow বালিশ, যা ছোঁয়া যায়। তাই এটি concrete।"
+              },
+              {
+                "text": "fear, smoke, bravery",
+                "correct": false,
+                "feedback": "fear আর bravery abstract, কিন্তু smoke ধোঁয়া, যা দেখা আর শোঁকা যায়। তাই এটি concrete।"
+              },
+              {
+                "text": "honesty, wisdom, childhood",
+                "correct": true,
+                "feedback": "ঠিক! সততা, জ্ঞান আর শৈশব, তিনটিই ছোঁয়া বা দেখা যায় না, শুধু মনে বোঝা যায়।"
+              }
+            ],
+            "explain": "abstract noun হলো অনুভূতি, গুণ বা ভাবনার নাম। একটি concrete শব্দ থাকলেই পুরো সারি আর abstract থাকে না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে কোনটি proper collective noun? The Little Larks Choir sang for a crowd at Priya's school.",
+            "options": [
+              {
+                "text": "crowd",
+                "correct": false,
+                "feedback": "crowd একটি collective noun ঠিকই, কিন্তু এটি যেকোনো ভিড়ের সাধারণ নাম, তাই common।"
+              },
+              {
+                "text": "Little Larks Choir",
+                "correct": true,
+                "feedback": "ঠিক! এটি Priya-র স্কুলের একটি নির্দিষ্ট গানের দলের নিজের নাম। দল বলে collective, নিজের নাম বলে proper।"
+              },
+              {
+                "text": "school",
+                "correct": false,
+                "feedback": "school একটি common noun। এটি কোনো দলের নামও নয়।"
+              }
+            ],
+            "explain": "কোনো নির্দিষ্ট দলের নিজের নাম proper collective noun, আর তা capital letter দিয়ে শুরু হয়।"
+          }
+        ]
+      }
+    }
+  ]
+}

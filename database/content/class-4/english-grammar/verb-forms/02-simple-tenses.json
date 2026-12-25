@@ -1,0 +1,183 @@
+{
+  "title": "Yesterday, Today and Tomorrow",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "tense (কাল) কী, তা বলতে পারব।",
+          "simple present, simple past আর simple future tense চিনতে ও লিখতে পারব।",
+          "signal word (সময় বোঝানো শব্দ) দেখে ঠিক tense বেছে নিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila lives near the river in Khulna. She walks to school every day. Her school starts at nine o'clock. The river flows into the sea.\nYesterday was a holiday. Nila visited her grandmother. They made rice cakes together, and Nila ate three of them.\nTomorrow, Nila will take some cakes to school. She will share them with her friends.\n\"I shall carry the big tin,\" she tells her mother."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "verb-এর রূপ দেখে বোঝা যায় কাজটি কখন হয়। একে বলে tense (কাল)। আজ আমরা তিনটি simple tense শিখব।\n১. simple present tense (সাধারণ বর্তমান): রোজকার অভ্যাস আর সবসময় সত্য কথা বলতে। I, you, we, they-এর পরে base form: We walk to school. he, she, it বা একজনের নামের পরে -s/-es form: Nila walks to school. সত্য কথা: The river flows into the sea.\nsignal word: every day, always, usually, often, sometimes, never।\n২. simple past tense (সাধারণ অতীত): আগে শেষ হয়ে যাওয়া কাজ। সবার পরে past form বসে: Nila visited her grandmother. They made rice cakes.\nsignal word: yesterday, last week, last year, two days ago।\n৩. simple future tense (সাধারণ ভবিষ্যৎ): পরে যে কাজ হবে। সবার জন্য will আর তার পরে base form: Nila will take some cakes.\nsignal word: tomorrow, next week, soon, tonight।\nBritish English-এ I আর we-এর সাথে will-এর বদলে shall-ও বলা যায়: I shall carry the big tin. দুটোই ঠিক।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Arif plays football. বাক্যটিকে yesterday দিয়ে simple past আর tomorrow দিয়ে simple future tense-এ লেখো।",
+        "steps": [
+          {
+            "text": "প্রথমে verb খুঁজি। plays হলো play-এর -s form, তাই বাক্যটি এখন simple present tense-এ।",
+            "math": "Arif plays football."
+          },
+          {
+            "text": "yesterday মানে আগে শেষ হয়ে যাওয়া কাজ। play-এর past form played বসাই।",
+            "math": "Arif played football yesterday."
+          },
+          {
+            "text": "tomorrow মানে পরে হবে। will বসাই, আর তার পরে base form play। will-এর পরে -s বসে না।",
+            "math": "Arif will play football tomorrow."
+          }
+        ],
+        "answer": "Arif played football yesterday. Arif will play football tomorrow.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Nila will visits her aunt tomorrow.",
+        "why": "will-এর পরে সবসময় verb-এর base form বসে। Nila একজন হলেও will-এর পরে -s যোগ হয় না।",
+        "fix": "will-এর পরে base form লেখো: Nila will visit her aunt tomorrow.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "পানি ফোটার কথাটি সবসময় সত্য (fact)। ফাঁকা ঘরে কোনটি বসবে? Water ___ at one hundred degrees Celsius.",
+            "options": [
+              {
+                "text": "boil",
+                "correct": false,
+                "feedback": "water একটি জিনিস, মানে it। it-এর পরে simple present tense-এ -s form বসে।"
+              },
+              {
+                "text": "boils",
+                "correct": true,
+                "feedback": "ঠিক! সবসময় সত্য কথায় simple present tense, আর water-এর পরে -s form: Water boils."
+              },
+              {
+                "text": "boiled",
+                "correct": false,
+                "feedback": "boiled হলো past form। পানি শুধু আগে ফুটত না, সবসময় এই তাপে ফোটে। তাই simple present লাগবে।"
+              }
+            ],
+            "explain": "সবসময় সত্য কথা simple present tense-এ লিখি। he, she, it বা একটি জিনিসের পরে -s/-es form বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "signal word দেখে ঠিক রূপটি বেছে নাও: Lima ___ her uncle in Sylhet last month.",
+            "options": [
+              {
+                "text": "visits",
+                "correct": false,
+                "feedback": "last month মানে গত মাস। কাজটি আগেই শেষ হয়েছে, তাই -s form চলবে না।"
+              },
+              {
+                "text": "will visit",
+                "correct": false,
+                "feedback": "will visit পরের কাজ বোঝায়। কিন্তু last month অতীতের সময়।"
+              },
+              {
+                "text": "visited",
+                "correct": true,
+                "feedback": "ঠিক! last month দেখে বুঝি কাজটি অতীতে শেষ হয়েছে, তাই past form: Lima visited her uncle."
+              }
+            ],
+            "explain": "last, yesterday, ago দেখলে simple past tense, মানে verb-এর past form বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "signal word দেখে ঠিক রূপটি বেছে নাও: Next Friday, Jamal and his father ___ the boat race.",
+            "options": [
+              {
+                "text": "watched",
+                "correct": false,
+                "feedback": "watched অতীতের কাজ বোঝায়। কিন্তু Next Friday এখনো আসেনি।"
+              },
+              {
+                "text": "will watch",
+                "correct": true,
+                "feedback": "ঠিক! Next Friday হলো সামনের সময়, তাই will আর base form: they will watch the boat race."
+              },
+              {
+                "text": "watches",
+                "correct": false,
+                "feedback": "Jamal and his father মানে দুজন। দুজনের পরে -s form বসে না, আর Next Friday-র জন্য will লাগবে।"
+              }
+            ],
+            "explain": "next, tomorrow, soon দেখলে simple future tense: will আর তার পরে base form।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma আর তার ছবি আঁকা নিয়ে তিনটি বাক্য। কোন বাক্যটি simple future tense-এ লেখা?",
+            "options": [
+              {
+                "text": "Toma draws a picture every week.",
+                "correct": false,
+                "feedback": "every week রোজকার অভ্যাস বোঝায়, আর draws হলো -s form। এটি simple present tense।"
+              },
+              {
+                "text": "Toma will draw a picture tonight.",
+                "correct": true,
+                "feedback": "ঠিক! will draw আর tonight দেখে বুঝি কাজটি পরে হবে। এটি simple future tense।"
+              },
+              {
+                "text": "Toma drew a picture yesterday.",
+                "correct": false,
+                "feedback": "drew হলো draw-এর past form, আর yesterday অতীতের সময়। এটি simple past tense।"
+              }
+            ],
+            "explain": "simple future tense চেনার উপায়: will আর base form, সাথে tonight, tomorrow-এর মতো সামনের সময়।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি বাক্য simple past tense-এ আছে, গুনে লেখো: Hasan got up at six. He goes to school by rickshaw. Last night he finished his homework. He will play cricket tomorrow. His mother made some pitha.",
+            "answer": "3",
+            "hint": "প্রতিটি বাক্যের verb দেখো। past form থাকলে সেটি simple past tense।",
+            "explain": "তিনটি বাক্য simple past tense-এ: got up, finished আর cooked। goes হলো simple present, will play হলো simple future।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "got-এর শেষে -ed নেই, কিন্তু এটি get-এর past form। Hasan got up at six বাক্যটিও গোনো।"
+              },
+              {
+                "value": "4",
+                "feedback": "goes বা will play গুনে ফেলেছ? goes রোজকার অভ্যাস, will play পরের কাজ। এরা past নয়।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "tense (কাল) বলে কাজটি কখন হয়।",
+          "simple present: অভ্যাস আর সত্য কথা; he, she, it-এর পরে -s/-es form: Nila walks.",
+          "simple past: শেষ হয়ে যাওয়া কাজ; past form: Nila visited.",
+          "simple future: will আর base form: Nila will take; I আর we-এর সাথে shall-ও চলে।",
+          "signal word দেখে tense বোঝো: every day, yesterday, tomorrow।"
+        ]
+      }
+    }
+  ]
+}

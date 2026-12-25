@@ -1,0 +1,186 @@
+{
+  "title": "Some, Any, Much and Many",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "countable noun-এর সাথে many আর few বসাতে পারব।",
+          "uncountable noun-এর সাথে much আর little বসাতে পারব।",
+          "some, any, a lot of, no আর all ঠিক জায়গায় ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: How many children are coming to the picnic?\nJoy: Twenty-five children, Ms Dola.\nMs Dola: Then we need a lot of rice. How much rice do we have?\nLima: There is very little rice in the bag. We need some more.\nJoy: We have many plates, but we don't have any spoons.\nMs Dola: Is there any water in the bottles?\nLima: No, there is no water. All the bottles are empty.\nMs Dola: Then let's buy some water and some spoons today."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কতগুলো বা কতটা, তা বোঝাতে আমরা noun-এর আগে কিছু শব্দ বসাই। কোনটি বসবে, তা নির্ভর করে noun-টি countable নাকি uncountable তার ওপর।\nmany (অনেক) আর few (অল্প কয়েকটি) বসে countable plural noun-এর আগে: many plates, few children।\nmuch (অনেক) আর little (অল্প) বসে uncountable noun-এর আগে: much water, little rice।\nসংখ্যা জানতে প্রশ্ন করি How many দিয়ে: How many eggs? পরিমাণ জানতে How much দিয়ে: How much milk?\nএকটি কথা মনে রাখো: much সাধারণত প্রশ্নে আর না-বাক্যে বসে: We don't have much rice. সাধারণ হ্যাঁ-বাক্যে a lot of বলাই বেশি স্বাভাবিক: We have a lot of rice.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক শব্দ বেছে Anik-এর প্রশ্ন দুটি পূর্ণ করো: How ___ mangoes did you buy? How ___ sugar is in the jar?",
+        "steps": [
+          {
+            "text": "mangoes গোনা যায়, আর এটি plural। countable plural-এর সাথে many।",
+            "math": "How many mangoes did you buy?"
+          },
+          {
+            "text": "sugar গোনা যায় না, তাই uncountable। uncountable-এর সাথে much।",
+            "math": "How much sugar is in the jar?"
+          }
+        ],
+        "answer": "How many mangoes did you buy? How much sugar is in the jar?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু শব্দ countable আর uncountable, দুই রকম noun-এর সাথেই বসে:\nsome (কিছু): হ্যাঁ-বাক্যে। We need some spoons. We need some water.\nany (কোনো): প্রশ্নে আর না-বাক্যে। Is there any milk? We don't have any spoons.\na lot of (অনেক): a lot of children, a lot of rice\nno (একটিও না, একটুও না): no spoons, no water\nall (সব): all the bottles, all the milk\nএকটি ব্যতিক্রম: কাউকে কিছু দিতে বা চাইতে প্রশ্ন করলে some বসে: Would you like some tea? Can I have some water, please?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: There is not some milk in the glass.",
+        "why": "not থাকা না-বাক্যে সাধারণত some বসে না। some বসে হ্যাঁ-বাক্যে।",
+        "fix": "না-বাক্যে any বসাও: There is not any milk in the glass. অথবা no দিয়ে: There is no milk in the glass.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Toma জানালা দিয়ে গাছে পাখি দেখছে। ফাঁকা জায়গায় কী বসবে? There are ___ birds on the tree.",
+            "options": [
+              {
+                "text": "much",
+                "correct": false,
+                "feedback": "much বসে uncountable noun-এর সাথে। Toma-র পাখিগুলো তো গোনা যায়।"
+              },
+              {
+                "text": "many",
+                "correct": true,
+                "feedback": "ঠিক! birds countable plural, তাই many।"
+              },
+              {
+                "text": "little",
+                "correct": false,
+                "feedback": "little বসে uncountable noun-এর সাথে, যেমন little water। পাখি গোনা যায়।"
+              }
+            ],
+            "explain": "countable plural noun-এর সাথে many বা few বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu দোকানদারকে তেলের কথা জিজ্ঞেস করবে। কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "How many oil do you have?",
+                "correct": false,
+                "feedback": "How many বসে গোনা যায় এমন জিনিসের সাথে। Dipu যে oil চাইছে, তা গোনা যায় না।"
+              },
+              {
+                "text": "How many oils do you have?",
+                "correct": false,
+                "feedback": "oil uncountable, তাই এর শেষে -s বসে না, আর many-ও বসে না।"
+              },
+              {
+                "text": "How much oil do you have?",
+                "correct": true,
+                "feedback": "ঠিক! oil uncountable, তাই পরিমাণ জানতে How much।"
+              }
+            ],
+            "explain": "uncountable noun-এর পরিমাণ জানতে How much, countable noun-এর সংখ্যা জানতে How many।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni-র বাসায় পাউরুটি শেষ। ফাঁকা জায়গায় কী বসবে? We don't have ___ bread at home.",
+            "options": [
+              {
+                "text": "any",
+                "correct": true,
+                "feedback": "ঠিক! don't থাকা না-বাক্যে any বসে: We don't have any bread."
+              },
+              {
+                "text": "some",
+                "correct": false,
+                "feedback": "some বসে সাধারণত হ্যাঁ-বাক্যে। Moni-র বাক্যে don't আছে, তাই এটি না-বাক্য।"
+              },
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "many বসে countable plural-এর সাথে। bread uncountable।"
+              }
+            ],
+            "explain": "প্রশ্নে আর না-বাক্যে any, হ্যাঁ-বাক্যে some।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya বাসায় আসা অতিথিকে চা দিতে চায়। কোন প্রশ্নটি সবচেয়ে মানানসই?",
+            "options": [
+              {
+                "text": "Would you like many tea?",
+                "correct": false,
+                "feedback": "tea uncountable, তাই many বসে না। আর অতিথিকে কিছু দিতে চাইলে Keya-র অন্য শব্দ লাগবে।"
+              },
+              {
+                "text": "Would you like some tea?",
+                "correct": true,
+                "feedback": "ঠিক! কাউকে কিছু দিতে চাইলে প্রশ্নেও some বসে।"
+              },
+              {
+                "text": "Would you like few tea?",
+                "correct": false,
+                "feedback": "few বসে countable plural-এর সাথে। tea uncountable।"
+              }
+            ],
+            "explain": "সাধারণত প্রশ্নে any বসে, কিন্তু কাউকে কিছু দিতে বা চাইতে প্রশ্ন করলে some বসে: Would you like some tea?"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই চারটি বাক্যের মধ্যে কয়টি ঠিক? I have many friends. She drinks much milks. There are few eggs in the basket. We have no time.",
+            "answer": "3",
+            "hint": "প্রতিটি বাক্যে noun-টি countable না uncountable দেখো, তারপর তার আগের শব্দটি মেলাও।",
+            "explain": "তিনটি ঠিক। ভুল বাক্যটি She drinks much milks. milk uncountable, তাই -s বসে না, আর হ্যাঁ-বাক্যে a lot of বেশি মানায়: She drinks a lot of milk.",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "একটি বাক্যে ভুল আছে। milks দেখো: milk uncountable, তাই এর শেষে -s বসে না।"
+              },
+              {
+                "value": "2",
+                "feedback": "তুমি সম্ভবত একটি ঠিক বাক্যকে ভুল ধরেছ। no দুই রকম noun-এর সাথেই বসে, তাই We have no time ঠিক।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "many আর few বসে countable plural-এর সাথে: many plates, few children।",
+          "much আর little বসে uncountable-এর সাথে: much water, little rice।",
+          "How many দিয়ে সংখ্যা, How much দিয়ে পরিমাণ জানতে চাই।",
+          "some হ্যাঁ-বাক্যে, any প্রশ্নে আর না-বাক্যে। অতিথিকে কিছু দিতে: Would you like some tea?",
+          "a lot of, no আর all দুই রকম noun-এর সাথেই বসে।"
+        ]
+      }
+    }
+  ]
+}

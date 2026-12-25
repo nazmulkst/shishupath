@@ -1,0 +1,230 @@
+{
+  "title": "Because, When and If",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "because দিয়ে কারণ বলতে পারব।",
+          "when, while, after, before আর till/until দিয়ে সময় জুড়তে পারব।",
+          "if, unless আর though ঠিক অর্থে বসাতে পারব, আর because ও so-এর পার্থক্য বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: We will visit the botanical garden on Thursday if it does not rain.\nArif: What will we do if it rains?\nMs Dola: We will stay in school and play games.\nMoni: Can we bring our own lunch?\nMs Dola: Yes. Wash your hands before you eat, and keep your bags closed till lunchtime.\nArif: Can we see the lotus pond when we get there?\nMs Dola: Yes! Though the garden is big, we will stay together. Hold your partner's hand while we walk.\nMoni: I am excited because I have never seen a lotus pond!\nMs Dola: Remember, nobody can come unless a parent signs the form."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "এই conjunction-গুলো দুটি বাক্য জুড়ে আরও তথ্য দেয়:\nকারণ: because (কারণ) – I am excited because I have never seen a lotus pond.\nসময়: when (যখন), while (যখন কোনো কাজ চলছে), after (পরে), before (আগে), till বা until (যতক্ষণ না) – Wash your hands before you eat.\nশর্ত: if (যদি), unless (যদি না) – We will stay in school if it rains. unless মানে if ... not: unless a parent signs = if a parent does not sign।\nঅবাক করা কথা: though (যদিও) – Though the garden is big, we will stay together.\nএকটি নিয়ম মনে রাখো: if, unless, when, before, after, till-এর পরের অংশে ভবিষ্যতের কথাও simple present-এ বলি। If it rains, we will stay. (If it will rain নয়।)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "because দিয়ে জোড়া লাগাও: Lima took an umbrella. It was cloudy.",
+        "steps": [
+          {
+            "text": "Lima ছাতা নিল কেন? কারণ মেঘলা ছিল। It was cloudy হলো কারণ।"
+          },
+          {
+            "text": "because বসে কারণের ঠিক আগে।",
+            "math": "Lima took an umbrella because it was cloudy."
+          }
+        ],
+        "answer": "Lima took an umbrella because it was cloudy.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "because আর so একই ঘটনা দুইভাবে বলে:\nbecause বসে কারণের আগে: Lima took an umbrella because it was cloudy.\nso বসে ফলের আগে: It was cloudy, so Lima took an umbrella.\nএকটি বাক্যে because আর so দুটো একসাথে বসে না। যেকোনো একটি বেছে নাও।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "একই কথা so দিয়ে লেখো: Lima took an umbrella because it was cloudy.",
+        "steps": [
+          {
+            "text": "কারণটি (It was cloudy) সামনে আনি।",
+            "math": "It was cloudy,"
+          },
+          {
+            "text": "তারপর so আর ফলটি বসাই।",
+            "math": "It was cloudy, so Lima took an umbrella."
+          }
+        ],
+        "answer": "It was cloudy, so Lima took an umbrella.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Because the road was wet, so we walked slowly.",
+        "why": "বাংলায় আমরা বলি যেহেতু ... সেহেতু, তাই অনেকে because আর so দুটোই বসায়। English-এ একটি বাক্যে এদের একটিই বসে।",
+        "fix": "লেখো: Because the road was wet, we walked slowly. অথবা: The road was wet, so we walked slowly.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "বাস না আসা পর্যন্ত Dipu-কে অপেক্ষা করতে হবে। ফাঁকা ঘরে কোনটি বসবে? Wait here ___ the bus comes, Dipu.",
+            "options": [
+              {
+                "text": "because",
+                "correct": false,
+                "feedback": "because কারণ বলে। এখানে Dipu কতক্ষণ অপেক্ষা করবে, সেই সময়ের কথা।"
+              },
+              {
+                "text": "though",
+                "correct": false,
+                "feedback": "though অবাক করা কথা আনে। এখানে Dipu-কে একটি সময় পর্যন্ত অপেক্ষা করতে বলা হচ্ছে।"
+              },
+              {
+                "text": "until",
+                "correct": true,
+                "feedback": "ঠিক! until মানে যতক্ষণ না; বাস আসা পর্যন্ত Dipu অপেক্ষা করবে।"
+              }
+            ],
+            "explain": "কোনো কিছু ঘটা পর্যন্ত বোঝাতে till বা until বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Shapla could not play outside yesterday ___ it was raining hard.",
+            "options": [
+              {
+                "text": "if",
+                "correct": false,
+                "feedback": "if শর্ত বোঝায়। বৃষ্টি সত্যিই হচ্ছিল, এটি Shapla-র বাইরে না খেলার কারণ।"
+              },
+              {
+                "text": "because",
+                "correct": true,
+                "feedback": "ঠিক! জোর বৃষ্টি হচ্ছিল, এটাই Shapla-র বাইরে খেলতে না পারার কারণ।"
+              },
+              {
+                "text": "unless",
+                "correct": false,
+                "feedback": "unless মানে যদি না। এখানে Shapla-র বাইরে না খেলার কারণ বলা হচ্ছে।"
+              }
+            ],
+            "explain": "কারণ বলতে because বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কাল বাতাস থাকলে Jamal ঘুড়ি ওড়াবে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "If the wind will blow tomorrow, Jamal will fly his kite.",
+                "correct": false,
+                "feedback": "if-এর পরের অংশে will বসে না। ভবিষ্যতের কথাও সেখানে simple present-এ বলি: blows।"
+              },
+              {
+                "text": "Unless the wind blows tomorrow, Jamal will fly his kite.",
+                "correct": false,
+                "feedback": "unless মানে যদি না। এতে অর্থ হয়, বাতাস না থাকলে Jamal ঘুড়ি ওড়াবে, যা উল্টো।"
+              },
+              {
+                "text": "If the wind blows tomorrow, Jamal will fly his kite.",
+                "correct": true,
+                "feedback": "ঠিক! if-এর পরে simple present (blows), আর অন্য অংশে will fly।"
+              }
+            ],
+            "explain": "if-এর অংশে simple present, অন্য অংশে will + base form।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya ক্লান্ত ছিল, তবু ছবিটি শেষ করল। ফাঁকা ঘরে কোনটি বসবে? ___ Keya was tired, she finished her drawing.",
+            "options": [
+              {
+                "text": "Though",
+                "correct": true,
+                "feedback": "ঠিক! ক্লান্ত থাকলে মানুষ সাধারণত কাজ থামিয়ে দেয়, কিন্তু Keya শেষ করেছে। অবাক করা কথায় though।"
+              },
+              {
+                "text": "Because",
+                "correct": false,
+                "feedback": "ক্লান্ত ছিল বলে ছবি শেষ করেনি। এটি কারণ নয়, অবাক করা কথা।"
+              },
+              {
+                "text": "Unless",
+                "correct": false,
+                "feedback": "unless মানে যদি না। Keya সত্যিই ক্লান্ত ছিল, এটি শর্ত নয়।"
+              }
+            ],
+            "explain": "দুটি কথা মিলছে না, তবু দুটোই সত্য, তখন though বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu-র দুটি বাক্য because দিয়ে জোড়া লাগালে কোনটি হবে? The shop was closed. Babu went home.",
+            "options": [
+              {
+                "text": "The shop was closed because Babu went home.",
+                "correct": false,
+                "feedback": "এতে মনে হয় Babu বাড়ি গেছে বলে দোকান বন্ধ হয়েছে। কারণ আর ফল উল্টে গেছে।"
+              },
+              {
+                "text": "Babu went home because the shop was closed.",
+                "correct": true,
+                "feedback": "ঠিক! দোকান বন্ধ ছিল, এটাই কারণ। because বসেছে কারণের ঠিক আগে।"
+              },
+              {
+                "text": "Because the shop was closed, so Babu went home.",
+                "correct": false,
+                "feedback": "because আর so একসাথে বসে না। যেকোনো একটি বাদ দাও।"
+              }
+            ],
+            "explain": "because বসে কারণের আগে; because আর so একসাথে বসে না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Nila brushes her teeth ___ she goes to bed.",
+            "options": [
+              {
+                "text": "so",
+                "correct": false,
+                "feedback": "দাঁত মাজার ফলে Nila ঘুমাতে যায় না। এখানে কোনটি আগে, সেই সময়ের কথা।"
+              },
+              {
+                "text": "unless",
+                "correct": false,
+                "feedback": "unless মানে যদি না। Nila প্রতিদিন দাঁত মাজে, এটি শর্ত নয়।"
+              },
+              {
+                "text": "before",
+                "correct": true,
+                "feedback": "ঠিক! Nila আগে দাঁত মাজে, তারপর ঘুমাতে যায়। আগে বোঝাতে before।"
+              }
+            ],
+            "explain": "একটি কাজ অন্যটির আগে বোঝাতে before, পরে বোঝাতে after বসে।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "because কারণ বলে; so ফল বলে; দুটো একসাথে বসে না।",
+          "when, while, after, before, till/until সময় বলে।",
+          "if মানে যদি; unless মানে যদি না।",
+          "though অবাক করা কথা আনে।",
+          "if বা when-এর পরে ভবিষ্যতের কথাও simple present-এ বলি: If it rains, we will stay."
+        ]
+      }
+    }
+  ]
+}

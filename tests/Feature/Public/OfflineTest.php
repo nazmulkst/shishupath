@@ -2,8 +2,12 @@
 
 namespace Tests\Feature\Public;
 
+use App\Actions\Lessons\ImportLesson;
+use App\Actions\Lessons\PublishLesson;
 use App\Actions\Lessons\UnpublishLesson;
+use App\Enums\LessonKind;
 use App\Http\Middleware\StrictContentSecurityPolicy;
+use App\Models\Chapter;
 use App\Models\Lesson;
 use App\Models\User;
 use App\Support\OfflineAssets;
@@ -163,6 +167,18 @@ class OfflineTest extends TestCase
         foreach ([...$response->json('pages'), ...$response->json('audio')] as $url) {
             $this->get($url)->assertOk();
         }
+    }
+
+    public function test_a_subject_with_a_hyphen_in_its_name_can_be_kept_too(): void
+    {
+        $unit = Chapter::query()->where('slug', 'kinds-of-nouns')->sole();
+        app(ImportLesson::class)->handle($unit, LessonKind::Lesson, 'nouns', 'Nouns', 1, [['type' => 'story', 'content' => ['text' => 'A cat sat.']]]);
+        app(PublishLesson::class)->handle(User::factory()->reviewer()->create(), Lesson::where('slug', 'nouns')->sole());
+
+        $chapter = '/class-4/english-grammar/kinds-of-nouns';
+        $this->get('/offline'.$chapter)->assertOk()
+            ->assertJsonPath('url', $chapter)
+            ->assertJsonPath('pages', ['/', '/class-4/english-grammar', $chapter, $chapter.'/nouns']);
     }
 
     public function test_the_quiz_is_not_kept_because_the_server_scores_it(): void

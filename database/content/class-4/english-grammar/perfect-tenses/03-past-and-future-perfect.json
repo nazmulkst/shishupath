@@ -1,0 +1,210 @@
+{
+  "title": "Had Done and Will Have Done",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "had + past participle দিয়ে past perfect tense বানাতে পারব।",
+          "অতীতের দুটি কাজের মধ্যে কোনটি আগে ঘটেছিল তা বুঝে লিখতে পারব।",
+          "will have + past participle দিয়ে future perfect tense বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Yesterday Babu went to the railway station with his father to meet his aunt. The roads were busy, so they were late. When they reached the platform, the train had already arrived. His aunt had got off and was waiting near the ticket office.\nAt home, she opened her big bag. \"By tonight, I will have unpacked everything,\" she said. \"And by tomorrow morning, I will have made pitha for you all.\"\nBabu grinned. \"By tomorrow evening, we will have eaten every piece!\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "past perfect tense বানাতে লাগে: had + past participle। সবার জন্য had একই থাকে: I had, she had, they had।\nকখন বলি? অতীতে দুটি কাজ ঘটেছে, আর একটি অন্যটির আগে। যেটি আগে ঘটেছে, তাতে had + past participle; যেটি পরে ঘটেছে, তাতে simple past।\nWhen they reached the platform, the train had already arrived.\nআগে: ট্রেন পৌঁছেছিল (had arrived)। পরে: তারা প্ল্যাটফর্মে পৌঁছাল (reached)।\nসংকেত শব্দ: already, before, after, by the time, when।\nঅতীতে শুধু একটি কাজের কথা বললে had লাগে না, simple past-ই যথেষ্ট: The train arrived at noon.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "দুটি বাক্য before দিয়ে জোড়া লাগাও: Nila finished her homework. Then she watched cartoons.",
+        "steps": [
+          {
+            "text": "কোনটি আগে ঘটেছে? Nila আগে homework শেষ করেছে, পরে কার্টুন দেখেছে।"
+          },
+          {
+            "text": "আগের কাজটিতে had + past participle বসাই।",
+            "math": "Nila had finished her homework"
+          },
+          {
+            "text": "পরের কাজটি simple past-এই থাকে, before দিয়ে জুড়ে দিই।",
+            "math": "Nila had finished her homework before she watched cartoons."
+          }
+        ],
+        "answer": "Nila had finished her homework before she watched cartoons.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "future perfect tense বানাতে লাগে: will have + past participle। সবার জন্য will have একই: I will have, he will have। (I আর we-এর সাথে shall have-ও বলা যায়।)\nকখন বলি? ভবিষ্যতের কোনো একটি সময়ের আগেই কাজটি শেষ হয়ে যাবে।\nসংকেত শব্দ: by tonight, by tomorrow, by six o'clock, by next week। এখানে by মানে ওই সময়ের মধ্যে।\nBy tomorrow morning, I will have made pitha. মানে কাল সকাল হওয়ার আগেই পিঠা বানানো শেষ হবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "by Friday দিয়ে future perfect বাক্য বানাও: Arif / read / the storybook",
+        "steps": [
+          {
+            "text": "by Friday মানে শুক্রবারের মধ্যে কাজটি শেষ হবে। তাই will have লাগবে।",
+            "math": "Arif will have"
+          },
+          {
+            "text": "read-এর তিনটি রূপ read read read (বানান এক, শুধু উচ্চারণ বদলায়)। past participle read বসাই।",
+            "math": "Arif will have read the storybook"
+          },
+          {
+            "text": "শেষে সময়টি জুড়ে দিই।",
+            "math": "Arif will have read the storybook by Friday."
+          }
+        ],
+        "answer": "Arif will have read the storybook by Friday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: By six o'clock, Rumi will has cleaned her room.",
+        "why": "will-এর পরে সবসময় base form বসে, তাই has নয়, have। he, she বা একজনের নাম থাকলেও will have-ই বলি।",
+        "fix": "লেখো: By six o'clock, Rumi will have cleaned her room.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sumon স্কুলে পৌঁছানোর আগেই ঘণ্টা বেজে গিয়েছিল। ফাঁকা ঘরে কোনটি বসবে? When Sumon reached school, the bell ___.",
+            "options": [
+              {
+                "text": "has rung",
+                "correct": false,
+                "feedback": "has rung হলো present perfect। এখানে অতীতের দুটি কাজের কথা, তাই আগের কাজে had লাগবে।"
+              },
+              {
+                "text": "had rung",
+                "correct": true,
+                "feedback": "ঠিক! ঘণ্টা বাজা আগে ঘটেছে, তাই had + past participle: had rung।"
+              },
+              {
+                "text": "will have rung",
+                "correct": false,
+                "feedback": "will have ভবিষ্যতের কথা বলে। Sumon তো আগেই স্কুলে পৌঁছেছে, এটি অতীতের ঘটনা।"
+              }
+            ],
+            "explain": "অতীতের দুটি কাজের মধ্যে আগেরটিতে had + past participle বসে। ring rang rung।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? By next March, the workers ___ the new bridge over our river.",
+            "options": [
+              {
+                "text": "had built",
+                "correct": false,
+                "feedback": "had built অতীতের কথা বলে। by next March ভবিষ্যতের সময়।"
+              },
+              {
+                "text": "will has built",
+                "correct": false,
+                "feedback": "will-এর পরে has বসে না, সবসময় have।"
+              },
+              {
+                "text": "will have built",
+                "correct": true,
+                "feedback": "ঠিক! by next March ভবিষ্যতের একটি সময়; তার আগেই কাজ শেষ হবে, তাই will have built।"
+              }
+            ],
+            "explain": "ভবিষ্যতের কোনো সময়ের আগে শেষ হবে বোঝাতে will have + past participle বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে কোন কাজটি আগে ঘটেছিল? The guests had eaten when Lima came home.",
+            "options": [
+              {
+                "text": "The guests ate.",
+                "correct": true,
+                "feedback": "ঠিক! had eaten থেকে বোঝা যায়, অতিথিদের খাওয়া আগেই শেষ হয়েছিল।"
+              },
+              {
+                "text": "Lima came home.",
+                "correct": false,
+                "feedback": "came simple past-এ, তাই এটি পরে ঘটেছে। had eaten অংশটি আগে ঘটেছে।"
+              }
+            ],
+            "explain": "past perfect (had + past participle) সবসময় আগের কাজটি দেখায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal দোকানে পৌঁছানোর আগেই দোকানটি বন্ধ হয়ে গিয়েছিল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "When Jamal got to the shop, it had close.",
+                "correct": false,
+                "feedback": "had-এর পরে past participle লাগে। close-এর past participle হলো closed।"
+              },
+              {
+                "text": "When Jamal got to the shop, it had closed.",
+                "correct": true,
+                "feedback": "ঠিক! দোকান বন্ধ হওয়া আগে ঘটেছে, তাই had closed; পরের কাজ got simple past-এ।"
+              },
+              {
+                "text": "When Jamal had got to the shop, it closed.",
+                "correct": false,
+                "feedback": "এখানে উল্টো হয়ে গেছে। এতে মনে হয় Jamal আগে পৌঁছেছে, পরে দোকান বন্ধ হয়েছে।"
+              }
+            ],
+            "explain": "যে কাজটি আগে ঘটেছে, শুধু তাতেই had বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যটি কোন tense-এ লেখা? By sunset, the fishermen will have come back.",
+            "options": [
+              {
+                "text": "past perfect",
+                "correct": false,
+                "feedback": "past perfect-এ had থাকে। এখানে had নেই।"
+              },
+              {
+                "text": "future perfect",
+                "correct": true,
+                "feedback": "ঠিক! will have + past participle (come) মানে future perfect। by sunset ভবিষ্যতের সময়।"
+              },
+              {
+                "text": "present perfect",
+                "correct": false,
+                "feedback": "present perfect-এ শুধু has/have থাকে। এখানে আগে will আছে।"
+              }
+            ],
+            "explain": "will have + past participle = future perfect; had + past participle = past perfect।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "past perfect = had + past participle; সবার জন্য had।",
+          "অতীতের দুটি কাজের মধ্যে আগেরটিতে had, পরেরটিতে simple past।",
+          "future perfect = will have + past participle; will-এর পরে কখনো has নয়।",
+          "by tonight, by tomorrow, by six o'clock থাকলে প্রায়ই future perfect বসে।"
+        ]
+      }
+    }
+  ]
+}
