@@ -1,0 +1,198 @@
+{
+  "title": "And, But, Or, So",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "conjunction কী কাজ করে তা বলতে পারব।",
+          "and, but, or আর so-এর অর্থ বুঝে ঠিক জায়গায় বসাতে পারব।",
+          "দুটি ছোট বাক্য একটি conjunction দিয়ে জুড়ে একটি বাক্য বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Friday, Joy and his grandfather went to the village market. Grandfather wanted a big fish, but the fish seller had only small ones.\n\"Shall we buy small fish or come back tomorrow?\" asked Joy.\nGrandfather laughed. \"Small fish are tasty, so we will buy them today.\"\nThen they bought potatoes, onions and green chillies. The bag was heavy, but Joy carried it all the way home. He was thirsty, so he drank a glass of cold water."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে শব্দ দুটি শব্দ বা দুটি বাক্যকে জুড়ে দেয়, তাকে বলে conjunction (সংযোজক অব্যয়)।\nচারটি খুব দরকারি conjunction:\nand (এবং): একটির সাথে আরেকটি যোগ করে। Joy and his grandfather\nbut (কিন্তু): উল্টো বা অপ্রত্যাশিত কথা আনে। The bag was heavy, but Joy carried it.\nor (অথবা): দুটির মধ্যে একটি বেছে নিতে বলে। small fish or come back tomorrow\nso (তাই): আগের কথার ফল বলে। He was thirsty, so he drank water.\nঅনেক জিনিসের তালিকায় শেষ দুটির মাঝে and বসে, বাকিগুলোর মাঝে comma: potatoes, onions and green chillies।\nদুটি পুরো বাক্য but বা so দিয়ে জুড়লে সাধারণত তার আগে একটি comma দিই।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "দুটি বাক্য একটি conjunction দিয়ে জোড়া লাগাও: It was raining. We stayed at home.",
+        "steps": [
+          {
+            "text": "দুটি কথার সম্পর্ক কী? বৃষ্টি হচ্ছিল, তার ফলে আমরা বাড়িতে থাকলাম। ফল বোঝাতে so বসে।"
+          },
+          {
+            "text": "প্রথম বাক্যের দাঁড়ি তুলে comma দিই, তারপর so বসাই।",
+            "math": "It was raining, so"
+          },
+          {
+            "text": "দ্বিতীয় বাক্যটি জুড়ে দিই। We ছোট হাতের অক্ষরে লিখি, কারণ এটি আর বাক্যের শুরু নয়।",
+            "math": "It was raining, so we stayed at home."
+          }
+        ],
+        "answer": "It was raining, so we stayed at home.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "দুটি বাক্য একটি conjunction দিয়ে জোড়া লাগাও: Nila likes mangoes. She does not like bananas.",
+        "steps": [
+          {
+            "text": "একটিতে পছন্দ, অন্যটিতে অপছন্দ, কথা দুটি উল্টো। তাই but বসবে।"
+          },
+          {
+            "text": "comma দিয়ে but বসাই, তারপর দ্বিতীয় বাক্য।",
+            "math": "Nila likes mangoes, but she does not like bananas."
+          }
+        ],
+        "answer": "Nila likes mangoes, but she does not like bananas.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Ratul was tired, but he went to bed early.",
+        "why": "ক্লান্ত থাকলে তাড়াতাড়ি ঘুমাতে যাওয়া উল্টো কথা নয়, এটি ক্লান্তির ফল। but বসে উল্টো কথায়; ফল বোঝাতে so লাগে।",
+        "fix": "লেখো: Ratul was tired, so he went to bed early.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Toma-কে দুটি খাবারের মধ্যে একটি বেছে নিতে বলা হচ্ছে। ফাঁকা ঘরে কোনটি বসবে? Do you want rice ___ roti, Toma?",
+            "options": [
+              {
+                "text": "so",
+                "correct": false,
+                "feedback": "so ফল বোঝায়। এখানে Toma-কে বেছে নিতে বলা হচ্ছে, কোনো ফলের কথা নেই।"
+              },
+              {
+                "text": "or",
+                "correct": true,
+                "feedback": "ঠিক! দুটির মধ্যে একটি বেছে নিতে or বসে: rice or roti।"
+              },
+              {
+                "text": "but",
+                "correct": false,
+                "feedback": "but উল্টো কথা আনে। এখানে Toma-কে বেছে নিতে বলা হচ্ছে।"
+              }
+            ],
+            "explain": "বেছে নেওয়ার প্রশ্নে or বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Rumi was hungry, ___ she ate a banana.",
+            "options": [
+              {
+                "text": "but",
+                "correct": false,
+                "feedback": "but উল্টো কথা আনে। ক্ষুধা পেয়েছে বলে কলা খাওয়া উল্টো নয়, এটি ফল।"
+              },
+              {
+                "text": "or",
+                "correct": false,
+                "feedback": "or দুটির মধ্যে বেছে নিতে বলে। এখানে Rumi কিছু বেছে নিচ্ছে না।"
+              },
+              {
+                "text": "so",
+                "correct": true,
+                "feedback": "ঠিক! Rumi-র ক্ষুধা পেয়েছিল, তার ফলে সে কলা খেল। ফল বোঝাতে so।"
+              }
+            ],
+            "explain": "আগের কথার ফল বোঝাতে so বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? The new shirt is nice, ___ it is too big for Ratul.",
+            "options": [
+              {
+                "text": "but",
+                "correct": true,
+                "feedback": "ঠিক! শার্টটি সুন্দর, তবু Ratul-এর জন্য বড়। উল্টো কথা জুড়তে but।"
+              },
+              {
+                "text": "so",
+                "correct": false,
+                "feedback": "শার্ট সুন্দর বলে বড় হয়নি। এটি ফল নয়, উল্টো কথা।"
+              },
+              {
+                "text": "or",
+                "correct": false,
+                "feedback": "এখানে Ratul-কে কিছু বেছে নিতে বলা হচ্ছে না।"
+              }
+            ],
+            "explain": "একটি ভালো কথা আর একটি উল্টো কথা জুড়তে but বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর দুটি বাক্য এক করো: Sabbir has a cat. Sabbir has a parrot.",
+            "options": [
+              {
+                "text": "Sabbir has a cat but a parrot.",
+                "correct": false,
+                "feedback": "but উল্টো কথা আনে। বিড়াল আর টিয়া দুটোই আছে, তাই যোগ করতে হবে।"
+              },
+              {
+                "text": "Sabbir has a cat so a parrot.",
+                "correct": false,
+                "feedback": "so ফল বোঝায়। বিড়াল আছে বলে টিয়া আসেনি।"
+              },
+              {
+                "text": "Sabbir has a cat and a parrot.",
+                "correct": true,
+                "feedback": "ঠিক! দুটোই Sabbir-এর আছে, তাই and দিয়ে যোগ করি; Sabbir has দুবার লিখতে হয় না।"
+              }
+            ],
+            "explain": "দুটি জিনিস একসাথে বোঝাতে and বসে, একই অংশ দুবার লিখতে হয় না।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি conjunction আছে, গুনে লেখো: Anik and Priya went to the river. The water was cold, but they swam. Then they were hungry, so they ate puffed rice.",
+            "answer": "3",
+            "hint": "যে শব্দ দুটি শব্দ বা দুটি বাক্যকে জোড়া দেয়, শুধু সেগুলো গোনো।",
+            "explain": "তিনটি conjunction: and (Anik and Priya), but, আর so। Then শুধু সময় বলে, দুটি অংশ জোড়া দেয় না।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত Then-কেও গুনেছ। Then মানে তারপর, এটি কিছু জোড়া দেয় না।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। Anik and Priya-তে and দুটি নাম জোড়া দিয়েছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "conjunction শব্দ বা বাক্যকে জোড়া দেয়।",
+          "and যোগ করে, but উল্টো কথা আনে, or বেছে নিতে বলে, so ফল বলে।",
+          "তালিকায় শেষ দুটির মাঝে and: pens, books and bags।",
+          "দুটি বাক্য but বা so দিয়ে জুড়লে আগে comma দিই।"
+        ]
+      }
+    }
+  ]
+}

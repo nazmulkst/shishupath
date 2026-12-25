@@ -66,12 +66,39 @@ class CoursePageTest extends TestCase
     public function test_the_home_page_links_to_english_once_a_lesson_is_live(): void
     {
         $link = 'href="'.route('course', [4, 'english']).'"';
-        $this->get('/')->assertOk()->assertDontSee($link, false)->assertSee(__('home.coming_soon'));
+        $this->get('/')->assertOk()->assertDontSee($link, false);
+        $this->assertSame(2, $this->comingSoonOnHome());
 
         $unit = Chapter::query()->where('slug', 'have-a-great-day')->firstOrFail();
         $this->publishedLesson($unit);
 
-        $this->get('/')->assertOk()->assertSee($link, false)->assertDontSee(__('home.coming_soon'));
+        $this->get('/')->assertOk()->assertSee($link, false);
+        $this->assertSame(1, $this->comingSoonOnHome());
+    }
+
+    public function test_the_grammar_course_lists_its_twenty_two_units(): void
+    {
+        $this->get('/class-4/english-grammar')
+            ->assertOk()
+            ->assertSee('English Grammar')
+            ->assertSeeInOrder(['ইউনিট ১', 'Kinds of Nouns', 'ইউনিট ২২', 'Writing a Diary'])
+            ->assertDontSee('অধ্যায়');
+    }
+
+    public function test_the_home_page_links_to_grammar_once_a_lesson_is_live(): void
+    {
+        $link = 'href="'.route('course', [4, 'english-grammar']).'"';
+        $this->get('/')->assertOk()->assertSee('English Grammar')->assertDontSee($link, false);
+
+        $unit = Chapter::query()->where('slug', 'kinds-of-nouns')->firstOrFail();
+        $this->publishedLesson($unit);
+
+        $this->get('/')->assertOk()->assertSee($link, false);
+    }
+
+    private function comingSoonOnHome(): int
+    {
+        return substr_count((string) $this->get('/')->getContent(), __('home.coming_soon'));
     }
 
     private function publishedLesson(Chapter $unit): void

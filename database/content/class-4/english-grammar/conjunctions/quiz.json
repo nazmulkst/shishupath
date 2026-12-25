@@ -1,0 +1,117 @@
+{
+  "title": "Unit 6 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Arif দৌড়ে স্টেশনে গেল, তবু ট্রেন ধরতে পারল না। কোন বাক্যটি কথাটি ঠিকভাবে বলে?",
+            "options": [
+              {
+                "text": "Arif ran to the station, so he missed the train.",
+                "correct": false,
+                "feedback": "so ফল বোঝায়। দৌড়ানোর ফলে Arif ট্রেন মিস করেনি; দৌড়েও মিস করেছে।"
+              },
+              {
+                "text": "Arif ran to the station, but he missed the train.",
+                "correct": true,
+                "feedback": "ঠিক! দৌড়ানো আর তবু মিস করা উল্টো ধরনের কথা, তাই but।"
+              },
+              {
+                "text": "Arif ran to the station because he missed the train.",
+                "correct": false,
+                "feedback": "এতে মনে হয় ট্রেন মিস করেছে বলেই Arif দৌড়েছে। এটি গল্পের কথা নয়।"
+              }
+            ],
+            "explain": "আশার উল্টো কিছু ঘটলে but বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র মা তাকে ছাতা নিতে মনে করিয়ে দিচ্ছেন। ফাঁকা ঘরে কোনটি বসবে? You will get wet ___ you take your umbrella, Priya.",
+            "options": [
+              {
+                "text": "if",
+                "correct": false,
+                "feedback": "if বসালে অর্থ হয়, ছাতা নিলে Priya ভিজবে। এটি উল্টো কথা।"
+              },
+              {
+                "text": "because",
+                "correct": false,
+                "feedback": "because কারণ বলে। ছাতা নেওয়া Priya-র ভেজার কারণ হতে পারে না।"
+              },
+              {
+                "text": "unless",
+                "correct": true,
+                "feedback": "ঠিক! unless মানে যদি না: ছাতা না নিলে Priya ভিজে যাবে।"
+              }
+            ],
+            "explain": "unless মানে if ... not। You will get wet unless you take your umbrella মানে If you do not take your umbrella, you will get wet।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি conjunction আছে, গুনে লেখো: Tisha read a story while her brother slept. When he woke up, she gave him a banana and a glass of milk. He smiled because his sister was so kind.",
+            "answer": "4",
+            "hint": "সময়, যোগ আর কারণ বোঝানো জোড়ার শব্দগুলো খোঁজো।",
+            "explain": "চারটি conjunction: while, When, and, because। up, so (এখানে মানে খুব) জোড়ার শব্দ নয়।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। বাক্যের শুরুর When-ও দুটি অংশ জুড়েছে।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত so-কেও গুনেছ। এখানে so kind মানে খুব দয়ালু; so কিছু জোড়া দিচ্ছে না।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Rumi-র দুটি বাক্য: It was very hot. Rumi turned on the fan. কোন বাক্যটিতে দুটি ঠিকভাবে এক করা হয়েছে?",
+            "options": [
+              {
+                "text": "Rumi turned on the fan, so it was very hot.",
+                "correct": false,
+                "feedback": "এতে মনে হয় পাখা ছাড়ার ফলে গরম লেগেছে। কারণ আর ফল উল্টে গেছে।"
+              },
+              {
+                "text": "It was very hot because Rumi turned on the fan.",
+                "correct": false,
+                "feedback": "পাখা ছাড়া গরমের কারণ নয়। এখানে because ভুল জায়গায় বসেছে।"
+              },
+              {
+                "text": "It was very hot, so Rumi turned on the fan.",
+                "correct": true,
+                "feedback": "ঠিক! গরম ছিল (কারণ), তাই Rumi পাখা ছাড়ল (ফল)। so বসেছে ফলের আগে।"
+              }
+            ],
+            "explain": "so বসে ফলের আগে, because বসে কারণের আগে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর ফুটবল খেলার কথা। কোন জোড়ার দুটি বাক্য একই অর্থ বলে?",
+            "options": [
+              {
+                "text": "Sumon did not play football because it rained. = It rained, so Sumon did not play football.",
+                "correct": true,
+                "feedback": "ঠিক! দুটিতেই কারণ বৃষ্টি, আর ফল Sumon খেলেনি।"
+              },
+              {
+                "text": "Sumon did not play football because it rained. = Sumon did not play football, so it rained.",
+                "correct": false,
+                "feedback": "দ্বিতীয়টিতে মনে হয় Sumon খেলেনি বলে বৃষ্টি হয়েছে। এটি অর্থ বদলে দেয়।"
+              },
+              {
+                "text": "Sumon did not play football because it rained. = It rained because Sumon did not play football.",
+                "correct": false,
+                "feedback": "দ্বিতীয়টিতে কারণ আর ফল উল্টে গেছে। বৃষ্টিই কারণ, Sumon-এর না খেলা ফল।"
+              }
+            ],
+            "explain": "A because B = B, so A। because-এর পরে কারণ, so-এর পরে ফল।"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "title": "Who Is He?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কোন pronoun পড়লে বোঝা যায় না কার কথা, তা চিনতে পারব।",
+          "দরকার হলে pronoun-এর বদলে নামটি আবার লিখে কথা পরিষ্কার করতে পারব।",
+          "he/him, she/her, it, they/them ঠিক জায়গায় বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Toma: Mum, Anik and Sumon played football after school. He fell down!\nMum: Oh dear! Who fell down, Anik or Sumon?\nToma: Sumon fell down. Anik helped him up.\nMum: Is Sumon all right now?\nToma: Yes, he is fine. His knee was a little red, but he played again.\nMum: Good. And where is the ball now?\nToma: Anik took it home. He will bring it back tomorrow."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Toma প্রথমে বলল: Anik and Sumon played football. He fell down! মা বুঝতে পারলেন না, কে পড়ে গেল। কারণ Anik আর Sumon দুজনেই ছেলে, তাই He দুজনের যেকোনো একজন হতে পারে।\nএমন হলে pronoun পরিষ্কার নয় (unclear)। তখন নামটি আবার বলো: Sumon fell down. এরপর Sumon-এর কথাই চলতে থাকলে he বললে আর সমস্যা নেই।\nমনে রাখো: একই রকম দুজন বা দুটি জিনিস থাকলে, pronoun বসানোর আগে ভাবো, পাঠক কি বুঝবে কার কথা? না বুঝলে নাম লেখো।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "কথাটি পরিষ্কার করো। নতুন ফিতা কিনেছে Bithi: Bithi and Nila went to the market. She bought a red ribbon.",
+        "steps": [
+          {
+            "text": "প্রথম বাক্যে দুজন মেয়ে: Bithi আর Nila। দ্বিতীয় বাক্যের She দুজনের যেকোনো একজন হতে পারে।"
+          },
+          {
+            "text": "ফিতা কিনেছে Bithi। তাই She-এর বদলে নামটিই লিখি।",
+            "math": "Bithi bought a red ribbon."
+          }
+        ],
+        "answer": "Bithi and Nila went to the market. Bithi bought a red ribbon.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক pronoun দিয়ে লেখো: Hasan has two goats. Hasan takes the goats to the field. The goats eat grass there.",
+        "steps": [
+          {
+            "text": "এখানে ছেলে একজনই, Hasan। তাই he বললে কেউ ভুল বুঝবে না। কাজটি Hasan করছে, তাই শুরুতে He।",
+            "math": "He takes the goats to the field."
+          },
+          {
+            "text": "the goats দুটি প্রাণী। takes-এর পরে অনেকগুলোর জন্য them।",
+            "math": "He takes them to the field."
+          },
+          {
+            "text": "শেষ বাক্যে ছাগলগুলো নিজেরাই কাজ করছে (eat), তাই শুরুতে They।",
+            "math": "They eat grass there."
+          }
+        ],
+        "answer": "Hasan has two goats. He takes them to the field. They eat grass there.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোনটি কোথায় বসে, এক নজরে:\nএকজন ছেলে বা পুরুষ: শুরুতে he, কাজের পরে him\nএকজন মেয়ে বা নারী: শুরুতে she, কাজের পরে her\nএকটি জিনিস বা প্রাণী: দুই জায়গাতেই it\nঅনেকজন বা অনেকগুলো: শুরুতে they, কাজের পরে them\nwith, for, to, at-এর পরেও him, her, them বসে: Anik ran to him. Mum made tea for them.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: My shoes are very old. It is torn.",
+        "why": "shoes মানে দুটি জুতা, অনেকগুলো জিনিস। অনেকগুলোর বদলে it বসে না, it বসে শুধু একটির বদলে। তাই is-ও বদলে are হবে।",
+        "fix": "লেখো: My shoes are very old. They are torn.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Jamal and his father went to the river. বড় মাছটি ধরেছেন Jamal-এর বাবা। কোন বাক্যটি পড়লে সবাই বুঝবে, কে মাছ ধরল?",
+            "options": [
+              {
+                "text": "He caught a big fish.",
+                "correct": false,
+                "feedback": "এখানে He পড়ে বোঝা যায় না: Jamal না তার বাবা? দুজনেই ছেলে বা পুরুষ।"
+              },
+              {
+                "text": "Jamal's father caught a big fish.",
+                "correct": true,
+                "feedback": "ঠিক! নাম বলে দেওয়ায় সবাই বুঝবে, মাছ ধরেছেন Jamal-এর বাবা।"
+              },
+              {
+                "text": "Him caught a big fish.",
+                "correct": false,
+                "feedback": "Him বসে কাজের পরে, শুরুতে নয়। আর এতেও বোঝা যায় না, Jamal না তার বাবা।"
+              }
+            ],
+            "explain": "দুজন ছেলে বা পুরুষ থাকলে he দিয়ে বোঝা যায় না। তখন নাম আবার লেখো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Look at these mangoes from Grandfather's tree. ___ are very sweet.",
+            "options": [
+              {
+                "text": "It",
+                "correct": false,
+                "feedback": "It বসে একটি জিনিসের বদলে। these mangoes মানে অনেকগুলো আম।"
+              },
+              {
+                "text": "Them",
+                "correct": false,
+                "feedback": "Them বসে কাজের পরে। এখানে আমগুলো নিয়েই বাক্য শুরু, তাই শুরুর রূপ লাগবে।"
+              },
+              {
+                "text": "They",
+                "correct": true,
+                "feedback": "ঠিক! অনেকগুলো আম, আর বাক্যের শুরুতে, তাই They।"
+              }
+            ],
+            "explain": "অনেকগুলো জিনিস নিয়ে বাক্য শুরু হলে they, কাজের পরে them।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola gave Shapla a storybook. Shapla বই পেয়ে Ms Dola-কে ধন্যবাদ দিল। ফাঁকা ঘর: Shapla thanked ___.",
+            "options": [
+              {
+                "text": "she",
+                "correct": false,
+                "feedback": "she বসে বাক্যের শুরুতে। এখানে thanked-এর পরে Ms Dola-র কথা।"
+              },
+              {
+                "text": "him",
+                "correct": false,
+                "feedback": "him বসে একজন ছেলে বা পুরুষের জন্য। Ms Dola একজন নারী।"
+              },
+              {
+                "text": "her",
+                "correct": true,
+                "feedback": "ঠিক! Ms Dola একজন নারী, আর thanked-এর পরে বসে her।"
+              }
+            ],
+            "explain": "কাজের পরে একজন মেয়ে বা নারীর জন্য her।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif and Babu ate lunch with Mr Karim. পরের কোন বাক্যটি পড়লে বোঝা যায় না কে থালা ধুলো?",
+            "options": [
+              {
+                "text": "Babu washed the plates.",
+                "correct": false,
+                "feedback": "এখানে নাম আছে: Babu। তাই সবাই বোঝে কে থালা ধুলো।"
+              },
+              {
+                "text": "Mr Karim washed the plates.",
+                "correct": false,
+                "feedback": "এখানেও নাম আছে: Mr Karim। কোনো সন্দেহ নেই।"
+              },
+              {
+                "text": "He washed the plates.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! Arif, Babu, Mr Karim তিনজনই ছেলে বা পুরুষ। He যে কেউ হতে পারে।"
+              }
+            ],
+            "explain": "একই রকম কয়েকজন থাকলে pronoun পরিষ্কার হয় না। নাম লিখলে কথা পরিষ্কার হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র ঘুড়ি গাছে আটকে গেছে। ফাঁকা ঘরে কোনটি? Her brother climbed up and pulled ___ down.",
+            "options": [
+              {
+                "text": "it",
+                "correct": true,
+                "feedback": "ঠিক! Priya-র ঘুড়ি একটি জিনিস, তাই it।"
+              },
+              {
+                "text": "them",
+                "correct": false,
+                "feedback": "them বসে অনেকগুলোর বদলে। Priya-র ঘুড়ি একটি।"
+              },
+              {
+                "text": "him",
+                "correct": false,
+                "feedback": "him বসে একজন ছেলের বদলে। Priya-র ভাই যা নামাল, তা একটি ঘুড়ি।"
+              }
+            ],
+            "explain": "একটি জিনিসের বদলে it বসে, বাক্যের শুরুতে বা কাজের পরে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি pronoun হাঁসগুলোর (the ducks) বদলে বসেছে? Grandmother has six ducks. Every morning she takes them to the pond. They swim there all day. In the evening they come home with her.",
+            "answer": "3",
+            "hint": "প্রতিটি pronoun-এর পরে ভাবো: এটি দাদি, না হাঁসগুলো?",
+            "explain": "হাঁসগুলোর বদলে বসেছে তিনটি: them, They, they। she আর her বসেছে Grandmother-এর বদলে।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি সব pronoun গুনেছ। she আর her তো Grandmother-এর বদলে, হাঁসের বদলে নয়।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। শেষ বাক্যের they-ও হাঁসগুলোর কথা বলছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দুজন ছেলে বা দুজন মেয়ে থাকলে he বা she পড়ে বোঝা যায় না কার কথা। তখন নাম আবার লেখো।",
+          "একজন ছেলে: he / him; একজন মেয়ে: she / her।",
+          "একটি জিনিস বা প্রাণী: it; অনেকগুলো: they / them।",
+          "My shoes are old. They are torn. (It is torn নয়)"
+        ]
+      }
+    }
+  ]
+}

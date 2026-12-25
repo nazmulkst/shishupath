@@ -1,0 +1,189 @@
+{
+  "title": "Concrete and Abstract Nouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "concrete noun আর abstract noun আলাদা করতে পারব।",
+          "অনুভূতি, গুণ বা ভাবনার নাম যে abstract noun, তা বুঝতে পারব।",
+          "kind, brave, honest-এর মতো adjective থেকে abstract noun বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Shapla found a purse on the road near the market. There was money inside. She took it to the shopkeeper and waited. Soon an old man came, looking for his purse. When he saw it, his face was full of joy.\n\"Thank you for your honesty, my child,\" he said.\nShapla felt great happiness in her heart. At home, her mother hugged her and said, \"Honesty is better than gold.\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে noun-কে আমরা চোখে দেখতে, হাতে ছুঁতে, কানে শুনতে, নাকে শুঁকতে বা জিভে স্বাদ নিতে পারি, তাকে বলে concrete noun (মূর্ত বিশেষ্য)। যেমন: purse, money, road, gold, bell, smoke, honey।\nযে noun কোনো অনুভূতি, গুণ বা ভাবনার নাম, তাকে বলে abstract noun (ভাববাচক বিশেষ্য)। এগুলো চোখে দেখা বা হাতে ছোঁয়া যায় না, শুধু মনে বোঝা যায়। যেমন: joy, fear, kindness, honesty, happiness, friendship, childhood।\nচেনার সহজ উপায়: নিজেকে জিজ্ঞেস করো, পাঁচ ইন্দ্রিয়ের কোনো একটি দিয়ে কি এটি টের পাওয়া যায়? honey-র স্বাদ নেওয়া যায়, তাই concrete। honesty দেখা, ছোঁয়া বা শোঁকা যায় না, তাই abstract।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "brave শব্দটির abstract noun বসিয়ে বাক্যটি পূর্ণ করো: Everyone praised Sabbir for his ___.",
+        "steps": [
+          {
+            "text": "brave একটি adjective (বিশেষণ), মানে সাহসী। এটি বলে কেউ কেমন।",
+            "math": "brave"
+          },
+          {
+            "text": "for his-এর পরে একটি noun লাগবে, মানে গুণটির নাম: সাহস। brave-এর বেলায় -ness নয়, শেষের e-এর পরে -ry বসে।",
+            "math": "brave → bravery"
+          },
+          {
+            "text": "এবার বাক্যে বসাই।",
+            "math": "Everyone praised Sabbir for his bravery."
+          }
+        ],
+        "answer": "Everyone praised Sabbir for his bravery.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "অনেক adjective (বিশেষণ, মানে যে শব্দ বলে কেউ বা কিছু কেমন) থেকে abstract noun বানানো যায়:\nkind → kindness\nhappy → happiness (y বদলে i হয়)\nbrave → bravery\nhonest → honesty\nstrong → strength\nwise → wisdom\n-ness সবচেয়ে বেশি দেখা যায়, কিন্তু সব শব্দে বসে না। brave, honest, strong, wise-এর মতো শব্দগুলো আলাদা করে মনে রাখতে হয়।\nকিছু abstract noun আসে অন্য noun থেকে: child → childhood, friend → friendship।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: The old man thanked her for her honest.",
+        "why": "honest একটি adjective, এটি বলে কেউ কেমন (সৎ)। for her-এর পরে গুণটির নাম, মানে একটি noun দরকার।",
+        "fix": "honest থেকে abstract noun হলো honesty: The old man thanked her for her honesty.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই তিনটি শব্দের মধ্যে কোনটি abstract noun: pillow, friendship, rain?",
+            "options": [
+              {
+                "text": "pillow",
+                "correct": false,
+                "feedback": "pillow মানে বালিশ। এটি দেখা আর ছোঁয়া যায়, তাই concrete noun।"
+              },
+              {
+                "text": "friendship",
+                "correct": true,
+                "feedback": "ঠিক! friendship মানে বন্ধুত্ব। এটি ছোঁয়া যায় না, মনে বোঝা যায়, তাই abstract noun।"
+              },
+              {
+                "text": "rain",
+                "correct": false,
+                "feedback": "rain মানে বৃষ্টি। বৃষ্টি দেখা, শোনা আর গায়ে টের পাওয়া যায়, তাই concrete noun।"
+              }
+            ],
+            "explain": "friendship একটি সম্পর্কের ভাব, তাই abstract noun। pillow আর rain ইন্দ্রিয় দিয়ে টের পাওয়া যায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha smelled the ripe mangoes with delight. Tisha-র এই বাক্যে কোন শব্দটি concrete noun?",
+            "options": [
+              {
+                "text": "mangoes",
+                "correct": true,
+                "feedback": "ঠিক! mangoes দেখা, ছোঁয়া, শোঁকা আর খাওয়া যায়, তাই concrete noun।"
+              },
+              {
+                "text": "delight",
+                "correct": false,
+                "feedback": "delight মানে আনন্দ, একটি অনুভূতি। এটি ছোঁয়া যায় না, তাই abstract noun।"
+              },
+              {
+                "text": "ripe",
+                "correct": false,
+                "feedback": "ripe মানে পাকা। এটি বলে আমগুলো কেমন, তাই adjective, noun নয়।"
+              }
+            ],
+            "explain": "mangoes ইন্দ্রিয় দিয়ে টের পাওয়া যায়, তাই concrete noun। delight একটি অনুভূতি, তাই abstract।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "strong শব্দটির abstract noun কোনটি? (Ratul lifted the heavy box with all his ___.)",
+            "options": [
+              {
+                "text": "strongness",
+                "correct": false,
+                "feedback": "strong-এর সাথে -ness বসে না। এটি একটি আলাদা শব্দে বদলে যায়।"
+              },
+              {
+                "text": "strength",
+                "correct": true,
+                "feedback": "ঠিক! strong থেকে abstract noun strength, মানে শক্তি।"
+              },
+              {
+                "text": "strongly",
+                "correct": false,
+                "feedback": "strongly মানে জোরে। এটি কাজ কেমন করে হলো তা বলে, গুণের নাম নয়।"
+              }
+            ],
+            "explain": "strong থেকে strength। এই শব্দটি নিয়ম মানে না, তাই আলাদা করে মনে রাখতে হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "wise শব্দটির abstract noun দিয়ে বাক্যটি পূর্ণ করো: Our grandmother is full of ___.",
+            "options": [
+              {
+                "text": "wiseness",
+                "correct": false,
+                "feedback": "wise-এর সাথে -ness বসে না। এর abstract noun আলাদা রকম।"
+              },
+              {
+                "text": "wisely",
+                "correct": false,
+                "feedback": "wisely মানে বুদ্ধি খাটিয়ে। এটি কাজ কেমন করে হয় তা বলে, noun নয়।"
+              },
+              {
+                "text": "wisdom",
+                "correct": true,
+                "feedback": "ঠিক! wise থেকে wisdom, মানে জ্ঞান বা প্রজ্ঞা।"
+              }
+            ],
+            "explain": "wise থেকে wisdom। -ness সব শব্দে বসে না।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি abstract noun আছে? Bithi's kindness and patience brought joy to her little brother.",
+            "answer": "3",
+            "hint": "যে noun ছোঁয়া বা দেখা যায় না, শুধু মনে বোঝা যায়, সেগুলো গোনো।",
+            "explain": "abstract noun তিনটি: kindness, patience আর joy। Bithi আর brother concrete noun।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। patience মানে ধৈর্য, এটিও একটি গুণ, তাই abstract noun।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত Bithi আর brother-কেও গুনেছ। মানুষকে দেখা যায়, তাই তারা concrete noun।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "concrete noun (মূর্ত বিশেষ্য): চোখ, হাত, কান, নাক বা জিভ দিয়ে টের পাওয়া যায়: purse, honey, bell।",
+          "abstract noun (ভাববাচক বিশেষ্য): অনুভূতি, গুণ বা ভাবনার নাম: joy, fear, honesty, friendship।",
+          "adjective থেকে abstract noun: kind → kindness, happy → happiness, brave → bravery, honest → honesty।",
+          "কিছু শব্দ আলাদা করে মনে রাখো: strong → strength, wise → wisdom।"
+        ]
+      }
+    }
+  ]
+}

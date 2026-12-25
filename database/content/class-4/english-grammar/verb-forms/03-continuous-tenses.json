@@ -1,0 +1,239 @@
+{
+  "title": "What Was Happening?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "present continuous, past continuous আর future continuous tense লিখতে পারব।",
+          "was আর were কার সাথে বসে, তা বলতে পারব।",
+          "বাক্য দেখে ছয়টি tense-এর নাম বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Last evening, the power went out in Sumon's house. At that moment, Sumon was doing his sums. His sisters were watering the plants on the roof. Mother was frying fish in the kitchen.\nNow the lights are on again. Sumon is writing about the evening in his diary. His little sister is laughing at his story.\nAt this time tomorrow, the whole family will be sitting by the river. They will be eating jhalmuri together."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোনো কাজ যখন চলতে থাকে, তখন continuous tense (চলমান কাল) ব্যবহার করি। এতে সবসময় verb-এর -ing form থাকে, আর তার আগে একটি সাহায্যকারী শব্দ বসে।\n১. present continuous tense: এখন কাজটি চলছে। am, is বা are আর -ing: Sumon is writing. signal word: now, at the moment, Look!, Listen!\n২. past continuous tense: অতীতের কোনো এক সময়ে কাজটি চলছিল। was বা were আর -ing: Mother was frying fish. signal word: at that moment, at eight o'clock last night।\nI, he, she, it আর একজনের নামের সাথে was; we, you, they আর অনেকের সাথে were: His sisters were watering the plants.\n৩. future continuous tense: ভবিষ্যতের কোনো সময়ে কাজটি চলতে থাকবে। will be আর -ing: They will be eating jhalmuri. signal word: at this time tomorrow।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটি কোন tense-এ? The children were flying kites in the field.",
+        "steps": [
+          {
+            "text": "সাহায্যকারী শব্দটি খুঁজি। এখানে were, যা অতীত বোঝায়। তাই কাজটি past।",
+            "math": "were"
+          },
+          {
+            "text": "এরপর verb দেখি। flying হলো -ing form, তাই কাজটি চলছিল, মানে continuous।",
+            "math": "flying"
+          },
+          {
+            "text": "দুটো মিলিয়ে নাম দিই।",
+            "math": "were + flying = past continuous"
+          }
+        ],
+        "answer": "past continuous tense",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Priya reads a book. বাক্যটিকে at seven o'clock last night দিয়ে past continuous tense-এ লেখো।",
+        "steps": [
+          {
+            "text": "Priya একজন, তাই was বসবে।",
+            "math": "Priya was"
+          },
+          {
+            "text": "read-এর -ing form যোগ করি।",
+            "math": "Priya was reading a book"
+          },
+          {
+            "text": "শেষে সময়টি জুড়ে দিই।",
+            "math": "Priya was reading a book at seven o'clock last night."
+          }
+        ],
+        "answer": "Priya was reading a book at seven o'clock last night.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "এবার ছয়টি tense একসাথে দেখি, play দিয়ে:\nsimple present: Joy plays.\nsimple past: Joy played.\nsimple future: Joy will play.\npresent continuous: Joy is playing.\npast continuous: Joy was playing.\nfuture continuous: Joy will be playing.\nনাম বলার সহজ উপায়: আগে সময় দেখো (present, past না future), তারপর দেখো -ing আছে কি না। -ing থাকলে continuous, না থাকলে simple।\nএকটি কথা মনে রাখো: know, like, want, love-এর মতো কিছু verb সাধারণত continuous tense-এ বসে না। বলি I know the answer, কখনো I am knowing নয়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Yesterday at five o'clock, we was playing ludo.",
+        "why": "we মানে অনেকে। অনেকের সাথে past continuous tense-এ was বসে না।",
+        "fix": "we-এর সাথে were বসাও: Yesterday at five o'clock, we were playing ludo.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? When the bell rang, Anik and Rumi ___ drawing on the board.",
+            "options": [
+              {
+                "text": "was",
+                "correct": false,
+                "feedback": "Anik and Rumi মানে দুজন। was বসে একজনের সাথে।"
+              },
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "the bell rang অতীতের কথা। are বর্তমান বোঝায়, তাই এখানে মিলবে না।"
+              },
+              {
+                "text": "were",
+                "correct": true,
+                "feedback": "ঠিক! ঘণ্টা বাজার সময় কাজটি চলছিল, আর Anik and Rumi দুজন। তাই were drawing।"
+              }
+            ],
+            "explain": "অতীতে চলতে থাকা কাজে past continuous: একজনের সাথে was, অনেকের সাথে were, তারপর -ing।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যটি কোন tense-এ? At this time tomorrow, Shapla will be singing on the stage.",
+            "options": [
+              {
+                "text": "present continuous",
+                "correct": false,
+                "feedback": "present continuous-এ am, is বা are থাকে। এখানে আছে will be।"
+              },
+              {
+                "text": "simple future",
+                "correct": false,
+                "feedback": "simple future-এ will আর base form থাকে, যেমন will sing। এখানে -ing আছে।"
+              },
+              {
+                "text": "future continuous",
+                "correct": true,
+                "feedback": "ঠিক! will be আর singing মিলে future continuous। কাল এই সময়ে গান চলতে থাকবে।"
+              },
+              {
+                "text": "past continuous",
+                "correct": false,
+                "feedback": "past continuous-এ was বা were থাকে। tomorrow তো ভবিষ্যৎ।"
+              }
+            ],
+            "explain": "will be আর -ing মিলে future continuous tense হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যটি কোন tense-এ? The ferry crossed the river at noon.",
+            "options": [
+              {
+                "text": "simple past",
+                "correct": true,
+                "feedback": "ঠিক! crossed হলো past form, আর -ing নেই। তাই simple past।"
+              },
+              {
+                "text": "past continuous",
+                "correct": false,
+                "feedback": "past continuous-এ was বা were আর -ing থাকে। এখানে -ing নেই।"
+              },
+              {
+                "text": "simple present",
+                "correct": false,
+                "feedback": "crossed-এর শেষে -ed, এটি past form। simple present হলে হতো crosses।"
+              }
+            ],
+            "explain": "past form থাকলে আর -ing না থাকলে বাক্যটি simple past tense।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya এই মুহূর্তে একটি ঘুড়ি বানাচ্ছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Keya makes a kite now.",
+                "correct": false,
+                "feedback": "makes রোজকার অভ্যাস বোঝায়। Keya-র কাজটি এখন চলছে, তাই -ing লাগবে।"
+              },
+              {
+                "text": "Keya was making a kite now.",
+                "correct": false,
+                "feedback": "was অতীত বোঝায়, কিন্তু now মানে এখন। দুটো একসাথে মেলে না।"
+              },
+              {
+                "text": "Keya is making a kite now.",
+                "correct": true,
+                "feedback": "ঠিক! এখন চলছে এমন কাজে is আর -ing: Keya is making a kite now."
+              }
+            ],
+            "explain": "এখন চলছে এমন কাজে present continuous tense: am, is বা are আর -ing।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "know verb-টি নিয়ে ভাবো। নিচের কোন বাক্যটিতে ভুল আছে?",
+            "options": [
+              {
+                "text": "I know the answer.",
+                "correct": false,
+                "feedback": "এই বাক্যটি ঠিক আছে। know-এর সাথে simple present বসে।"
+              },
+              {
+                "text": "I am writing the answer.",
+                "correct": false,
+                "feedback": "এই বাক্যটি ঠিক আছে। লেখা একটি চলমান কাজ, তাই am writing চলে।"
+              },
+              {
+                "text": "I am knowing the answer.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! know সাধারণত continuous tense-এ বসে না। বলতে হবে I know the answer."
+              }
+            ],
+            "explain": "know, like, want, love-এর মতো verb সাধারণত -ing রূপে tense তৈরি করে না।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি বাক্য continuous tense-এ আছে, গুনে লেখো: Ratul is feeding the ducks. Yesterday he was cleaning their pond. His father sells eggs. Next week they will be selling ducklings. Ratul loves his ducks.",
+            "answer": "3",
+            "hint": "যে বাক্যে am, is, are, was, were বা will be-এর পরে -ing আছে, সেগুলো গোনো।",
+            "explain": "তিনটি: is feeding (present continuous), was cleaning (past continuous), will be selling (future continuous)। sells আর loves simple present।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "will be selling-ও continuous, ভবিষ্যতের চলমান কাজ। আবার গোনো।"
+              },
+              {
+                "value": "4",
+                "feedback": "sells বা loves গুনে ফেলেছ? এদের সাথে -ing নেই, তাই এরা simple present।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "continuous tense চলতে থাকা কাজ বোঝায়, সবসময় -ing থাকে।",
+          "present continuous: am, is, are আর -ing: Sumon is writing.",
+          "past continuous: was, were আর -ing: Mother was frying fish.",
+          "future continuous: will be আর -ing: They will be eating.",
+          "tense-এর নাম: আগে সময় দেখো, তারপর -ing আছে কি না দেখো।"
+        ]
+      }
+    }
+  ]
+}

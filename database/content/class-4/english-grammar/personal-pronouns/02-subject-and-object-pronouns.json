@@ -1,0 +1,205 @@
+{
+  "title": "I or Me?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "subject pronoun আর object pronoun আলাদা করে চিনতে পারব।",
+          "verb আর with, for, to, at-এর মতো শব্দের পরে ঠিক রূপ বসাতে পারব।",
+          "My sister and I আর my sister and me কোথায় বসে, তা বুঝতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Last Friday, my sister Keya and I went to the river with Grandmother. She paid for a boat ride for us. The boatman smiled at me and gave Keya a lotus. We thanked him. Keya held it all the way.\nOn the way home, Grandmother told Keya and me a funny story from her childhood. We laughed with her. Keya and I will remember that day for a long time."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "বাক্যে কাজ যে করে, তাকে বলে subject (কর্তা)। সাধারণত সে বসে verb (ক্রিয়া)-এর আগে। কাজটি যার ওপর হয়, তাকে বলে object (কর্ম)। সে বসে verb-এর পরে।\nwith, for, to, at, from-এর মতো শব্দকে বলে preposition (পদান্বয়ী অব্যয়)। এদের পরেও object-এর রূপ বসে: for us, with her, at me।\nজোড়াগুলো দেখো (subject → object):\nI → me\nwe → us\nhe → him\nshe → her\nthey → them\nyou → you (বদলায় না)\nit → it (বদলায় না)\nগল্পে: We thanked him. এখানে We subject, him object।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক রূপটি বেছে নাও: Mr Karim gave (we / us) a new football.",
+        "steps": [
+          {
+            "text": "কাজটি কে করছে? Mr Karim। তাই তিনিই subject।"
+          },
+          {
+            "text": "ফাঁকা জায়গাটি verb gave-এর পরে। এখানে object-এর রূপ লাগবে। we-এর object রূপ us।",
+            "math": "Mr Karim gave us a new football."
+          }
+        ],
+        "answer": "Mr Karim gave us a new football.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দুজনের কথা একসাথে বললে অনেকে ভুল করে। একটি সহজ কৌশল: অন্যজনের নামটি ঢেকে দিয়ে বাক্যটি পড়ো।\nKeya and I went to the river. → I went to the river. (ঠিক, তাই I)\nGrandmother told Keya and me a story. → Grandmother told me a story. (ঠিক, তাই me)\nভদ্রতার নিয়ম: অন্যজনের নাম আগে, নিজের কথা পরে: Keya and I, Keya and me।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক রূপটি বেছে নাও: Grandmother made rice cakes for Keya and (I / me).",
+        "steps": [
+          {
+            "text": "Keya-কে ঢেকে দিয়ে পড়ি: Grandmother made rice cakes for ___."
+          },
+          {
+            "text": "ফাঁকা জায়গাটি preposition for-এর পরে। তাই object রূপ me।",
+            "math": "Grandmother made rice cakes for me."
+          },
+          {
+            "text": "এবার Keya-কে ফিরিয়ে আনি।",
+            "math": "Grandmother made rice cakes for Keya and me."
+          }
+        ],
+        "answer": "Grandmother made rice cakes for Keya and me.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Ms Dola took Joy and I to the library.",
+        "why": "took verb-এর পরে object-এর রূপ লাগে। Joy-কে ঢেকে দিলে শোনায়: Ms Dola took I to the library, যা ভুল।",
+        "fix": "লেখো: Ms Dola took Joy and me to the library.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Nila-র মা Nila-র জন্য একটি ঘুড়ি বানালেন। ফাঁকা ঘরে কোনটি? Mother made a kite for ___.",
+            "options": [
+              {
+                "text": "she",
+                "correct": false,
+                "feedback": "she বসে subject হিসেবে, verb-এর আগে। এখানে for-এর পরে Nila-র কথা।"
+              },
+              {
+                "text": "her",
+                "correct": true,
+                "feedback": "ঠিক! preposition for-এর পরে she হয়ে যায় her।"
+              },
+              {
+                "text": "we",
+                "correct": false,
+                "feedback": "we মানে আমরা, আর এটি subject রূপ। ঘুড়ি বানানো হয়েছে শুধু Nila-র জন্য।"
+              }
+            ],
+            "explain": "for, with, to-এর পরে object রূপ বসে: she → her।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul and Hasan are late for the bus. ফাঁকা ঘরে কোনটি? The driver is waiting for ___.",
+            "options": [
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "they subject রূপ, verb-এর আগে বসে। এখানে for-এর পরে Ratul আর Hasan-এর কথা।"
+              },
+              {
+                "text": "their",
+                "correct": false,
+                "feedback": "their বসে কোনো জিনিসের আগে, যেমন their bags। for-এর পরে Ratul আর Hasan-এর জন্য অন্য রূপ লাগবে।"
+              },
+              {
+                "text": "them",
+                "correct": true,
+                "feedback": "ঠিক! Ratul আর Hasan দুজন, আর for-এর পরে they হয় them।"
+              }
+            ],
+            "explain": "অনেকজনের কথা preposition-এর পরে হলে them।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma বলছে, Ms Dola তার আর Lima-র মাঝখানে বসেছেন। ফাঁকা ঘরে কোনটি? Ms Dola sat between Lima and ___.",
+            "options": [
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "I subject রূপ। Lima-কে ঢেকে পড়ো: sat between I শুনতে ভুল লাগে। between-এর পরে object রূপ লাগে।"
+              },
+              {
+                "text": "me",
+                "correct": true,
+                "feedback": "ঠিক! between একটি preposition, তাই Toma-র জন্য object রূপ me।"
+              },
+              {
+                "text": "mine",
+                "correct": false,
+                "feedback": "mine মানে আমার জিনিস। Ms Dola বসেছেন Toma-র নিজের পাশে, Toma-র কোনো জিনিসের পাশে নয়।"
+              }
+            ],
+            "explain": "between, with, for-এর মতো preposition-এর পরে I নয়, me।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় object pronoun কয়টি? They invited us to the wedding. We went with them, and Uncle met us at the gate. He hugged me.",
+            "answer": "4",
+            "hint": "verb বা with-এর মতো শব্দের ঠিক পরে যে pronoun বসেছে, শুধু সেগুলো গোনো।",
+            "explain": "object pronoun চারটি: us, them, us, me। They, We, He হলো subject।",
+            "mistakes": [
+              {
+                "value": "7",
+                "feedback": "তুমি সব pronoun গুনেছ। They, We আর He verb-এর আগে বসে কাজ করছে, তারা subject।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। us দুবার আছে: invited us আর met us।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal বলল: I can see you, and you can see me. কোন pronoun-টি subject আর object, দুই জায়গাতেই একই রূপে বসেছে?",
+            "options": [
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "Jamal-এর বাক্যে I শুরুতে বসেছে, কিন্তু শেষে এর রূপ বদলে me হয়েছে।"
+              },
+              {
+                "text": "me",
+                "correct": false,
+                "feedback": "me শুধু object রূপ। Jamal subject হিসেবে নিজের জন্য I বলেছে।"
+              },
+              {
+                "text": "you",
+                "correct": true,
+                "feedback": "ঠিক! Jamal-এর বাক্যে can see you-তে object, আর you can see-তে subject। রূপ একই।"
+              }
+            ],
+            "explain": "you আর it subject আর object দুই জায়গাতেই একই থাকে।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "subject verb-এর আগে বসে: I, we, you, he, she, it, they।",
+          "object verb-এর পরে বা preposition-এর পরে বসে: me, us, you, him, her, it, them।",
+          "you আর it বদলায় না।",
+          "দুজন থাকলে অন্যজনকে ঢেকে পড়ো: Keya and I went; told Keya and me।"
+        ]
+      }
+    }
+  ]
+}

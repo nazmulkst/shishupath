@@ -1,0 +1,127 @@
+{
+  "title": "Unit 7 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই লেখায় They কাদের বদলে বসেছে? Lima's grandparents live in a village near Khulna. Lima visits them every winter. They grow rice and vegetables.",
+            "options": [
+              {
+                "text": "rice and vegetables",
+                "correct": false,
+                "feedback": "ধান আর সবজি তো জন্মানো হচ্ছে। কে জন্মাচ্ছে, সেটি খোঁজো।"
+              },
+              {
+                "text": "Lima's grandparents",
+                "correct": true,
+                "feedback": "ঠিক! Lima-র দাদা-দাদি গ্রামে থাকেন, তাঁরাই ধান আর সবজি ফলান।"
+              },
+              {
+                "text": "Lima and her grandparents",
+                "correct": false,
+                "feedback": "Lima তো শীতে বেড়াতে যায়, গ্রামে থাকে না। চাষ করেন শুধু তার দাদা-দাদি।"
+              }
+            ],
+            "explain": "They আগের বাক্যের দিকে ফিরে দেখায়: Lima visits them, মানে Lima's grandparents। তাঁরাই ফসল ফলান।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul found a small lost puppy near the bridge. Ratul took the small lost puppy home. Ratul's mother gave the small lost puppy some milk. শেষ দুটি বাক্য সবচেয়ে ভালোভাবে লেখা কোনটিতে?",
+            "options": [
+              {
+                "text": "He took them home. His mother gave them some milk.",
+                "correct": false,
+                "feedback": "His mother ঠিক আছে। কিন্তু Ratul একটিই কুকুরছানা পেয়েছে, তাই them নয়, it।"
+              },
+              {
+                "text": "He took it home. He mother gave it some milk.",
+                "correct": false,
+                "feedback": "it ঠিক আছে। কিন্তু মা Ratul-এর, তাই He mother নয়, His mother।"
+              },
+              {
+                "text": "He took it home. His mother gave it some milk.",
+                "correct": true,
+                "feedback": "ঠিক! Ratul = He, a small lost puppy = it, Ratul's mother = His mother।"
+              },
+              {
+                "text": "Ratul he took it home. His mother gave it some milk.",
+                "correct": false,
+                "feedback": "দ্বিতীয় বাক্য ঠিক। কিন্তু প্রথমটিতে Ratul আর he একসাথে বসেছে, একই কথা দুবার।"
+              }
+            ],
+            "explain": "একটি জিনিস বা প্রাণীর বদলে it; নাম আর pronoun একসাথে বসে না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha and Moni walked home from school. জ্বর হয়েছিল Tisha-র। কোন বাক্যটি পরিষ্কার?",
+            "options": [
+              {
+                "text": "She had a fever, so she walked slowly.",
+                "correct": false,
+                "feedback": "Tisha আর Moni দুজনেই মেয়ে, তাই She পড়ে বোঝা যায় না কার জ্বর।"
+              },
+              {
+                "text": "Her had a fever, so she walked slowly.",
+                "correct": false,
+                "feedback": "Her বসে কাজের পরে, শুরুতে নয়। আর এতেও বোঝা যায় না, Tisha না Moni।"
+              },
+              {
+                "text": "Tisha had a fever, so she walked slowly.",
+                "correct": true,
+                "feedback": "ঠিক! শুরুতে Tisha-র নাম বলায় এরপরের she নিয়ে আর সন্দেহ নেই।"
+              }
+            ],
+            "explain": "দুজন মেয়ে থাকলে প্রথমে নাম বলো, তারপর she বসাও।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি pronoun the old wooden boat-এর বদলে বসেছে? Grandfather has an old wooden boat. He painted it blue last week. Now it looks new. Children wave at him when they see it on the river.",
+            "answer": "3",
+            "hint": "প্রতিটি pronoun ধরে জিজ্ঞেস করো: এটি দাদা, শিশুরা, না নৌকা?",
+            "explain": "নৌকার বদলে বসেছে তিনটি it। He আর him বসেছে Grandfather-এর বদলে, they বসেছে Children-এর বদলে।",
+            "mistakes": [
+              {
+                "value": "6",
+                "feedback": "তুমি সব pronoun গুনেছ। He, him আর they নৌকার বদলে নয়, মানুষের বদলে বসেছে।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। শেষ বাক্যের see it-এর it-ও নৌকাটির কথা।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "The children saw a rainbow over the river. পরের কোন বাক্যে দুটি pronoun-ই ঠিক বসেছে?",
+            "options": [
+              {
+                "text": "They pointed at them.",
+                "correct": false,
+                "feedback": "They ঠিক আছে। কিন্তু রংধনু একটি, তাই at them নয়, at it।"
+              },
+              {
+                "text": "Them pointed at it.",
+                "correct": false,
+                "feedback": "it ঠিক আছে। কিন্তু শিশুরা নিজেরা কাজ করছে, তাই শুরুতে They।"
+              },
+              {
+                "text": "It pointed at them.",
+                "correct": false,
+                "feedback": "এভাবে মনে হয় রংধনুই শিশুদের দিকে আঙুল তুলছে! কাজটি করছে শিশুরা।"
+              },
+              {
+                "text": "They pointed at it.",
+                "correct": true,
+                "feedback": "ঠিক! the children = They, আর a rainbow = it।"
+              }
+            ],
+            "explain": "কাজ যারা করে, তাদের জন্য শুরুতে they; at-এর পরে একটি জিনিসের জন্য it।"
+          }
+        ]
+      }
+    }
+  ]
+}

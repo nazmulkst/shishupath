@@ -1,0 +1,195 @@
+{
+  "title": "Collective Nouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "collective noun কী, তা বলতে পারব।",
+          "a flock of, a herd of, a swarm of-এর মতো দলের নাম ঠিকভাবে ব্যবহার করতে পারব।",
+          "কোনো নির্দিষ্ট দলের নিজের নাম যে proper collective noun, তা চিনতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Saturday, our class went on a trip to a village near Khulna. Ms Dola walked in front of the class. We saw a herd of cattle by the pond and a flock of sheep in a green field. A swarm of bees was busy near a tall tree. Then a team of players from the village school played football with us. At the end, Keya gave Ms Dola a bunch of flowers. A crowd of people clapped for both teams."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "অনেকগুলো মানুষ, প্রাণী বা জিনিস একসাথে থাকলে পুরো দলটিকে আমরা একটি নামে ডাকি। এই দলের নামকে বলে collective noun (সমষ্টিবাচক বিশেষ্য)।\na flock of sheep: ভেড়ার পাল (পাখির ঝাঁকও flock: a flock of birds)\na herd of cattle: গরুর পাল (হাতির পালও herd: a herd of elephants)\na swarm of bees: মৌমাছির ঝাঁক\na team of players: খেলোয়াড়দের দল\na bunch of flowers: ফুলের তোড়া (a bunch of bananas: এক ছড়া কলা)\na crowd of people: মানুষের ভিড়\nclass আর family-ও collective noun। একটি class-এ অনেক ছাত্রছাত্রী, একটি family-তে অনেক সদস্য, কিন্তু দলের নাম একটিই।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Bithi দেখল একঝাঁক পাখি আকাশে উড়ছে। এই কথাটি English-এ বলো।",
+        "steps": [
+          {
+            "text": "কারা উড়ছে? অনেকগুলো পাখি, মানে birds।",
+            "math": "birds"
+          },
+          {
+            "text": "পাখির ঝাঁকের collective noun হলো flock। flock-এর আগে a, আর পরে of বসে।",
+            "math": "a flock of birds"
+          },
+          {
+            "text": "এবার পুরো বাক্যটি বানাই।",
+            "math": "Bithi saw a flock of birds in the sky."
+          }
+        ],
+        "answer": "Bithi saw a flock of birds in the sky.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোনো একটি নির্দিষ্ট দল বা প্রতিষ্ঠানের নিজের নামও collective noun। তবে এটি নিজের নাম, তাই proper, আর capital letter দিয়ে শুরু হয়।\nধরো আমাদের স্কুলের ফুটবল দলের নাম Green Tigers। team একটি common collective noun, আর Green Tigers একটি proper collective noun।\nআরেকটি উদাহরণ: আমাদের স্কুলের গানের দলের নাম Shapla Choir।\nদলকে একটি দল হিসেবে ভাবলে verb সাধারণত একবচনের মতো হয়: Our class is in the hall. The team plays every Friday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: A herd of bees is on the tree.",
+        "why": "herd বলি গরু, মহিষ বা হাতির মতো বড় প্রাণীর পালের জন্য, যারা মাটিতে একসাথে চলে। মৌমাছির দলকে herd বলি না।",
+        "fix": "মৌমাছির ঝাঁক হলো swarm: A swarm of bees is on the tree.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Lima-র বাগানের আমগাছে অনেক মৌমাছি জমেছে। ফাঁকা জায়গায় কী বসবে? A ___ of bees is on the mango tree.",
+            "options": [
+              {
+                "text": "herd",
+                "correct": false,
+                "feedback": "herd বসে গরু বা হাতির পালের সাথে। Lima-র গাছে আছে উড়ন্ত মৌমাছি।"
+              },
+              {
+                "text": "swarm",
+                "correct": true,
+                "feedback": "ঠিক! মৌমাছির ঝাঁককে বলে a swarm of bees।"
+              },
+              {
+                "text": "bunch",
+                "correct": false,
+                "feedback": "bunch বসে ফুল বা কলার মতো জিনিসের সাথে, প্রাণীর সাথে নয়।"
+              }
+            ],
+            "explain": "মৌমাছির দলের collective noun হলো swarm।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul মায়ের জন্য বাগান থেকে অনেক ফুল তুলে একসাথে বাঁধল। Ratul কী বানাল?",
+            "options": [
+              {
+                "text": "a crowd of flowers",
+                "correct": false,
+                "feedback": "crowd বলি মানুষের ভিড়ের জন্য। Ratul-এর হাতে তো ফুল।"
+              },
+              {
+                "text": "a team of flowers",
+                "correct": false,
+                "feedback": "team বলি খেলোয়াড় বা কাজের দলের জন্য। ফুলের দল team নয়।"
+              },
+              {
+                "text": "a bunch of flowers",
+                "correct": true,
+                "feedback": "ঠিক! একসাথে বাঁধা অনেক ফুল হলো a bunch of flowers।"
+              }
+            ],
+            "explain": "ফুলের তোড়ার collective noun হলো bunch।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি collective noun আছে? Our family went to the river. A flock of ducks swam near a crowd of children.",
+            "answer": "3",
+            "hint": "যে শব্দ অনেক সদস্য মিলে একটি দলকে বোঝায়, শুধু সেগুলো গোনো।",
+            "explain": "collective noun তিনটি: family, flock আর crowd। ducks আর children দলের সদস্য, দলের নাম নয়।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। family-ও একটি দলের নাম, তাই collective noun।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত ducks আর children-কেও গুনেছ। এরা দলের সদস্য, দলের নাম নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal-এর স্কুলের ক্রিকেট দলের নাম Red Kites। এই নামটি কী ধরনের noun?",
+            "options": [
+              {
+                "text": "a proper collective noun",
+                "correct": true,
+                "feedback": "ঠিক! Red Kites একটি নির্দিষ্ট দলের নিজের নাম। দলের নাম বলে collective, নিজের নাম বলে proper।"
+              },
+              {
+                "text": "a common collective noun",
+                "correct": false,
+                "feedback": "team একটি common collective noun। কিন্তু Red Kites শুধু Jamal-এর স্কুলের দলের নিজের নাম।"
+              },
+              {
+                "text": "not a noun",
+                "correct": false,
+                "feedback": "Red Kites একটি দলের নাম, আর নাম মানেই noun।"
+              }
+            ],
+            "explain": "কোনো নির্দিষ্ট দল বা প্রতিষ্ঠানের নিজের নাম proper collective noun, তাই capital letter দিয়ে শুরু হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই চারটি শব্দের কোনটি collective noun নয়: herd, team, sheep, class?",
+            "options": [
+              {
+                "text": "herd",
+                "correct": false,
+                "feedback": "herd মানে পাল, একটি দলের নাম। এটি collective noun।"
+              },
+              {
+                "text": "team",
+                "correct": false,
+                "feedback": "team মানে খেলোয়াড় বা কাজের দল। এটি collective noun।"
+              },
+              {
+                "text": "sheep",
+                "correct": true,
+                "feedback": "ঠিক! sheep একটি প্রাণীর নাম, দলের নাম নয়। ভেড়ার দলের নাম হবে flock।"
+              },
+              {
+                "text": "class",
+                "correct": false,
+                "feedback": "class মানে একসাথে পড়া ছাত্রছাত্রীদের দল। এটি collective noun।"
+              }
+            ],
+            "explain": "herd, team আর class দলের নাম। sheep একটি প্রাণীর নাম, তাই collective noun নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "collective noun (সমষ্টিবাচক বিশেষ্য) হলো অনেক সদস্য নিয়ে একটি দলের নাম।",
+          "a flock of sheep, a herd of cattle, a swarm of bees, a team of players, a bunch of flowers, a crowd of people।",
+          "class আর family-ও collective noun।",
+          "কোনো নির্দিষ্ট দলের নিজের নাম proper collective noun, তাই capital letter দিয়ে শুরু: Green Tigers।",
+          "দলকে একটি ধরলে verb একবচনের মতো হয়: The team plays on Fridays."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "Compound Nouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "compound noun কী, তা বলতে পারব।",
+          "compound noun এক শব্দে, দুই শব্দে, নাকি hyphen দিয়ে লেখা হয়, তা চিনতে পারব।",
+          "কোন compound noun common আর কোনটি proper, তা আলাদা করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Dipu lives near the railway station in a small town. Every morning, he waits at the bus stop with his schoolbag. On the way to school, the bus crosses Shapla Bridge. Dipu's classroom has a big blackboard and a bookshelf full of storybooks. After school, he goes to the post office with his grandfather. On Sunday, his sister-in-law visits from Sylhet. She brings him a sunflower from her garden."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দুটি (কখনো তিনটি) শব্দ মিলে যখন একটি নতুন noun হয়, তাকে বলে compound noun (যৌগিক বিশেষ্য)। যেমন: class + room = classroom। দুটি শব্দ মিলে একটি জায়গার নাম হলো, মানে ক্লাসঘর।\ncompound noun তিনভাবে লেখা হয়:\nএক শব্দে জুড়ে: classroom, sunflower, schoolbag, blackboard, bookshelf, grandfather\nআলাদা দুই শব্দে: bus stop, post office, railway station, fire engine\nhyphen (শব্দের মাঝের ছোট দাগ) দিয়ে: sister-in-law, mother-in-law, brother-in-law\nকোনটি কীভাবে লেখা হয়, তার কোনো সহজ নিয়ম নেই। চোখে দেখে মনে রাখতে হয়, আর সন্দেহ হলে dictionary দেখতে হয়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Babu-র বাক্য থেকে compound noun খুঁজে বলো, কোনটি কীভাবে লেখা: Babu took his football to the bus stop.",
+        "steps": [
+          {
+            "text": "প্রথমে noun-গুলো খুঁজি: Babu, football, bus stop। Babu একটিমাত্র শব্দ, তাই compound noun নয়।",
+            "math": "Babu, football, bus stop"
+          },
+          {
+            "text": "football = foot + ball। দুটি শব্দ জুড়ে এক শব্দে লেখা হয়েছে।",
+            "math": "foot + ball = football"
+          },
+          {
+            "text": "bus stop = bus + stop। এটি আলাদা দুই শব্দে লেখা, তবু এটি একটিই জায়গার নাম।",
+            "math": "bus + stop = bus stop"
+          }
+        ],
+        "answer": "football (one word), bus stop (two words)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "compound noun-ও common বা proper হতে পারে।\nbus stop, post office, railway station যেকোনো জায়গার সাধারণ নাম, তাই এগুলো common।\nকিন্তু কোনো নির্দিষ্ট সেতু, স্টেশন বা স্কুলের নিজের নাম proper। তখন প্রতিটি প্রধান শব্দ capital letter দিয়ে শুরু হয়: Shapla Bridge, Kamalapur Railway Station, Riverside Primary School।\nতুলনা করো: Dipu crosses a bridge. (common) Dipu crosses Shapla Bridge. (proper)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: My sister in law lives in Khulna.",
+        "why": "sister-in-law একটি compound noun। তিনটি শব্দ মিলে একজন মানুষের নাম হয়েছে, তাই শব্দগুলো hyphen দিয়ে জুড়তে হয়।",
+        "fix": "hyphen দিয়ে লেখো: My sister-in-law lives in Khulna.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "sun আর flower জুড়ে Keya-র বাগানের হলুদ ফুলটির নাম কীভাবে লেখা হয়?",
+            "options": [
+              {
+                "text": "sun flower",
+                "correct": false,
+                "feedback": "এই ফুলের নামটি দুই শব্দ আলাদা করে লেখা হয় না। Keya-র ফুলের নাম জুড়ে লেখা হয়।"
+              },
+              {
+                "text": "sunflower",
+                "correct": true,
+                "feedback": "ঠিক! sun আর flower জুড়ে এক শব্দে sunflower।"
+              },
+              {
+                "text": "sun-flower",
+                "correct": false,
+                "feedback": "এই নামে hyphen বসে না। দুটি শব্দ সরাসরি জুড়ে যায়।"
+              }
+            ],
+            "explain": "sunflower এক শব্দে লেখা compound noun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan চিঠি পাঠাতে যে জায়গায় যায়, তার নাম কীভাবে লেখা ঠিক?",
+            "options": [
+              {
+                "text": "postoffice",
+                "correct": false,
+                "feedback": "Hasan যেখানে যায়, তার নামটি জুড়ে এক শব্দে লেখা হয় না। post আর office-এর মাঝে ফাঁকা থাকে।"
+              },
+              {
+                "text": "post-office",
+                "correct": false,
+                "feedback": "এই নামে সাধারণত hyphen বসে না। দুটি শব্দ আলাদা থাকে।"
+              },
+              {
+                "text": "post office",
+                "correct": true,
+                "feedback": "ঠিক! post office আলাদা দুই শব্দে লেখা একটি compound noun।"
+              }
+            ],
+            "explain": "post office দুই শব্দে লেখা compound noun, কিন্তু এটি একটিই জায়গার নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila waited at the bus stop near Kamalapur Railway Station. Nila-র এই বাক্যে কোন compound noun-টি proper?",
+            "options": [
+              {
+                "text": "Kamalapur Railway Station",
+                "correct": true,
+                "feedback": "ঠিক! এটি একটি নির্দিষ্ট স্টেশনের নিজের নাম, তাই proper, আর প্রতিটি শব্দ capital letter দিয়ে শুরু।"
+              },
+              {
+                "text": "bus stop",
+                "correct": false,
+                "feedback": "bus stop compound noun ঠিকই, কিন্তু এটি যেকোনো বাস থামার জায়গার সাধারণ নাম, তাই common।"
+              },
+              {
+                "text": "Nila",
+                "correct": false,
+                "feedback": "Nila proper noun ঠিকই, কিন্তু এটি একটিমাত্র শব্দ, compound noun নয়।"
+              }
+            ],
+            "explain": "নির্দিষ্ট সেতু, স্টেশন বা স্কুলের নাম compound হলে proper হয়: Kamalapur Railway Station।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি compound noun আছে? Arif put his toothbrush and a hairbrush in his schoolbag.",
+            "answer": "3",
+            "hint": "কোন noun দুটি শব্দ জুড়ে তৈরি, তা ভেঙে দেখো।",
+            "explain": "compound noun তিনটি: toothbrush (tooth + brush), hairbrush (hair + brush), schoolbag (school + bag)। Arif একটিমাত্র শব্দ।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। schoolbag-ও school আর bag জুড়ে তৈরি।"
+              },
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত Arif-কেও গুনেছ। Arif একটি proper noun, কিন্তু দুটি শব্দ জুড়ে তৈরি নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই চারটির মধ্যে কোনটি compound noun নয়: blackboard, fire engine, mother-in-law, teacher?",
+            "options": [
+              {
+                "text": "blackboard",
+                "correct": false,
+                "feedback": "blackboard = black + board, তাই এটি compound noun।"
+              },
+              {
+                "text": "fire engine",
+                "correct": false,
+                "feedback": "fire engine = fire + engine। দুই শব্দে লেখা, তবু compound noun।"
+              },
+              {
+                "text": "mother-in-law",
+                "correct": false,
+                "feedback": "mother-in-law hyphen দিয়ে জোড়া compound noun।"
+              },
+              {
+                "text": "teacher",
+                "correct": true,
+                "feedback": "ঠিক! teacher দুটি আলাদা noun জুড়ে তৈরি নয়, তাই compound noun নয়।"
+              }
+            ],
+            "explain": "blackboard, fire engine আর mother-in-law তিনভাবে লেখা compound noun। teacher একটিমাত্র শব্দ।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দুটি বা তিনটি শব্দ মিলে একটি noun হলে তা compound noun (যৌগিক বিশেষ্য)।",
+          "এক শব্দে: classroom, sunflower। দুই শব্দে: bus stop, post office। hyphen দিয়ে: sister-in-law।",
+          "কোনটি কীভাবে লেখা হয়, তা দেখে মনে রাখতে হয়।",
+          "নির্দিষ্ট সেতু বা স্টেশনের নাম proper compound noun: Shapla Bridge, Kamalapur Railway Station।"
+        ]
+      }
+    }
+  ]
+}

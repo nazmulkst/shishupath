@@ -1,0 +1,198 @@
+{
+  "title": "Describing Words with -ing",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "noun-এর আগে বসা -ing শব্দ কীভাবে noun-কে বর্ণনা করে, তা বুঝব।",
+          "a sleeping baby, running water-এর মতো কথা নিজে লিখতে পারব।",
+          "বাক্যের -ing শব্দটি verb-এর অংশ না describing word, তা আলাদা করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Saturday, Shapla and her father went to the river. They sat in a small boat. The boatman had a smiling face. Running water made a soft sound under the boat.\nShapla saw a flying kite above the bank. Under a tree, a sleeping dog lay in the sun. Some children were waving from the shore, and Shapla was waving back.\n\"What a lovely day!\" said her father."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আগের পাঠে দেখেছি, -ing form helping verb-এর সাথে বসে কাজ বোঝায়: Some children were waving.\nকিন্তু -ing form আরেকটি কাজ করতে পারে। noun-এর ঠিক আগে বসে সেটি noun-কে বর্ণনা করে, মানে describing word (বিশেষণ) হয়ে যায়।\na sleeping dog মানে যে কুকুরটি ঘুমাচ্ছে।\na smiling face মানে হাসিমাখা মুখ।\na flying kite মানে যে ঘুড়িটি উড়ছে।\nrunning water মানে বয়ে চলা পানি।\nএখানে -ing শব্দটি বলে noun-টি কেমন বা কোনটি। বাক্যের আসল verb অন্য কোথাও থাকে: Shapla saw a flying kite. এখানে verb হলো saw।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "The barking dog woke up the baby. এখানে barking কী কাজ করছে?",
+        "steps": [
+          {
+            "text": "-ing শব্দটি খুঁজি।",
+            "math": "barking"
+          },
+          {
+            "text": "এর আগে কোনো helping verb (is, was, are) আছে কি? নেই।"
+          },
+          {
+            "text": "ঠিক পরের শব্দটি দেখি: dog, একটি noun। barking বলছে কোন কুকুরটি।",
+            "math": "the barking dog"
+          },
+          {
+            "text": "বাক্যের আসল verb হলো woke up। তাই barking এখানে describing word।"
+          }
+        ],
+        "answer": "barking এখানে describing word, এটি dog-কে বর্ণনা করছে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "The dog was barking at the cat. এখানে barking কী কাজ করছে?",
+        "steps": [
+          {
+            "text": "-ing শব্দটির ঠিক আগে দেখি: was, একটি helping verb।",
+            "math": "was barking"
+          },
+          {
+            "text": "was আর barking মিলে বলছে কুকুরটি কী করছিল। এটি past continuous tense।"
+          }
+        ],
+        "answer": "barking এখানে verb-এর অংশ।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "চেনার সহজ নিয়ম:\n-ing শব্দের আগে am, is, are, was, were বা will be থাকলে, আর সেটি কাজ বোঝালে, -ing শব্দটি verb-এর অংশ।\n-ing শব্দটি noun-এর ঠিক আগে বসে noun-টিকে বর্ণনা করলে, সেটি describing word।\nএকটি সাবধানতা: interesting, exciting-এর মতো কিছু শব্দ প্রায় সবসময় describing word হয়, is-এর পরে বসলেও। The game is exciting. এখানে খেলাটি কেমন, তা বলছে, কোনো কাজ চলছে না।\nআরেকটি সাবধানতা: a swimming pool মানে সাঁতার কাটার পুকুর, পুকুরটি নিজে সাঁতার কাটে না। এমন কথা তোমরা বড় ক্লাসে শিখবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "The smiling girl gave me a flower. বাক্যটি দেখে কেউ বলল: smiling এখানে verb।",
+        "why": "smiling-এর আগে কোনো helping verb নেই। এটি girl-এর ঠিক আগে বসে বলছে কোন মেয়েটি। বাক্যের আসল কাজ হলো gave।",
+        "fix": "smiling এখানে describing word, আর বাক্যের verb হলো gave: The smiling girl gave me a flower.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে crying শব্দটি কী কাজ করছে? A crying baby sat on her mother's lap.",
+            "options": [
+              {
+                "text": "এটি verb-এর অংশ।",
+                "correct": false,
+                "feedback": "crying-এর আগে কোনো helping verb নেই। বাক্যের আসল verb হলো sat।"
+              },
+              {
+                "text": "এটি describing word।",
+                "correct": true,
+                "feedback": "ঠিক! crying বসেছে baby-র ঠিক আগে, আর বলছে কোন শিশুটি।"
+              }
+            ],
+            "explain": "noun-এর ঠিক আগে বসে noun-কে বর্ণনা করলে -ing শব্দটি describing word।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে swimming শব্দটি কী কাজ করছে? The boys are swimming in the canal.",
+            "options": [
+              {
+                "text": "এটি describing word।",
+                "correct": false,
+                "feedback": "swimming-এর আগে helping verb are আছে, আর এটি কোনো noun-এর আগে বসেনি।"
+              },
+              {
+                "text": "এটি verb-এর অংশ।",
+                "correct": true,
+                "feedback": "ঠিক! are আর swimming মিলে বলছে ছেলেরা কী করছে। এটি present continuous tense।"
+              }
+            ],
+            "explain": "helping verb-এর পরে -ing শব্দ কাজ বোঝালে সেটি verb-এর অংশ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "চিড়িয়াখানায় একটি ময়ূর নাচছিল। ফাঁকা ঘরে কোন describing word বসবে? We saw a ___ peacock at the zoo.",
+            "options": [
+              {
+                "text": "dance",
+                "correct": false,
+                "feedback": "dance হলো base form। noun-এর আগে describing word বানাতে -ing form লাগে।"
+              },
+              {
+                "text": "dances",
+                "correct": false,
+                "feedback": "dances হলো -s form, এটি noun-এর আগে বসে বর্ণনা করতে পারে না।"
+              },
+              {
+                "text": "dancing",
+                "correct": true,
+                "feedback": "ঠিক! a dancing peacock মানে যে ময়ূরটি নাচছে।"
+              }
+            ],
+            "explain": "-ing form noun-এর আগে বসে describing word হয়: a dancing peacock।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "fall verb-এর -ing form দিয়ে তিনটি বাক্য। কোন বাক্যে falling শব্দটি describing word হিসেবে বসেছে?",
+            "options": [
+              {
+                "text": "The leaves are falling.",
+                "correct": false,
+                "feedback": "এখানে falling-এর আগে helping verb are আছে। এটি verb-এর অংশ।"
+              },
+              {
+                "text": "Hasan picked up a falling leaf.",
+                "correct": true,
+                "feedback": "ঠিক! falling বসেছে leaf-এর ঠিক আগে, আর বাক্যের verb হলো picked up।"
+              },
+              {
+                "text": "Leaves were falling all day.",
+                "correct": false,
+                "feedback": "এখানে falling-এর আগে helping verb were আছে। এটি verb-এর অংশ।"
+              }
+            ],
+            "explain": "-ing শব্দ noun-এর ঠিক আগে বসলে describing word, helping verb-এর পরে বসলে verb-এর অংশ।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি -ing শব্দ describing word হিসেবে বসেছে, গুনে লেখো: A sleeping cat lay by the door. Dipu was reading. He heard a singing bird and saw a moving boat on the river. His sister was drawing.",
+            "answer": "3",
+            "hint": "noun-এর ঠিক আগে বসা -ing শব্দগুলো খোঁজো। helping verb-এর পরেরগুলো বাদ দাও।",
+            "explain": "তিনটি describing word: sleeping (cat), singing (bird), moving (boat)। was reading আর was drawing verb-এর অংশ।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি সব -ing শব্দ গুনেছ। reading আর drawing-এর আগে was আছে, তাই এরা verb-এর অংশ।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। moving শব্দটি boat-এর আগে বসে boat-কে বর্ণনা করছে, এটিও গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "noun-এর আগে বসা -ing শব্দ noun-কে বর্ণনা করে: a sleeping dog, running water।",
+          "তখন -ing শব্দটি describing word, বাক্যের আসল verb অন্য জায়গায় থাকে।",
+          "helping verb-এর পরে -ing শব্দ কাজ বোঝালে সেটি verb-এর অংশ: The dog was barking.",
+          "interesting, exciting প্রায় সবসময় describing word, is-এর পরে বসলেও।"
+        ]
+      }
+    }
+  ]
+}

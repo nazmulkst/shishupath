@@ -1,0 +1,190 @@
+{
+  "title": "Countable and Uncountable Nouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "countable আর uncountable noun আলাদা করতে পারব।",
+          "a বা an শুধু countable singular noun-এর আগে বসাতে পারব।",
+          "a cup of, a piece of, a glass of দিয়ে uncountable জিনিস গুনতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Mother: Nila, we need some things for dinner tonight.\nNila: What do we need, Mother?\nMother: Rice, sugar and two onions. And a packet of tea, please.\nNila: Do we need milk?\nMother: Yes, a bottle of milk. And three eggs.\nNila: I'm back! The shopkeeper had some good news. Fresh fish is in the market today.\nMother: Thank you, Nila. That is useful information.\nNila: Can I do my homework now?"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে noun এক, দুই, তিন করে গোনা যায়, তা countable noun (গণনাযোগ্য বিশেষ্য)। এদের singular আর plural দুটোই হয়: a mango, three mangoes; an egg, two eggs; an onion, five onions।\nযে noun এভাবে গোনা যায় না, তা uncountable noun (অগণনাযোগ্য বিশেষ্য)। এদের সাধারণত plural হয় না: rice, water, milk, sugar, tea, oil, bread।\nকিছু uncountable noun বিশেষ করে মনে রাখো, কারণ বাংলায় এগুলো গোনা যায় বলে মনে হয়: advice (উপদেশ), furniture (আসবাব), luggage (মালপত্র), news (খবর), information (তথ্য), homework (বাড়ির কাজ)।\nএগুলোর শেষে -s বসে না: advices বা furnitures বলা যায় না। news শব্দের শেষে s আছে, তবু এটি plural নয়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Keya-র বাক্যে ঠিকটি বেছে বসাও: Keya drank ___ water after the race. (a / a glass of)",
+        "steps": [
+          {
+            "text": "water কি এক, দুই করে গোনা যায়? এক পানি, দুই পানি বলি না। তাই water একটি uncountable noun।",
+            "math": "water: uncountable"
+          },
+          {
+            "text": "uncountable noun-এর আগে a বা an বসে না। তাই a water বলা যাবে না।",
+            "math": "not: a water"
+          },
+          {
+            "text": "গুনতে হলে একটি মাপের শব্দ লাগে: a glass of। এবার গ্লাসটিই গোনা হচ্ছে।",
+            "math": "Keya drank a glass of water after the race."
+          }
+        ],
+        "answer": "Keya drank a glass of water after the race.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দুটি নিয়ম মনে রাখো।\nএক: a বা an বসে শুধু countable singular noun-এর আগে: a pencil, an orange। a rice বা a water বলা যায় না।\nদুই: uncountable noun-এর পরে verb singular হয়: The milk is cold. The news is good. The furniture is new.\nuncountable জিনিস গুনতে চাইলে একটি মাপের শব্দ যোগ করি, আর সেই মাপের শব্দটিকে গুনি:\na cup of tea, two cups of tea\na glass of water, three glasses of water\na piece of cake, a piece of advice\na bag of rice, a bottle of milk, a packet of sugar",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Mr Karim gave me an advice.",
+        "why": "advice একটি uncountable noun। তাই এর আগে a বা an বসে না, আর এর plural-ও হয় না।",
+        "fix": "লেখো: Mr Karim gave me some advice. অথবা গুনে বলতে চাইলে: Mr Karim gave me a piece of advice.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই তিনটি শব্দের মধ্যে কোনটি countable noun: milk, sugar, egg?",
+            "options": [
+              {
+                "text": "milk",
+                "correct": false,
+                "feedback": "milk তরল, এক দুধ দুই দুধ বলি না। তাই এটি uncountable।"
+              },
+              {
+                "text": "sugar",
+                "correct": false,
+                "feedback": "চিনির দানা গোনা হয় না, পরিমাণ মাপা হয়। তাই sugar uncountable।"
+              },
+              {
+                "text": "egg",
+                "correct": true,
+                "feedback": "ঠিক! one egg, two eggs। ডিম গোনা যায়, তাই countable।"
+              }
+            ],
+            "explain": "যা এক, দুই করে গোনা যায়, তা countable। egg তেমন একটি noun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর খবরের বাক্যে কোন verb বসবে? The news about our school ___ exciting.",
+            "options": [
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "news শব্দের শেষে s দেখে plural মনে হয়, কিন্তু এটি uncountable। Sabbir-এর বাক্যে singular verb লাগবে।"
+              },
+              {
+                "text": "is",
+                "correct": true,
+                "feedback": "ঠিক! news uncountable, তাই singular verb is: The news is exciting."
+              },
+              {
+                "text": "were",
+                "correct": false,
+                "feedback": "were plural আর অতীতের verb। news-এর সাথে singular verb বসে, আর এখানে এখনকার কথা।"
+              }
+            ],
+            "explain": "uncountable noun-এর পরে singular verb বসে, news-এর শেষে s থাকলেও।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha-র বেড়াতে যাওয়ার ব্যাগ নিয়ে কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Tisha's luggage is heavy.",
+                "correct": true,
+                "feedback": "ঠিক! luggage uncountable, তাই -s বসে না, আর verb is।"
+              },
+              {
+                "text": "Tisha's luggages are heavy.",
+                "correct": false,
+                "feedback": "luggage uncountable noun, তাই এর শেষে -s বসে না।"
+              },
+              {
+                "text": "Tisha's luggages is heavy.",
+                "correct": false,
+                "feedback": "verb is ঠিক আছে, কিন্তু luggage-এর শেষে -s বসে না।"
+              }
+            ],
+            "explain": "luggage, furniture, advice-এর মতো uncountable noun-এর plural হয় না, আর এদের পরে singular verb।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan দোকানে দুই টুকরো পাউরুটি চাইল। ফাঁকা জায়গায় কী বসবে? Can I have two ___ bread, please?",
+            "options": [
+              {
+                "text": "breads",
+                "correct": false,
+                "feedback": "bread uncountable, তাই এর শেষে -s বসে না। Hasan-কে মাপের শব্দ ব্যবহার করতে হবে।"
+              },
+              {
+                "text": "piece of",
+                "correct": false,
+                "feedback": "মাপের শব্দটি ঠিক, কিন্তু two আছে বলে piece-কে plural করতে হবে।"
+              },
+              {
+                "text": "pieces of",
+                "correct": true,
+                "feedback": "ঠিক! bread গোনা যায় না, তাই piece গুনি: two pieces of bread।"
+              }
+            ],
+            "explain": "uncountable জিনিস গুনতে মাপের শব্দ ব্যবহার করি, আর সেই মাপের শব্দটিকে plural করি: two pieces of bread।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই তালিকায় কয়টি uncountable noun আছে? rice, banana, homework, chair, furniture, egg, information",
+            "answer": "4",
+            "hint": "প্রতিটি শব্দের আগে a বা two বসিয়ে দেখো। না বসলে সেটি uncountable।",
+            "explain": "uncountable noun চারটি: rice, homework, furniture আর information। banana, chair আর egg গোনা যায়।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। homework বা information-ও uncountable, এদের শেষে -s বসে না।"
+              },
+              {
+                "value": "2",
+                "feedback": "দুটি বাদ পড়েছে। rice, homework, furniture আর information, চারটিই uncountable। শেষের তিনটি বাংলায় গোনা যায় মনে হলেও English-এ গোনা যায় না।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "countable noun গোনা যায়: a mango, three mangoes।",
+          "uncountable noun গোনা যায় না: rice, water, milk, advice, furniture, luggage, news, information, homework।",
+          "a বা an বসে শুধু countable singular noun-এর আগে।",
+          "uncountable noun-এর পরে singular verb: The news is good.",
+          "গুনতে মাপের শব্দ: a cup of tea, a glass of water, a piece of cake।"
+        ]
+      }
+    }
+  ]
+}

@@ -9,7 +9,7 @@ use Illuminate\View\View;
 class HomeController extends Controller
 {
     /** The subjects on the home page, in order. */
-    private const SUBJECTS = ['math', 'english'];
+    private const SUBJECTS = ['math', 'english', 'english-grammar'];
 
     /**
      * A subject is a link once a lesson of it is live; until then it says

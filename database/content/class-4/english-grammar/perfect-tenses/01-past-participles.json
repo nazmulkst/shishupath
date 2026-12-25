@@ -1,0 +1,232 @@
+{
+  "title": "The Fifth Form of a Verb",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "verb-এর পাঁচটি রূপ চিনতে পারব, আর past participle কোনটি তা বলতে পারব।",
+          "regular আর irregular verb-এর past participle লিখতে পারব।",
+          "past participle দিয়ে noun-কে বর্ণনা করতে পারব, যেমন a broken glass।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Last night a strong wind blew over our village. In the morning, Tisha went out into the yard. Fallen leaves covered the ground. A broken flowerpot lay near the door.\n\"The wind has gone now,\" said Grandmother. \"Come and eat first.\" Breakfast was ready: hot rice and boiled eggs.\nAfter breakfast, Tisha picked up the broken pieces. Then she swept the fallen leaves into a pile.\n\"Look, Grandmother! I have cleaned the whole yard,\" she said with a smile."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "প্রতিটি verb (ক্রিয়া)-এর পাঁচটি রূপ আছে। play দিয়ে দেখো:\n১. base form: play\n২. -s/-es form: plays\n৩. -ing form: playing\n৪. past form: played\n৫. past participle (অতীত কৃদন্ত): played\nপঞ্চম রূপটির নাম past participle। আমরা সাধারণত verb-এর তিনটি রূপ একসাথে মুখস্থ করি: base, past, past participle।\nregular verb-এ past আর past participle দুটোই -ed দিয়ে হয়: walk walked walked, clean cleaned cleaned।\nirregular verb নিজের মতো বদলায়, তাই মুখস্থ করতে হয়:\ngo went gone\nsee saw seen\neat ate eaten\nwrite wrote written\nbreak broke broken\ntear tore torn\nfall fell fallen\nmake made made\ncut cut cut\nput put put\nদেখো, cut আর put-এর তিনটি রূপই এক। make-এর শেষ দুটি রূপ এক।\nএকটি verb আলাদা: be। এর আটটি রূপ: be, am, is, are, was, were, being, been।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "write-এর ঠিক রূপ বসাও: Rumi has ___ a poem for the wall magazine.",
+        "steps": [
+          {
+            "text": "ফাঁকা ঘরের আগে has আছে। has, have বা had-এর পরে সবসময় past participle বসে।"
+          },
+          {
+            "text": "write-এর তিনটি রূপ বলি: base write, past wrote, past participle written।",
+            "math": "write wrote written"
+          },
+          {
+            "text": "তাই ফাঁকা ঘরে বসবে written।",
+            "math": "Rumi has written a poem for the wall magazine."
+          }
+        ],
+        "answer": "Rumi has written a poem for the wall magazine.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "past participle শুধু has বা have-এর পরেই বসে না। noun-এর আগে বসে সেটিকে বর্ণনাও করে, তখন এটি describing word-এর কাজ করে:\na broken flowerpot (ভাঙা টব)\nfallen leaves (ঝরে পড়া পাতা)\nboiled eggs (সেদ্ধ ডিম)\na written test (লিখিত পরীক্ষা)\nমনে রাখো: এখানে কাজটি আগেই হয়ে গেছে। টবটি ভেঙে গেছে, তাই a broken flowerpot।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "boil verb-টি দিয়ে egg-কে বর্ণনা করো: Babu likes ___ eggs for breakfast.",
+        "steps": [
+          {
+            "text": "ডিমগুলো আগেই সেদ্ধ করা হয়েছে। তাই past participle লাগবে।"
+          },
+          {
+            "text": "boil একটি regular verb: boil boiled boiled। past participle হলো boiled।",
+            "math": "boil boiled boiled"
+          },
+          {
+            "text": "boiled বসাই egg-এর আগে।",
+            "math": "Babu likes boiled eggs for breakfast."
+          }
+        ],
+        "answer": "Babu likes boiled eggs for breakfast.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Joy has went to the river.",
+        "why": "went হলো go-এর past form। has-এর পরে past form বসে না, past participle বসে। go-এর past participle হলো gone।",
+        "fix": "লেখো: Joy has gone to the river.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "eat verb-এর past participle কোনটি?",
+            "options": [
+              {
+                "text": "ate",
+                "correct": false,
+                "feedback": "ate হলো eat-এর past form, চতুর্থ রূপ। তিনটি রূপ: eat ate eaten।"
+              },
+              {
+                "text": "eaten",
+                "correct": true,
+                "feedback": "ঠিক! eat ate eaten। পঞ্চম রূপ, মানে past participle, হলো eaten।"
+              },
+              {
+                "text": "eating",
+                "correct": false,
+                "feedback": "eating হলো -ing form। past participle-এর জন্য তিনটি রূপের শেষটি দেখো।"
+              }
+            ],
+            "explain": "eat একটি irregular verb। এর তিনটি রূপ eat, ate, eaten; শেষেরটি past participle।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu-র খেলনা গাড়ির একটি চাকা ভেঙে গেছে। ফাঁকা ঘরে কোনটি বসবে? Babu has a toy car with a ___ wheel. (break)",
+            "options": [
+              {
+                "text": "broke",
+                "correct": false,
+                "feedback": "broke হলো past form। noun-এর আগে বর্ণনা করতে past participle লাগে।"
+              },
+              {
+                "text": "breaks",
+                "correct": false,
+                "feedback": "breaks হলো -s form। এটি দিয়ে wheel-কে বর্ণনা করা যায় না।"
+              },
+              {
+                "text": "broken",
+                "correct": true,
+                "feedback": "ঠিক! break broke broken। ভাঙা চাকা মানে a broken wheel।"
+              }
+            ],
+            "explain": "past participle noun-এর আগে বসে noun-কে বর্ণনা করে: a broken wheel, a fallen leaf।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন সারিতে cut verb-এর base, past আর past participle ঠিকভাবে লেখা আছে?",
+            "options": [
+              {
+                "text": "cut, cut, cut",
+                "correct": true,
+                "feedback": "ঠিক! cut-এর তিনটি রূপই এক রকম, যেমন put put put।"
+              },
+              {
+                "text": "cut, cutted, cutted",
+                "correct": false,
+                "feedback": "cutted বলে কোনো শব্দ নেই। cut-এর সাথে -ed যোগ হয় না।"
+              },
+              {
+                "text": "cut, cuted, cuten",
+                "correct": false,
+                "feedback": "cut-এর রূপ বদলায় না। তিনটি রূপই cut।"
+              }
+            ],
+            "explain": "কিছু irregular verb-এর তিনটি রূপ একই থাকে: cut cut cut, put put put।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই শব্দগুলোর মধ্যে কোনটি past participle নয়? gone, seen, went, written",
+            "options": [
+              {
+                "text": "gone",
+                "correct": false,
+                "feedback": "gone হলো go-এর past participle: go went gone।"
+              },
+              {
+                "text": "seen",
+                "correct": false,
+                "feedback": "seen হলো see-এর past participle: see saw seen।"
+              },
+              {
+                "text": "written",
+                "correct": false,
+                "feedback": "written হলো write-এর past participle: write wrote written।"
+              },
+              {
+                "text": "went",
+                "correct": true,
+                "feedback": "ঠিক! went হলো go-এর past form। past participle হলো gone।"
+              }
+            ],
+            "explain": "go went gone: মাঝেরটি past, শেষেরটি past participle।"
+          },
+          {
+            "kind": "number",
+            "prompt": "be verb-এর মোট কয়টি রূপ আছে? সংখ্যায় লেখো।",
+            "answer": "8",
+            "hint": "be থেকে শুরু করে am, is ... being, been পর্যন্ত একটি একটি করে গোনো।",
+            "explain": "be-এর আটটি রূপ: be, am, is, are, was, were, being, been। অন্য verb-এর রূপ পাঁচটি।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "অন্য verb-এর পাঁচটি রূপ থাকে। কিন্তু be আলাদা, এর রূপ বেশি।"
+              },
+              {
+                "value": "7",
+                "feedback": "একটি রূপ বাদ পড়েছে। be নিজেও একটি রূপ, আর আছে being ও been।"
+              }
+            ]
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি past participle আছে, গুনে লেখো: The fallen leaves are wet. Moni has made tea. We ate boiled rice.",
+            "answer": "3",
+            "hint": "has-এর পরের শব্দ আর noun-এর আগে বসা বর্ণনার শব্দ খোঁজো।",
+            "explain": "past participle তিনটি: fallen (leaves-এর আগে), made (has-এর পরে), boiled (rice-এর আগে)। ate হলো past form।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত ate-কেও গুনেছ। ate হলো eat-এর past form, past participle হলো eaten।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। has-এর পরের made-ও past participle: make made made।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "verb-এর পাঁচটি রূপ: base, -s/-es, -ing, past, past participle।",
+          "regular verb-এর past participle -ed দিয়ে হয়: walk walked walked।",
+          "irregular verb মুখস্থ করতে হয়: go went gone, eat ate eaten, cut cut cut।",
+          "be-এর আটটি রূপ: be, am, is, are, was, were, being, been।",
+          "past participle noun-এর আগে বসে বর্ণনা করে: a broken flowerpot, boiled eggs।"
+        ]
+      }
+    }
+  ]
+}

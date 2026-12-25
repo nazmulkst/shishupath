@@ -1,0 +1,194 @@
+{
+  "title": "Common and Proper Nouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "noun (বিশেষ্য) কী, তা নিজের ভাষায় বলতে পারব।",
+          "common noun আর proper noun আলাদা করে চিনতে পারব।",
+          "proper noun সবসময় capital letter (বড় হাতের অক্ষর) দিয়ে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Today is Friday. Ratul and his cousin Keya are in Sylhet. A boatman takes them across the Surma in his small boat. On the other bank, there is a busy market. Ratul buys a kite and two guavas there.\n\"Pohela Boishakh is in April,\" says Keya. \"Let's fly the kite on that day!\"\nRatul smiles. \"Yes! We can fly it with Uncle Hasan in the big field.\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে শব্দ দিয়ে কোনো মানুষ, জায়গা, প্রাণী বা জিনিসের নাম বলি, তাকে বলে noun (বিশেষ্য)। noun প্রধানত দুই রকমের।\ncommon noun (জাতিবাচক বিশেষ্য): একই রকম সব কিছুর সাধারণ নাম। যেমন: boy, river, city, day, kite, boatman।\nproper noun (নামবাচক বিশেষ্য): একটি নির্দিষ্ট মানুষ, জায়গা বা জিনিসের নিজের নাম। যেমন: Ratul, Keya, Surma, Sylhet, Friday।\nপৃথিবীতে river অনেক আছে, কিন্তু Surma নামের নদী একটিই। city অনেক আছে, কিন্তু Sylhet একটিই। তাই river আর city হলো common noun, Surma আর Sylhet হলো proper noun।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "এই বাক্যের noun-গুলো খুঁজে common আর proper আলাদা করো: Nila visits the zoo in Dhaka every Saturday.",
+        "steps": [
+          {
+            "text": "কে যায়? Nila। এটি একটি নির্দিষ্ট মেয়ের নিজের নাম, তাই proper noun।",
+            "math": "Nila: proper"
+          },
+          {
+            "text": "কোথায় যায়? zoo, মানে চিড়িয়াখানা। এটি যেকোনো চিড়িয়াখানার সাধারণ নাম, তাই common noun।",
+            "math": "zoo: common"
+          },
+          {
+            "text": "Dhaka একটি নির্দিষ্ট শহর, Saturday সপ্তাহের একটি নির্দিষ্ট দিন। দুটোই proper noun, তাই দুটোই capital letter দিয়ে শুরু।",
+            "math": "Dhaka, Saturday: proper"
+          }
+        ],
+        "answer": "Common noun: zoo. Proper nouns: Nila, Dhaka, Saturday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "proper noun সবসময় capital letter দিয়ে শুরু হয়, বাক্যের মাঝখানে থাকলেও। এই নামগুলো মনে রাখো:\nমানুষের নাম: Keya, Mr Karim, Ms Dola\nশহর আর দেশের নাম: Khulna, Dhaka, Bangladesh\nনদীর নাম: Meghna, Jamuna, Surma\nসপ্তাহের দিনের নাম: Monday, Friday\nমাসের নাম: April, December\nউৎসবের নাম: Eid, Pohela Boishakh\ncommon noun বাক্যের শুরুতে না থাকলে ছোট হাতের অক্ষরে লিখি: river, day, month, festival।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: We have a holiday on friday.",
+        "why": "friday সপ্তাহের একটি নির্দিষ্ট দিনের নাম, তাই এটি proper noun। proper noun ছোট হাতের অক্ষরে শুরু করা যায় না।",
+        "fix": "দিনের নাম capital letter দিয়ে লেখো: We have a holiday on Friday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই তিনটি শব্দের মধ্যে কোনটি proper noun: river, Meghna, boat?",
+            "options": [
+              {
+                "text": "river",
+                "correct": false,
+                "feedback": "river মানে নদী। এটি সব নদীর সাধারণ নাম, তাই common noun।"
+              },
+              {
+                "text": "Meghna",
+                "correct": true,
+                "feedback": "ঠিক! Meghna একটি নির্দিষ্ট নদীর নিজের নাম, তাই proper noun। দেখো, শুরুতে বড় হাতের M।"
+              },
+              {
+                "text": "boat",
+                "correct": false,
+                "feedback": "boat মানে নৌকা। যেকোনো নৌকাকেই boat বলি, তাই এটি common noun।"
+              }
+            ],
+            "explain": "নির্দিষ্ট একটি নদী, শহর বা মানুষের নিজের নাম হলো proper noun। Meghna তেমন একটি নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon met Mr Karim at the station. Sumon-এর এই বাক্যে কোন noun-টি common noun?",
+            "options": [
+              {
+                "text": "Sumon",
+                "correct": false,
+                "feedback": "Sumon একজন নির্দিষ্ট ছেলের নিজের নাম, তাই এটি proper noun।"
+              },
+              {
+                "text": "Mr Karim",
+                "correct": false,
+                "feedback": "Mr Karim একজন নির্দিষ্ট মানুষের নাম, তাই এটিও proper noun।"
+              },
+              {
+                "text": "station",
+                "correct": true,
+                "feedback": "ঠিক! station যেকোনো স্টেশনের সাধারণ নাম, তাই common noun।"
+              }
+            ],
+            "explain": "এই বাক্যে Sumon আর Mr Karim proper noun, আর station হলো common noun।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি proper noun আছে? In December, Priya and Anik visited their grandmother in Khulna.",
+            "answer": "4",
+            "hint": "মাস, মানুষ আর শহরের নিজের নাম খোঁজো। capital letter দেখলে সাহায্য হবে।",
+            "explain": "proper noun চারটি: December (মাস), Priya, Anik (মানুষ) আর Khulna (শহর)। grandmother একটি common noun।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত grandmother-কেও গুনেছ। grandmother যেকোনো দাদি বা নানির সাধারণ নাম, তাই common noun।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। December মাসের নামও proper noun, বাক্যের শুরুতে আছে বলে চোখ এড়িয়ে যেতে পারে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma-র ছুটির দিন নিয়ে লেখা কোন বাক্যে capital letter ঠিকভাবে বসেছে?",
+            "options": [
+              {
+                "text": "Toma goes to the Market on friday.",
+                "correct": false,
+                "feedback": "market একটি common noun, তাই এর M ছোট হবে। আর friday দিনের নাম, তাই এর F বড় হবে।"
+              },
+              {
+                "text": "toma goes to the market on Friday.",
+                "correct": false,
+                "feedback": "Toma একজন মেয়ের নাম, আর এটি বাক্যের শুরুতেও আছে। তাই T বড় হাতের হবে।"
+              },
+              {
+                "text": "Toma goes to the market on Friday.",
+                "correct": true,
+                "feedback": "ঠিক! Toma আর Friday proper noun, তাই বড় হাতের অক্ষর। market common noun, তাই ছোট হাতের।"
+              }
+            ],
+            "explain": "proper noun (মানুষ, দিন, শহরের নাম) সবসময় বড় হাতের অক্ষরে শুরু হয়। common noun বাক্যের মাঝে থাকলে ছোট হাতের অক্ষরে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন শব্দটি বাকিগুলোর দলে পড়ে না: Jamuna, Sylhet, Eid, city?",
+            "options": [
+              {
+                "text": "Jamuna",
+                "correct": false,
+                "feedback": "Jamuna একটি নির্দিষ্ট নদীর নাম, তাই proper noun, ঠিক Sylhet আর Eid-এর মতো।"
+              },
+              {
+                "text": "Sylhet",
+                "correct": false,
+                "feedback": "Sylhet একটি নির্দিষ্ট শহরের নাম, তাই proper noun।"
+              },
+              {
+                "text": "Eid",
+                "correct": false,
+                "feedback": "Eid একটি নির্দিষ্ট উৎসবের নাম, তাই এটিও proper noun।"
+              },
+              {
+                "text": "city",
+                "correct": true,
+                "feedback": "ঠিক! city যেকোনো শহরের সাধারণ নাম, তাই common noun। বাকি তিনটি proper noun।"
+              }
+            ],
+            "explain": "Jamuna, Sylhet আর Eid নির্দিষ্ট নাম, তাই proper noun। city একটি common noun।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "noun (বিশেষ্য) হলো মানুষ, জায়গা, প্রাণী বা জিনিসের নাম।",
+          "common noun সাধারণ নাম: boy, river, city, day।",
+          "proper noun নির্দিষ্ট নিজের নাম: Ratul, Surma, Sylhet, Friday।",
+          "proper noun সবসময় capital letter দিয়ে শুরু হয়: মানুষ, শহর, দেশ, নদী, দিন, মাস আর উৎসবের নাম।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "title": "Unit 3 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "study verb-এর চারটি রূপের ঠিক তালিকা কোনটি?",
+            "options": [
+              {
+                "text": "study, studys, studing, studyed",
+                "correct": false,
+                "feedback": "study-র শেষে consonant আর y। -s আর -ed যোগ করার সময় y বদলে ies আর ied হয়। আর -ing-এ y থেকে যায়।"
+              },
+              {
+                "text": "study, studies, studying, studied",
+                "correct": true,
+                "feedback": "ঠিক! -s form-এ ies, -ing form-এ y থেকে যায়, past form-এ ied।"
+              },
+              {
+                "text": "study, studies, studiing, studied",
+                "correct": false,
+                "feedback": "-ing যোগ করার সময় y বদলায় না। হবে studying।"
+              }
+            ],
+            "explain": "consonant আর y দিয়ে শেষ হলে -s আর -ed-এ y বদলে ies, ied হয়, কিন্তু -ing-এ y থেকে যায়: studying।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Bithi রোজ সকালে গান গায়, এটি তার অভ্যাস। কোন বাক্যটি ঠিক? (sing, every morning)",
+            "options": [
+              {
+                "text": "Bithi singing every morning.",
+                "correct": false,
+                "feedback": "শুধু -ing দিয়ে বাক্য হয় না। আর অভ্যাসের কথায় simple present লাগে।"
+              },
+              {
+                "text": "Bithi will sang every morning.",
+                "correct": false,
+                "feedback": "will-এর পরে past form বসে না। আর অভ্যাসের কথায় will লাগে না।"
+              },
+              {
+                "text": "Bithi sings every morning.",
+                "correct": true,
+                "feedback": "ঠিক! অভ্যাসের কথায় simple present, আর Bithi একজন বলে -s form: sings।"
+              }
+            ],
+            "explain": "রোজকার অভ্যাস simple present tense-এ লিখি। একজনের নামের পরে verb-এর -s/-es form বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ঠিক রূপটি বেছে নাও: While Joy ___ his bicycle, it started to rain.",
+            "options": [
+              {
+                "text": "rides",
+                "correct": false,
+                "feedback": "it started অতীতের কথা। rides বর্তমান বোঝায়, তাই মিলবে না।"
+              },
+              {
+                "text": "will be riding",
+                "correct": false,
+                "feedback": "will be riding ভবিষ্যৎ বোঝায়। কিন্তু বৃষ্টি তো আগেই শুরু হয়ে গেছে।"
+              },
+              {
+                "text": "was riding",
+                "correct": true,
+                "feedback": "ঠিক! বৃষ্টি শুরুর সময় Joy সাইকেল চালাচ্ছিল, কাজটি চলছিল। তাই past continuous: was riding।"
+              }
+            ],
+            "explain": "অতীতে একটি কাজ চলার সময় আরেকটি ঘটনা ঘটলে, চলমান কাজটি past continuous tense-এ লিখি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu cleans his room. বাক্যটিকে at ten o'clock tomorrow দিয়ে future continuous tense-এ লিখলে কোনটি হবে?",
+            "options": [
+              {
+                "text": "Dipu will clean his room at ten o'clock tomorrow.",
+                "correct": false,
+                "feedback": "এটি simple future tense। future continuous-এ will be আর -ing লাগে।"
+              },
+              {
+                "text": "Dipu will be cleaning his room at ten o'clock tomorrow.",
+                "correct": true,
+                "feedback": "ঠিক! will be আর cleaning মিলে future continuous tense।"
+              },
+              {
+                "text": "Dipu was cleaning his room at ten o'clock tomorrow.",
+                "correct": false,
+                "feedback": "was অতীত বোঝায়, কিন্তু tomorrow ভবিষ্যৎ। দুটো একসাথে মেলে না।"
+              },
+              {
+                "text": "Dipu will be clean his room at ten o'clock tomorrow.",
+                "correct": false,
+                "feedback": "will be-এর পরে verb-এর -ing form বসে। clean নয়, cleaning।"
+              }
+            ],
+            "explain": "future continuous tense: will be আর verb-এর -ing form।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি বাক্য simple tense-এ (simple present, simple past বা simple future) আছে, গুনে লেখো: Arif lives by the river. Every morning he helps his father. Yesterday they were mending a net. Today they caught ten fish. Tomorrow they will sell them. Now Arif is resting.",
+            "answer": "4",
+            "hint": "যে বাক্যে -ing নেই, সেগুলো simple tense। -ing থাকলে continuous।",
+            "explain": "চারটি বাক্য simple tense-এ: lives আর helps (simple present), caught (simple past), will sell (simple future)। were mending আর is resting continuous।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাক্য বাদ পড়েছে। caught-এর শেষে -ed নেই, কিন্তু এটি catch-এর past form। will sell-ও simple tense।"
+              },
+              {
+                "value": "6",
+                "feedback": "সবগুলো বাক্য গুনে ফেলেছ। were mending আর is resting-এ -ing আছে, এরা continuous tense।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

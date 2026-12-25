@@ -1,0 +1,117 @@
+{
+  "title": "Unit 5 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Keya-র নতুন খাতার একটি পাতা ছিঁড়ে গেছে। ফাঁকা ঘরে কোনটি বসবে? There is a ___ page in Keya's new exercise book. (tear)",
+            "options": [
+              {
+                "text": "tore",
+                "correct": false,
+                "feedback": "tore হলো tear-এর past form। noun-এর আগে বর্ণনা করতে past participle লাগে।"
+              },
+              {
+                "text": "tearing",
+                "correct": false,
+                "feedback": "tearing মানে ছিঁড়ছে এমন। Keya-র পাতাটি আগেই ছিঁড়ে গেছে।"
+              },
+              {
+                "text": "torn",
+                "correct": true,
+                "feedback": "ঠিক! tear tore torn। ছেঁড়া পাতা মানে a torn page।"
+              }
+            ],
+            "explain": "tear একটি irregular verb: tear tore torn। past participle noun-এর আগে বসে বর্ণনা করে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan আজ সকালে মাঠে খেলতে গেছে, এখনো বাড়ি ফেরেনি। তার বোন মাকে কোন বাক্যটি বলবে?",
+            "options": [
+              {
+                "text": "Hasan has gone to the field.",
+                "correct": true,
+                "feedback": "ঠিক! has gone মানে Hasan গেছে আর এখনো সেখানেই আছে।"
+              },
+              {
+                "text": "Hasan has been to the field.",
+                "correct": false,
+                "feedback": "has been মানে Hasan গিয়ে আবার ফিরে এসেছে। কিন্তু Hasan এখনো ফেরেনি।"
+              },
+              {
+                "text": "Hasan had gone to the field yesterday.",
+                "correct": false,
+                "feedback": "Hasan আজ সকালে গেছে, গতকাল নয়। আর একটি কাজের জন্য had লাগে না।"
+              }
+            ],
+            "explain": "has gone = গেছে, এখনো ফেরেনি; has been = গিয়ে ফিরে এসেছে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul-এর বাড়িতে অতিথি আসার দিন নিয়ে তিনটি বাক্য। কোনটিতে কোনো ভুল নেই?",
+            "options": [
+              {
+                "text": "Ratul has finished his lunch an hour ago.",
+                "correct": false,
+                "feedback": "an hour ago নির্দিষ্ট অতীত সময়। তার সাথে present perfect নয়, simple past বসে: Ratul finished his lunch an hour ago।"
+              },
+              {
+                "text": "Ratul will have clean his room by noon.",
+                "correct": false,
+                "feedback": "will have-এর পরে past participle লাগে: will have cleaned।"
+              },
+              {
+                "text": "By the time the guests came, Ratul had cleaned his room.",
+                "correct": true,
+                "feedback": "ঠিক! ঘর পরিষ্কার আগে হয়েছে (had cleaned), অতিথিরা পরে এসেছে (came)।"
+              }
+            ],
+            "explain": "ago-এর সাথে simple past; will have ও had-এর পরে সবসময় past participle।"
+          },
+          {
+            "kind": "number",
+            "prompt": "গুনে লেখো, এই লেখায় কয়টি বাক্য perfect tense-এ (present, past বা future perfect): Moni has fed the cat. Dipu fed the goat. The rain had stopped before noon. By Sunday, we will have painted the gate. Sumon is painting a box.",
+            "answer": "3",
+            "hint": "has/have, had বা will have-এর পরে past participle আছে কি না, প্রতিটি বাক্যে দেখো।",
+            "explain": "তিনটি: has fed (present perfect), had stopped (past perfect), will have painted (future perfect)। Dipu fed হলো simple past, আর is painting হলো present continuous।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। has fed (present perfect), had stopped (past perfect) আর will have painted (future perfect), তিনটিই গোনো।"
+              },
+              {
+                "value": "4",
+                "feedback": "একটি বেশি গুনেছ। Dipu fed the goat (simple past) আর Sumon is painting a box (present continuous)-এ has, had বা will have নেই।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে ঠিক শব্দ দুটি কী? Toma: Have you watered the plants ___? Bithi: Yes, I have ___ watered them.",
+            "options": [
+              {
+                "text": "ever / yet",
+                "correct": false,
+                "feedback": "প্রথম ফাঁকা প্রশ্নের শেষে; সেখানে ever বসে না। আর হ্যাঁ-বাচক উত্তরে yet বসে না।"
+              },
+              {
+                "text": "already / yet",
+                "correct": false,
+                "feedback": "জায়গা দুটি উল্টো হয়েছে। প্রশ্নের শেষে yet, আর হ্যাঁ-বাচক উত্তরে মাঝে already।"
+              },
+              {
+                "text": "yet / already",
+                "correct": true,
+                "feedback": "ঠিক! প্রশ্নের শেষে yet; উত্তরে has/have আর past participle-এর মাঝে already।"
+              }
+            ],
+            "explain": "yet বসে প্রশ্ন ও না-বাচক বাক্যের শেষে; already বসে হ্যাঁ-বাচক বাক্যে has/have-এর পরে।"
+          }
+        ]
+      }
+    }
+  ]
+}

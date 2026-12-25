@@ -1,0 +1,234 @@
+{
+  "title": "Just, Already and Yet",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "has বা have + past participle দিয়ে present perfect tense বানাতে পারব।",
+          "just, already, yet, ever আর never বাক্যের ঠিক জায়গায় বসাতে পারব।",
+          "কখন present perfect বসে না (yesterday, last week-এর সাথে), তা বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Has everyone finished the poster for Science Day?\nRatul: I have just finished mine, Ms Dola.\nKeya: I have already put my poster on the wall.\nMs Dola: Well done! Hasan, have you finished yet?\nHasan: No, I haven't finished yet. I need five more minutes.\nMs Dola: That is fine. Lima, have you ever made a poster before?\nLima: No, I have never made one. This is my first!\nMs Dola: It looks lovely. You have all worked very hard today."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "present perfect tense বানাতে লাগে: has বা have + past participle।\nhe, she, it, বা একজন মানুষ, একটি প্রাণী বা জিনিস (Keya, the cat) → has: Keya has finished.\nI, you, we, they, বা অনেকজন → have: We have finished.\nকখন বলি? কাজটি শেষ হয়েছে, আর তার ফল এখন দেখা যায়। I have lost my pencil মানে পেনসিলটি এখনো আমার কাছে নেই।\nপাঁচটি সংকেত শব্দ (signal words):\njust (এইমাত্র): has/have আর past participle-এর মাঝে। I have just eaten.\nalready (আগেই): এটিও মাঝে। She has already left.\nyet (এখনো): বাক্যের শেষে, না-বাচক বাক্যে আর প্রশ্নে। Have you finished yet? I haven't finished yet.\never (কখনো): প্রশ্নে। Have you ever seen a rainbow?\nnever (কখনোই না): মাঝে। never নিজেই না বোঝায়, তাই সাথে not বসে না। I have never seen snow.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "just দিয়ে বাক্য বানাও: Nila / finish / her lunch",
+        "steps": [
+          {
+            "text": "Nila একজন, তাই has বসবে।",
+            "math": "Nila has"
+          },
+          {
+            "text": "finish-এর past participle হলো finished। just বসে has আর finished-এর মাঝে।",
+            "math": "Nila has just finished"
+          },
+          {
+            "text": "বাকি অংশ জুড়ে দিই।",
+            "math": "Nila has just finished her lunch."
+          }
+        ],
+        "answer": "Nila has just finished her lunch.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "yet দিয়ে না-বাচক বাক্য বানাও: Arif has done his homework.",
+        "steps": [
+          {
+            "text": "না-বাচক করতে has-এর পরে not বসাই।",
+            "math": "Arif has not done his homework."
+          },
+          {
+            "text": "yet বসে বাক্যের একেবারে শেষে।",
+            "math": "Arif has not done his homework yet."
+          },
+          {
+            "text": "কথায় has not ছোট করে hasn't বলা যায়।",
+            "math": "Arif hasn't done his homework yet."
+          }
+        ],
+        "answer": "Arif has not done his homework yet.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "gone আর been-এর পার্থক্যও জেনে রাখো:\nSumon has gone to Sylhet. মানে Sumon এখন Sylhet-এ, এখনো ফেরেনি।\nSumon has been to Sylhet. মানে Sumon Sylhet-এ গিয়েছিল আর ফিরে এসেছে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I have seen Dipu yesterday.",
+        "why": "yesterday, last week, two days ago-এর মতো নির্দিষ্ট অতীত সময় থাকলে present perfect বসে না। তখন simple past বসে।",
+        "fix": "লেখো: I saw Dipu yesterday. অথবা সময়ের শব্দ বাদ দিয়ে: I have seen Dipu today.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Priya-র মা এইমাত্র রাতের রান্না শেষ করেছেন। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Priya's mother have just cooked dinner.",
+                "correct": false,
+                "feedback": "Priya's mother একজন মানুষ, তাই have নয়, has বসবে।"
+              },
+              {
+                "text": "Priya's mother just has cooked dinner.",
+                "correct": false,
+                "feedback": "just বসে has আর past participle-এর মাঝে, has-এর আগে নয়।"
+              },
+              {
+                "text": "Priya's mother has just cooked dinner.",
+                "correct": true,
+                "feedback": "ঠিক! একজন, তাই has; আর just বসেছে has ও cooked-এর মাঝে।"
+              }
+            ],
+            "explain": "একজনের জন্য has; just বসে has/have আর past participle-এর মাঝে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Sabbir has not fed the ducks ___.",
+            "options": [
+              {
+                "text": "yet",
+                "correct": true,
+                "feedback": "ঠিক! না-বাচক বাক্যের শেষে yet বসে: has not fed the ducks yet।"
+              },
+              {
+                "text": "already",
+                "correct": false,
+                "feedback": "already হ্যাঁ-বাচক বাক্যে বসে, কাজ আগেই হয়ে গেছে বোঝাতে। এখানে Sabbir কাজটি করেনি।"
+              },
+              {
+                "text": "ever",
+                "correct": false,
+                "feedback": "ever বসে প্রশ্নে, has আর past participle-এর মাঝে। বাক্যের শেষে বসে না।"
+              }
+            ],
+            "explain": "না-বাচক বাক্য আর প্রশ্নের শেষে yet বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma-কে জিজ্ঞেস করতে চাও, জীবনে কোনো দিন সে হাতি দেখেছে কি না। কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "Have you never saw an elephant, Toma?",
+                "correct": false,
+                "feedback": "never না বোঝায়, আর saw হলো past form। have-এর পরে past participle seen লাগে।"
+              },
+              {
+                "text": "Have you ever seen an elephant, Toma?",
+                "correct": true,
+                "feedback": "ঠিক! জীবনে কখনো হয়েছে কি না জানতে ever বসে, আর have-এর পরে seen।"
+              },
+              {
+                "text": "Has you ever seen an elephant, Toma?",
+                "correct": false,
+                "feedback": "you-এর সাথে has নয়, have বসে।"
+              }
+            ],
+            "explain": "জীবনে কখনো হয়েছে কি না জানতে বলি Have you ever + past participle?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu গত শুক্রবার নৌকাটি রং করেছিল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Dipu has painted the boat last Friday.",
+                "correct": false,
+                "feedback": "last Friday একটি নির্দিষ্ট অতীত সময়। তার সাথে has painted বসে না।"
+              },
+              {
+                "text": "Dipu have painted the boat last Friday.",
+                "correct": false,
+                "feedback": "Dipu একজন, তাই have নয়। আর last Friday-র সাথে present perfect বসেই না।"
+              },
+              {
+                "text": "Dipu painted the boat last Friday.",
+                "correct": true,
+                "feedback": "ঠিক! last Friday-র মতো নির্দিষ্ট অতীত সময় থাকলে simple past বসে।"
+              }
+            ],
+            "explain": "yesterday, last Friday, ago থাকলে present perfect নয়, simple past বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik-এর বয়স দশ, কিন্তু সে একবারও ট্রেনে চড়েনি। ফাঁকা ঘরে কোনটি বসবে? Anik has ___ been on a train.",
+            "options": [
+              {
+                "text": "ever",
+                "correct": false,
+                "feedback": "ever বসে প্রশ্নে। Anik-এর কথাটি প্রশ্ন নয়।"
+              },
+              {
+                "text": "yet",
+                "correct": false,
+                "feedback": "yet বসে বাক্যের শেষে, has-এর পরে নয়।"
+              },
+              {
+                "text": "never",
+                "correct": true,
+                "feedback": "ঠিক! কখনোই না বোঝাতে never বসে, আর সাথে not লাগে না।"
+              }
+            ],
+            "explain": "never মানে কখনোই না। এটি has/have আর past participle-এর মাঝে বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "গুনে লেখো, কয়টি বাক্যে has বা have-এর পরে past participle বসেছে: Jamal has a new bat. Moni has lost her eraser. We have planted two trees. They have tea every morning.",
+            "answer": "2",
+            "hint": "has বা have-এর ঠিক পরের শব্দটি দেখো। সেটি কি verb-এর পঞ্চম রূপ?",
+            "explain": "দুটি বাক্য present perfect: Moni has lost, We have planted। প্রথম আর শেষ বাক্যে has/have মানে কাছে আছে বা খাওয়া, তার পরে past participle নেই।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "সব বাক্যে has বা have আছে ঠিকই, কিন্তু Jamal has a new bat-এ has-এর পরে একটি noun। এটি present perfect নয়।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বেশি গুনেছ। has বা have-এর পরে noun থাকলে সেটি present perfect নয়, যেমন Jamal has a new bat আর They have tea।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "present perfect = has/have + past participle।",
+          "একজন (he, she, it, একটি নাম) → has; I, you, we, they → have।",
+          "just আর already বসে মাঝে; yet বসে শেষে; ever বসে প্রশ্নে; never-এর সাথে not বসে না।",
+          "yesterday, last week, ago-এর সাথে present perfect নয়, simple past বসে।",
+          "has gone মানে এখনো ফেরেনি; has been মানে গিয়ে ফিরে এসেছে।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "title": "Unit 2 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "কোন সারির তিনটি plural-ই ঠিক? (knife, chief, tooth)",
+            "options": [
+              {
+                "text": "knifes, chiefs, teeth",
+                "correct": false,
+                "feedback": "chiefs আর teeth ঠিক, কিন্তু knife-এর fe বদলে -ves হয়: knives।"
+              },
+              {
+                "text": "knives, chiefs, teeth",
+                "correct": true,
+                "feedback": "ঠিক! knife → knives, chief একটি ব্যতিক্রম বলে chiefs, আর tooth → teeth।"
+              },
+              {
+                "text": "knives, chieves, tooths",
+                "correct": false,
+                "feedback": "knives ঠিক। কিন্তু chief-এ শুধু -s বসে, আর tooth irregular বলে teeth।"
+              }
+            ],
+            "explain": "f বা fe-শেষ বেশিরভাগ শব্দে -ves, কিন্তু chief আর roof-এ শুধু -s। tooth-এর plural teeth।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি uncountable noun আছে? Rumi gave her grandmother some news, a cup of tea and two biscuits. Her grandmother gave Rumi some advice.",
+            "answer": "3",
+            "hint": "মানুষের নাম আর গোনা যায় এমন noun বাদ দাও। শেষে s থাকলেই plural নয়।",
+            "explain": "uncountable noun তিনটি: news, tea আর advice। grandmother, cup আর biscuits গোনা যায়।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। news-এর শেষে s আছে, তবু এটি uncountable।"
+              },
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত cup-কেও গুনেছ। a cup, two cups, কাপ গোনা যায়, তাই countable।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon ক্লাসের নতুন আসবাব নিয়ে লিখছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "The new furnitures are in our classroom.",
+                "correct": false,
+                "feedback": "furniture uncountable, তাই Sumon-এর বাক্যে এর শেষে -s বসবে না, আর verb হবে singular।"
+              },
+              {
+                "text": "A new furniture is in our classroom.",
+                "correct": false,
+                "feedback": "furniture uncountable, তাই এর আগে a বসে না।"
+              },
+              {
+                "text": "The new furniture is in our classroom.",
+                "correct": true,
+                "feedback": "ঠিক! furniture uncountable, তাই -s নেই, a নেই, আর verb is।"
+              }
+            ],
+            "explain": "furniture uncountable noun: এর আগে a বসে না, plural হয় না, আর পরে singular verb বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Bithi-র প্রশ্নের দুটি ফাঁকা জায়গায় কী বসবে? How ___ children came, and how ___ food did they eat?",
+            "options": [
+              {
+                "text": "many, much",
+                "correct": true,
+                "feedback": "ঠিক! children countable plural, তাই many। food uncountable, তাই much।"
+              },
+              {
+                "text": "much, many",
+                "correct": false,
+                "feedback": "উল্টো হয়ে গেছে। Bithi-র প্রশ্নে children গোনা যায়, তাই many; food গোনা যায় না, তাই much।"
+              },
+              {
+                "text": "many, many",
+                "correct": false,
+                "feedback": "প্রথমটি ঠিক। কিন্তু food uncountable, তাই দ্বিতীয় ফাঁকায় much বসবে।"
+              }
+            ],
+            "explain": "countable plural-এর সাথে How many, uncountable-এর সাথে How much।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya পুকুরপাড়ে বেড়াতে গিয়েছিল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Priya saw two sheeps by the pond and many fish in it.",
+                "correct": false,
+                "feedback": "sheep singular আর plural-এ একই থাকে। Priya-র বাক্যে two sheep হবে।"
+              },
+              {
+                "text": "Priya saw two sheep by the pond and many fish in it.",
+                "correct": true,
+                "feedback": "ঠিক! sheep আর fish দুটোরই plural একই রকম, আর গোনা যায় বলে many।"
+              },
+              {
+                "text": "Priya saw two sheep by the pond and much fish in it.",
+                "correct": false,
+                "feedback": "পুকুরে মাছ এখানে গোনা যায় এমন প্রাণী, তাই much নয়, many বসবে।"
+              }
+            ],
+            "explain": "sheep আর fish-এর plural একই রকম। জীবন্ত মাছ গোনা যায়, তাই many fish।"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "title": "Making Plurals",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "singular আর plural noun চিনতে পারব।",
+          "-s, -es, -ies আর -ves দিয়ে plural বানানোর নিয়ম মানতে পারব।",
+          "man, child, tooth-এর মতো irregular plural আর sheep, deer-এর মতো একই রকম থাকা শব্দ মনে রাখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Friday, Babu and his father went to the village market. They bought six potatoes, four tomatoes and two brushes. A man sold toys, watches and knives. Two women sold fresh fish from big baskets. Their children played under the trees, and dry leaves crunched under their feet. On the way home, Babu saw three sheep near the pond. He counted the days until the next market day."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "noun একটি বোঝালে তাকে বলে singular (একবচন), একের বেশি বোঝালে plural (বহুবচন)। বেশিরভাগ noun-এর শেষে -s যোগ করলেই plural হয়: toy → toys, tree → trees, basket → baskets।\nকিন্তু কিছু শব্দের জন্য আলাদা নিয়ম আছে:\nশেষে s, x, ch বা sh থাকলে -es: bus → buses, box → boxes, watch → watches, brush → brushes\nশেষে o থাকা কিছু শব্দে -es: potato → potatoes, tomato → tomatoes, mango → mangoes (কিন্তু photo → photos, radio → radios)\nconsonant (ব্যঞ্জনবর্ণ) + y হলে y বদলে -ies: baby → babies, city → cities\nvowel (স্বরবর্ণ: a, e, i, o, u) + y হলে শুধু -s: boy → boys, day → days, key → keys",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "শেষে f বা fe থাকলে সাধারণত সেটি বদলে -ves হয়:\nleaf → leaves, knife → knives, wife → wives, half → halves, shelf → shelves\nকিন্তু কিছু শব্দে শুধু -s বসে: roof → roofs, chief → chiefs\nকিছু plural কোনো নিয়ম মানে না। এদের বলে irregular plural, মুখস্থ রাখতে হয়:\nman → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice\nকিছু শব্দ singular আর plural-এ একই থাকে:\none sheep, three sheep; one deer, five deer; one fish, many fish; one aircraft, two aircraft",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Ratul-এর তালিকার শব্দগুলোর plural লেখো: city, key, half, child",
+        "steps": [
+          {
+            "text": "city: শেষে t (consonant) আর তারপর y। তাই y বদলে -ies।",
+            "math": "city → cities"
+          },
+          {
+            "text": "key: শেষে e (vowel) আর তারপর y। তাই y থাকবে, শুধু -s।",
+            "math": "key → keys"
+          },
+          {
+            "text": "half: শেষে f। তাই f বদলে -ves।",
+            "math": "half → halves"
+          },
+          {
+            "text": "child: এটি irregular, কোনো নিয়ম মানে না। মনে রাখতে হয়।",
+            "math": "child → children"
+          }
+        ],
+        "answer": "cities, keys, halves, children",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I brush my tooths every night.",
+        "why": "tooth একটি irregular noun। এর plural-এ -s বসে না, ভেতরের অক্ষর বদলে যায়।",
+        "fix": "tooth-এর plural teeth: I brush my teeth every night.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Lima-র তাকে দুটি রেডিও আছে। ফাঁকা জায়গায় কী বসবে? There are two ___ on Lima's shelf.",
+            "options": [
+              {
+                "text": "radioes",
+                "correct": false,
+                "feedback": "potato আর tomato-র মতো সব o-শেষ শব্দে -es বসে না। Lima-র radio শব্দে শুধু -s বসে।"
+              },
+              {
+                "text": "radios",
+                "correct": true,
+                "feedback": "ঠিক! radio শব্দের শেষে শুধু -s বসে: radios।"
+              },
+              {
+                "text": "radies",
+                "correct": false,
+                "feedback": "-ies বসে consonant + y দিয়ে শেষ হওয়া শব্দে। radio-র শেষে y নেই।"
+              }
+            ],
+            "explain": "o দিয়ে শেষ হওয়া কিছু শব্দে -es বসে (potatoes), কিন্তু radio আর photo-তে শুধু -s।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik-এর খেলনা বাক্সে অনেকগুলো খেলনা ইঁদুর। mouse শব্দটির plural কোনটি?",
+            "options": [
+              {
+                "text": "mouses",
+                "correct": false,
+                "feedback": "mouse নিয়ম মেনে -s নেয় না। Anik-এর ইঁদুরগুলোর জন্য পুরো শব্দটিই বদলে যায়।"
+              },
+              {
+                "text": "mices",
+                "correct": false,
+                "feedback": "plural শব্দটি ঠিক হয়েছে, কিন্তু এর পরে আবার -s বসে না।"
+              },
+              {
+                "text": "mice",
+                "correct": true,
+                "feedback": "ঠিক! mouse একটি irregular noun, এর plural mice।"
+              }
+            ],
+            "explain": "mouse → mice। man → men, foot → feet-এর মতো এটিও irregular।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim-এর গল্পে দুই গ্রামের দুজন প্রধান এলেন। chief শব্দটির plural কোনটি?",
+            "options": [
+              {
+                "text": "chiefs",
+                "correct": true,
+                "feedback": "ঠিক! chief শব্দটি f দিয়ে শেষ হলেও -ves নেয় না, শুধু -s।"
+              },
+              {
+                "text": "chieves",
+                "correct": false,
+                "feedback": "leaf → leaves-এর মতো মনে হতে পারে, কিন্তু chief একটি ব্যতিক্রম। এখানে শুধু -s বসে।"
+              },
+              {
+                "text": "chiefes",
+                "correct": false,
+                "feedback": "-es বসে s, x, ch, sh দিয়ে শেষ হওয়া শব্দে। chief-এর শেষে f।"
+              }
+            ],
+            "explain": "বেশিরভাগ f বা fe-শেষ শব্দে -ves বসে, কিন্তু roof আর chief-এ শুধু -s: roofs, chiefs।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই তিনটি শব্দের কোনটির singular আর plural একই রকম: goat, deer, lamb?",
+            "options": [
+              {
+                "text": "goat",
+                "correct": false,
+                "feedback": "goat-এর plural goats। এটি নিয়ম মেনে -s নেয়।"
+              },
+              {
+                "text": "deer",
+                "correct": true,
+                "feedback": "ঠিক! one deer, five deer। deer-এর রূপ বদলায় না।"
+              },
+              {
+                "text": "lamb",
+                "correct": false,
+                "feedback": "lamb-এর plural lambs। এটি নিয়ম মেনে -s নেয়।"
+              }
+            ],
+            "explain": "sheep, deer, fish আর aircraft singular আর plural-এ একই থাকে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি plural noun আছে? The women put three knives and some leaves on the table for the babies.",
+            "answer": "4",
+            "hint": "একের বেশি বোঝায় এমন noun খোঁজো। শেষে s না থাকলেও plural হতে পারে।",
+            "explain": "plural noun চারটি: women, knives, leaves আর babies। table একটি singular noun।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। women শব্দটি woman-এর plural, শেষে s না থাকলেও।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত table-কেও গুনেছ। the table মানে একটি টেবিল, তাই singular।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর ছুটির দিন নিয়ে লেখা কোন বাক্যে plural ঠিক আছে?",
+            "options": [
+              {
+                "text": "Sumon plays with his friendes on holidaies.",
+                "correct": false,
+                "feedback": "friend-এর শেষে শুধু -s বসে। আর holiday-তে y-এর আগে a (vowel), তাই holidays।"
+              },
+              {
+                "text": "Sumon plays with his friends on holidaies.",
+                "correct": false,
+                "feedback": "friends ঠিক আছে। কিন্তু holiday-তে y-এর আগে a, একটি vowel, তাই শুধু -s: holidays।"
+              },
+              {
+                "text": "Sumon plays with his friends on holidays.",
+                "correct": true,
+                "feedback": "ঠিক! friend → friends, আর vowel + y বলে holiday → holidays।"
+              }
+            ],
+            "explain": "vowel + y হলে শুধু -s বসে: holiday → holidays, boy → boys।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "একটি বোঝালে singular, একের বেশি বোঝালে plural।",
+          "বেশিরভাগ শব্দে -s। s, x, ch, sh-এর পরে -es। potato, tomato, mango-তেও -es।",
+          "consonant + y হলে -ies (babies), vowel + y হলে -s (boys, days)।",
+          "f বা fe হলে সাধারণত -ves (leaves, knives), কিন্তু roofs আর chiefs।",
+          "irregular: men, women, children, feet, teeth, mice। একই থাকে: sheep, deer, fish, aircraft।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "title": "My Pen or Mine?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "my, our, your, his, her, its, their (noun-এর আগে) চিনতে পারব।",
+          "mine, ours, yours, his, hers, theirs (একা বসে) ঠিক জায়গায় লিখতে পারব।",
+          "its আর it's-এর পার্থক্য বুঝতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: I found these things under the desks. Whose are they?\nArif: That green pencil is mine. My name is on it.\nMs Dola: Here you are, Arif. And whose is this blue water bottle?\nLima: It is Tisha's. The bottle is hers. Look, its lid is broken.\nMs Dola: What about these two caps?\nArif: They are Jamal's and Ratul's. The caps are theirs.\nMs Dola: And this big umbrella is ours. It belongs to the whole class!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোনো জিনিস কার, তা বোঝাতে আমরা possessive (অধিকারবাচক) শব্দ ব্যবহার করি। এগুলো দুই রকম।\nপ্রথম রকম বসে একটি noun-এর ঠিক আগে। এদের বলে possessive adjective: my pencil, our class, your bag, his cap, her bottle, its lid, their caps।\nদ্বিতীয় রকম একা বসে, পরে আর noun থাকে না। এদের বলে possessive pronoun: The pencil is mine. The bottle is hers.\nজোড়াগুলো দেখো (noun-এর আগে → একা):\nmy → mine\nour → ours\nyour → yours\nhis → his (দুই জায়গায় একই)\nher → hers\ntheir → theirs\nits শুধু noun-এর আগে বসে: its lid।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "noun আবার না বলে লেখো: This is my book.",
+        "steps": [
+          {
+            "text": "book-কে সামনে আনি, আর বলি এটি কার।",
+            "math": "This book is ___."
+          },
+          {
+            "text": "এখন পরে আর কোনো noun নেই, তাই my নয়, একা বসার রূপ mine।",
+            "math": "This book is mine."
+          }
+        ],
+        "answer": "This book is mine.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "একই ভাবে লেখো: That is her umbrella.",
+        "steps": [
+          {
+            "text": "umbrella-কে সামনে আনি।",
+            "math": "That umbrella is ___."
+          },
+          {
+            "text": "পরে noun নেই, তাই her হয়ে যায় hers।",
+            "math": "That umbrella is hers."
+          }
+        ],
+        "answer": "That umbrella is hers.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "its আর it's দেখতে প্রায় এক, কিন্তু মানে আলাদা।\nits (apostrophe নেই) = এর বা তার, কোনো জিনিস বা প্রাণীর: The bottle has lost its lid.\nit's (apostrophe আছে) = it is: It's raining today.\nআরও মনে রাখো: hers, ours, yours, theirs-এ কখনো apostrophe বসে না। your's বা their's লেখা ভুল।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: The cat is licking it's paw.",
+        "why": "it's মানে it is। তাহলে বাক্যটি হয়ে যায়: The cat is licking it is paw, যার কোনো মানে নেই। বিড়ালের নিজের থাবা বোঝাতে its লাগবে।",
+        "fix": "লেখো: The cat is licking its paw.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই সিটটি Keya-র। ফাঁকা ঘরে কোনটি? The seat by the window is ___.",
+            "options": [
+              {
+                "text": "her",
+                "correct": false,
+                "feedback": "her বসে noun-এর আগে, যেমন her seat। এখানে Keya-র কথা বলার পরে আর noun নেই।"
+              },
+              {
+                "text": "she's",
+                "correct": false,
+                "feedback": "she's মানে she is। The seat is she is শুনতে কোনো মানে হয় না। Keya-র জিনিস বোঝাতে অন্য শব্দ লাগবে।"
+              },
+              {
+                "text": "hers",
+                "correct": true,
+                "feedback": "ঠিক! পরে noun নেই, তাই Keya-র জন্য hers।"
+              }
+            ],
+            "explain": "noun ছাড়া একা বসলে her হয় hers।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Joy আর Moni মিলে বাড়ির পেছনে একটি বাগান করেছে। ফাঁকা ঘরে কোনটি? It is ___ vegetable garden.",
+            "options": [
+              {
+                "text": "their",
+                "correct": true,
+                "feedback": "ঠিক! পরে noun আছে (vegetable garden), তাই Joy আর Moni-র জন্য their।"
+              },
+              {
+                "text": "theirs",
+                "correct": false,
+                "feedback": "theirs একা বসে, পরে noun থাকে না। এখানে পরে garden আছে।"
+              },
+              {
+                "text": "them",
+                "correct": false,
+                "feedback": "them হলো object রূপ, যেমন help them। Joy আর Moni-র বাগান বোঝাতে লাগবে possessive রূপ।"
+              }
+            ],
+            "explain": "noun-এর আগে their, একা বসলে theirs।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি? The little bird is building ___ nest in the mango tree.",
+            "options": [
+              {
+                "text": "it's",
+                "correct": false,
+                "feedback": "it's মানে it is। building it is nest শুনতে কোনো মানে হয় না।"
+              },
+              {
+                "text": "its",
+                "correct": true,
+                "feedback": "ঠিক! পাখির নিজের বাসা, তাই apostrophe ছাড়া its।"
+              },
+              {
+                "text": "it",
+                "correct": false,
+                "feedback": "it হলো pronoun-এর সাধারণ রূপ। কার বাসা, তা বোঝাতে its লাগবে।"
+              }
+            ],
+            "explain": "কোনো জিনিস বা প্রাণীর নিজের কিছু বোঝাতে its; it's মানে it is।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ক্রিকেট ব্যাটটি Sabbir-এর। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "That bat is him.",
+                "correct": false,
+                "feedback": "him হলো object রূপ। Sabbir-এর জিনিস বোঝাতে possessive রূপ লাগবে।"
+              },
+              {
+                "text": "That is his's bat.",
+                "correct": false,
+                "feedback": "his-এর সাথে আর 's বসে না। শুধু his bat বললেই Sabbir-এর ব্যাট বোঝায়।"
+              },
+              {
+                "text": "That bat is his.",
+                "correct": true,
+                "feedback": "ঠিক! his noun-এর আগেও বসে, একাও বসে। এখানে একা বসেছে।"
+              }
+            ],
+            "explain": "his দুই জায়গাতেই একই: his bat, The bat is his।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি possessive pronoun একা বসেছে (পরে noun নেই)? This house is ours, and that one is theirs. My room is small, but yours is big. Is this red cup hers?",
+            "answer": "4",
+            "hint": "যে শব্দের ঠিক পরে noun আছে, সেটি বাদ দাও।",
+            "explain": "একা বসেছে চারটি: ours, theirs, yours, hers। My-এর পরে room আছে, তাই সেটি possessive adjective।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত My-কেও গুনেছ। My-এর পরে room আছে, তাই এটি একা বসেনি।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। শেষ প্রশ্নের hers-ও একা বসেছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "noun-এর আগে: my, our, your, his, her, its, their।",
+          "একা বসে: mine, ours, yours, his, hers, theirs।",
+          "his দুই জায়গাতেই একই।",
+          "its = এর (জিনিস বা প্রাণীর); it's = it is। hers, yours, theirs-এ apostrophe নেই।"
+        ]
+      }
+    }
+  ]
+}

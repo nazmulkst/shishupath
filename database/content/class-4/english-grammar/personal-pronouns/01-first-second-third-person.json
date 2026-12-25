@@ -1,0 +1,208 @@
+{
+  "title": "I, You and They",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "first person, second person আর third person কী, তা বলতে পারব।",
+          "কোন pronoun singular (একবচন) আর কোনটি plural (বহুবচন), তা চিনতে পারব।",
+          "he, she, it দিয়ে masculine, feminine আর neuter বুঝতে পারব, আর I সবসময় বড় হাতে লিখব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Mr Karim: Good morning, class. Today we will play a game.\nJoy: What game, sir? Can I play too?\nMr Karim: Yes, you can. You can all play. Please make two teams.\nShapla: Lima and I are in Team A. We are ready!\nJoy: Hasan and I are in Team B. He is very fast.\nMr Karim: Now, where is the ball? Oh, it is under my desk.\nShapla: Look at Team B, sir. They are smiling already!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "personal pronoun (পুরুষবাচক সর্বনাম) তিন রকম মানুষ বা জিনিসের কথা বলে। একে বলে person (পুরুষ)।\nfirst person (উত্তম পুরুষ): যে কথা বলছে। একজন হলে I, অনেকজন হলে we।\nsecond person (মধ্যম পুরুষ): যার সাথে কথা বলছি। একজন হোক বা অনেকজন, শব্দ একটিই: you।\nthird person (নাম পুরুষ): যার সম্পর্কে কথা বলছি। একজন বা একটি হলে he, she, it; অনেক হলে they।\nএকজন বা একটি বোঝালে singular (একবচন), অনেক বোঝালে plural (বহুবচন)। যেমন I singular, we plural।\nমনে রাখো, সব নামও third person: Hasan = he, Lima = she, the ball = it।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "প্রতিটি pronoun কোন person আর কোন number, বলো: You and I will help them.",
+        "steps": [
+          {
+            "text": "You: যার সাথে কথা বলছি। তাই second person।"
+          },
+          {
+            "text": "I: যে নিজে কথা বলছে, একজন। তাই first person, singular।"
+          },
+          {
+            "text": "them: যাদের সম্পর্কে বলছি, অনেকজন। তাই third person, plural। (them হলো they-এর আরেক রূপ।)"
+          }
+        ],
+        "answer": "You = second person, I = first person singular, them = third person plural",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "third person singular-এ লিঙ্গ (gender) বোঝা যায়:\nhe: masculine (পুংলিঙ্গ), ছেলে বা পুরুষ। যেমন Joy, Mr Karim।\nshe: feminine (স্ত্রীলিঙ্গ), মেয়ে বা নারী। যেমন Shapla, Ms Dola।\nit: neuter (ক্লীবলিঙ্গ), জিনিস, জায়গা বা প্রাণী। যেমন the ball, the desk।\nপোষা প্রাণী ছেলে না মেয়ে জানা থাকলে অনেকে he বা she-ও বলে, যেমন নিজের বিড়ালকে she। না জানলে it।\nthey ছেলে, মেয়ে, জিনিস সবার জন্যই বসে।\nআরেকটি নিয়ম: I সবসময় বড় হাতের অক্ষরে (capital letter) লেখা হয়, বাক্যের মাঝখানেও: Lima and I are in Team A.\nপুরোনো কবিতা আর প্রার্থনায় thou আর thee দেখতে পারো; এগুলো you-এর পুরোনো রূপ, আজকাল কেউ বলে না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Rumi and i go to the library on Mondays.",
+        "why": "I শব্দটি সবসময় বড় হাতের অক্ষরে লিখতে হয়, বাক্যের শুরুতে হোক বা মাঝখানে। ছোট হাতের i একা কখনো বসে না।",
+        "fix": "লেখো: Rumi and I go to the library on Mondays.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Toma নিজের আর তার বন্ধুদের কথা একসাথে বলছে। ফাঁকা ঘরে কোনটি? ___ are going to the boat race on Friday.",
+            "options": [
+              {
+                "text": "They",
+                "correct": false,
+                "feedback": "They বললে মনে হয় অন্যরা যাচ্ছে, Toma নিজে নয়। Toma নিজেও দলে আছে।"
+              },
+              {
+                "text": "We",
+                "correct": true,
+                "feedback": "ঠিক! Toma আর তার বন্ধুরা মিলে, তাই first person plural: We।"
+              },
+              {
+                "text": "You",
+                "correct": false,
+                "feedback": "You বসে যার সাথে কথা বলছি তার জন্য। Toma এখানে নিজেদের কথা বলছে।"
+              }
+            ],
+            "explain": "নিজে আর অন্যরা মিলে হলে first person plural: we।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola, Bithi-র খাতা দেখে Bithi-কেই বলছেন। ফাঁকা ঘরে কোনটি? ___ have beautiful handwriting.",
+            "options": [
+              {
+                "text": "She",
+                "correct": false,
+                "feedback": "She বললে মনে হয় Ms Dola অন্য কারো সম্পর্কে বলছেন। কিন্তু তিনি কথা বলছেন Bithi-র সাথেই।"
+              },
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "I মানে Ms Dola নিজে। কিন্তু হাতের লেখা প্রশংসা করছেন Bithi-র।"
+              },
+              {
+                "text": "You",
+                "correct": true,
+                "feedback": "ঠিক! Ms Dola যার সাথে কথা বলছেন, সেই Bithi = second person: You।"
+              }
+            ],
+            "explain": "যার সাথে কথা বলি, তার জন্য second person: you।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যের She কোন লিঙ্গ (gender)? Sabbir's aunt is a nurse. She works at a hospital in Sylhet.",
+            "options": [
+              {
+                "text": "masculine",
+                "correct": false,
+                "feedback": "masculine মানে ছেলে বা পুরুষ, তার জন্য he। Sabbir-এর aunt একজন নারী।"
+              },
+              {
+                "text": "feminine",
+                "correct": true,
+                "feedback": "ঠিক! She বসেছে Sabbir-এর aunt-এর বদলে, যিনি একজন নারী।"
+              },
+              {
+                "text": "neuter",
+                "correct": false,
+                "feedback": "neuter মানে জিনিস বা জায়গা, তার জন্য it। Sabbir-এর aunt একজন মানুষ।"
+              }
+            ],
+            "explain": "he = masculine, she = feminine, it = neuter।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন pronoun বসবে? The kettle is on the stove. ___ is very hot now.",
+            "options": [
+              {
+                "text": "It",
+                "correct": true,
+                "feedback": "ঠিক! kettle একটি জিনিস, তাই neuter: It।"
+              },
+              {
+                "text": "He",
+                "correct": false,
+                "feedback": "He বসে ছেলে বা পুরুষের জন্য। kettle একটি জিনিস।"
+              },
+              {
+                "text": "They",
+                "correct": false,
+                "feedback": "They বসে অনেকগুলোর জন্য। চুলায় একটিই kettle।"
+              }
+            ],
+            "explain": "একটি জিনিসের জন্য third person singular neuter: it।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় third person pronoun কয়টি? We met Anik and Priya at the river. He was fishing, and she was reading. They waved at us, and we waved at them.",
+            "answer": "4",
+            "hint": "যে বলছে (we, us) বাদ দাও। শুধু যাদের সম্পর্কে বলা হচ্ছে, তাদের pronoun গোনো।",
+            "explain": "third person চারটি: He, she, They, them। We, us, we হলো first person।",
+            "mistakes": [
+              {
+                "value": "7",
+                "feedback": "তুমি সব pronoun গুনেছ। We, us আর we হলো first person, কারণ বক্তা নিজেও তাতে আছে।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। শেষে waved at them-এর them-ও Anik আর Priya-র কথা।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon খাতায় গতকালের রংধনুর কথা লিখেছে। কোন বাক্যটি ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "Yesterday i saw a rainbow.",
+                "correct": false,
+                "feedback": "Sumon-এর বাক্যে i ছোট হাতে লেখা। I সবসময় capital letter।"
+              },
+              {
+                "text": "yesterday I saw a rainbow.",
+                "correct": false,
+                "feedback": "Sumon I ঠিক লিখেছে, কিন্তু বাক্যের প্রথম শব্দ yesterday-ও বড় হাতে শুরু করতে হবে।"
+              },
+              {
+                "text": "Yesterday I saw a rainbow.",
+                "correct": true,
+                "feedback": "ঠিক! Sumon বাক্য বড় হাতে শুরু করেছে, আর I-ও capital।"
+              }
+            ],
+            "explain": "I সবসময় বড় হাতের অক্ষরে লেখা হয়; বাক্যের প্রথম অক্ষরও বড় হাতের।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "first person: যে বলে (I, we)। second person: যাকে বলি (you)। third person: যার সম্পর্কে বলি (he, she, it, they)।",
+          "singular মানে একজন বা একটি; plural মানে অনেক।",
+          "he = masculine, she = feminine, it = neuter; they সবার জন্য।",
+          "I সবসময় capital letter: Rumi and I।"
+        ]
+      }
+    }
+  ]
+}

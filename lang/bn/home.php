@@ -8,5 +8,6 @@ return [
     'subjects' => [
         'math' => 'গণিত',
         'english' => 'English',
+        'english-grammar' => 'English Grammar',
     ],
 ];

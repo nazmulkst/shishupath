@@ -45,12 +45,13 @@ class ImportLessonsTest extends TestCase
         $this->artisan('shishupath:import-lessons')->assertSuccessful();
 
         $imported = Lesson::query()->where('status', LessonStatus::InReview)->get();
-        $files = [...LessonFile::paths(database_path('content/class-4/math')), ...LessonFile::paths(database_path('content/class-4/english'))];
+        $files = [...LessonFile::paths(database_path('content/class-4/math')), ...LessonFile::paths(database_path('content/class-4/english')), ...LessonFile::paths(database_path('content/class-4/english-grammar'))];
         $this->assertCount(count($files), $imported);
         $this->assertSame($live, Lesson::query()->live()->count());
         $this->withoutVite()->get('/class-4/math/division')->assertNotFound();
         $this->get('/class-4/math/addition-and-subtraction')->assertNotFound();
         $this->get('/class-4/english/the-little-doctor')->assertNotFound();
+        $this->get('/class-4/english-grammar/kinds-of-nouns')->assertNotFound();
 
         foreach ($imported as $lesson) {
             $this->assertNull($lesson->updated_by);
