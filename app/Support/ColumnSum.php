@@ -5,11 +5,11 @@ namespace App\Support;
 /**
  * Lays out a sum the way it is written in a notebook, one digit per
  * column. The answer, carried digits and borrowed digits are worked out
- * here, so the picture can never show a wrong sum.
+ * here, so the picture can never show a wrong sum. LongDivision lays out ÷.
  */
 final class ColumnSum
 {
-    public const OPERATORS = ['+' => '+', '-' => '−', 'x' => '×'];
+    public const OPERATORS = ['+' => '+', '-' => '−', 'x' => '×', '/' => '÷'];
 
     /**
      * Why this sum cannot be drawn, or null when it can.
@@ -24,6 +24,7 @@ final class ColumnSum
             '+' => count($numbers) >= 2 && count($numbers) <= 4,
             '-' => count($numbers) === 2 && (int) $numbers[0] >= (int) $numbers[1],
             'x' => count($numbers) === 2 && strlen($numbers[0]) <= 5 && strlen($numbers[1]) <= 2,
+            '/' => count($numbers) === 2 && LongDivision::fits($numbers[0], $numbers[1]),
             default => false,
         };
 
@@ -33,7 +34,7 @@ final class ColumnSum
     /**
      * Rows of digits, right-aligned to the same width ('' where empty).
      *
-     * @param  array{op: string, numbers: list<string>}  $sum  One that passed problem().
+     * @param  array{op: string, numbers: list<string>}  $sum  One that passed problem(), not a division.
      * @return array{operator: string, notes: list<string>, rows: list<list<string>>, partials: list<list<string>>, result: list<string>, label: string}
      */
     public static function layout(array $sum): array

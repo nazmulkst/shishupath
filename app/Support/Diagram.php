@@ -18,6 +18,9 @@ final class Diagram
         'place_value' => ['number', 'system'],
         'column' => ['op', 'numbers'],
         'number_line' => ['from', 'step', 'jumps', 'mark'],
+        'factor_pairs' => ['of'],
+        'factor_tree' => ['of'],
+        'number_grid' => ['last', 'marked', 'multiples_of'],
     ];
 
     /**
@@ -27,6 +30,13 @@ final class Diagram
         'local' => ['crore', 'million', 'lakh', 'ten_thousand', 'thousand', 'hundred', 'ten', 'one'],
         'international' => ['ten_million_int', 'million_int', 'hundred_thousand_int', 'ten_thousand_int', 'thousand', 'hundred', 'ten', 'one'],
     ];
+
+    /**
+     * What a number grid can mark.
+     */
+    public const MARKED = ['multiples', 'primes'];
+
+    public const MAX_PAIRS_OF = 24;
 
     /**
      * @param  array<mixed>  $diagram
@@ -87,6 +97,11 @@ final class Diagram
             'diagram.step' => [$only('number_line'), 'required', 'integer', 'min:1', 'max:1000000'],
             'diagram.jumps' => [$only('number_line'), 'required', 'integer', 'min:2', 'max:10'],
             'diagram.mark' => [$only('number_line'), 'nullable', 'integer'],
+            // Up to 24 dots in a row, and at most a 100-square, fit a phone.
+            'diagram.of' => ['exclude_unless:diagram.kind,factor_pairs,factor_tree', 'required', 'integer', 'min:2', 'max:999'],
+            'diagram.last' => [$only('number_grid'), 'required', 'integer', 'in:20,30,40,50,60,70,80,90,100'],
+            'diagram.marked' => [$only('number_grid'), 'required', 'string', 'in:'.implode(',', self::MARKED)],
+            'diagram.multiples_of' => ['exclude_unless:diagram.marked,multiples', 'required', 'integer', 'min:2', 'max:12'],
         ];
     }
 
@@ -115,6 +130,16 @@ final class Diagram
     {
         if (($diagram['kind'] ?? null) === 'column') {
             return ColumnSum::problem($diagram);
+        }
+
+        $of = $diagram['of'] ?? null;
+
+        if (is_numeric($of) && ($diagram['kind'] ?? null) === 'factor_pairs' && (int) $of > self::MAX_PAIRS_OF) {
+            return __('admin.diagram.too_many_dots', ['max' => BanglaDigits::convert(self::MAX_PAIRS_OF)]);
+        }
+
+        if (is_numeric($of) && ($diagram['kind'] ?? null) === 'factor_tree' && Factors::isPrime((int) $of)) {
+            return __('admin.diagram.prime_tree');
         }
 
         [$from, $step, $jumps] = [$diagram['from'] ?? null, $diagram['step'] ?? null, $diagram['jumps'] ?? null];

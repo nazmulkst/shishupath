@@ -3,7 +3,18 @@
 /* Only our own views: keeps admin (Filament) classes out of the public CSS. */
 @source '../views';
 
+/*
+ * Our own drawing of ≮ and ≯. Bangla phone fonts lack them, and browsers then
+ * put a loose slash next to < or >. Loaded only by pages that use the signs.
+ */
+@font-face {
+    font-family: 'Shishupath Signs';
+    src: url('../fonts/signs.woff2?no-inline') format('woff2');
+    unicode-range: U+226E-226F;
+    font-display: swap;
+}
+
 @theme {
-    --font-sans: 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    --font-sans: 'Shishupath Signs', 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }

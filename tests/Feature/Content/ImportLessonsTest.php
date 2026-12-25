@@ -53,7 +53,9 @@ class ImportLessonsTest extends TestCase
         foreach ($imported as $lesson) {
             $this->assertNull($lesson->updated_by);
             $this->assertSame(ReviewAction::Submitted, $lesson->reviews()->sole()->action);
-            $this->assertStringNotContainsString('"check"', (string) json_encode($lesson->blocks()->pluck('content')));
+            $stored = (string) json_encode($lesson->blocks()->pluck('content'));
+            $this->assertStringNotContainsString('"check"', $stored);
+            $this->assertStringNotContainsString('"false"', $stored);
         }
     }
 

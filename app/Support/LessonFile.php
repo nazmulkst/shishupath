@@ -87,18 +87,19 @@ final readonly class LessonFile
     }
 
     /**
-     * A question's "check" sum is for the content tests only.
+     * A question's "check" sum, and the list of "false" sentences a block
+     * or question shows on purpose, are for the content tests only.
      *
      * @return array<string, mixed>
      */
     private static function toBuilderBlock(mixed $block): array
     {
         $block = is_array($block) ? $block : [];
-        $content = is_array($block['content'] ?? null) ? $block['content'] : [];
+        $content = is_array($block['content'] ?? null) ? array_diff_key($block['content'], ['false' => true]) : [];
 
         if (is_array($content['questions'] ?? null)) {
             $content['questions'] = array_map(
-                fn (mixed $question): mixed => is_array($question) ? array_diff_key($question, ['check' => true]) : $question,
+                fn (mixed $question): mixed => is_array($question) ? array_diff_key($question, ['check' => true, 'false' => true]) : $question,
                 $content['questions'],
             );
         }

@@ -37,8 +37,8 @@ final class Arithmetic
     }
 
     /**
-     * Every statement in the text with a number sum on each side of =, <
-     * or >, and whether it is true. Anything with a blank or a word on one
+     * Every statement in the text with a number sum on each side of =, <,
+     * > or their "not" forms, and whether it is true. Anything with a blank or a word on one
      * side is left out.
      *
      * @return array<string, bool>
@@ -46,10 +46,10 @@ final class Arithmetic
     public static function statements(string $text): array
     {
         $found = [];
-        preg_match_all('/[\d.+\-*\/()=<>\s]+/', self::normalise($text), $matches);
+        preg_match_all('/[\d.+\-*\/()=<>≠≮≯\s]+/u', self::normalise($text), $matches);
 
         foreach ($matches[0] as $run) {
-            $parts = preg_split('/([=<>])/', trim($run, " \n."), flags: PREG_SPLIT_DELIM_CAPTURE) ?: [];
+            $parts = preg_split('/([=<>≠≮≯])/u', trim($run, " \n."), flags: PREG_SPLIT_DELIM_CAPTURE) ?: [];
 
             for ($i = 1; $i < count($parts); $i += 2) {
                 try {
@@ -60,7 +60,10 @@ final class Arithmetic
 
                 $found[trim($parts[$i - 1]).' '.$parts[$i].' '.trim($parts[$i + 1])] = match ($parts[$i]) {
                     '=' => abs($left - $right) < 1e-9,
+                    '≠' => abs($left - $right) >= 1e-9,
                     '<' => $left < $right,
+                    '≮' => $left >= $right,
+                    '≯' => $left <= $right,
                     default => $left > $right,
                 };
             }
@@ -72,7 +75,7 @@ final class Arithmetic
     private static function normalise(string $text): string
     {
         // A hyphen joins words ("৩৫-এর"); the minus sign is "−".
-        $text = str_replace(['-', '×', '÷', '−'], ['|', '*', '/', '-'], BanglaDigits::toEnglish($text));
+        $text = str_replace(['-', '×', '÷', '−', '{', '}'], ['|', '*', '/', '-', '(', ')'], BanglaDigits::toEnglish($text));
 
         $text = (string) preg_replace('/(?<=\d),(?=\d)/', '', $text);
 
