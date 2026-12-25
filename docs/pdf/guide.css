@@ -19,3 +19,4 @@ blockquote p { margin: 0; }
 li input[type=checkbox] { margin: 0 4pt 0 -12pt; }
 ul:has(> li > input[type=checkbox]) { list-style: none; }
 .stamp { float: right; font-size: 8pt; color: #64748b; margin: 0; }
+td:empty { height: 20pt; }
