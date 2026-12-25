@@ -8,10 +8,14 @@ use App\Http\Controllers\Parents\ChildProfileController;
 use App\Http\Controllers\Parents\ChildProgressController;
 use App\Http\Controllers\Parents\ConsentController;
 use App\Http\Controllers\Parents\GoogleController;
+use App\Http\Controllers\Parents\PasswordController;
 use App\Http\Controllers\Parents\PasswordResetController;
+use App\Http\Controllers\Parents\PhoneCodeController;
+use App\Http\Controllers\Parents\PhoneSessionController;
 use App\Http\Controllers\Parents\RegisterController;
 use App\Http\Controllers\Parents\SessionController;
 use App\Http\Controllers\Parents\VerifyEmailController;
+use App\Http\Middleware\EnsureContactVerified;
 use App\Http\Middleware\EnsureParent;
 use App\Http\Middleware\NeverStore;
 use App\Http\Middleware\StrictContentSecurityPolicy;
@@ -24,6 +28,17 @@ Route::middleware([NeverStore::class, StrictContentSecurityPolicy::class])->grou
         Route::post('/register', [RegisterController::class, 'store'])->middleware('throttle:parent-register');
         Route::get('/login', [SessionController::class, 'create'])->name('login');
         Route::post('/login', [SessionController::class, 'store'])->middleware('throttle:parent-login');
+
+        Route::get('/login/phone', [PhoneSessionController::class, 'create'])->name('login.phone');
+        Route::post('/login/phone', [PhoneSessionController::class, 'store'])->middleware('throttle:parent-login');
+
+        // A code by SMS: signs a parent in, or opens the account.
+        Route::controller(PhoneCodeController::class)->group(function (): void {
+            Route::get('/phone', 'create')->name('phone.create');
+            Route::post('/phone', 'store')->middleware('throttle:parent-sms')->name('phone.send');
+            Route::get('/phone/code', 'edit')->name('phone.code');
+            Route::post('/phone/code', 'verify')->middleware('throttle:parent-code');
+        });
 
         Route::get('/auth/google', [GoogleController::class, 'redirect'])->middleware('throttle:parent-google')->name('google.redirect');
         Route::get('/auth/google/callback', [GoogleController::class, 'callback'])->middleware('throttle:parent-google')->name('google.callback');
@@ -50,7 +65,10 @@ Route::middleware([NeverStore::class, StrictContentSecurityPolicy::class])->grou
         Route::get('/delete', [AccountController::class, 'confirmDestroy'])->name('parent.delete');
         Route::delete('/', [AccountController::class, 'destroy'])->middleware('throttle:parent-confirm')->name('parent.destroy');
 
-        Route::middleware('verified')->group(function (): void {
+        Route::get('/password', [PasswordController::class, 'edit'])->name('parent.password');
+        Route::put('/password', [PasswordController::class, 'update'])->middleware('throttle:parent-confirm');
+
+        Route::middleware(EnsureContactVerified::class)->group(function (): void {
             Route::get('/', [AccountController::class, 'show'])->name('parent.home');
 
             Route::get('/consent', [ConsentController::class, 'show'])->name('parent.consent');

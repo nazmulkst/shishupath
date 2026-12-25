@@ -17,18 +17,23 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use SensitiveParameter;
 
 /**
- * Staff (with a role) and parents (without one).
+ * Staff (with a role) and parents (without one). Staff always have an
+ * email address. A parent has an email address or a mobile number.
  *
+ * @property string|null $email
+ * @property string|null $phone
+ * @property Carbon|null $phone_verified_at
  * @property UserRole|null $role
  * @property string|null $app_authentication_secret
  * @property array<string>|null $app_authentication_recovery_codes
  */
-#[Fillable(['name', 'email', 'password', 'role'])]
+#[Fillable(['name', 'email', 'phone', 'password', 'role'])]
 #[Hidden(['password', 'remember_token', 'app_authentication_secret', 'app_authentication_recovery_codes'])]
 class User extends Authenticatable implements FilamentUser, HasAppAuthentication, HasAppAuthenticationRecovery, MustVerifyEmail
 {
@@ -46,6 +51,15 @@ class User extends Authenticatable implements FilamentUser, HasAppAuthentication
     public function isParent(): bool
     {
         return $this->role === null;
+    }
+
+    /**
+     * The address or number the parent signs in with has been proven theirs.
+     * A mobile number is proven by the first code, before the account exists.
+     */
+    public function hasVerifiedContact(): bool
+    {
+        return $this->hasVerifiedEmail() || ($this->phone !== null && $this->phone_verified_at !== null);
     }
 
     /**
@@ -111,7 +125,7 @@ class User extends Authenticatable implements FilamentUser, HasAppAuthentication
 
     public function getAppAuthenticationHolderName(): string
     {
-        return $this->email;
+        return (string) $this->email;
     }
 
     /**
@@ -140,6 +154,7 @@ class User extends Authenticatable implements FilamentUser, HasAppAuthentication
     {
         return [
             'email_verified_at' => 'datetime',
+            'phone_verified_at' => 'datetime',
             'password' => 'hashed',
             'role' => UserRole::class,
             'app_authentication_secret' => 'encrypted',

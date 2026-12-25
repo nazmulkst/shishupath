@@ -40,10 +40,10 @@
 
     <section class="mt-10" aria-labelledby="account-heading">
         <h2 id="account-heading" class="text-xl font-bold">{{ __('parents.home.settings') }}</h2>
-        <p class="mt-1 break-all">{{ $email }}</p>
+        <p class="mt-1 break-all">{{ $signsInWith }}</p>
         <ul class="mt-2">
             <li><x-parents.link href="{{ route('parent.consent') }}">{{ __('parents.home.consent') }}</x-parents.link></li>
-            <li><x-parents.link href="{{ route('password.request') }}">{{ __('parents.home.password') }}</x-parents.link></li>
+            <li><x-parents.link href="{{ $phoneAccount ? route('parent.password') : route('password.request') }}">{{ __('parents.home.password') }}</x-parents.link></li>
             <li><x-parents.link href="{{ route('parent.delete') }}">{{ __('parents.home.delete') }}</x-parents.link></li>
             <li><button type="button" data-forget-phone class="inline-flex min-h-12 items-center font-semibold text-emerald-800 underline">{{ __('parents.phone.forget') }}</button></li>
         </ul>
