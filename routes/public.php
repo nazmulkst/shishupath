@@ -2,10 +2,24 @@
 
 use App\Http\Controllers\Public\AudioController;
 use App\Http\Controllers\Public\CatalogController;
+use App\Http\Controllers\Public\OfflineController;
+use App\Http\Middleware\PublicCacheHeaders;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'home')->name('home');
 Route::view('/privacy', 'public.privacy')->name('privacy');
+
+// Installing on a phone and saved chapters (Phase 14). No file extension on
+// the worker, so the server's long caching of .js files never applies to it.
+Route::view('/offline', 'public.offline')->name('offline');
+Route::get('/manifest.webmanifest', [OfflineController::class, 'manifest'])->name('offline.manifest');
+Route::get('/service-worker', [OfflineController::class, 'worker'])
+    ->withoutMiddleware(PublicCacheHeaders::class)
+    ->name('offline.worker');
+Route::get('/offline/class-{level}/{subject}/{chapter}', [OfflineController::class, 'chapter'])
+    ->whereNumber('level')
+    ->where(['subject' => '[a-z]+', 'chapter' => '[a-z0-9-]+'])
+    ->name('offline.chapter');
 
 Route::get('/audio/{sha256}.mp3', AudioController::class)
     ->where('sha256', '[0-9a-f]{64}')

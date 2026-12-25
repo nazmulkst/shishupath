@@ -36,6 +36,9 @@ class PublicPrivacyTest extends TestCase
             'chapter' => ['/class-4/math/multiplication'],
             'quiz' => ['/class-4/math/multiplication/quiz'],
             'lesson' => ['/class-4/math/multiplication/24-times-3'],
+            'offline page' => ['/offline'],
+            'web app manifest' => ['/manifest.webmanifest'],
+            'chapter to keep' => ['/offline/class-4/math/multiplication'],
         ];
     }
 }

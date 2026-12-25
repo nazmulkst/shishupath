@@ -11,7 +11,7 @@
         $version->title => null,
     ]" />
     <h1 class="mb-6 text-3xl font-bold text-emerald-800">{{ $version->title }}</h1>
-    @vite('resources/js/progress.js')
+    @vite(['resources/js/progress.js', 'resources/js/offline.js'])
     <div data-progress-lesson data-lesson="{{ $lesson->id }}" data-version="{{ $version->version }}" data-questions="{{ json_encode(\App\Support\VersionQuestions::practiceKeys($version)) }}" hidden></div>
     <div class="space-y-6">
         @foreach ($blocks as $block)

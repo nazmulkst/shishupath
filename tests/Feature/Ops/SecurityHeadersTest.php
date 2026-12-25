@@ -55,7 +55,7 @@ class SecurityHeadersTest extends TestCase
 
             foreach ($tags[0] as $tag) {
                 // Only our own built modules, never inline code.
-                $this->assertMatchesRegularExpression('#^<script type="module" src="'.preg_quote(url('/build/assets'), '#').'/(practice|progress)-[A-Za-z0-9_-]+\.js"( data-navigate-track="reload")?>$#', $tag, $url);
+                $this->assertMatchesRegularExpression('#^<script type="module" src="'.preg_quote(url('/build/assets'), '#').'/(practice|progress|offline)-[A-Za-z0-9_-]+\.js"( data-navigate-track="reload")?>$#', $tag, $url);
             }
 
             $this->assertDoesNotMatchRegularExpression('/<script(?![^>]*\bsrc=)[^>]*>/i', $html, $url);
@@ -66,14 +66,20 @@ class SecurityHeadersTest extends TestCase
     {
         $this->seed(DatabaseSeeder::class);
 
-        foreach (['/', '/class-4/math', '/privacy'] as $url) {
+        foreach (['/class-4/math', '/privacy'] as $url) {
             $this->assertStringNotContainsString('<script', (string) $this->get($url)->getContent(), $url);
         }
 
-        // Ticks and stars only.
+        // The home page lists chapters saved on the phone.
+        $home = (string) $this->get('/')->getContent();
+        $this->assertSame(1, substr_count($home, '<script'));
+        $this->assertStringContainsString('/offline-', $home);
+
+        // Ticks and stars, and keeping the chapter on the phone.
         $chapter = (string) $this->get('/class-4/math/multiplication')->getContent();
-        $this->assertSame(1, substr_count($chapter, '<script'));
+        $this->assertSame(2, substr_count($chapter, '<script'));
         $this->assertStringContainsString('/progress-', $chapter);
+        $this->assertStringContainsString('/offline-', $chapter);
     }
 
     public function test_the_admin_login_page_has_the_basic_headers_but_not_the_strict_policy(): void

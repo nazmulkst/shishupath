@@ -16,7 +16,27 @@
             <p class="rounded-2xl bg-white p-4 shadow-sm">{{ $chapter->summary }}</p>
         </div>
     @endif
-    @vite('resources/js/progress.js')
+    @vite(['resources/js/progress.js', 'resources/js/offline.js'])
+    {{-- Keeping the chapter on the phone. offline.js shows it where the browser can. --}}
+    <section data-offline-chapter hidden
+             data-path="{{ route('chapter', [$course->schoolClass->level, $course->subject->slug, $chapter->slug], absolute: false) }}"
+             data-list="{{ route('offline.chapter', [$course->schoolClass->level, $course->subject->slug, $chapter->slug], absolute: false) }}"
+             class="mt-6 rounded-2xl border-2 border-sky-200 bg-sky-50 p-4" aria-labelledby="offline-heading" aria-live="polite">
+        <h2 id="offline-heading" class="font-bold text-sky-900">{{ __('offline.save_heading') }}</h2>
+        <div data-state="idle" hidden>
+            <p class="mt-1 text-base">{{ __('offline.save_text') }}</p>
+            <button type="button" data-save class="mt-3 inline-flex min-h-12 items-center rounded-2xl bg-sky-700 px-5 font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-400">{{ __('offline.save') }}</button>
+        </div>
+        <p data-state="saving" hidden class="mt-1 text-base">{{ __('offline.saving') }}</p>
+        <div data-state="saved" hidden>
+            <p class="mt-1 text-base"><span aria-hidden="true" class="font-bold text-emerald-700">✔</span> {{ __('offline.saved') }} {{ __('offline.quiz_needs_internet') }}</p>
+            <button type="button" data-remove class="mt-3 inline-flex min-h-12 items-center rounded-2xl border-2 border-sky-700 bg-white px-5 font-bold text-sky-900 focus-visible:outline-4 focus-visible:outline-amber-400">{{ __('offline.remove') }}</button>
+        </div>
+        <div data-state="failed" hidden>
+            <p class="mt-1 text-base text-red-800">{{ __('offline.failed') }}</p>
+            <button type="button" data-save class="mt-3 inline-flex min-h-12 items-center rounded-2xl bg-sky-700 px-5 font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-400">{{ __('offline.try_again') }}</button>
+        </div>
+    </section>
     <h2 class="mt-8 text-xl font-bold">{{ __('public.lessons') }}</h2>
     <ol class="mt-3 space-y-3">
         @foreach ($lessons as $lesson)
