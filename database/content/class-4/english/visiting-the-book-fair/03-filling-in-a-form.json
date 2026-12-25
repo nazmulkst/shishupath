@@ -1,0 +1,217 @@
+{
+  "title": "Filling In a Form",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি সহজ ফর্মের ঘরগুলো চিনব: Name, Class, Roll number, Date of birth, Address, Phone, Hobby, Signature, Date।",
+          "নাম বড় হাতের অক্ষরে (capital letters) আর তারিখ 14 March 2017-এর মতো করে লিখতে পারব।",
+          "জানব, ফর্ম শুধু মা-বাবা বা শিক্ষকের সামনে পূরণ করতে হয়।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Our school library has a new reading club. Ms Dola gave Bithi a form. That evening, Bithi filled it in with her mother.\nGREEN LEAF READING CLUB: MEMBERSHIP FORM\nName: BITHI AKTER\nClass: Four\nRoll number: 12\nDate of birth: 14 March 2017\nFather's name: JAMIL HOSSAIN\nMother's name: RUNA BEGUM\nAddress: House 5, Shimul Road, Khulna\nPhone (parent): 01XXX-XXXXXX\nHobby: Reading story books\nSignature: Bithi\nDate: 3 February 2027"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "ফর্ম (form) হলো ঘর কাটা একটি কাগজ। প্রতিটি ঘর একটি করে কথা জানতে চায়। ঘরের নাম পড়ে ঠিক সেই কথাটি সেই ঘরেই লিখি।\nName ঘরে নিজের পুরো নাম, Father's name আর Mother's name ঘরে বাবা আর মায়ের নাম। নামগুলো লিখি বড় হাতের অক্ষরে (capital letters), যেন সবাই সহজে পড়তে পারে: BITHI AKTER।\nDate of birth মানে জন্মতারিখ। আগে দিন, তারপর মাসের নাম, শেষে সাল: 14 March 2017।\nPhone ঘরে মা বা বাবার নম্বর লিখি, তাঁদের জিজ্ঞেস করে।\nHobby মানে শখ: Reading story books, Drawing।\nSignature মানে সই। নিজের নাম নিজের হাতে সই করি, অন্য কেউ করে দেয় না।\nDate ঘরে লিখি যেদিন ফর্মটি পূরণ করছি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Sumon জন্মেছে ২০১৬ সালের ৫ জুন। ফর্মের Date of birth ঘরে কী লিখবে?",
+        "steps": [
+          {
+            "text": "প্রথমে দিনটি লিখি।",
+            "math": "5"
+          },
+          {
+            "text": "তারপর মাসের পুরো নাম, বড় হাতের অক্ষর দিয়ে শুরু।",
+            "math": "5 June"
+          },
+          {
+            "text": "শেষে সাল।",
+            "math": "5 June 2016"
+          }
+        ],
+        "answer": "Date of birth: 5 June 2016",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Keya Class Four-এ পড়ে। তার পুরো নাম Keya Sarkar, আর সে ছবি আঁকতে ভালোবাসে। স্কুলের drawing club-এর ফর্মে Name, Class আর Hobby ঘর পূরণ করো।",
+        "steps": [
+          {
+            "text": "Name ঘরে পুরো নাম, বড় হাতের অক্ষরে।",
+            "math": "Name: KEYA SARKAR"
+          },
+          {
+            "text": "Class ঘরে তার শ্রেণি।",
+            "math": "Class: Four"
+          },
+          {
+            "text": "Hobby ঘরে তার শখ।",
+            "math": "Hobby: Drawing"
+          }
+        ],
+        "answer": "Name: KEYA SARKAR\nClass: Four\nHobby: Drawing",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নিরাপদ থাকার নিয়ম: ফর্মে নাম, ঠিকানা আর ফোন নম্বরের মতো নিজেদের তথ্য থাকে। তাই ফর্ম পূরণ করবে শুধু মা-বাবা বা শিক্ষকের সামনে, আর তাঁদের হাতেই দেবে।\nকোনো অচেনা মানুষ বা কোনো website ফর্ম পূরণ করতে বললে করবে না, পুরস্কারের কথা বললেও না। আগে মা-বাবাকে জানাবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Anik ফর্মে লিখল: Date of birth: Four",
+        "why": "Date of birth ঘর জন্মতারিখ জানতে চায়। Four তো Anik-এর শ্রেণি, সেটি ভুল ঘরে চলে গেছে।",
+        "fix": "প্রতিটি ঘরের নাম পড়ে লেখো: Class: Four আর Date of birth: 9 August 2016",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Tisha জন্মেছে ২০১৬ সালের ২২ অক্টোবর। reading club-এর ফর্মে তার Date of birth ঘরে কোনটি লেখা ঠিক?",
+            "options": [
+              {
+                "text": "October 2016",
+                "correct": false,
+                "feedback": "এখানে দিনটি নেই। Tisha-র জন্মের দিন ২২ লিখতে হবে।"
+              },
+              {
+                "text": "22 October",
+                "correct": false,
+                "feedback": "এখানে সাল নেই। Tisha-র জন্মের সাল 2016 লিখতে হবে।"
+              },
+              {
+                "text": "22 October 2016",
+                "correct": true,
+                "feedback": "ঠিক! আগে দিন, তারপর মাস, শেষে সাল।"
+              }
+            ],
+            "explain": "জন্মতারিখে তিনটি অংশ লাগে: দিন, মাসের নাম আর সাল। যেমন: 22 October 2016।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul Hasan একটি science club-এর ফর্ম পূরণ করছে। তার Name ঘরে কোনটি লেখা সবচেয়ে ঠিক?",
+            "options": [
+              {
+                "text": "Name: RATUL HASAN",
+                "correct": true,
+                "feedback": "ঠিক! Ratul পুরো নাম বড় হাতের অক্ষরে লিখেছে।"
+              },
+              {
+                "text": "Name: ratul hasan",
+                "correct": false,
+                "feedback": "ফর্মে নাম ছোট হাতের অক্ষরে লেখা হয় না। Ratul-এর নাম capital letters-এ লিখতে হবে।"
+              },
+              {
+                "text": "Name: Class Four",
+                "correct": false,
+                "feedback": "Class Four তো শ্রেণি, এটি Class ঘরের কথা। Name ঘরে Ratul-এর নাম বসবে।"
+              }
+            ],
+            "explain": "ফর্মের Name ঘরে নিজের পুরো নাম বড় হাতের অক্ষরে লিখি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফর্মের Signature ঘরে Hasan কী করবে?",
+            "options": [
+              {
+                "text": "Hasan writes his address.",
+                "correct": false,
+                "feedback": "ঠিকানা লেখার আলাদা ঘর আছে: Address। Signature মানে সই।"
+              },
+              {
+                "text": "Hasan's friend signs for him.",
+                "correct": false,
+                "feedback": "অন্য কেউ Hasan-এর হয়ে সই করতে পারে না। সই নিজেকেই করতে হয়।"
+              },
+              {
+                "text": "Hasan signs his own name.",
+                "correct": true,
+                "feedback": "ঠিক! Signature ঘরে Hasan নিজের হাতে নিজের নাম সই করবে।"
+              }
+            ],
+            "explain": "Signature মানে সই। ফর্মে নিজের নাম নিজের হাতে সই করি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফর্মের Phone ঘরে Moni কার ফোন নম্বর লিখবে?",
+            "options": [
+              {
+                "text": "Her best friend's phone number",
+                "correct": false,
+                "feedback": "বন্ধুর নম্বর দিলে ক্লাব Moni-র বাসায় খবর দিতে পারবে না। ফর্মে বড়দের নম্বর লাগে।"
+              },
+              {
+                "text": "Her mother's or father's phone number",
+                "correct": true,
+                "feedback": "ঠিক! Moni মা বা বাবার নম্বর লিখবে, তাঁদের জিজ্ঞেস করে।"
+              },
+              {
+                "text": "A shop's phone number",
+                "correct": false,
+                "feedback": "দোকানের নম্বর Moni-র পরিবারের নয়। Phone ঘরে মা বা বাবার নম্বর বসে।"
+              }
+            ],
+            "explain": "ছোটদের ফর্মে Phone ঘরে মা বা বাবার নম্বর লিখি, তাঁদের জিজ্ঞেস করে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila একটি website-এ দেখল: Fill in your name, address and phone number to win a prize! Nila কী করবে?",
+            "options": [
+              {
+                "text": "পুরস্কারের জন্য তাড়াতাড়ি সব ঘর পূরণ করবে।",
+                "correct": false,
+                "feedback": "অচেনা website-এ নাম, ঠিকানা আর ফোন নম্বর দেওয়া নিরাপদ নয়, পুরস্কারের কথা বললেও না।"
+              },
+              {
+                "text": "শুধু নাম আর ঠিকানা লিখবে, ফোন নম্বর লিখবে না।",
+                "correct": false,
+                "feedback": "নাম আর ঠিকানাও নিজেদের তথ্য। অচেনা website-এ Nila কোনো তথ্যই দেবে না।"
+              },
+              {
+                "text": "ফর্মটি পূরণ না করে মা-বাবাকে জানাবে।",
+                "correct": true,
+                "feedback": "ঠিক! অচেনা website-এ Nila কোনো ফর্ম পূরণ করবে না, আগে মা-বাবাকে জানাবে।"
+              }
+            ],
+            "explain": "ফর্ম পূরণ করি শুধু মা-বাবা বা শিক্ষকের সামনে। অচেনা মানুষ বা website ফর্ম চাইলে মা-বাবাকে জানাই।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "ঘরের নাম পড়ে ঠিক কথাটি ঠিক ঘরে লিখি।",
+          "নাম লিখি বড় হাতের অক্ষরে: BITHI AKTER।",
+          "জন্মতারিখ: দিন, মাস, সাল, যেমন 14 March 2017।",
+          "Phone ঘরে মা বা বাবার নম্বর, আর Signature ঘরে নিজের সই।",
+          "ফর্ম পূরণ করি শুধু মা-বাবা বা শিক্ষকের সামনে। অচেনা মানুষ বা website-এ কখনো না।"
+        ]
+      }
+    }
+  ]
+}

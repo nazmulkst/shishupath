@@ -1,0 +1,204 @@
+{
+  "title": "Capital Letters and Punctuation",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "বাক্যের শুরুতে আর মানুষ, জায়গা, বার ও মাসের নামে capital letter (বড় হাতের অক্ষর) দিতে পারব।",
+          "সাধারণ বাক্যের শেষে full stop (.) আর প্রশ্নের শেষে question mark (?) বসাতে পারব।",
+          "কয়েকটি জিনিসের তালিকায় comma (,) আর শেষেরটির আগে and বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Toma writes in her diary.\nFriday, 6 November\nToday my uncle came back from Nepal. He visited Kathmandu in October. He brought a warm cap, a shawl and a small lamp for me. Did he see Mount Everest? Yes, he saw it from a small plane! On Sunday, I will show the lamp to Bithi and Anik."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "লেখায় ছোট ছোট চিহ্ন আর বড় হাতের অক্ষর পাঠককে পথ দেখায়। এদের বলে punctuation marks।\nCapital letter বসে:\n১. প্রতিটি বাক্যের প্রথম অক্ষরে: Today my uncle came back.\n২. মানুষের নামে: Toma, Bithi। জায়গার নামে: Nepal, Kathmandu, Khulna।\n৩. বারের নামে: Friday, Sunday। মাসের নামে: October, November।\n৪. I সবসময় বড় হাতের, বাক্যের মাঝখানেও: On Sunday, I will show the lamp.\nFull stop (.) বসে সাধারণ বাক্যের শেষে: He visited Kathmandu.\nQuestion mark (?) বসে প্রশ্নের শেষে: Did he see Mount Everest?\nComma (,) বসে তালিকার জিনিসগুলোর মাঝে। শেষ জিনিসটির আগে comma নয়, বসে and: a warm cap, a shawl and a small lamp।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটি ঠিক করে লেখো: nila went to sylhet on monday",
+        "steps": [
+          {
+            "text": "বাক্যের প্রথম অক্ষর বড় হাতের হবে। nila একজনের নামও, তাই N বড় হাতের।",
+            "math": "Nila"
+          },
+          {
+            "text": "sylhet একটি জায়গার নাম, monday একটি বারের নাম। দুটিরই প্রথম অক্ষর বড় হাতের।",
+            "math": "Sylhet, Monday"
+          },
+          {
+            "text": "এটি প্রশ্ন নয়, সাধারণ বাক্য। তাই শেষে full stop বসাই।",
+            "math": "Nila went to Sylhet on Monday."
+          }
+        ],
+        "answer": "Nila went to Sylhet on Monday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "তালিকায় ঠিক চিহ্ন বসাও: In the mountains I saw yaks goats and sheep",
+        "steps": [
+          {
+            "text": "তালিকার জিনিসগুলো খুঁজি: yaks, goats, sheep। প্রথম দুটির মাঝে comma বসাই।",
+            "math": "yaks, goats"
+          },
+          {
+            "text": "শেষ জিনিস sheep-এর আগে and আছেই। and-এর আগে comma লাগবে না।",
+            "math": "yaks, goats and sheep"
+          },
+          {
+            "text": "বাক্যটি সাধারণ বাক্য, তাই শেষে full stop দিই।",
+            "math": "In the mountains I saw yaks, goats and sheep."
+          }
+        ],
+        "answer": "In the mountains I saw yaks, goats and sheep.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Where is Kathmandu.",
+        "why": "বাক্যটি Where দিয়ে শুরু, এটি একটি প্রশ্ন। প্রশ্নের শেষে full stop বসে না।",
+        "fix": "প্রশ্নের শেষে question mark দাও: Where is Kathmandu?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Ratul-এর জন্মদিন নিয়ে কোন বাক্যে capital letter ঠিক আছে? (june, ratul)",
+            "options": [
+              {
+                "text": "ratul's birthday is in june.",
+                "correct": false,
+                "feedback": "Ratul একজনের নাম আর বাক্যের প্রথম শব্দ। June মাসের নাম। দুটিরই প্রথম অক্ষর বড় হাতের হবে।"
+              },
+              {
+                "text": "Ratul's birthday is in june.",
+                "correct": false,
+                "feedback": "Ratul ঠিক আছে। কিন্তু June মাসের নাম, তাই J বড় হাতের হবে।"
+              },
+              {
+                "text": "Ratul's birthday is in June.",
+                "correct": true,
+                "feedback": "ঠিক! Ratul নাম আর বাক্যের শুরু, June মাসের নাম, তাই দুটিই বড় হাতের অক্ষরে।"
+              }
+            ],
+            "explain": "মানুষের নাম আর মাসের নামের প্রথম অক্ষর সবসময় বড় হাতের: Ratul, June।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বাক্যের শেষে কোন চিহ্ন বসবে? Do yaks live in Bangladesh",
+            "options": [
+              {
+                "text": "full stop (.)",
+                "correct": false,
+                "feedback": "বাক্যটি Do দিয়ে শুরু, এর উত্তর Yes বা No। এটি প্রশ্ন, সাধারণ বাক্য নয়।"
+              },
+              {
+                "text": "question mark (?)",
+                "correct": true,
+                "feedback": "ঠিক! Do দিয়ে শুরু হওয়া বাক্যটি একটি প্রশ্ন, তাই শেষে ?।"
+              },
+              {
+                "text": "comma (,)",
+                "correct": false,
+                "feedback": "comma বসে বাক্যের মাঝে, তালিকার জিনিসগুলোর মধ্যে। বাক্যের শেষে comma বসে না।"
+              }
+            ],
+            "explain": "প্রশ্নের শেষে question mark: Do yaks live in Bangladesh?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya বাজার থেকে কী কী কিনেছে, তা লিখেছে। কোন বাক্যে comma ঠিক বসেছে?",
+            "options": [
+              {
+                "text": "Priya bought rice, lentils and potatoes.",
+                "correct": true,
+                "feedback": "ঠিক! Priya-র তালিকায় rice আর lentils-এর মাঝে comma, আর শেষ জিনিসের আগে and।"
+              },
+              {
+                "text": "Priya bought, rice lentils and potatoes.",
+                "correct": false,
+                "feedback": "Priya-র বাক্যে comma বসেছে bought-এর পরে, তালিকার জিনিসগুলোর মাঝে নয়। rice আর lentils-এর মাঝে comma দাও।"
+              },
+              {
+                "text": "Priya bought rice lentils and potatoes.",
+                "correct": false,
+                "feedback": "Priya-র বাক্যে কোনো comma নেই, তাই rice lentils একসাথে মিশে গেছে। rice-এর পরে comma দাও।"
+              }
+            ],
+            "explain": "তালিকায় জিনিসগুলোর মাঝে comma, আর শেষ জিনিসটির আগে and: rice, lentils and potatoes।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif-এর ডায়েরির কোন লাইনে সব punctuation ঠিক আছে? (saturday, kathmandu)",
+            "options": [
+              {
+                "text": "On saturday, i read a book about Kathmandu.",
+                "correct": false,
+                "feedback": "Arif-এর লাইনে দুটি ভুল: Saturday বারের নাম, আর I সবসময় বড় হাতের।"
+              },
+              {
+                "text": "On Saturday, I read a book about Kathmandu.",
+                "correct": true,
+                "feedback": "ঠিক! Arif-এর লাইনে Saturday, I আর Kathmandu তিনটিই বড় হাতের, শেষে full stop।"
+              },
+              {
+                "text": "On Saturday, I read a book about kathmandu?",
+                "correct": false,
+                "feedback": "Arif-এর লাইনে kathmandu ছোট হাতের, অথচ এটি জায়গার নাম। আর এটি প্রশ্ন নয়, তাই শেষে ? বসবে না।"
+              }
+            ],
+            "explain": "বারের নাম, জায়গার নাম আর I বড় হাতের অক্ষরে। সাধারণ বাক্যের শেষে full stop।"
+          },
+          {
+            "kind": "number",
+            "prompt": "বাক্যটি ঠিক করে লিখতে কয়টি capital letter লাগবে, গুনে লেখো: last friday joy and i visited khulna",
+            "answer": "5",
+            "hint": "বাক্যের প্রথম শব্দ, বারের নাম, মানুষের নাম, I আর জায়গার নাম খোঁজো।",
+            "explain": "Last Friday Joy and I visited Khulna. এখানে L, F, J, I আর K, মোট ৫টি capital letter।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "একটি বাদ পড়েছে। i একা বসলে সবসময় বড় হাতের I হয়, এটিও গোনো।"
+              },
+              {
+                "value": "3",
+                "feedback": "শুধু নামগুলো গুনেছ? বাক্যের প্রথম শব্দ last আর একা i-ও বড় হাতের হবে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "বাক্যের শুরুতে, I-এ, আর মানুষ, জায়গা, বার ও মাসের নামে capital letter।",
+          "সাধারণ বাক্যের শেষে full stop (.)।",
+          "প্রশ্নের শেষে question mark (?)।",
+          "তালিকায় comma, শেষ জিনিসের আগে and: yaks, goats and sheep।"
+        ]
+      }
+    }
+  ]
+}

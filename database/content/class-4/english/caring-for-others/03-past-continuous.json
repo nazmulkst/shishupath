@@ -1,0 +1,239 @@
+{
+  "title": "What Were You Doing?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "অতীতের কোনো সময়ে কী চলছিল, তা was বা were + verb-ing দিয়ে বলতে পারব।",
+          "I, he, she, it-এর সাথে was আর you, we, they-এর সাথে were বসাতে পারব।",
+          "when দিয়ে দুটি কাজ জুড়ে বাক্য লিখতে পারব।",
+          "wasn't, weren't দিয়ে না-বাচক বাক্য আর What were you doing? ধরনের প্রশ্ন করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Last night at eight o'clock, the lights went out in Keya's house.\nKeya was reading a storybook. Her brother Dipu was doing his homework. Their mother was cooking rice, and their father was watching the news. The cat was sleeping under the table.\nFather switched on a torch. Everyone sat together on the floor. They were singing songs when the lights came back. Nobody was scared. They were laughing!"
+      }
+    },
+    {
+      "type": "visual",
+      "content": {
+        "caption": "গতকাল রাত ৮টা। এই সময়ে Keya-র বাড়িতে সবাই কী করছিল?",
+        "diagram": {
+          "kind": "clocks",
+          "times": ["8:00"]
+        }
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "অতীতের কোনো একটি সময়ে কোনো কাজ চলছিল, তা বলতে লাগে past continuous tense।\nগঠন: was বা were + verb-ing।\nI, he, she, it আর একজনের নামের সাথে বসে was: Keya was reading. The cat was sleeping.\nyou, we, they আর একাধিক জনের সাথে বসে were: They were singing. We were playing.\nএকটি লম্বা কাজ চলার মাঝে হঠাৎ ছোট একটি কাজ ঘটলে when দিয়ে জুড়ি। লম্বা কাজটি past continuous, ছোট কাজটি simple past: I was reading when the bell rang.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্য বানাও: Dipu / do his homework / at eight o'clock last night",
+        "steps": [
+          {
+            "text": "Dipu একজন, তাকে he বলা যায়। he-এর সাথে বসে was।",
+            "math": "Dipu was"
+          },
+          {
+            "text": "do-এর সাথে -ing যোগ করি।",
+            "math": "Dipu was doing"
+          },
+          {
+            "text": "বাকি অংশ আর সময়টি যোগ করি।",
+            "math": "Dipu was doing his homework at eight o'clock last night."
+          }
+        ],
+        "answer": "Dipu was doing his homework at eight o'clock last night.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "when দিয়ে জোড়ো: we / play cricket (লম্বা কাজ) আর the rain / start (হঠাৎ ঘটা কাজ)",
+        "steps": [
+          {
+            "text": "লম্বা কাজটি past continuous-এ লিখি। we-এর সাথে were।",
+            "math": "We were playing cricket"
+          },
+          {
+            "text": "ছোট কাজটি simple past-এ লিখি: start থেকে started।",
+            "math": "the rain started"
+          },
+          {
+            "text": "মাঝে when বসিয়ে দুটি অংশ জুড়ি।",
+            "math": "We were playing cricket when the rain started."
+          }
+        ],
+        "answer": "We were playing cricket when the rain started.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "না-বাচক বাক্যে was-এর সাথে not বসে wasn't, were-এর সাথে not বসে weren't: Keya wasn't sleeping. They weren't scared.\nপ্রশ্ন করতে was বা were সামনে আনি: Was Keya reading? Yes, she was. Were they singing? Yes, they were.\nকী করছিলে জানতে: What were you doing at eight o'clock? উত্তর: I was reading a book.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: They was playing in the field.",
+        "why": "they মানে একাধিক জন। they-এর সাথে was বসে না, were বসে।",
+        "fix": "লেখো: They were playing in the field. মনে রাখো: I, he, she, it-এর সাথে was; you, we, they-এর সাথে were।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে was না were বসবে? The children ___ flying kites at four o'clock yesterday.",
+            "options": [
+              {
+                "text": "was",
+                "correct": false,
+                "feedback": "The children মানে অনেক শিশু, তাদের they বলা যায়। they-এর সাথে was বসে না।"
+              },
+              {
+                "text": "were",
+                "correct": true,
+                "feedback": "ঠিক! The children অনেকজন, তাই were flying।"
+              }
+            ],
+            "explain": "একাধিক জনের সাথে (we, you, they) were বসে: The children were flying kites."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Toma was ___ a letter when her aunt phoned.",
+            "options": [
+              {
+                "text": "write",
+                "correct": false,
+                "feedback": "was-এর পরে verb-এর -ing রূপ লাগে। Toma-র কাজটি তখন চলছিল।"
+              },
+              {
+                "text": "wrote",
+                "correct": false,
+                "feedback": "wrote হলো simple past। was-এর পরে Toma-র কাজটির -ing রূপ বসাও।"
+              },
+              {
+                "text": "writing",
+                "correct": true,
+                "feedback": "ঠিক! Toma was writing, চিঠি লেখা তখন চলছিল।"
+              }
+            ],
+            "explain": "past continuous: was বা were + verb-ing। write থেকে writing (শেষের e বাদ যায়)।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যটি ঠিক? (Jamal and Hasan, not sleep, at ten o'clock last night)",
+            "options": [
+              {
+                "text": "Jamal and Hasan wasn't sleeping at ten o'clock last night.",
+                "correct": false,
+                "feedback": "Jamal and Hasan দুজন। দুজনের সাথে wasn't নয়, weren't বসে।"
+              },
+              {
+                "text": "Jamal and Hasan weren't sleep at ten o'clock last night.",
+                "correct": false,
+                "feedback": "weren't ঠিক আছে, কিন্তু Jamal আর Hasan-এর কাজটির -ing রূপ লাগবে: sleeping।"
+              },
+              {
+                "text": "Jamal and Hasan weren't sleeping at ten o'clock last night.",
+                "correct": true,
+                "feedback": "ঠিক! Jamal and Hasan দুজন, তাই weren't, আর তারপর sleeping।"
+              }
+            ],
+            "explain": "না-বাচক: was not = wasn't, were not = weren't। তারপর verb-ing।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কাল সন্ধ্যা সাতটায় Shapla কী করছিল, জানতে চাও। কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "What Shapla was doing at seven o'clock?",
+                "correct": false,
+                "feedback": "প্রশ্নে was-কে Shapla-র আগে আনতে হয়: What was Shapla ...?"
+              },
+              {
+                "text": "What was Shapla doing at seven o'clock?",
+                "correct": true,
+                "feedback": "ঠিক! What-এর পরে was, তারপর Shapla, তারপর doing।"
+              },
+              {
+                "text": "What were Shapla doing at seven o'clock?",
+                "correct": false,
+                "feedback": "Shapla একজন, তাই were নয়, was বসবে।"
+              }
+            ],
+            "explain": "প্রশ্নের গঠন: What + was/were + কে + verb-ing? একজনের জন্য was।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "when দিয়ে দুটি কাজ জোড়া হয়েছে। কোন বাক্যটি ঠিক? (Rumi: walk home, লম্বা কাজ; the rain: start, হঠাৎ ঘটা কাজ)",
+            "options": [
+              {
+                "text": "Rumi was walking home when the rain started.",
+                "correct": true,
+                "feedback": "ঠিক! Rumi-র হাঁটা চলছিল (was walking), তখন হঠাৎ বৃষ্টি শুরু হলো (started)।"
+              },
+              {
+                "text": "Rumi was walk home when the rain started.",
+                "correct": false,
+                "feedback": "was-এর পরে walk নয়, Rumi-র কাজটির -ing রূপ walking বসবে।"
+              },
+              {
+                "text": "Rumi walking home when the rain was start.",
+                "correct": false,
+                "feedback": "Rumi-র লম্বা কাজে was বাদ পড়েছে, আর হঠাৎ ঘটা কাজটি simple past-এ হবে: started।"
+              }
+            ],
+            "explain": "লম্বা কাজ past continuous (was walking), হঠাৎ ঘটা কাজ simple past (started), মাঝে when।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় past continuous (was বা were + verb-ing) কয়টি আছে, গুনে লেখো: At noon, Anik was eating lunch. His sisters were washing the plates. His mother read the newspaper. The baby was sleeping.",
+            "answer": "3",
+            "hint": "প্রতিটি বাক্যে was বা were খোঁজো, আর তার পরে -ing আছে কি না দেখো।",
+            "explain": "was eating, were washing আর was sleeping, মোট ৩টি। read হলো simple past।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "His mother read the newspaper বাক্যে was বা were নেই, -ing-ও নেই। এটি simple past।"
+              },
+              {
+                "value": "2",
+                "feedback": "were washing-ও past continuous। Anik-এর বোনেরা একাধিক, তাই were।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "অতীতে কোনো সময়ে কী চলছিল, বলতে লাগে was বা were + verb-ing।",
+          "I, he, she, it-এর সাথে was; you, we, they-এর সাথে were।",
+          "লম্বা কাজ + when + হঠাৎ ঘটা কাজ: I was reading when the bell rang.",
+          "না-বাচক wasn't, weren't; প্রশ্ন What were you doing?"
+        ]
+      }
+    }
+  ]
+}

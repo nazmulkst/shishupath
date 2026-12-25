@@ -1,0 +1,184 @@
+{
+  "title": "A Visitor from Nepal",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "নতুন অতিথিকে স্বাগত জানাতে আর পরিচয় করিয়ে দিতে পারব: Welcome! This is …",
+          "অতিথির দেশ, প্রিয় উৎসব আর খাবার নিয়ে প্রশ্ন করতে পারব।",
+          "country, capital, mountain, festival, visit, tourist, climb শব্দগুলোর অর্থ জানব।",
+          "ধন্যবাদ জানিয়ে ভদ্রভাবে বিদায় নিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Sujan is from Nepal. His father works in Dhaka. Today Sujan visits Class Four with his neighbour Joy.\nJoy: Ms Dola, this is my friend Sujan. He is from Nepal.\nMs Dola: Welcome to our school, Sujan! What is your country like?\nSujan: It has many high mountains. The capital is Kathmandu.\nArif: Can you climb a mountain?\nSujan: Not a big one! I climb small hills with my father.\nNila: What is your favourite festival?\nSujan: Tihar. We light lamps, and we honour crows, dogs and cows.\nArif: What is your favourite food?\nSujan: Momo! Many tourists love momo too.\nNila: Thank you, Sujan. Enjoy your visit! Goodbye!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নতুন কেউ এলে আগে তাকে স্বাগত জানাই: Welcome to our school! বন্ধুকে অন্যদের সাথে পরিচয় করাতে বলি: This is my friend Sujan.\nঅতিথির দেশ সম্পর্কে জানতে প্রশ্ন করি: Where are you from? What is your country like? (তোমার দেশটা কেমন?) What is your favourite festival? What is your favourite food?\nmomo হলো নেপালের জনপ্রিয় খাবার, ভেতরে পুর দেওয়া ছোট ভাপা পিঠার মতো, ইংরেজিতে dumpling।\nএই পাঠের নতুন শব্দ:\ncountry মানে দেশ। capital মানে রাজধানী: Kathmandu is the capital of Nepal.\nmountain মানে পর্বত, পাহাড়ের চেয়ে অনেক উঁচু। climb মানে বেয়ে ওঠা।\nfestival মানে উৎসব। visit মানে বেড়াতে যাওয়া বা দেখা করতে যাওয়া।\ntourist মানে পর্যটক, যিনি অন্য জায়গা দেখতে বেড়াতে যান।\nকথা শেষে ধন্যবাদ দিয়ে বিদায় বলি: Thank you. Enjoy your visit! Goodbye!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Sujan কোন ভাষায় কথা বলে, তা জানতে চাও। Sujan-কে প্রশ্ন করো আর তার উত্তরটিও লেখো। (নেপালের মানুষ Nepali ভাষায় কথা বলে।)",
+        "steps": [
+          {
+            "text": "কোন ভাষা, তা জানতে প্রশ্ন শুরু করি What language দিয়ে। তারপর do you speak।",
+            "math": "What language do you speak?"
+          },
+          {
+            "text": "Sujan উত্তরে বলবে I speak, তারপর ভাষার নাম।",
+            "math": "I speak Nepali."
+          }
+        ],
+        "answer": "What language do you speak? I speak Nepali.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল: I am from Nepali.",
+        "why": "Nepal দেশের নাম, আর Nepali সেই দেশের ভাষা বা মানুষ। from-এর পরে দেশের নাম বসে।",
+        "fix": "দেশের নাম বলো: I am from Nepal. ভাষার কথা বললে: I speak Nepali.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sujan-এর দেশ Nepal-এর capital, মানে রাজধানী কোনটি?",
+            "options": [
+              {
+                "text": "Kathmandu",
+                "correct": true,
+                "feedback": "ঠিক! Kathmandu is the capital of Nepal. যেমন Dhaka বাংলাদেশের রাজধানী।"
+              },
+              {
+                "text": "Nepali",
+                "correct": false,
+                "feedback": "Nepali হলো নেপালের ভাষা, কোনো শহর নয়। capital মানে রাজধানী শহর।"
+              },
+              {
+                "text": "Tihar",
+                "correct": false,
+                "feedback": "Tihar নেপালের একটি উৎসব, শহর নয়। রাজধানী শহরের নাম খোঁজো।"
+              }
+            ],
+            "explain": "capital মানে দেশের রাজধানী শহর। Kathmandu is the capital of Nepal."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-র স্কুলে আজ প্রথমবার একজন অতিথি এসেছে। দরজায় দেখা হতেই Keya প্রথমে তাকে কী বলবে?",
+            "options": [
+              {
+                "text": "Goodbye! See you.",
+                "correct": false,
+                "feedback": "Goodbye বলি বিদায়ের সময়। Keya-র সাথে অতিথির এইমাত্র দেখা হলো, তাই আগে স্বাগত জানাতে হবে।"
+              },
+              {
+                "text": "Enjoy your visit!",
+                "correct": false,
+                "feedback": "এটি সাধারণত কথা শেষে বলা হয়। প্রথম দেখায় Keya আগে স্বাগত জানাবে।"
+              },
+              {
+                "text": "Hello! Welcome to our school!",
+                "correct": true,
+                "feedback": "ঠিক! প্রথম দেখায় Keya অতিথিকে Hello বলে স্বাগত জানাবে।"
+              }
+            ],
+            "explain": "নতুন অতিথির সাথে দেখা হলে প্রথমে বলি Hello! Welcome to our school! বিদায়ের সময় বলি Goodbye!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sujan-কে Dipu জিজ্ঞেস করল, What is your country like? Sujan-এর কোন উত্তরটি প্রশ্নের সাথে মেলে?",
+            "options": [
+              {
+                "text": "I like momo very much.",
+                "correct": false,
+                "feedback": "like শব্দটি দেখে ভুল হতে পারে। What is your country like? মানে দেশটা কেমন, Sujan কী পছন্দ করে তা নয়।"
+              },
+              {
+                "text": "It has many high mountains.",
+                "correct": true,
+                "feedback": "ঠিক! Sujan তার দেশটা কেমন, তা বলছে: সেখানে অনেক উঁচু পর্বত আছে।"
+              },
+              {
+                "text": "I am ten years old.",
+                "correct": false,
+                "feedback": "এটি Sujan-এর বয়স। প্রশ্নটি তার দেশ নিয়ে।"
+              }
+            ],
+            "explain": "What is your country like? মানে তোমার দেশটা কেমন? উত্তরে দেশের বর্ণনা দিই: It has many high mountains."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে ঠিক শব্দটি বসাও: Many ___ visit Nepal to see the mountains.",
+            "options": [
+              {
+                "text": "festivals",
+                "correct": false,
+                "feedback": "festival মানে উৎসব। উৎসব কোথাও বেড়াতে যায় না। যারা বেড়াতে যায়, সেই মানুষদের শব্দটি খোঁজো।"
+              },
+              {
+                "text": "capitals",
+                "correct": false,
+                "feedback": "capital মানে রাজধানী শহর। শহর তো বেড়াতে যেতে পারে না।"
+              },
+              {
+                "text": "tourists",
+                "correct": true,
+                "feedback": "ঠিক! tourist মানে পর্যটক। পর্যটকরা পর্বত দেখতে নেপালে বেড়াতে যান।"
+              }
+            ],
+            "explain": "tourist মানে পর্যটক, যিনি নতুন জায়গা দেখতে বেড়াতে যান। Many tourists visit Nepal."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sujan স্কুল থেকে বিদায় নিচ্ছে। Bithi Sujan-কে কোন কথাটি বললে সবচেয়ে মানাবে?",
+            "options": [
+              {
+                "text": "Thank you for coming, Sujan. Goodbye!",
+                "correct": true,
+                "feedback": "ঠিক! Bithi ধন্যবাদ দিল, তারপর বিদায় জানাল। এটি ভদ্র বিদায়।"
+              },
+              {
+                "text": "Nice to meet you. Where are you from?",
+                "correct": false,
+                "feedback": "এসব কথা প্রথম দেখায় বলি। Sujan এখন চলে যাচ্ছে, তাই Bithi বিদায় জানাবে।"
+              },
+              {
+                "text": "Welcome to our school!",
+                "correct": false,
+                "feedback": "Welcome বলি কেউ এলে। Sujan এখন যাচ্ছে, তাই Bithi ধন্যবাদ দিয়ে বিদায় বলবে।"
+              }
+            ],
+            "explain": "কেউ বিদায় নিলে ধন্যবাদ দিয়ে বিদায় বলি: Thank you for coming. Goodbye!"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "অতিথি এলে বলি Welcome! পরিচয় করাতে বলি This is my friend …",
+          "দেশ সম্পর্কে জানতে: Where are you from? What is your country like?",
+          "country দেশ, capital রাজধানী, mountain পর্বত, climb বেয়ে ওঠা, festival উৎসব, visit বেড়াতে যাওয়া, tourist পর্যটক।",
+          "বিদায়ের সময়: Thank you. Enjoy your visit! Goodbye!"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "title": "Is He Cleaning or Not?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "present continuous-এ না-বাচক বাক্য বলতে পারব: He isn't throwing rubbish.",
+          "Is ...? Are ...? দিয়ে প্রশ্ন করে Yes, he is. বা No, he isn't. উত্তর দিতে পারব।",
+          "রোজের কাজে present simple আর এখনকার কাজে present continuous বেছে নিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is Saturday morning. Our class is cleaning the pond behind the school.\nMr Karim: Dipu, are you picking up the plastic bottles?\nDipu: Yes, I am. I am putting them in this sack.\nMr Karim: Is Lima helping you?\nDipu: No, she isn't. She is painting a sign. It says \"Keep Our Pond Clean\".\nMr Karim: What are Ratul and Sumon doing?\nDipu: They are planting a jamun tree near the water.\nMr Karim: Good! Look, the ducks are coming back. They aren't afraid now."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আগে শিখেছি, এখন যা ঘটছে তা বলি am / is / are + verb-ing দিয়ে: She is painting a sign.\nএবার না-বাচক বাক্য। am, is বা are-এর পরে not বসাই:\nI am not burning leaves.\nHe is not throwing rubbish. ছোট করে: He isn't throwing rubbish.\nThey are not honking. ছোট করে: They aren't honking.\nমনে রাখো, I am not-এর ছোট রূপ I'm not। amn't বলে কিছু নেই।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "এই বাক্যটিকে প্রশ্ন বানাও আর \"হ্যাঁ\" দিয়ে ছোট উত্তর দাও: Lima is painting a sign.",
+        "steps": [
+          {
+            "text": "প্রশ্ন বানাতে is-কে বাক্যের একদম সামনে আনি।",
+            "math": "Is Lima painting a sign?"
+          },
+          {
+            "text": "ছোট উত্তরে Lima-র বদলে she লিখি, আর শুধু is রাখি। painting আবার লিখতে হয় না।",
+            "math": "Yes, she is."
+          },
+          {
+            "text": "উত্তর \"না\" হলে লিখতাম isn't দিয়ে।",
+            "math": "No, she isn't."
+          }
+        ],
+        "answer": "Is Lima painting a sign? Yes, she is.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "What দিয়ে প্রশ্ন: What + is / are + কে + doing? যেমন What are they doing? উত্তর: They are planting a tree.\nএবার present simple আর present continuous-এর পার্থক্য।\nরোজ, সবসময়, প্রায়ই যা হয়, তার জন্য present simple। এর সাথে থাকে every day, always, often: Dipu walks to school every day.\nঠিক এখন যা ঘটছে, তার জন্য present continuous। এর সাথে থাকে now, right now, Look!, Listen!: Look! Dipu is picking up a bottle.\nএকসাথে: Buses honk here every day. But right now, they aren't honking.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক রূপ বসাও: Every evening, Moni ___ (feed) the ducks. Right now, she ___ (feed) them.",
+        "steps": [
+          {
+            "text": "প্রথম অংশে every evening আছে, মানে রোজের কাজ। Moni একজন, তাই present simple-এ s যোগ করি।",
+            "math": "Every evening, Moni feeds the ducks."
+          },
+          {
+            "text": "দ্বিতীয় অংশে right now আছে, মানে এখনকার কাজ। she-এর সাথে is + feeding।",
+            "math": "Right now, she is feeding them."
+          }
+        ],
+        "answer": "Every evening, Moni feeds the ducks. Right now, she is feeding them.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I am walking to school every day. আরেকজন লিখল: Look! He not is burning plastic.",
+        "why": "every day মানে রোজের কাজ, তাই এখানে -ing রূপ বসে না। আর না-বাচক বাক্যে not বসে is-এর পরে, আগে নয়।",
+        "fix": "রোজের কাজে present simple: I walk to school every day. not বসাও is-এর পরে: Look! He is not burning plastic. বা He isn't burning plastic.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? The man ___ burning plastic now. The fire is out.",
+            "options": [
+              {
+                "text": "don't",
+                "correct": false,
+                "feedback": "-ing রূপের আগে don't বসে না। The man একজন, তাই is not-এর ছোট রূপ লাগবে।"
+              },
+              {
+                "text": "aren't",
+                "correct": false,
+                "feedback": "aren't বসে they, we, you বা অনেকের সাথে। The man একজন।"
+              },
+              {
+                "text": "isn't",
+                "correct": true,
+                "feedback": "ঠিক! The man একজন, তাই is not, ছোট করে isn't।"
+              }
+            ],
+            "explain": "একজনের সাথে is not বা isn't, অনেকের সাথে are not বা aren't, তারপর verb-ing।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "প্রশ্নটি শুরু করো ঠিক শব্দ দিয়ে: ___ the children cleaning the canal today?",
+            "options": [
+              {
+                "text": "Are",
+                "correct": true,
+                "feedback": "ঠিক! the children মানে অনেকে, তাই প্রশ্ন শুরু হয় Are দিয়ে।"
+              },
+              {
+                "text": "Is",
+                "correct": false,
+                "feedback": "Is বসে একজনের সাথে। children অনেক জন, child-এর বহুবচন।"
+              },
+              {
+                "text": "Do",
+                "correct": false,
+                "feedback": "cleaning-এর মতো -ing রূপের প্রশ্নে Do বসে না। বসে am, is বা are।"
+              }
+            ],
+            "explain": "present continuous-এর প্রশ্ন: Is বা Are + কে + verb-ing? অনেকের জন্য Are।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim জিজ্ঞেস করলেন: Is Babu putting his chips packet in the dustbin? Babu ঠিক তা-ই করছে। ছোট উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "Yes, he does.",
+                "correct": false,
+                "feedback": "প্রশ্ন Is দিয়ে, তাই উত্তরেও is লাগবে। does বসে Does দিয়ে শুরু প্রশ্নে।"
+              },
+              {
+                "text": "Yes, he putting.",
+                "correct": false,
+                "feedback": "ছোট উত্তরে verb-ing আবার লিখতে হয় না, আর is ছাড়া বাক্য পুরো হয় না।"
+              },
+              {
+                "text": "Yes, he is.",
+                "correct": true,
+                "feedback": "ঠিক! Babu-র বদলে he, আর প্রশ্নের Is মিলিয়ে উত্তরে is।"
+              }
+            ],
+            "explain": "Is ... দিয়ে প্রশ্ন হলে ছোট উত্তর: Yes, he is. বা No, he isn't."
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? Arif's father ___ to the bazaar with a cloth bag every Friday.",
+            "options": [
+              {
+                "text": "is going",
+                "correct": false,
+                "feedback": "every Friday মানে প্রতি সপ্তাহের অভ্যাস, এখনকার কাজ নয়। তাই -ing রূপ বসবে না।"
+              },
+              {
+                "text": "goes",
+                "correct": true,
+                "feedback": "ঠিক! every Friday মানে নিয়মিত কাজ, তাই present simple। Arif's father একজন, তাই goes।"
+              },
+              {
+                "text": "going",
+                "correct": false,
+                "feedback": "is বা are ছাড়া শুধু going দিয়ে বাক্য হয় না। আর every Friday থাকলে present simple লাগে।"
+              }
+            ],
+            "explain": "every day, every Friday, always থাকলে present simple: He goes ... every Friday."
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? Listen! The trucks on the highway ___ again.",
+            "options": [
+              {
+                "text": "honks",
+                "correct": false,
+                "feedback": "Listen! মানে ঠিক এখনকার কথা। তাছাড়া trucks অনেকগুলো, তাদের সাথে s-ওয়ালা honks বসে না।"
+              },
+              {
+                "text": "is honking",
+                "correct": false,
+                "feedback": "এখনকার কাজ ঠিকই, কিন্তু trucks অনেকগুলো। অনেকের সাথে is নয়, are বসে।"
+              },
+              {
+                "text": "are honking",
+                "correct": true,
+                "feedback": "ঠিক! Listen! মানে এখন ঘটছে, আর trucks অনেকগুলো, তাই are honking।"
+              }
+            ],
+            "explain": "Look! বা Listen! থাকলে present continuous। অনেকের সাথে are + verb-ing।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "না-বাচক: am not, is not বা isn't, are not বা aren't + verb-ing। He isn't throwing rubbish.",
+          "প্রশ্ন: Is বা Are সামনে আনি। Is she painting? Yes, she is. No, she isn't.",
+          "What are they doing? উত্তর: They are planting a tree.",
+          "every day, always-এ present simple। now, Look!, Listen!-এ present continuous।"
+        ]
+      }
+    }
+  ]
+}

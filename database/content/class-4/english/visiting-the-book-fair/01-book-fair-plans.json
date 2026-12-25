@@ -1,0 +1,195 @@
+{
+  "title": "Book Fair Plans",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "বন্ধুকে বইমেলায় যেতে ডাকতে আর রাজি হতে পারব: Would you like to come? I'd love to!",
+          "কেউ যেতে না চাইলে সুন্দর করে রাজি করাতে পারব: Come on, it will be fun!",
+          "বইমেলার শব্দগুলো চিনব: book fair, stall, story book, comics, magazine, buy, price।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Tisha: There is a book fair at the district stadium this week. Would you like to come with us on Saturday?\nBabu: I'd love to! I want to buy a comic.\nSabbir: Me too. I'd like a magazine about space.\nMoni: Sorry, I don't think so. I don't read much.\nTisha: Come on, Moni, it will be fun! There are comics and story books with lots of pictures.\nBabu: There is a puppet show too. And some stalls sell books at a low price.\nMoni: Really? All right, I'll come.\nSabbir: Great! When shall we go?\nTisha: Let's meet at my house at ten. My father can walk there with us."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Unit 12-এ আমরা শিখেছি Let's, Shall we আর Would you like to দিয়ে প্রস্তাব দিতে। এবার বইমেলার পরিকল্পনায় সেগুলো কাজে লাগাই, আর নতুন একটি কাজ শিখি: রাজি করানো।\n১. ডাকা: Would you like to come to the book fair?\n২. খুশি হয়ে রাজি হওয়া: I'd love to! Me too.\n৩. ভদ্রভাবে না বলা: Sorry, I don't think so.\n৪. রাজি করানো (persuading): Come on, it will be fun! এরপর বন্ধুর ভালো লাগবে এমন একটি কারণ বলি: There are comics and story books.\n৫. পরে রাজি হওয়া: Really? All right, I'll come.\n৬. কখন আর কীভাবে যাব, ঠিক করা: When shall we go? Let's meet at ten.\nমনে রাখো: রাজি করানোর সময় জোর করি না। শুধু মজার কারণগুলো বলি, তারপর বন্ধু নিজেই ঠিক করে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Ratul বইমেলায় যেতে চায় না। তার মনে হয় সেখানে শুধু মোটা মোটা বই। Ratul ছবি আঁকতে আর কমিকস পড়তে ভালোবাসে। Keya কীভাবে তাকে রাজি করাবে?",
+        "steps": [
+          {
+            "text": "প্রথমে নরম করে ডাক দিই, সাথে একটি খুশির কথা।",
+            "math": "Come on, Ratul, it will be fun!"
+          },
+          {
+            "text": "এবার Ratul-এর পছন্দের জিনিসের কথা বলি। সে কমিকস ভালোবাসে।",
+            "math": "There are lots of comics."
+          },
+          {
+            "text": "আরেকটি কারণ যোগ করি, তার ছবি আঁকার শখের সাথে মিলিয়ে।",
+            "math": "There is a stall with drawing books too."
+          }
+        ],
+        "answer": "Come on, Ratul, it will be fun! There are lots of comics. There is a stall with drawing books too.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "বইমেলার কয়েকটি দরকারি শব্দ:\nbook fair মানে বইমেলা।\nstall মানে মেলার ছোট দোকান। প্রতিটি stall-এ বই সাজানো থাকে।\nstory book মানে গল্পের বই।\ncomics মানে ছবিতে আঁকা গল্প, কথাগুলো থাকে ছোট ছোট বেলুনের ভেতরে।\nmagazine মানে পত্রিকা, যেখানে নানা রকম লেখা আর ছবি থাকে।\nbuy মানে কেনা: I want to buy a story book.\nprice মানে দাম। দাম জানতে বলি: What is the price of this book? অথবা: How much is this book?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ stall-এ গিয়ে জিজ্ঞেস করল: How much price is this book?",
+        "why": "How much আর price দুটোই দাম জানতে চায়। একসাথে বসালে একই কথা দুবার বলা হয়, আর বাক্যটি ভুল হয়।",
+        "fix": "যেকোনো একটি ব্যবহার করো: What is the price of this book? অথবা How much is this book?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Nila বলল, Would you like to come to the book fair with me? Babu খুব খুশি, সে যেতে চায়। Babu কী বলবে?",
+            "options": [
+              {
+                "text": "Come on, it will be fun!",
+                "correct": false,
+                "feedback": "এটি রাজি করানোর কথা, যা বলে ডাক দেওয়া মানুষটি। Babu-কে তো ডাকা হয়েছে, সে উত্তর দেবে।"
+              },
+              {
+                "text": "I'd love to!",
+                "correct": true,
+                "feedback": "ঠিক! I'd love to মানে \"খুব যেতে চাই\"। Babu খুশি হয়ে রাজি হলো।"
+              },
+              {
+                "text": "Sorry, I don't think so.",
+                "correct": false,
+                "feedback": "এটি না বলার কথা। কিন্তু Babu তো যেতে চায়।"
+              }
+            ],
+            "explain": "কেউ Would you like to …? বলে ডাকলে খুশি হয়ে রাজি হতে বলি: I'd love to!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan বইমেলায় যেতে চায় না, তার মনে হয় সেখানে মজার কিছু নেই। Lima তাকে রাজি করাতে কোন কথাটি বলবে?",
+            "options": [
+              {
+                "text": "All right, I'll come.",
+                "correct": false,
+                "feedback": "এটি রাজি হওয়ার কথা। এটি বলবে Hasan, রাজি হওয়ার পরে। Lima-র কাজ তাকে রাজি করানো।"
+              },
+              {
+                "text": "Sorry, I can't go.",
+                "correct": false,
+                "feedback": "এটি না বলার কথা। Lima তো Hasan-কে সাথে নিতে চায়।"
+              },
+              {
+                "text": "Come on, Hasan! There are comics and a puppet show.",
+                "correct": true,
+                "feedback": "ঠিক! Lima Come on বলে মজার কারণ দেখাল: comics আর puppet show।"
+              }
+            ],
+            "explain": "রাজি করাতে বলি Come on, it will be fun! তারপর বন্ধুর ভালো লাগবে এমন কারণ বলি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বইমেলায় যে ছোট ছোট দোকানে বই সাজিয়ে বিক্রি হয়, ইংরেজিতে সেগুলোকে কী বলে?",
+            "options": [
+              {
+                "text": "price",
+                "correct": false,
+                "feedback": "price মানে দাম। দোকানের নাম নয়।"
+              },
+              {
+                "text": "magazine",
+                "correct": false,
+                "feedback": "magazine মানে পত্রিকা, যা দোকানে বিক্রি হয়। দোকানটির নাম নয়।"
+              },
+              {
+                "text": "stall",
+                "correct": true,
+                "feedback": "ঠিক! মেলার ছোট দোকানকে বলে stall।"
+              }
+            ],
+            "explain": "stall মানে মেলার ছোট দোকান: There are many stalls at the book fair."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya একটি story book হাতে নিল। বইটির দাম জানতে সে দোকানিকে কোন প্রশ্নটি করবে?",
+            "options": [
+              {
+                "text": "What is the price of this book?",
+                "correct": true,
+                "feedback": "ঠিক! price মানে দাম। Priya ঠিকভাবে দাম জানতে চাইল।"
+              },
+              {
+                "text": "How much price is this book?",
+                "correct": false,
+                "feedback": "How much আর price একসাথে বসে না। যেকোনো একটি ব্যবহার করতে হয়।"
+              },
+              {
+                "text": "What price this book is?",
+                "correct": false,
+                "feedback": "প্রশ্নে is বসে আগে: What is the price …? এখানে is শেষে চলে গেছে।"
+              }
+            ],
+            "explain": "দাম জানতে বলি: What is the price of this book? অথবা How much is this book?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "প্রথমে Moni বইমেলায় যেতে চায়নি। বন্ধুরা comics আর puppet show-এর কথা বলার পর সে যেতে রাজি। এখন Moni কী বলবে?",
+            "options": [
+              {
+                "text": "Would you like to come?",
+                "correct": false,
+                "feedback": "এটি কাউকে ডাকার কথা। Moni-কে তো ডাকা হয়েছে, এখন সে উত্তর দেবে।"
+              },
+              {
+                "text": "Really? All right, I'll come.",
+                "correct": true,
+                "feedback": "ঠিক! মত বদলে রাজি হতে Moni বলল: All right, I'll come."
+              },
+              {
+                "text": "Sorry, I don't think so.",
+                "correct": false,
+                "feedback": "এটি না বলার কথা। কিন্তু Moni এখন যেতে রাজি।"
+              }
+            ],
+            "explain": "কেউ রাজি করানোর পর মত বদলালে বলি: All right, I'll come. অথবা OK, let's go!"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "ডাকা: Would you like to come to the book fair? রাজি হওয়া: I'd love to!",
+          "ভদ্রভাবে না বলা: Sorry, I don't think so.",
+          "রাজি করানো: Come on, it will be fun! There are comics and story books. পরে রাজি হওয়া: All right, I'll come.",
+          "কখন যাব ঠিক করা: When shall we go? Let's meet at ten.",
+          "বইমেলার শব্দ: book fair, stall, story book, comics, magazine, buy, price। দাম জানতে: What is the price of this book?"
+        ]
+      }
+    }
+  ]
+}

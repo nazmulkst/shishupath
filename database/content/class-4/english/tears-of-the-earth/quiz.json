@@ -1,0 +1,126 @@
+{
+  "title": "Unit 14 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতার প্রথম আর দ্বিতীয় স্তবক মিলিয়ে ভাবো। কবির চারপাশে কোন তিনটি জিনিস নোংরা বা ক্ষতিগ্রস্ত?",
+            "options": [
+              {
+                "text": "the canal, the air and the tree",
+                "correct": true,
+                "feedback": "ঠিক! খালে প্লাস্টিক, বাতাসে বাসের ধোঁয়া, আর গাছটি একা, তাতে পাখিও নেই।"
+              },
+              {
+                "text": "the school, the road and the sky",
+                "correct": false,
+                "feedback": "কবিতায় স্কুল বা রাস্তার কথা নেই। কবি দেখেন খাল, বাসের ধোঁয়া আর একলা গাছ।"
+              },
+              {
+                "text": "the river, the field and the birds' nests",
+                "correct": false,
+                "feedback": "কবিতায় river বা field নেই। প্রথম স্তবকে আছে canal, দ্বিতীয় স্তবকে বাতাস আর গাছ।"
+              }
+            ],
+            "explain": "প্রথম স্তবক: খালে বোতল আর প্লাস্টিক। দ্বিতীয় স্তবক: বাসের ধূসর ধোঁয়া আর একলা একটি গাছ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "মিল রেখে দ্বিতীয় লাইনটি শেষ করো: Let's keep our pond so clean and blue, That is a job for me and ___.",
+            "options": [
+              {
+                "text": "them",
+                "correct": false,
+                "feedback": "them-এর শেষে \"এম\"। blue-এর শেষে \"উ\"। এরা মেলে না।"
+              },
+              {
+                "text": "us",
+                "correct": false,
+                "feedback": "us-এর শেষে \"আস\"। blue-এর \"উ\"-এর সাথে এটি মেলে না, আর me and us কথাটিও ঠিক নয়।"
+              },
+              {
+                "text": "you",
+                "correct": true,
+                "feedback": "ঠিক! blue আর you, দুটোর শেষেই \"উ\"। বানান আলাদা হলেও মেলে।"
+              }
+            ],
+            "explain": "পাশাপাশি দুই লাইনের শেষ শব্দে মিল চাই। blue-এর সাথে মেলে you, two, shoe।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন দলের তিনটি শব্দই play শব্দটির সাথে মেলে?",
+            "options": [
+              {
+                "text": "plan, plate, plant",
+                "correct": false,
+                "feedback": "এগুলো play-এর মতো pl দিয়ে শুরু, কিন্তু মিল দেখতে হয় শেষে। এদের শেষ \"এই\" নয়।"
+              },
+              {
+                "text": "tea, key, sea",
+                "correct": false,
+                "feedback": "এদের শেষে \"ঈ\"। এরা একে অন্যের সাথে মেলে, কিন্তু play-এর \"এই\"-এর সাথে নয়।"
+              },
+              {
+                "text": "day, grey, away",
+                "correct": true,
+                "feedback": "ঠিক! তিনটির শেষেই \"এই\"। grey-এর বানান আলাদা হলেও শুনতে মেলে।"
+              }
+            ],
+            "explain": "rhyme মেলে শব্দের শেষে, শুরুতে নয়। play, day, grey, away সবগুলোর শেষে \"এই\"।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "স্কুলের মাঠে Babu-র বন্ধুরা চিপসের প্যাকেট ফেলে রাখে। Babu পৃথিবীর কাছে একটি promise লিখবে। কোনটি মানানসই ও ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "I will not put my packets in the dustbin.",
+                "correct": false,
+                "feedback": "এর মানে Babu ঝুড়িতে প্যাকেট ফেলবে না। এতে মাঠ নোংরাই থাকবে।"
+              },
+              {
+                "text": "I will put my packets in the dustbin.",
+                "correct": true,
+                "feedback": "ঠিক! Babu কথা দিচ্ছে প্যাকেট ময়লার ঝুড়িতে ফেলবে। will-এর পরে মূল রূপ put।"
+              },
+              {
+                "text": "I will puts my packets in the dustbin.",
+                "correct": false,
+                "feedback": "মানে ঠিক, কিন্তু will-এর পরে puts নয়, মূল রূপ put বসে।"
+              },
+              {
+                "text": "I will not throwing packets on the field.",
+                "correct": false,
+                "feedback": "মানে ঠিক, কিন্তু will not-এর পরে -ing রূপ বসে না। হবে I will not throw।"
+              }
+            ],
+            "explain": "promise-এ will বা will not-এর পরে কাজের মূল রূপ বসে। আর কাজটি পৃথিবীর জন্য ভালো হতে হবে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই শব্দগুলোর মধ্যে কয়টি tree শব্দটির সাথে মেলে, গুনে লেখো: sea, tray, key, three, tie",
+            "answer": "3",
+            "hint": "tree-এর শেষে \"ঈ\"। প্রতিটি শব্দ মুখে বলে শেষটা শোনো।",
+            "explain": "sea, key আর three-এর শেষে \"ঈ\", তাই এরা tree-এর সাথে মেলে। tray-এর শেষে \"এই\", tie-এর শেষে \"আই\"।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "tray আর tie tree-এর মতো t দিয়ে শুরু, কিন্তু শেষের ধ্বনি আলাদা: \"এই\" আর \"আই\"।"
+              },
+              {
+                "value": "4",
+                "feedback": "একটি শব্দ বেশি গুনেছ। tray আর tie দুটোই বাদ যাবে, কারণ এদের শেষে \"ঈ\" নেই।"
+              },
+              {
+                "value": "1",
+                "feedback": "শুধু three নয়। sea আর key-এর বানান আলাদা হলেও শেষে \"ঈ\" আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
