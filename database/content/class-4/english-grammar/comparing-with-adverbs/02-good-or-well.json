@@ -1,0 +1,215 @@
+{
+  "title": "Good or Well?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "well, badly, much, little-এর তিনটি degree বলতে পারব।",
+          "good (adjective) আর well (adverb)-এর পার্থক্য বুঝে ঠিকটি বেছে নিতে পারব।",
+          "বাক্যে adjective না adverb বসবে, তা বুঝে quick বা quickly, bad বা badly বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "In the music class, Ms Dola listened to each child sing.\n\"Shapla, you sang well today,\" she said. \"You are a good singer.\"\nSumon looked sad. \"I sang badly, Ms Dola.\"\n\"No, you sang better than last week,\" said Ms Dola kindly. \"Priya sang best today, but she practises a lot. Practise a little more every day, Sumon.\"\nSumon smiled. \"I will try hard. Next week I will sing well too!\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু adverb নিয়ম মেনে degree বদলায় না। এগুলো মুখস্থ রাখতে হয়:\nwell → better → best\nbadly → worse → worst\nmuch → more → most\nlittle → less → least\nযেমন: Shapla sang well. Sumon sang better than last week. Priya sang best.\ngooder, more well, badder বলে কিছু নেই।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "good না well? ফাঁকা ঘর পূরণ করো: Rumi plays the flute ___.",
+        "steps": [
+          {
+            "text": "ফাঁকা ঘরটি কোন শব্দ সম্পর্কে বলছে? Rumi কীভাবে বাঁশি বাজায়, মানে verb plays সম্পর্কে।"
+          },
+          {
+            "text": "verb সম্পর্কে বলে adverb। good হলো adjective, আর well হলো adverb।"
+          },
+          {
+            "text": "তাই well বসে।",
+            "math": "Rumi plays the flute well."
+          }
+        ],
+        "answer": "Rumi plays the flute well.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "badly দিয়ে তুলনা করো: Babu's team played badly. Joy's team played even ___.",
+        "steps": [
+          {
+            "text": "দুটি দলের তুলনা, তাই comparative degree লাগবে।"
+          },
+          {
+            "text": "badly-র comparative নিয়ম মানে না। badly → worse।",
+            "math": "badly → worse → worst"
+          },
+          {
+            "text": "ফাঁকা ঘরে বসাই।",
+            "math": "Joy's team played even worse."
+          }
+        ],
+        "answer": "Joy's team played even worse.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "good হলো adjective, এটি noun সম্পর্কে বলে: a good singer, good food।\nwell হলো adverb, এটি verb সম্পর্কে বলে: She sings well. He writes well.\nএকটি ব্যতিক্রম: শরীর ভালো আছে বোঝাতে well adjective হিসেবে বসে: I am well, thank you.\nঅন্য শব্দেও একই নিয়ম। noun সম্পর্কে বা is, am, are, was-এর পরে adjective; কাজ সম্পর্কে adverb:\nquick / quickly: a quick lunch, He ate quickly.\ncareful / carefully: She is careful. She cuts carefully.\nbad / badly: a bad cold, The team played badly.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Hasan did good in the test.",
+        "why": "এখানে বলা হচ্ছে Hasan কীভাবে পরীক্ষা দিল, মানে verb did সম্পর্কে। good একটি adjective, এটি কাজ সম্পর্কে বলে না।",
+        "fix": "adverb well বসাও: Hasan did well in the test.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Tisha সাঁতারে খুব ভালো। ফাঁকা ঘরে কোনটি বসবে? Tisha is a ___ swimmer.",
+            "options": [
+              {
+                "text": "well",
+                "correct": false,
+                "feedback": "well হলো adverb, এটি কাজ সম্পর্কে বলে। এখানে ফাঁকা ঘরটি noun swimmer সম্পর্কে।"
+              },
+              {
+                "text": "good",
+                "correct": true,
+                "feedback": "ঠিক! good একটি adjective, আর এটি noun swimmer সম্পর্কে বলছে।"
+              }
+            ],
+            "explain": "noun-এর আগে adjective বসে: a good swimmer।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal পাখির ছবি খুব সুন্দর আঁকে। ফাঁকা ঘরে কোনটি বসবে? Jamal draws birds very ___.",
+            "options": [
+              {
+                "text": "good",
+                "correct": false,
+                "feedback": "good একটি adjective। এখানে Jamal কীভাবে আঁকে, মানে verb draws সম্পর্কে বলতে হবে।"
+              },
+              {
+                "text": "better",
+                "correct": false,
+                "feedback": "better হলো তুলনার শব্দ, দুজনের তুলনায় than দিয়ে বসে। এখানে Jamal-এর কারো সাথে তুলনা নেই, আর very-র পরে better বসে না।"
+              },
+              {
+                "text": "well",
+                "correct": true,
+                "feedback": "ঠিক! draws কীভাবে? well। কাজ সম্পর্কে বলতে adverb well বসে।"
+              }
+            ],
+            "explain": "good-এর adverb রূপ হলো well।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima আর Keya-র নাচের তুলনা। ফাঁকা ঘরে কোনটি বসবে? Lima can dance ___ than Keya.",
+            "options": [
+              {
+                "text": "better",
+                "correct": true,
+                "feedback": "ঠিক! well-এর comparative হলো better।"
+              },
+              {
+                "text": "gooder",
+                "correct": false,
+                "feedback": "gooder বলে কোনো শব্দ নেই। well বা good-এর comparative হলো better।"
+              },
+              {
+                "text": "more well",
+                "correct": false,
+                "feedback": "well-এর আগে more বসে না। well → better → best।"
+              }
+            ],
+            "explain": "well → better → best। দুজনের তুলনায় than-এর আগে better।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর স্কুলে দেরি হচ্ছে। ফাঁকা ঘরে কোনটি বসবে? Sabbir finished his lunch ___.",
+            "options": [
+              {
+                "text": "quick",
+                "correct": false,
+                "feedback": "quick একটি adjective, এটি noun সম্পর্কে বলে, যেমন a quick lunch। এখানে কাজ finished সম্পর্কে বলতে হবে।"
+              },
+              {
+                "text": "quickly",
+                "correct": true,
+                "feedback": "ঠিক! Sabbir কীভাবে শেষ করল? quickly। কাজ সম্পর্কে adverb।"
+              }
+            ],
+            "explain": "কাজ সম্পর্কে বলতে adverb বসে: quick → quickly।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu তার নতুন পেনসিল বাক্স যত্নে রাখে। ফাঁকা ঘরে কোনটি বসবে? Dipu is very ___ with his new pencil box.",
+            "options": [
+              {
+                "text": "carefully",
+                "correct": false,
+                "feedback": "is-এর পরে কেউ কেমন, তা বলতে adjective লাগে। carefully একটি adverb।"
+              },
+              {
+                "text": "careful",
+                "correct": true,
+                "feedback": "ঠিক! is-এর পরে Dipu কেমন, তা বলছে, তাই adjective careful।"
+              }
+            ],
+            "explain": "is, am, are, was-এর পরে মানুষ বা জিনিস কেমন, তা বলতে adjective বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Babu-কে নিয়ে এই বাক্যে কয়টি adverb আছে? Babu writes well, but he reads slowly and speaks softly.",
+            "answer": "3",
+            "hint": "প্রতিটি কাজের পরে How? প্রশ্ন করো। -ly ছাড়া adverb-ও খোঁজো।",
+            "explain": "adverb তিনটি: well, slowly, softly। প্রতিটি একটি কাজ সম্পর্কে বলছে।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "well-এর শেষে -ly নেই, তবু এটি adverb। writes কীভাবে? well।"
+              },
+              {
+                "value": "4",
+                "feedback": "এই বাক্যে তিনটি কাজ, আর প্রতিটির পরে একটি করে adverb। but আর and হলো conjunction।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "well → better → best, badly → worse → worst, much → more → most, little → less → least।",
+          "good হলো adjective (a good singer), well হলো adverb (She sings well)। শরীর ভালো থাকলে বলি I am well।",
+          "noun সম্পর্কে বা is, am, are, was-এর পরে adjective; কাজ সম্পর্কে adverb।",
+          "quick আর quickly, careful আর carefully, bad আর badly: বাক্যে কোনটি কী সম্পর্কে বলছে দেখে বাছি।"
+        ]
+      }
+    }
+  ]
+}

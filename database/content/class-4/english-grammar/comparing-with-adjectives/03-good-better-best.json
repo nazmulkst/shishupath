@@ -1,0 +1,214 @@
+{
+  "title": "Good, Better, Best",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "good, bad, many, much, little আর far-এর অনিয়মিত রূপ বলতে পারব।",
+          "as … as আর not as … as দিয়ে তুলনা করতে পারব।",
+          "comparative-এর আগে much বা far বসাতে পারব, আর elder ও older-এর পার্থক্য বুঝব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Sumon's elder sister Shapla is a good cook. Her rice is better than Sumon's rice, but their grandmother makes the best pitha in the village.\nThis week the weather was bad. On Monday it rained a little. Tuesday was worse, and Wednesday was the worst day of all.\nToday the sun is out at last! Sumon is now as tall as Shapla, but he is not as old as she is.\nThe bazaar is far from their house, and the school is much farther. Still, Sumon walks there happily."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু adjective -er/-est বা more/most নেয় না। এদের তুলনার রূপ একেবারে আলাদা। এদের বলে irregular adjective (অনিয়মিত বিশেষণ)। এগুলো মুখস্থ রাখতে হয়:\ngood, better, best\nbad, worse, worst\nmany, more, most\nmuch, more, most\nlittle, less, least\nfar, farther, farthest\nfar-এর আরেকটি রূপ further, furthest-ও শুনবে।\nকখনো gooder, badder বা goodest লিখি না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বন্ধনীর শব্দের ঠিক রূপ বসাও: Toma's handwriting is ___ than mine. (good)",
+        "steps": [
+          {
+            "text": "দুজনের হাতের লেখার তুলনা, আর than আছে। তাই comparative লাগবে।"
+          },
+          {
+            "text": "good অনিয়মিত। এর comparative gooder নয়, better।",
+            "math": "better"
+          },
+          {
+            "text": "বাক্যে বসাই।",
+            "math": "Toma's handwriting is better than mine."
+          }
+        ],
+        "answer": "Toma's handwriting is better than mine.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দুটি জিনিস সমান হলে বলি as + adjective + as: Sumon is as tall as Shapla. এখানে adjective তার সাধারণ রূপে থাকে, taller নয়।\nসমান না হলে বলি not as + adjective + as: Sumon is not as old as Shapla.\nপার্থক্য অনেক বেশি বোঝাতে comparative-এর আগে much বা far বসাই: much bigger, far better, much farther। very বসে না: very bigger ভুল।\nelder আর eldest শুধু পরিবারের মানুষের জন্য, আর noun-এর আগে: my elder sister, his eldest son। এদের পরে than বসে না। অন্য সব জায়গায় older: Shapla is older than Sumon. This tree is older than our house.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Anik-এর বয়স ১০ বছর, Babu-র বয়সও ১০ বছর। as … as দিয়ে লেখো: Anik is ___ Babu. (old)",
+        "steps": [
+          {
+            "text": "দুজনের বয়স সমান। সমান বোঝাতে as … as।"
+          },
+          {
+            "text": "মাঝখানে adjective-এর সাধারণ রূপ বসে, older নয়।",
+            "math": "as old as"
+          },
+          {
+            "text": "বাক্যে বসাই।",
+            "math": "Anik is as old as Babu."
+          }
+        ],
+        "answer": "Anik is as old as Babu.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Shapla is elder than Sumon.",
+        "why": "elder শুধু noun-এর আগে বসে, যেমন my elder sister। এর পরে than বসে না।",
+        "fix": "than দিয়ে তুলনায় older লেখো: Shapla is older than Sumon. অথবা: Shapla is Sumon's elder sister.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "পরীক্ষায় ক্লাসের সবার মধ্যে Moni সবচেয়ে বেশি নম্বর পেয়েছে। ফাঁকা ঘরে কোনটি বসবে? Moni got the ___ marks in the class. (good)",
+            "options": [
+              {
+                "text": "goodest",
+                "correct": false,
+                "feedback": "good অনিয়মিত adjective, এতে -est বসে না। goodest বলে কোনো শব্দ নেই।"
+              },
+              {
+                "text": "better",
+                "correct": false,
+                "feedback": "better দুজনের তুলনায় বসে। Moni ক্লাসের সবার মধ্যে সবচেয়ে ভালো করেছে।"
+              },
+              {
+                "text": "best",
+                "correct": true,
+                "feedback": "ঠিক! good-এর superlative best: Moni got the best marks in the class."
+              }
+            ],
+            "explain": "good, better, best। সবার মধ্যে সবচেয়ে ভালো বোঝাতে the best।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "আজ রাস্তায় যানজট গতকালের চেয়েও খারাপ। ফাঁকা ঘরে কোনটি বসবে? The traffic today is ___ than yesterday. (bad)",
+            "options": [
+              {
+                "text": "worse",
+                "correct": true,
+                "feedback": "ঠিক! bad-এর comparative worse, দুটি দিনের তুলনায় than-এর সাথে।"
+              },
+              {
+                "text": "badder",
+                "correct": false,
+                "feedback": "bad অনিয়মিত, এতে -er বসে না। badder বলে কোনো শব্দ নেই।"
+              },
+              {
+                "text": "worst",
+                "correct": false,
+                "feedback": "worst হলো superlative, সবচেয়ে খারাপ। এখানে শুধু আজ আর গতকাল, দুটি দিনের তুলনা।"
+              }
+            ],
+            "explain": "bad, worse, worst। দুটির তুলনায় worse than।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif-এর ব্যাগ আর Ratul-এর ব্যাগ ঠিক সমান ভারী। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Arif's bag is as heavier as Ratul's bag.",
+                "correct": false,
+                "feedback": "as … as-এর মাঝে comparative নয়, সাধারণ রূপ heavy বসে।"
+              },
+              {
+                "text": "Arif's bag is heavier as Ratul's bag.",
+                "correct": false,
+                "feedback": "heavier বললে Arif-এর ব্যাগ বেশি ভারী বোঝায়। কিন্তু দুটি ব্যাগ সমান ভারী।"
+              },
+              {
+                "text": "Arif's bag is as heavy as Ratul's bag.",
+                "correct": true,
+                "feedback": "ঠিক! সমান বোঝাতে as heavy as।"
+              }
+            ],
+            "explain": "সমান বোঝাতে as + adjective-এর সাধারণ রূপ + as।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-র পরিবার নিয়ে তিনটি বাক্য। কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Keya's brother is elder than her.",
+                "correct": false,
+                "feedback": "elder-এর পরে than বসে না। than দিয়ে তুলনায় older লাগে।"
+              },
+              {
+                "text": "Keya's elder brother is in Class Seven.",
+                "correct": true,
+                "feedback": "ঠিক! পরিবারের মানুষের জন্য noun-এর আগে elder: Keya's elder brother।"
+              },
+              {
+                "text": "Keya is elder than her cousin.",
+                "correct": false,
+                "feedback": "এখানেও elder-এর পরে than বসেছে। ঠিক হবে: Keya is older than her cousin."
+              }
+            ],
+            "explain": "elder শুধু পরিবারের মানুষের জন্য, noun-এর আগে। than-এর সাথে older।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "নতুন সেতুটি পুরোনোটির চেয়ে অনেক বেশি লম্বা। ফাঁকা ঘরে কোনটি বসবে? The new bridge is ___ longer than the old one.",
+            "options": [
+              {
+                "text": "very",
+                "correct": false,
+                "feedback": "very বসে সাধারণ রূপের আগে, যেমন very long। comparative longer-এর আগে very বসে না।"
+              },
+              {
+                "text": "more",
+                "correct": false,
+                "feedback": "longer-এ -er আছে, তার আগে more বসালে তুলনা দুবার হয়।"
+              },
+              {
+                "text": "much",
+                "correct": true,
+                "feedback": "ঠিক! comparative-এর আগে অনেক বেশি বোঝাতে much: much longer।"
+              }
+            ],
+            "explain": "comparative-এর আগে much বা far বসে পার্থক্য বড় বোঝায়: much longer, far better।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "অনিয়মিত রূপ: good, better, best; bad, worse, worst; many/much, more, most; little, less, least; far, farther, farthest।",
+          "সমান: as tall as; সমান নয়: not as old as।",
+          "অনেক বেশি বোঝাতে comparative-এর আগে much বা far: much bigger।",
+          "elder আর eldest শুধু পরিবারে, noun-এর আগে; than-এর সাথে older।"
+        ]
+      }
+    }
+  ]
+}

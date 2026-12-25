@@ -32,6 +32,13 @@ class GrammarLessonFilesTest extends TestCase
         'conjunctions' => ['and-but-or-so', 'because-when-and-if'],
         'pronouns' => ['what-a-pronoun-does', 'using-pronouns-clearly'],
         'personal-pronouns' => ['first-second-third-person', 'subject-and-object-pronouns', 'my-and-mine'],
+        'kinds-of-adjectives' => ['what-kind', 'how-many-and-how-much', 'this-that-these-those'],
+        'comparing-with-adjectives' => ['er-and-est', 'more-and-most', 'good-better-best'],
+        'adverbs' => ['how-adverbs', 'where-and-when-adverbs'],
+        'comparing-with-adverbs' => ['faster-and-more-carefully', 'good-or-well'],
+        'interjections' => ['words-for-feelings', 'using-interjections'],
+        'prepositions' => ['prepositions-of-place', 'time-and-movement', 'the-object-of-a-preposition'],
+        'subject-and-verb' => ['subject-and-predicate', 'making-the-verb-agree', 'tricky-subjects'],
     ];
 
     /**

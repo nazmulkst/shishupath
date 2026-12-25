@@ -1,0 +1,214 @@
+{
+  "title": "Faster and More Carefully",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "adverb-এরও যে তিনটি degree আছে, তা বলতে পারব।",
+          "fast, hard, early-র মতো ছোট adverb-এ -er আর -est যোগ করতে পারব।",
+          "-ly দিয়ে শেষ হওয়া adverb-এর আগে more আর most বসাতে পারব, আর than ও the ঠিকভাবে ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Every evening, Ratul, Joy and Hasan race their paper boats on the village pond.\nToday Ratul's boat moved fast. Joy's boat moved faster than Ratul's. But Hasan's boat moved the fastest of all!\n\"How did you do it?\" asked Joy.\n\"I folded the paper more carefully than you,\" said Hasan. \"And I pushed my boat more gently.\"\nRatul laughed. \"Tomorrow I will come earlier and try harder than you both!\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "adjective-এর মতো adverb দিয়েও তুলনা করা যায়। adverb-এরও তিনটি degree:\npositive degree: একজনের কাজের কথা। Ratul's boat moved fast.\ncomparative degree: দুজনের কাজের তুলনা, সাথে than। Joy's boat moved faster than Ratul's.\nsuperlative degree: অনেকের মধ্যে সবচেয়ে বেশি, সাথে the আর of all বা in। Hasan's boat moved the fastest of all.\nছোট adverb-এ -er আর -est যোগ হয়:\nfast → faster → fastest\nhard → harder → hardest\nsoon → sooner → soonest\nlate → later → latest (শেষে e থাকলে শুধু -r, -st)\nearly → earlier → earliest (y বদলে i)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Bithi আর Keya-র দৌড়ের তুলনা করো: Bithi runs fast. Keya runs ___ than Bithi.",
+        "steps": [
+          {
+            "text": "এখানে দুজনের তুলনা, আর সাথে than আছে। তাই comparative degree লাগবে।"
+          },
+          {
+            "text": "fast একটি ছোট adverb, তাই শেষে -er যোগ করি।",
+            "math": "fast + er = faster"
+          },
+          {
+            "text": "ফাঁকা ঘরে বসাই।",
+            "math": "Keya runs faster than Bithi."
+          }
+        ],
+        "answer": "Keya runs faster than Bithi.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "carefully দিয়ে superlative degree বানিয়ে ফাঁকা ঘর পূরণ করো: Of all the children, Nila writes ___.",
+        "steps": [
+          {
+            "text": "Of all the children মানে সবার মধ্যে। অনেকের মধ্যে সবচেয়ে বেশি বোঝাতে superlative degree লাগে।"
+          },
+          {
+            "text": "carefully-র শেষে -ly আছে, তাই -est নয়, আগে most বসে। সাথে the।",
+            "math": "the most carefully"
+          },
+          {
+            "text": "ফাঁকা ঘরে বসাই।",
+            "math": "Of all the children, Nila writes the most carefully."
+          }
+        ],
+        "answer": "Of all the children, Nila writes the most carefully.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "-ly দিয়ে শেষ হওয়া adverb-এ -er বা -est যোগ হয় না। এদের আগে more আর most বসে:\nslowly → more slowly → most slowly\ncarefully → more carefully → most carefully\nquietly → more quietly → most quietly\nকিন্তু early-র শেষের ly আলাদা করে যোগ হয়নি, early নিজেই একটি শব্দ। তাই বলি earlier, more early নয়।\nmore আর -er একসাথে কখনো বসে না: more faster ভুল, faster ঠিক।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Sabbir walks slowlier than Dipu.",
+        "why": "slowly-র শেষে -ly আছে। -ly দিয়ে শেষ হওয়া adverb-এ -er যোগ হয় না, তাই slowlier বলে কোনো শব্দ নেই।",
+        "fix": "slowly-র আগে more বসাও: Sabbir walks more slowly than Dipu.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Tisha আর Lima-র ঘুম থেকে ওঠার তুলনা। ফাঁকা ঘরে কোনটি বসবে? Tisha gets up ___ than Lima.",
+            "options": [
+              {
+                "text": "early",
+                "correct": false,
+                "feedback": "early হলো positive degree। than দিয়ে দুজনের তুলনায় comparative লাগে।"
+              },
+              {
+                "text": "more early",
+                "correct": false,
+                "feedback": "early-তে more বসে না। y বদলে i করে -er যোগ করো।"
+              },
+              {
+                "text": "earlier",
+                "correct": true,
+                "feedback": "ঠিক! early-র y বদলে i, তারপর -er: earlier।"
+              },
+              {
+                "text": "earliest",
+                "correct": false,
+                "feedback": "earliest অনেকের মধ্যে সবচেয়ে আগে বোঝায়। এখানে শুধু দুজনের তুলনা।"
+              }
+            ],
+            "explain": "early → earlier → earliest। দুজনের তুলনায় than-এর আগে comparative degree।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif আর তার ভাইয়ের কথা বলার তুলনা। quietly ব্যবহার করে কোনটি বসবে? Arif speaks ___ than his brother.",
+            "options": [
+              {
+                "text": "more quietly",
+                "correct": true,
+                "feedback": "ঠিক! quietly-র শেষে -ly আছে, তাই আগে more বসে।"
+              },
+              {
+                "text": "quietlier",
+                "correct": false,
+                "feedback": "-ly দিয়ে শেষ হওয়া adverb-এ -er যোগ হয় না। quietlier বলে কোনো শব্দ নেই।"
+              },
+              {
+                "text": "most quietly",
+                "correct": false,
+                "feedback": "most অনেকের মধ্যে সবচেয়ে বেশি বোঝায়। Arif-এর এখানে শুধু একজনের সাথে তুলনা।"
+              }
+            ],
+            "explain": "-ly adverb-এর comparative: more + adverb, সাথে than।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ক্লাসের সবার মধ্যে Anik সবচেয়ে বেশি পরিশ্রম করে। ফাঁকা ঘরে কোনটি বসবে? Anik works ___ in our class.",
+            "options": [
+              {
+                "text": "harder",
+                "correct": false,
+                "feedback": "harder দুজনের তুলনায় বসে, সাথে than লাগে। এখানে পুরো ক্লাসের মধ্যে তুলনা।"
+              },
+              {
+                "text": "the most hard",
+                "correct": false,
+                "feedback": "hard একটি ছোট adverb, এতে most বসে না। -est যোগ করো।"
+              },
+              {
+                "text": "the hardest",
+                "correct": true,
+                "feedback": "ঠিক! অনেকের মধ্যে সবচেয়ে বেশি, তাই the hardest।"
+              }
+            ],
+            "explain": "অনেকের মধ্যে তুলনায় superlative degree: the + adverb-est, যেমন the hardest।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বাস আর ট্রেন কখন এল, তার তুলনা। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "The bus came more late than the train.",
+                "correct": false,
+                "feedback": "late একটি ছোট adverb, এতে more বসে না।"
+              },
+              {
+                "text": "The bus came later than the train.",
+                "correct": true,
+                "feedback": "ঠিক! late-এর শেষে e আছে, তাই শুধু -r যোগ করে later।"
+              },
+              {
+                "text": "The bus came latest than the train.",
+                "correct": false,
+                "feedback": "latest হলো superlative। than-এর সাথে comparative লাগে।"
+              }
+            ],
+            "explain": "late → later → latest। than-এর আগে comparative degree বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় comparative degree-র adverb কয়টি আছে? Moni sang more sweetly than Toma. Toma played the drum faster than Moni. Their sister Keya practised the hardest of all.",
+            "answer": "2",
+            "hint": "than-এর আগের শব্দগুলো দেখো। the আর of all থাকলে সেটি superlative।",
+            "explain": "comparative দুটি: more sweetly আর faster। the hardest হলো superlative degree।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "তুমি সম্ভবত the hardest-কেও গুনেছ। the আর of all থাকায় এটি superlative, comparative নয়।"
+              },
+              {
+                "value": "1",
+                "feedback": "আরেকটি আছে। more sweetly ছাড়াও faster than Moni-তে comparative আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "adverb-এরও তিনটি degree: positive, comparative (দুজনের মধ্যে, সাথে than), superlative (অনেকের মধ্যে, সাথে the)।",
+          "ছোট adverb-এ -er, -est: fast, faster, fastest; late, later, latest; early, earlier, earliest।",
+          "-ly adverb-এ more, most: more slowly, the most carefully।",
+          "more আর -er একসাথে কখনো নয়: faster ঠিক, more faster ভুল।"
+        ]
+      }
+    }
+  ]
+}

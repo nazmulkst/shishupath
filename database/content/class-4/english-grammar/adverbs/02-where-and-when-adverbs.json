@@ -1,0 +1,234 @@
+{
+  "title": "Where and When",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কোথায় কাজটি হলো, তা বলে এমন adverb of place চিনতে পারব।",
+          "কখন কাজটি হলো, তা বলে এমন adverb of time চিনতে পারব।",
+          "বাক্যে adverb আর যে verb সম্পর্কে সেটি বলছে, তা খুঁজে বের করতে পারব, আর ঠিক জায়গায় বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Yesterday it rained all day, so Sabbir and Moni played inside.\nTheir mother was upstairs. \"Come here, you two!\" she called.\nMoni ran upstairs. \"We will visit Grandmother tomorrow,\" said Mother. \"Get up early.\"\nSabbir looked everywhere for his red cap. At last he found it outside.\n\"I am ready now!\" he said. \"Let's go soon!\"\nMother smiled. \"Not today, Sabbir. Tomorrow!\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "গত পাঠে দেখেছি, adverb of manner বলে কাজটি কীভাবে হলো। আরও দুই রকম adverb আছে।\nadverb of place বলে কাজটি কোথায় হলো। verb-এর পরে প্রশ্ন করো Where? বা কোথায়?\nhere, there, inside, outside, upstairs, downstairs, everywhere, near, away, abroad\nযেমন: Moni ran upstairs. (ran where? upstairs)\nadverb of time বলে কাজটি কখন হলো। প্রশ্ন করো When? বা কখন?\nnow, today, yesterday, tomorrow, soon, later, already, never, early, tonight\nযেমন: We will visit Grandmother tomorrow. (will visit when? tomorrow)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "এই বাক্য থেকে verb, adverb of place আর adverb of time খুঁজে বের করো: The children played outside yesterday.",
+        "steps": [
+          {
+            "text": "কাজের শব্দটি খুঁজি। শিশুরা কী করল? খেলল। verb হলো played।",
+            "math": "played"
+          },
+          {
+            "text": "played where? কোথায় খেলল? বাইরে। তাই outside হলো adverb of place।",
+            "math": "played where? outside"
+          },
+          {
+            "text": "played when? কখন খেলল? গতকাল। তাই yesterday হলো adverb of time।",
+            "math": "played when? yesterday"
+          }
+        ],
+        "answer": "verb: played, place: outside, time: yesterday",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Ratul-এর বাক্যে outside আর later শব্দ দুটি বসাও: Ratul will play.",
+        "steps": [
+          {
+            "text": "দুটিই will play কাজটি সম্পর্কে বলে। আগে place, তারপর time বসাই।",
+            "math": "Ratul will play outside later."
+          },
+          {
+            "text": "adverb of time চাইলে বাক্যের শুরুতেও বসানো যায়। তখন তার পরে একটি comma দিতে পারি।",
+            "math": "Later, Ratul will play outside."
+          }
+        ],
+        "answer": "Ratul will play outside later.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "adverb of time সাধারণত বাক্যের শেষে বসে: I will call you tonight. চাইলে শুরুতেও বসানো যায়: Tonight I will call you.\nএকই বাক্যে place আর time দুটোই থাকলে আগে place, পরে time: We played outside yesterday.\nnever আর already সাধারণত verb-এর আগে, বা has, have-এর পরে বসে: He never shouts. I have already eaten.\nমনে রাখো: near, inside, outside-এর পরে noun থাকলে (near the door) সেটি আর adverb থাকে না। এদের কথা পরে preposition-এর পাঠে শিখব।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I yesterday played football.",
+        "why": "yesterday একটি adverb of time। এটি subject I আর verb played-এর মাঝে বসে না।",
+        "fix": "yesterday বাক্যের শেষে বা শুরুতে বসাও: I played football yesterday. অথবা Yesterday I played football.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Anik-এর বাক্যে কোন শব্দটি adverb of place? Anik left his shoes outside.",
+            "options": [
+              {
+                "text": "left",
+                "correct": false,
+                "feedback": "left হলো কাজ, মানে verb। Anik জুতা কোথায় রাখল, সেই শব্দটি খোঁজো।"
+              },
+              {
+                "text": "shoes",
+                "correct": false,
+                "feedback": "shoes একটি জিনিসের নাম, মানে noun।"
+              },
+              {
+                "text": "outside",
+                "correct": true,
+                "feedback": "ঠিক! Anik left his shoes where? outside। এটি জায়গা বলছে।"
+              }
+            ],
+            "explain": "verb-এর পরে Where? প্রশ্নের উত্তর যে শব্দ দেয়, সেটিই adverb of place।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Joy-এর বাক্যে কোন শব্দটি বলে কাজটি কখন হবে? Joy will call his uncle tonight.",
+            "options": [
+              {
+                "text": "tonight",
+                "correct": true,
+                "feedback": "ঠিক! will call when? tonight, মানে আজ রাতে। এটি adverb of time।"
+              },
+              {
+                "text": "call",
+                "correct": false,
+                "feedback": "call হলো কাজ, মানে verb। কাজটি কখন হবে, তা বলে অন্য একটি শব্দ।"
+              },
+              {
+                "text": "uncle",
+                "correct": false,
+                "feedback": "uncle একজন মানুষ, মানে noun। Joy কাকে ফোন করবে, তা বলে, কখন নয়।"
+              }
+            ],
+            "explain": "কখন কাজটি হলো বা হবে, তা যে শব্দ বলে, তাকে বলে adverb of time।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র চিড়িয়াখানা দেখার কথা। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Priya yesterday visited the zoo.",
+                "correct": false,
+                "feedback": "yesterday subject Priya আর verb visited-এর মাঝে বসে না।"
+              },
+              {
+                "text": "Priya visited yesterday the zoo.",
+                "correct": false,
+                "feedback": "verb visited আর object the zoo-র মাঝে yesterday বসেছে। এটি ঠিক জায়গা নয়।"
+              },
+              {
+                "text": "Priya visited the zoo yesterday.",
+                "correct": true,
+                "feedback": "ঠিক! adverb of time yesterday বাক্যের শেষে বসেছে।"
+              }
+            ],
+            "explain": "adverb of time সাধারণত বাক্যের শেষে বসে, অথবা শুরুতে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই দলে কোন শব্দটি Where? প্রশ্নের উত্তর দেয় না? here, everywhere, upstairs, soon",
+            "options": [
+              {
+                "text": "here",
+                "correct": false,
+                "feedback": "here মানে এখানে, তাই এটি জায়গা বলে।"
+              },
+              {
+                "text": "everywhere",
+                "correct": false,
+                "feedback": "everywhere মানে সব জায়গায়, তাই এটি জায়গা বলে।"
+              },
+              {
+                "text": "soon",
+                "correct": true,
+                "feedback": "ঠিক! soon মানে শিগগির। এটি কখন বলে, কোথায় নয়। তাই এটি adverb of time।"
+              },
+              {
+                "text": "upstairs",
+                "correct": false,
+                "feedback": "upstairs মানে উপরতলায়, তাই এটি জায়গা বলে।"
+              }
+            ],
+            "explain": "here, everywhere, upstairs হলো adverb of place; soon হলো adverb of time।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim ক্লাসে একজনকে কাছে ডাকছেন। ফাঁকা ঘরে কোনটি বসবে? Please come ___ and sit beside me.",
+            "options": [
+              {
+                "text": "there",
+                "correct": false,
+                "feedback": "there মানে ওখানে, দূরের জায়গা। Mr Karim নিজের কাছে ডাকছেন।"
+              },
+              {
+                "text": "here",
+                "correct": true,
+                "feedback": "ঠিক! here মানে এখানে, মানে কথা যে বলছে তার কাছে।"
+              },
+              {
+                "text": "yesterday",
+                "correct": false,
+                "feedback": "yesterday হলো সময়। Please come বলা হয় এখনকার কথায়, আর এখানে জায়গার কথা লাগবে।"
+              }
+            ],
+            "explain": "here মানে কাছের জায়গা, there মানে দূরের জায়গা।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Keya-র লেখায় কয়টি adverb of time আছে? Today I had breakfast early. I will finish my homework soon and play later.",
+            "answer": "4",
+            "hint": "প্রতিটি শব্দে প্রশ্ন করো: এটি কি কখন তা বলছে? শুরুর শব্দটিও বাদ দিয়ো না।",
+            "explain": "adverb of time চারটি: today, early, soon, later।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। today, soon, later ছাড়াও early কাজটি কখন হলো তা বলে।"
+              },
+              {
+                "value": "2",
+                "feedback": "আরও আছে। বাক্যের শুরুর Today আর had breakfast-এর পরের শব্দটিও দেখো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "adverb of place বলে কাজটি কোথায় হলো: here, there, inside, outside, upstairs, everywhere, away।",
+          "adverb of time বলে কাজটি কখন হলো: now, today, yesterday, soon, later, early, tonight।",
+          "adverb খুঁজতে verb-এর পরে Where? বা When? প্রশ্ন করি।",
+          "adverb of time বসে বাক্যের শেষে বা শুরুতে; place আর time দুটোই থাকলে আগে place, পরে time।"
+        ]
+      }
+    }
+  ]
+}

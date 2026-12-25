@@ -1,0 +1,142 @@
+{
+  "title": "Unit 10 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Lima-র উঠানে তিনটি গাছ। এর মধ্যে কাঁঠাল গাছটি সবচেয়ে উঁচু। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "The jackfruit tree is taller of the three trees.",
+                "correct": false,
+                "feedback": "Lima-র উঠানে তিনটি গাছ, আর কাঁঠাল গাছটি সবার মধ্যে সবচেয়ে উঁচু। তাই comparative নয়, the আর superlative লাগবে।"
+              },
+              {
+                "text": "The jackfruit tree is the most tall of the three trees.",
+                "correct": false,
+                "feedback": "tall ছোট শব্দ, এতে most নয়, -est বসে।"
+              },
+              {
+                "text": "The jackfruit tree is the tallest than the other trees.",
+                "correct": false,
+                "feedback": "superlative-এর পরে than বসে না। of the three trees লিখতে হবে।"
+              },
+              {
+                "text": "The jackfruit tree is the tallest of the three trees.",
+                "correct": true,
+                "feedback": "ঠিক! তিনটির মধ্যে সবচেয়ে, ছোট শব্দ: the tallest of the three trees।"
+              }
+            ],
+            "explain": "দুইয়ের বেশির মধ্যে সবচেয়ে: the + -est + of। ছোট শব্দে most নয়, আর superlative-এর পরে than নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu খাতায় তিনটি করে রূপ লিখেছে। কোন সারির তিনটি রূপই ঠিক?",
+            "options": [
+              {
+                "text": "thin, thinner, thinnest",
+                "correct": true,
+                "feedback": "ঠিক! thin-এর শেষে একটি vowel আর একটি consonant, তাই n দুবার।"
+              },
+              {
+                "text": "thin, thiner, thinest",
+                "correct": false,
+                "feedback": "thin-এর শেষে i আর n। এমন ছোট শব্দে শেষ অক্ষর n দুবার লিখতে হয়।"
+              },
+              {
+                "text": "bad, badder, baddest",
+                "correct": false,
+                "feedback": "bad অনিয়মিত adjective। এর রূপ bad, worse, worst।"
+              },
+              {
+                "text": "many, manier, maniest",
+                "correct": false,
+                "feedback": "many অনিয়মিত। এর রূপ many, more, most।"
+              }
+            ],
+            "explain": "বানানের নিয়ম আর অনিয়মিত রূপ দুটোই মনে রাখো: thinner, worse, more।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "তিন বন্ধুর গল্পের তুলনা। ফাঁকা ঘরে কোনটি বসবে? Jamal's story is ___ than Hasan's, but Rumi's story is the most exciting of all.",
+            "options": [
+              {
+                "text": "excitinger",
+                "correct": false,
+                "feedback": "exciting লম্বা শব্দ: ex-cit-ing। এতে -er বসে না।"
+              },
+              {
+                "text": "most exciting",
+                "correct": false,
+                "feedback": "most সবার মধ্যে সবচেয়ে বোঝায়। এখানে শুধু Jamal আর Hasan-এর গল্পের তুলনা, সাথে than।"
+              },
+              {
+                "text": "more exciting",
+                "correct": true,
+                "feedback": "ঠিক! Jamal আর Hasan, দুটি গল্পের তুলনা, লম্বা শব্দ: more exciting than।"
+              },
+              {
+                "text": "the more exciting",
+                "correct": false,
+                "feedback": "comparative-এর আগে এখানে the বসে না। Jamal-এর গল্পের জন্য শুধু more exciting than।"
+              }
+            ],
+            "explain": "লম্বা adjective-এ দুটির তুলনায় more … than, সবার মধ্যে the most।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir-এর মার্বেল Joy-এর মার্বেলের চেয়ে কম। as … as দিয়ে কোন বাক্যটি এই কথা ঠিকভাবে বলে?",
+            "options": [
+              {
+                "text": "Sabbir has as many marbles as Joy.",
+                "correct": false,
+                "feedback": "এই বাক্য বলে দুজনের মার্বেল সমান। কিন্তু Sabbir-এর মার্বেল কম।"
+              },
+              {
+                "text": "Sabbir does not have as many marbles as Joy.",
+                "correct": true,
+                "feedback": "ঠিক! not as many as মানে সমান নয়, Sabbir-এর কম।"
+              },
+              {
+                "text": "Sabbir does not have as more marbles as Joy.",
+                "correct": false,
+                "feedback": "as … as-এর মাঝে comparative more নয়, সাধারণ রূপ many বসে।"
+              }
+            ],
+            "explain": "সমান নয় বোঝাতে not as + সাধারণ রূপ + as: not as many as।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এ বছর Priya-র পরীক্ষার ফল গত বছরের চেয়ে অনেক ভালো। কোন বাক্যে কোনো ভুল নেই?",
+            "options": [
+              {
+                "text": "Priya's result is more better this year.",
+                "correct": false,
+                "feedback": "better নিজেই comparative। তার আগে more বসালে তুলনা দুবার হয়।"
+              },
+              {
+                "text": "Priya's result is very better this year.",
+                "correct": false,
+                "feedback": "comparative-এর আগে very বসে না। অনেক বেশি বোঝাতে much বা far।"
+              },
+              {
+                "text": "Priya's result is the best than last year.",
+                "correct": false,
+                "feedback": "Priya-র দুটি বছরের তুলনা, তাই superlative নয়। আর superlative-এর পরে than বসে না।"
+              },
+              {
+                "text": "Priya's result is much better this year.",
+                "correct": true,
+                "feedback": "ঠিক! good-এর comparative better, আর অনেক বেশি বোঝাতে আগে much।"
+              }
+            ],
+            "explain": "good, better, best। comparative-এর আগে much বা far বসে, very বা more নয়।"
+          }
+        ]
+      }
+    }
+  ]
+}

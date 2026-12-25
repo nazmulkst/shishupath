@@ -1,0 +1,224 @@
+{
+  "title": "Words That Describe",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "adjective কী কাজ করে তা বলতে পারব।",
+          "রং, আকার, আকৃতি, অনুভূতি আর স্বাদ বোঝায় এমন adjective খুঁজে বের করতে পারব।",
+          "adjective-কে noun-এর আগে আর is, are, was-এর পরে ঠিকভাবে বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Tisha visits her grandmother in a small village near Sylhet. Grandmother has a big garden behind her house.\nThere is a tall coconut tree and a round pond. Red and yellow flowers grow near the gate. Tisha picks two sweet guavas from a green tree.\n\"These guavas are sweet!\" she says, and Grandmother is happy.\nA small brown goat sleeps in the shade. The afternoon is quiet and cool."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে শব্দ কোনো noun বা pronoun সম্পর্কে আরও কিছু বলে, তাকে বলে adjective (বিশেষণ)। গল্পে a tall tree কথায় tall শব্দটি গাছটি কেমন তা বলছে, তাই tall একটি adjective।\nযে adjective বলে জিনিসটি কেমন, মানে what kind? প্রশ্নের উত্তর দেয়, তাকে বলে qualitative adjective (গুণবাচক বিশেষণ)। কয়েকটি দল:\nরং: red, yellow, green, brown\nআকার: big, small, tall, short\nআকৃতি: round, square, flat\nঅনুভূতি: happy, sad, angry, calm\nস্বাদ: sweet, sour, salty, bitter\nঅন্যান্য: old, new, quiet, cool, kind\nadjective pronoun-কেও বর্ণনা করে: She is happy. এখানে happy বলছে She কেমন।\na, an আর the-কে বলে article। এই ইউনিটে adjective গোনার সময় আমরা a, an, the গুনব না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "এই বাক্যের adjective দুটি খুঁজে বের করো: Lima has a new blue bag.",
+        "steps": [
+          {
+            "text": "প্রথমে noun খুঁজি। জিনিসের নাম bag।",
+            "math": "bag"
+          },
+          {
+            "text": "নিজেকে প্রশ্ন করি: What kind of bag? ব্যাগটি কেমন? নতুন, আর নীল।"
+          },
+          {
+            "text": "যে শব্দ দুটি ব্যাগটি কেমন তা বলছে, সেগুলোই adjective।",
+            "math": "new, blue"
+          }
+        ],
+        "answer": "new, blue",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "adjective দুই জায়গায় বসতে পারে।\nnoun-এর ঠিক আগে: a tall tree, sweet guavas, a round pond।\nis, are, was, were-এর পরে: The tree is tall. The guavas were sweet.\nআরেকটি দরকারি কথা: English-এ adjective-এর কোনো plural রূপ নেই। noun অনেক হলে noun-এ s বসে, adjective একই থাকে: one tall tree, two tall trees। কখনো talls লিখি না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "adjective-টি noun-এর আগে এনে বাক্যটি নতুন করে লেখো: The mango is sweet. (শুরু করো It is দিয়ে)",
+        "steps": [
+          {
+            "text": "adjective কোনটি? আমটি কেমন? মিষ্টি।",
+            "math": "sweet"
+          },
+          {
+            "text": "একটি আমের কথা, তাই a বসাই, তারপর adjective, তারপর noun।",
+            "math": "a sweet mango"
+          },
+          {
+            "text": "সামনে It is বসিয়ে বাক্য শেষ করি।",
+            "math": "It is a sweet mango."
+          }
+        ],
+        "answer": "It is a sweet mango.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Joy has two bigs balloons.",
+        "why": "বেলুন দুটি, তাই balloons-এ s ঠিক আছে। কিন্তু big একটি adjective। English-এ adjective-এর plural হয় না, তাই bigs লেখা ভুল।",
+        "fix": "adjective একই রাখো, s শুধু noun-এ: Joy has two big balloons.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Rumi-র বাক্যে কোন শব্দটি adjective? Rumi wears a yellow dress.",
+            "options": [
+              {
+                "text": "Rumi",
+                "correct": false,
+                "feedback": "Rumi একজনের নাম, তাই এটি noun। কোন শব্দটি Rumi-র জামা কেমন তা বলছে, খোঁজো।"
+              },
+              {
+                "text": "wears",
+                "correct": false,
+                "feedback": "wears একটি কাজ, তাই এটি verb। জামাটি কেমন, তা কোন শব্দ বলছে?"
+              },
+              {
+                "text": "yellow",
+                "correct": true,
+                "feedback": "ঠিক! yellow বলছে Rumi-র জামাটি কেমন রঙের। এটি একটি adjective।"
+              },
+              {
+                "text": "dress",
+                "correct": false,
+                "feedback": "dress একটি জিনিসের নাম, তাই noun। এর আগের শব্দটি দেখো।"
+              }
+            ],
+            "explain": "যে শব্দ noun সম্পর্কে বলে জিনিসটি কেমন, তা adjective। রং বোঝায় এমন শব্দ adjective।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর পেনসিল নিয়ে লেখা কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Sumon has three longs pencils.",
+                "correct": false,
+                "feedback": "pencils ঠিক আছে, কিন্তু long একটি adjective। adjective-এর plural হয় না, তাই longs ভুল।"
+              },
+              {
+                "text": "Sumon has three pencils longs.",
+                "correct": false,
+                "feedback": "এখানে adjective noun-এর পরে চলে গেছে, আর তাতে s-ও বসেছে। adjective বসে noun-এর আগে, s ছাড়া।"
+              },
+              {
+                "text": "Sumon has three long pencils.",
+                "correct": true,
+                "feedback": "ঠিক! adjective long noun-এর আগে বসেছে, আর s শুধু pencils-এ।"
+              }
+            ],
+            "explain": "adjective-এর কোনো plural রূপ নেই: three long pencils।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan বলল: The soup is hot. এখানে hot শব্দটি কোন প্রশ্নের উত্তর দিচ্ছে?",
+            "options": [
+              {
+                "text": "Where?",
+                "correct": false,
+                "feedback": "Where? জায়গা জানতে চায়। hot কোনো জায়গা বোঝায় না, Hasan-এর স্যুপ কেমন তা বলে।"
+              },
+              {
+                "text": "What kind?",
+                "correct": true,
+                "feedback": "ঠিক! Hasan-এর স্যুপ কেমন? গরম। তাই hot একটি qualitative adjective।"
+              },
+              {
+                "text": "How many?",
+                "correct": false,
+                "feedback": "How many? সংখ্যা জানতে চায়। hot কোনো সংখ্যা নয়, স্যুপটি কেমন তা বলে।"
+              }
+            ],
+            "explain": "qualitative adjective what kind? প্রশ্নের উত্তর দেয়। এটি is-এর পরেও বসতে পারে: The soup is hot."
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি adjective আছে? Keya saw a tiny white kitten in a dark corner.",
+            "answer": "3",
+            "hint": "noun দুটি খোঁজো: kitten আর corner। তারপর দেখো প্রতিটি কেমন, তা কোন শব্দ বলছে।",
+            "explain": "adjective তিনটি: tiny আর white বলছে ছানাটি কেমন, আর dark বলছে কোণটি কেমন।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। Keya যে কোণে ছানাটি দেখল, সেই কোণটি কেমন ছিল? সেটিও একটি adjective।"
+              },
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত kitten বা corner-কেও গুনেছ। এগুলো noun, adjective নয়।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত দুটি a-ও গুনেছ। a একটি article, আমরা একে adjective হিসেবে গুনছি না। শুধু কেমন, তা বলা শব্দগুলো গোনো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni স্বাদের শব্দের একটি তালিকা লিখেছে, কিন্তু একটি শব্দ স্বাদ বোঝায় না। কোনটি?",
+            "options": [
+              {
+                "text": "sour",
+                "correct": false,
+                "feedback": "sour মানে টক। এটি স্বাদ বোঝায়, তাই Moni-র তালিকায় এটি ঠিক আছে।"
+              },
+              {
+                "text": "salty",
+                "correct": false,
+                "feedback": "salty মানে নোনতা। এটিও স্বাদ, তাই তালিকায় মানায়।"
+              },
+              {
+                "text": "spoon",
+                "correct": true,
+                "feedback": "ঠিক! spoon একটি জিনিসের নাম, মানে noun। Moni-র তালিকার বাকিগুলো স্বাদের adjective।"
+              },
+              {
+                "text": "sweet",
+                "correct": false,
+                "feedback": "sweet মানে মিষ্টি। এটি স্বাদ বোঝায়, তাই এটি তালিকায় মানায়।"
+              }
+            ],
+            "explain": "sweet, sour, salty স্বাদ বোঝায়, তাই qualitative adjective। spoon একটি noun।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "adjective (বিশেষণ) noun বা pronoun সম্পর্কে আরও কিছু বলে।",
+          "qualitative adjective what kind? প্রশ্নের উত্তর দেয়: red, tall, round, happy, sweet।",
+          "adjective বসে noun-এর আগে (a tall tree) অথবা is, are, was-এর পরে (The tree is tall)।",
+          "adjective-এর plural নেই: two tall trees, কখনো talls নয়।"
+        ]
+      }
+    }
+  ]
+}

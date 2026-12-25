@@ -1,0 +1,219 @@
+{
+  "title": "How Many and How Much",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "quantitative adjective কী, তা বলতে পারব।",
+          "নির্দিষ্ট (definite) আর অনির্দিষ্ট (indefinite) quantitative adjective আলাদা করতে পারব।",
+          "countable noun-এর সাথে many, few আর uncountable noun-এর সাথে much, little বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Class Four is planting trees today. Mr Karim brings ten small plants and some soil.\nArif digs the first hole, and Priya digs the second.\n\"We need enough water for all the plants,\" says Mr Karim.\nSabbir fills two buckets. There is little water left in the tank, so the children use it carefully.\nSeveral children carry soil. A few plants look weak, but many are strong and green. By noon, all the plants are in the ground."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু adjective বলে জিনিসটি কতগুলো বা কতটা। এরা How many? বা How much? প্রশ্নের উত্তর দেয়। এদের বলে quantitative adjective (সংখ্যাবাচক বা পরিমাণবাচক বিশেষণ)।\ndefinite (নির্দিষ্ট): ঠিক কতগুলো বা কততম, তা বলে। one, two, ten, first, second, third। যেমন: ten small plants, the first hole।\nindefinite (অনির্দিষ্ট): ঠিক সংখ্যা বলে না। some, any, all, several, few, many, much, little, enough, no। যেমন: some soil, several children, enough water।\nমনে রাখো: a few মানে কয়েকটি আছে, কিন্তু few মানে প্রায় নেই। a little আর little-ও এভাবে আলাদা।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "quantitative adjective দুটি খুঁজে বলো কোনটি definite আর কোনটি indefinite: Priya has three kites and some string.",
+        "steps": [
+          {
+            "text": "noun দুটি খুঁজি: kites আর string।"
+          },
+          {
+            "text": "How many kites? তিনটি। ঠিক সংখ্যা বলছে, তাই three একটি definite adjective।",
+            "math": "three kites"
+          },
+          {
+            "text": "How much string? কিছুটা। ঠিক পরিমাণ বলছে না, তাই some একটি indefinite adjective।",
+            "math": "some string"
+          }
+        ],
+        "answer": "three (definite), some (indefinite)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দ্বিতীয় ইউনিটে আমরা countable আর uncountable noun শিখেছি। এখানে সেটি কাজে লাগবে।\nmany আর few বসে countable plural noun-এর আগে: many plants, few birds।\nmuch আর little বসে uncountable noun-এর আগে: much time, little water।\nsome, any, all, enough আর no দুই রকম noun-এর সাথেই বসে: some plants, some soil; enough buckets, enough water।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে many না much বসবে? Dipu does not have ___ time today.",
+        "steps": [
+          {
+            "text": "noun-টি দেখি: time।",
+            "math": "time"
+          },
+          {
+            "text": "সময় কি এক, দুই করে গোনা যায়? না, তাই time একটি uncountable noun।"
+          },
+          {
+            "text": "uncountable noun-এর আগে much বসে।",
+            "math": "much time"
+          }
+        ],
+        "answer": "Dipu does not have much time today.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: There are much birds on the roof.",
+        "why": "birds গোনা যায়: one bird, two birds। গোনা যায় এমন plural noun-এর আগে much বসে না।",
+        "fix": "countable noun-এর আগে many বসাও: There are many birds on the roof.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Shapla-র বাক্যে quantitative adjective কোনটি? Shapla bought five eggs at the market.",
+            "options": [
+              {
+                "text": "Shapla",
+                "correct": false,
+                "feedback": "Shapla একজনের নাম, তাই noun। কতগুলো ডিম, তা কোন শব্দ বলছে?"
+              },
+              {
+                "text": "bought",
+                "correct": false,
+                "feedback": "bought একটি কাজ, মানে verb। Shapla কতগুলো ডিম কিনল, সেই শব্দ খোঁজো।"
+              },
+              {
+                "text": "market",
+                "correct": false,
+                "feedback": "market একটি জায়গার নাম, তাই noun। এটি সংখ্যা বলে না।"
+              },
+              {
+                "text": "five",
+                "correct": true,
+                "feedback": "ঠিক! How many eggs? five। Shapla-র ডিমের সংখ্যা বলছে, তাই five একটি quantitative adjective।"
+              }
+            ],
+            "explain": "How many? প্রশ্নের উত্তর দেয় এমন শব্দ quantitative adjective। five ঠিক সংখ্যা বলে, তাই এটি definite।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul-এর মা বলছেন সারা সপ্তাহের চাল ঘরে আছে। ফাঁকা ঘরে কোনটি বসবে? We have ___ rice for the whole week.",
+            "options": [
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "rice গোনা যায় না, তাই এটি uncountable। many বসে শুধু গোনা যায় এমন plural noun-এর আগে।"
+              },
+              {
+                "text": "enough",
+                "correct": true,
+                "feedback": "ঠিক! enough মানে যতটা দরকার ততটা। এটি uncountable noun rice-এর সাথে বসে।"
+              },
+              {
+                "text": "several",
+                "correct": false,
+                "feedback": "several মানে কয়েকটি, এটি গোনা যায় এমন জিনিসের জন্য। rice গোনা যায় না।"
+              }
+            ],
+            "explain": "enough, some, all, no দুই রকম noun-এর সাথে বসে। many আর several শুধু countable plural noun-এর সাথে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik চারটি শব্দ লিখেছে। কোনটি নির্দিষ্ট ক্রম বা সংখ্যা বোঝায়, মানে definite quantitative adjective?",
+            "options": [
+              {
+                "text": "some",
+                "correct": false,
+                "feedback": "some মানে কিছু। ঠিক কতগুলো, তা বলে না, তাই এটি indefinite।"
+              },
+              {
+                "text": "several",
+                "correct": false,
+                "feedback": "several মানে কয়েকটি। ঠিক সংখ্যা জানা যায় না, তাই এটি indefinite।"
+              },
+              {
+                "text": "second",
+                "correct": true,
+                "feedback": "ঠিক! second মানে দ্বিতীয়। এটি নির্দিষ্ট ক্রম বলে, তাই definite।"
+              },
+              {
+                "text": "few",
+                "correct": false,
+                "feedback": "few মানে অল্প কয়েকটি। ঠিক সংখ্যা বলে না, তাই এটি indefinite।"
+              }
+            ],
+            "explain": "one, ten, first, second-এর মতো শব্দ ঠিক সংখ্যা বা ক্রম বলে, তাই definite।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি quantitative adjective আছে? Toma has two brothers, many books and a little money.",
+            "answer": "3",
+            "hint": "প্রতিটি noun-এর আগে দেখো: কতগুলো বা কতটা, তা কোন শব্দ বলছে?",
+            "explain": "তিনটি: two (brothers), many (books) আর little (money)।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "little বাদ পড়েছে। a little money-তে little বলছে Toma-র টাকা কতটা।"
+              },
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত a-কেও গুনেছ। a একটি article, এখানে কাজের শব্দ little।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র গ্লাসে সামান্য পানি আছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "There is few water in the glass.",
+                "correct": false,
+                "feedback": "water গোনা যায় না। few বসে গোনা যায় এমন জিনিসের সাথে।"
+              },
+              {
+                "text": "There is little water in the glass.",
+                "correct": true,
+                "feedback": "ঠিক! water uncountable, তাই অল্প বোঝাতে little।"
+              },
+              {
+                "text": "There are much water in the glass.",
+                "correct": false,
+                "feedback": "water uncountable, তাই are নয় is বসবে। আর Lima-র গ্লাসে পানি সামান্য, অনেক নয়।"
+              }
+            ],
+            "explain": "uncountable noun-এর আগে অল্প বোঝাতে little, অনেক বোঝাতে much।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "quantitative adjective বলে কতগুলো বা কতটা: How many? How much?",
+          "definite: one, ten, first, second; indefinite: some, any, all, several, few, many, much, little, enough, no।",
+          "many আর few গোনা যায় এমন plural noun-এর সাথে; much আর little গোনা যায় না এমন noun-এর সাথে।",
+          "some, all, enough, no দুই রকম noun-এর সাথেই বসে।"
+        ]
+      }
+    }
+  ]
+}

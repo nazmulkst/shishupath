@@ -1,0 +1,122 @@
+{
+  "title": "Unit 13 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই কথায় interjection-টি কোন অনুভূতি বোঝায়? Ugh! This milk smells bad.",
+            "options": [
+              {
+                "text": "আনন্দ",
+                "correct": false,
+                "feedback": "Ugh আনন্দের শব্দ নয়। দুধে খারাপ গন্ধ পেলে কেউ খুশি হয় না।"
+              },
+              {
+                "text": "ঘৃণা বা বিরক্তি",
+                "correct": true,
+                "feedback": "ঠিক! খারাপ গন্ধে বিরক্ত হয়ে আমরা বলি Ugh!"
+              },
+              {
+                "text": "প্রশংসা",
+                "correct": false,
+                "feedback": "প্রশংসা করতে বলি Well done বা Bravo। নষ্ট দুধের প্রশংসা কেউ করে না।"
+              }
+            ],
+            "explain": "Ugh ঘৃণা বা বিরক্তি বোঝায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla পরীক্ষার ফল নিয়ে খুব চিন্তায় ছিল। পরে দেখল সে ভালোভাবে পাশ করেছে। মনের ভার নেমে গেলে Shapla-র মুখে কোন শব্দটি সবচেয়ে মানায়?",
+            "options": [
+              {
+                "text": "Ouch!",
+                "correct": false,
+                "feedback": "Ouch ব্যথার শব্দ। Shapla কোথাও ব্যথা পায়নি।"
+              },
+              {
+                "text": "Ugh!",
+                "correct": false,
+                "feedback": "Ugh বিরক্তি বোঝায়। পাশ করে Shapla বিরক্ত হয়নি।"
+              },
+              {
+                "text": "Hey!",
+                "correct": false,
+                "feedback": "Hey দিয়ে কাউকে ডাকি। Shapla এখানে কাউকে ডাকছে না।"
+              },
+              {
+                "text": "Phew!",
+                "correct": true,
+                "feedback": "ঠিক! দুশ্চিন্তা কেটে গেলে Shapla স্বস্তিতে বলবে Phew!"
+              }
+            ],
+            "explain": "দুশ্চিন্তা বা কষ্টের পরে স্বস্তি পেলে বলি Phew!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila বাজারে বিশাল একটি কাঁঠাল দেখল। কোন লেখাটি পুরোপুরি ঠিক?",
+            "options": [
+              {
+                "text": "Oh, what a big jackfruit!",
+                "correct": true,
+                "feedback": "ঠিক! Oh-এর পরে comma, বাক্য চলেছে, আর শেষে !"
+              },
+              {
+                "text": "Oh! what a big jackfruit.",
+                "correct": false,
+                "feedback": "Oh-এর পরে ! দিলে নতুন বাক্য শুরু হয়, তাই What-এর W capital হবে। আর Nila অবাক, তাই শেষেও ! মানায়।"
+              },
+              {
+                "text": "Oh what a big jackfruit",
+                "correct": false,
+                "feedback": "Oh-এর পরে কোনো চিহ্ন নেই, শেষেও নেই। Nila-র অবাক হওয়া বোঝাতে comma আর ! দরকার।"
+              }
+            ],
+            "explain": "interjection-এর পরে comma দিয়ে বাক্য চালালে ! বসে বাক্যের শেষে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Ratul-এর ঘুড়ির এই ছোট গল্পে কয়টি interjection আছে? Oh no! My kite is torn. Hey, Dipu, can you fix it? Dipu fixed it in five minutes. Bravo! Hurray! It flies again.",
+            "answer": "4",
+            "hint": "যে শব্দ বা শব্দগুচ্ছ হঠাৎ অনুভূতি বোঝায় বা কাউকে ডাকে, তা গোনো। দুটি শব্দ মিলেও একটি interjection হতে পারে।",
+            "explain": "Oh no (দুঃখ), Hey (ডাকা), Bravo (প্রশংসা) আর Hurray (আনন্দ), মোট ৪টি।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "Oh no দুটি শব্দ হলেও মিলে একটি interjection। তাকে দুবার গুনো না।"
+              },
+              {
+                "value": "3",
+                "feedback": "Hey-এর পরে comma আছে, ! নেই। তবু Ratul এখানে Dipu-কে ডাকছে, তাই Hey-ও interjection।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif খেলার মাঠে বন্ধু Joy-কে ডাকতে চায়, আবার শিক্ষক Mr Karim-এর কাছে একটি প্রশ্নও করতে চায়। কোন জোড়াটি ঠিক?",
+            "options": [
+              {
+                "text": "দুজনকেই বলবে Hey!",
+                "correct": false,
+                "feedback": "Hey বন্ধুকে বলা যায়, কিন্তু শিক্ষককে Hey বললে Arif-এর কথা অভদ্র শোনাবে।"
+              },
+              {
+                "text": "Joy-কে বলবে Hey, Joy! আর শিক্ষককে বলবে Excuse me, Mr Karim.",
+                "correct": true,
+                "feedback": "ঠিক! বন্ধুকে Hey চলে, শিক্ষককে Arif নম্রভাবে বলবে Excuse me।"
+              },
+              {
+                "text": "Joy-কে বলবে Excuse me আর শিক্ষককে বলবে Hey, Mr Karim!",
+                "correct": false,
+                "feedback": "উল্টো হয়ে গেছে। Hey শিক্ষককে বলা ভদ্র নয়। Arif বন্ধুকে Hey বলতে পারে।"
+              }
+            ],
+            "explain": "Hey বন্ধুদের জন্য। শিক্ষক বা বড়দের মনোযোগ চাইলে বলি Excuse me।"
+          }
+        ]
+      }
+    }
+  ]
+}

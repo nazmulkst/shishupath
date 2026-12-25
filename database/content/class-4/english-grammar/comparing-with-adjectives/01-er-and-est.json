@@ -1,0 +1,209 @@
+{
+  "title": "Tall, Taller, Tallest",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "adjective-এর তিনটি degree চিনতে পারব: positive, comparative আর superlative।",
+          "দুটির তুলনায় -er আর than, অনেকের মধ্যে সবচেয়ে বোঝাতে the আর -est বসাতে পারব।",
+          "-er আর -est যোগ করার সময় বানানের নিয়ম মানতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Anik, Joy and Ratul stand in a line for a photo. Anik is tall. Joy is taller than Anik. Ratul is the tallest of the three boys.\nThen they look at their mangoes. Anik's mango is big, and Joy's mango is bigger. But Ratul's mango is the biggest.\n\"Mine is the sweetest!\" says Anik with a smile.\nIt is a hot day, and the afternoon is hotter than the morning. The boys sit in the shade and feel happier."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "adjective দিয়ে আমরা জিনিসের তুলনা করতে পারি। তুলনার তিনটি ধাপ আছে। এদের বলে degree of comparison (তুলনার মাত্রা)।\npositive degree: একটি জিনিসের কথা, কোনো তুলনা নেই। Anik is tall.\ncomparative degree: দুটি জিনিসের তুলনা, সাথে than। Joy is taller than Anik.\nsuperlative degree: দুইয়ের বেশির মধ্যে সবচেয়ে, আগে the, পরে প্রায়ই of বা in। Ratul is the tallest of the three boys. Ratul is the tallest in the class.\nছোট adjective-এ comparative-এর জন্য -er আর superlative-এর জন্য -est যোগ করি: tall, taller, tallest; small, smaller, smallest।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "-er আর -est যোগ করার সময় বানানের তিনটি নিয়ম মনে রাখো।\nশেষে e থাকলে শুধু -r আর -st: large, larger, largest; nice, nicer, nicest।\nশেষে consonant-এর পরে y থাকলে y বদলে i হয়: happy, happier, happiest; easy, easier, easiest; heavy, heavier, heaviest।\nছোট শব্দের শেষে একটি vowel আর তারপর একটি consonant থাকলে শেষ অক্ষরটি দুবার লিখি: big, bigger, biggest; hot, hotter, hottest; thin, thinner, thinnest; sad, sadder, saddest। তবে শেষে w থাকলে দুবার লিখি না: new, newer, newest; few, fewer, fewest।\nবাকিগুলোতে সোজা যোগ করি: long, longer, longest; cold, colder, coldest।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বন্ধনীর শব্দের ঠিক রূপ বসাও: Shapla's room is ___ than Keya's room. (large)",
+        "steps": [
+          {
+            "text": "দুটি ঘরের তুলনা হচ্ছে, আর পরে than আছে। তাই comparative লাগবে।"
+          },
+          {
+            "text": "large-এর শেষে e আছে, তাই শুধু -r যোগ করি।",
+            "math": "larger"
+          },
+          {
+            "text": "বাক্যে বসাই।",
+            "math": "Shapla's room is larger than Keya's room."
+          }
+        ],
+        "answer": "Shapla's room is larger than Keya's room.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বন্ধনীর শব্দের ঠিক রূপ বসাও: In Bangladesh, January is often the ___ month of the year. (cold)",
+        "steps": [
+          {
+            "text": "বছরের বারোটি মাসের মধ্যে সবচেয়ে ঠান্ডা মাসের কথা। দুইয়ের বেশির মধ্যে সবচেয়ে, তাই superlative।"
+          },
+          {
+            "text": "cold-এ বানানের কোনো বদল নেই, সোজা -est যোগ করি।",
+            "math": "coldest"
+          },
+          {
+            "text": "আগে the আছে, বাক্যটি সম্পূর্ণ করি।",
+            "math": "January is often the coldest month of the year."
+          }
+        ],
+        "answer": "In Bangladesh, January is often the coldest month of the year.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Today is hoter than yesterday.",
+        "why": "hot ছোট শব্দ, শেষে একটি vowel (o) আর একটি consonant (t)। এমন শব্দে -er যোগ করার আগে শেষ অক্ষরটি দুবার লিখতে হয়।",
+        "fix": "t দুবার লেখো: Today is hotter than yesterday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Bithi আর Tisha-র ফিতা মাপা হলো। ফাঁকা ঘরে কোনটি বসবে? Bithi's ribbon is ___ than Tisha's ribbon. (long)",
+            "options": [
+              {
+                "text": "long",
+                "correct": false,
+                "feedback": "long শুধু একটি জিনিসের কথা বলে। এখানে Bithi আর Tisha-র দুটি ফিতার তুলনা, সাথে than আছে।"
+              },
+              {
+                "text": "longer",
+                "correct": true,
+                "feedback": "ঠিক! দুটি ফিতার তুলনা আর than, তাই comparative longer।"
+              },
+              {
+                "text": "longest",
+                "correct": false,
+                "feedback": "longest বসে দুইয়ের বেশির মধ্যে সবচেয়ে বোঝাতে, আগে the লাগে। এখানে শুধু Bithi আর Tisha-র দুটি ফিতা।"
+              }
+            ],
+            "explain": "দুটি জিনিসের তুলনায় comparative (-er) আর than।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu-র জন্মদিন ছিল তার বছরের সবচেয়ে আনন্দের দিন। ফাঁকা ঘরে কোনটি বসবে? It was the ___ day of the year for Babu.",
+            "options": [
+              {
+                "text": "happyest",
+                "correct": false,
+                "feedback": "happy-র শেষে consonant-এর পরে y আছে। -est যোগ করার আগে y বদলে i হয়।"
+              },
+              {
+                "text": "happier",
+                "correct": false,
+                "feedback": "happier দুটির তুলনায় বসে। Babu-র কাছে বছরের সব দিনের মধ্যে সবচেয়ে আনন্দের দিন, তাই superlative লাগবে।"
+              },
+              {
+                "text": "happiest",
+                "correct": true,
+                "feedback": "ঠিক! সব দিনের মধ্যে সবচেয়ে, তাই superlative, আর y বদলে i: happiest।"
+              }
+            ],
+            "explain": "consonant-এর পরে y থাকলে y বদলে i হয়: happy, happier, happiest।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir খাতায় big শব্দের comparative লিখছে। কোন বানানটি ঠিক?",
+            "options": [
+              {
+                "text": "biger",
+                "correct": false,
+                "feedback": "big-এর শেষে একটি vowel (i) আর একটি consonant (g)। তাই Sabbir-কে g দুবার লিখতে হবে।"
+              },
+              {
+                "text": "bigger",
+                "correct": true,
+                "feedback": "ঠিক! শেষের g দুবার লিখে -er: bigger।"
+              },
+              {
+                "text": "bigest",
+                "correct": false,
+                "feedback": "এটি superlative-এর ভুল বানান। Sabbir-এর লাগবে comparative, আর g দুবার লিখতে হবে।"
+              }
+            ],
+            "explain": "ছোট শব্দের শেষে একটি vowel আর একটি consonant থাকলে শেষ অক্ষর দুবার: big, bigger, biggest।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla, Moni আর Lima তিন বোন। Moni বয়সে সবার ছোট। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Moni is younger of the three girls.",
+                "correct": false,
+                "feedback": "তিনজনের মধ্যে সবচেয়ে, তাই comparative নয়, superlative লাগবে, আগে the।"
+              },
+              {
+                "text": "Moni is the youngest of the three girls.",
+                "correct": true,
+                "feedback": "ঠিক! তিনজনের মধ্যে Moni সবচেয়ে ছোট: the youngest of the three girls।"
+              },
+              {
+                "text": "Moni is the youngest than the three girls.",
+                "correct": false,
+                "feedback": "youngest ঠিক আছে, কিন্তু superlative-এর পরে than বসে না। এখানে of বসবে।"
+              }
+            ],
+            "explain": "superlative-এর আগে the, আর পরে of বা in: the youngest of the three girls।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি comparative degree-র adjective আছে? Jamal's bag is heavier than mine. His shoes are newer, and his pencil is the longest in the class.",
+            "answer": "2",
+            "hint": "-er শেষ হওয়া adjective খোঁজো। -est শেষ হওয়াটি superlative।",
+            "explain": "দুটি: heavier আর newer। longest একটি superlative, তাই গোনা হবে না।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "তুমি সম্ভবত longest-ও গুনেছ। longest superlative, comparative নয়।"
+              },
+              {
+                "value": "1",
+                "feedback": "একটি বাদ পড়েছে। Jamal-এর জুতা নিয়ে বাক্যটিতেও একটি -er শব্দ আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "positive: একটি জিনিস (tall); comparative: দুটির তুলনা, সাথে than (taller than); superlative: সবচেয়ে, আগে the (the tallest)।",
+          "শেষে e থাকলে -r, -st: larger, largest।",
+          "consonant-এর পরে y থাকলে y বদলে i: happier, happiest।",
+          "একটি vowel আর একটি consonant-এ শেষ হলে শেষ অক্ষর দুবার: bigger, hotter, thinnest।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "title": "After the Preposition",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "preposition-এর object খুঁজে বের করতে পারব।",
+          "preposition-এর পরে pronoun-এর ঠিক রূপ, যেমন me, us, them, বসাতে পারব।",
+          "একই শব্দ কখন preposition আর কখন adverb, তা চিনতে পারব, আর afraid of, good at-এর মতো জোড়া শব্দ ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila: Joy, can you come with me to the library?\nJoy: Yes, but wait for me. I am looking for my pen.\nNila: It is under your book!\nJoy: Oh, thanks. Are you afraid of the dogs near the library?\nNila: No, they are friendly. They are fond of children. Ms Dola brings biscuits for them.\nJoy: You are good at maths. Will you help me with my sums?\nNila: Of course. Let us go up the stairs and sit down.\nJoy: I always depend on you, Nila. But this is just between you and me!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "preposition-এর পরে যে noun বা pronoun বসে, তাকে বলে preposition-এর object।\nobject খুঁজতে preposition-এর পরে প্রশ্ন করো: কী? বা কাকে?\nunder your book: under কিসের? book। তাই object হলো book।\nwith me: with কার সাথে? me।\npreposition-এর পরে pronoun বসলে তার object রূপ বসে:\nI → me, we → us, he → him, she → her, they → them (you আর it একই থাকে)\nযেমন: with me, for them, between you and me।\nbetween you and I নয়, বলি between you and me।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে ঠিক pronoun বসাও। মা তোমার আর Rumi-র জন্য কেক বানালেন। তুমি নিজে কথাটি বলছ: Mother made a cake for ___.",
+        "steps": [
+          {
+            "text": "ফাঁকা ঘর for-এর পরে। preposition-এর পরে pronoun-এর object রূপ বসে।"
+          },
+          {
+            "text": "তুমি আর Rumi মিলে আমরা, মানে we। we-এর object রূপ us।",
+            "math": "Mother made a cake for us."
+          }
+        ],
+        "answer": "Mother made a cake for us.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "preposition আর তার object খুঁজে বের করো: Babu sat beside his grandmother.",
+        "steps": [
+          {
+            "text": "কোন শব্দ বলে Babu কোথায় বসল? beside, মানে পাশে। এটি preposition।",
+            "math": "beside"
+          },
+          {
+            "text": "beside কার? his grandmother। মূল শব্দটি grandmother।",
+            "math": "beside his grandmother"
+          }
+        ],
+        "answer": "preposition: beside, object: grandmother",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একই শব্দ কখনো preposition, কখনো adverb (ক্রিয়া-বিশেষণ)।\nপরে object থাকলে preposition: He climbed up the tree. (up কিসের? the tree)\nপরে object না থাকলে adverb: Please stand up. (up-এর পরে কোনো noun নেই)\nকিছু শব্দের পরে সবসময় একটি নির্দিষ্ট preposition বসে। এগুলো জোড়ায় মনে রাখো:\nafraid of (ভয় পাওয়া): afraid of the dark\ngood at (কিছুতে ভালো): good at maths\nfond of (পছন্দ করা): fond of children\nlisten to (শোনা): listen to me\nwait for (অপেক্ষা করা): wait for me\ndepend on (নির্ভর করা): depend on you",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: This secret is between you and I.",
+        "why": "between একটি preposition। এর পরের pronoun হলো তার object, তাই I নয়, object রূপ me বসবে।",
+        "fix": "লেখো: This secret is between you and me.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Shapla's cousins live in Sylhet. She often writes letters to ___.",
+            "options": [
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "they বসে বাক্যের শুরুতে, যখন cousins নিজেরা কাজ করে। to-এর পরে object রূপ লাগে।"
+              },
+              {
+                "text": "them",
+                "correct": true,
+                "feedback": "ঠিক! to একটি preposition, তাই they হয় them: Shapla writes letters to them."
+              },
+              {
+                "text": "their",
+                "correct": false,
+                "feedback": "their বসে কোনো জিনিসের আগে, যেমন their house। Shapla-র বাক্যে to-এর পরে আর কিছু নেই।"
+              }
+            ],
+            "explain": "preposition-এর পরে pronoun-এর object রূপ বসে: to them।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে preposition-এর object কোনটি? The cat is hiding under the old sofa.",
+            "options": [
+              {
+                "text": "hiding",
+                "correct": false,
+                "feedback": "hiding কাজ বোঝায়। object আসে preposition-এর পরে।"
+              },
+              {
+                "text": "under",
+                "correct": false,
+                "feedback": "under নিজেই preposition। under কিসের, সেটিই তার object।"
+              },
+              {
+                "text": "sofa",
+                "correct": true,
+                "feedback": "ঠিক! under কিসের? the old sofa। মূল শব্দ sofa।"
+              }
+            ],
+            "explain": "preposition-এর পরে প্রশ্ন করো কী বা কাকে; উত্তরই object।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে up একটি adverb, মানে up-এর পরে কোনো object নেই?",
+            "options": [
+              {
+                "text": "Hasan ran up the hill.",
+                "correct": false,
+                "feedback": "এখানে up-এর পরে the hill আছে, তাই up এখানে preposition।"
+              },
+              {
+                "text": "Hasan carried the box up the stairs.",
+                "correct": false,
+                "feedback": "up-এর পরে the stairs আছে, এটি তার object। তাই up এখানে preposition।"
+              },
+              {
+                "text": "Please wake up, Hasan.",
+                "correct": true,
+                "feedback": "ঠিক! up-এর পরে কোনো object নেই, Hasan শুধু ডাকা নাম। তাই up এখানে adverb।"
+              }
+            ],
+            "explain": "পরে object থাকলে preposition, না থাকলে adverb।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Priya is very good ___ drawing.",
+            "options": [
+              {
+                "text": "of",
+                "correct": false,
+                "feedback": "of বসে afraid of বা fond of-এ। good-এর সাথে অন্য preposition বসে।"
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "on বসে depend on-এ। Priya-র বাক্যে good-এর সাথে জোড়া অন্যটি।"
+              },
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "ঠিক! কোনো কাজে ভালো হলে বলি good at: good at drawing."
+              }
+            ],
+            "explain": "জোড়াটি মনে রাখো: good at।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Sumon is afraid ___ thunder.",
+            "options": [
+              {
+                "text": "of",
+                "correct": true,
+                "feedback": "ঠিক! ভয় পাওয়া বোঝাতে afraid of।"
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "at বসে good at-এ। afraid-এর সাথে অন্য preposition বসে।"
+              },
+              {
+                "text": "from",
+                "correct": false,
+                "feedback": "from বসে কোথা থেকে বোঝাতে। Sumon-এর বাক্যে afraid-এর জোড়া অন্যটি।"
+              }
+            ],
+            "explain": "জোড়াটি মনে রাখো: afraid of।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola Keya-কে মন দিয়ে শুনতে বলছেন। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Keya, please listen me.",
+                "correct": false,
+                "feedback": "listen-এর পরে to বসে। to ছাড়া Keya-কে বলা বাক্যটি ভুল হয়।"
+              },
+              {
+                "text": "Keya, please listen to I.",
+                "correct": false,
+                "feedback": "to একটি preposition, তাই I নয়, object রূপ me বসবে।"
+              },
+              {
+                "text": "Keya, please listen to me.",
+                "correct": true,
+                "feedback": "ঠিক! listen to, আর to-এর পরে me।"
+              }
+            ],
+            "explain": "জোড়াটি listen to; preposition-এর পরে me, I নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "preposition-এর পরের noun বা pronoun হলো তার object: on the table-এ object table।",
+          "preposition-এর পরে pronoun-এর object রূপ: with me, for them, between you and me।",
+          "পরে object থাকলে শব্দটি preposition (up the tree), না থাকলে adverb (stand up)।",
+          "জোড়ায় মনে রাখো: afraid of, good at, fond of, listen to, wait for, depend on।"
+        ]
+      }
+    }
+  ]
+}

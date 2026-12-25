@@ -1,0 +1,231 @@
+{
+  "title": "When and Which Way",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "সময় বোঝাতে at, on আর in ঠিক জায়গায় বসাতে পারব।",
+          "before, after, during, since আর for দিয়ে সময়ের কথা বলতে পারব।",
+          "to, from, into, out of, across, through, along, up, down, over আর towards দিয়ে কোন দিকে যাচ্ছে, তা বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Friday, Jamal's family went to the river. They left home at seven o'clock in the morning. The bus went along the main road and over a small bridge. After an hour, they got off and walked towards the river.\nJamal ran down the bank and stepped into a small boat. The boatman rowed them across the river. In the afternoon, they walked through a mango garden. During the trip, Jamal took many photos. They came back from the village before sunset and reached home at night."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "preposition সময়ও বোঝায়।\nat: ঘড়ির সময়ে আর কয়েকটি বাঁধা কথায় (at seven o'clock, at noon, at night)\non: দিন আর তারিখে (on Friday, on 16 December, on my birthday)\nin: মাস, বছর, ঋতু আর দিনের অংশে (in June, in 2025, in winter, in the morning, in the afternoon)\nমনে রাখো: in the morning, কিন্তু at night।\nদিনের নাম সাথে থাকলে on বসে: on Sunday morning, on Friday evening।\nbefore: আগে (before sunset)\nafter: পরে (after an hour)\nduring: কোনো কিছু চলার সময়ে (during the trip)\nfor: কতক্ষণ ধরে (for two hours, for three days)\nsince: কখন থেকে (since Monday, since eight o'clock)\nsince আর for প্রায়ই present perfect-এর সাথে বসে: I have lived here since 2020. I have lived here for five years.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে at, on বা in বসাও: The fair opens ___ ten o'clock ___ Sunday and closes ___ the evening.",
+        "steps": [
+          {
+            "text": "ten o'clock ঘড়ির সময়, তাই at।",
+            "math": "at ten o'clock"
+          },
+          {
+            "text": "Sunday একটি দিন, তাই on।",
+            "math": "on Sunday"
+          },
+          {
+            "text": "the evening দিনের একটি অংশ, তাই in।",
+            "math": "The fair opens at ten o'clock on Sunday and closes in the evening."
+          }
+        ],
+        "answer": "The fair opens at ten o'clock on Sunday and closes in the evening.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "since না for? Ratul has waited at the bus stop ___ twenty minutes.",
+        "steps": [
+          {
+            "text": "twenty minutes কি শুরুর সময়, না কতক্ষণ? এটি কতক্ষণ ধরে।"
+          },
+          {
+            "text": "কতক্ষণ ধরে বোঝাতে for বসে।",
+            "math": "Ratul has waited at the bus stop for twenty minutes."
+          },
+          {
+            "text": "শুরুর সময় বললে since বসত: Ratul has waited at the bus stop since ten o'clock."
+          }
+        ],
+        "answer": "Ratul has waited at the bus stop for twenty minutes.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু preposition বলে কেউ বা কিছু কোন দিকে যাচ্ছে:\nto: কোনো জায়গার দিকে, সেখানে পৌঁছে (went to the river)\nfrom: কোনো জায়গা থেকে (came back from the village)\ninto: বাইরে থেকে ভেতরে (stepped into a small boat)\nout of: ভেতর থেকে বাইরে (ran out of the room)\nacross: এক পাশ থেকে অন্য পাশে (across the river)\nthrough: ভেতর দিয়ে এপার থেকে ওপার (through a mango garden)\nalong: লম্বা কিছুর পাশ ধরে (along the main road)\nup: ওপরের দিকে (up the stairs)\ndown: নিচের দিকে (down the bank)\nover: ওপর দিয়ে (over a small bridge)\ntowards: কোনো কিছুর দিকে (walked towards the river)\nto আর towards-এর পার্থক্য: to বললে বোঝায় সেখানে পৌঁছেছে; towards বললে শুধু সেদিকে যাচ্ছে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I will visit Grandmother in Friday.",
+        "why": "Friday একটি দিন। দিনের আগে in নয়, on বসে। in বসে মাস, বছর আর ঋতুর আগে।",
+        "fix": "লেখো: I will visit Grandmother on Friday.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Lima's birthday is ___ July.",
+            "options": [
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "on বসে দিন বা তারিখের আগে। July একটি মাস, তাই Lima-র বাক্যে এটি বসবে না।"
+              },
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "ঠিক! মাসের আগে in: in July."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "at বসে ঘড়ির সময়ে, যেমন at six o'clock। July একটি মাস।"
+              }
+            ],
+            "explain": "মাস, বছর আর ঋতুর আগে in বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Owls hunt for food ___ night.",
+            "options": [
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "in the morning বলি, কিন্তু night-এর আগে বসে অন্য একটি preposition।"
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "on বসে দিন বা তারিখের আগে, যেমন on Monday।"
+              },
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "ঠিক! বাঁধা কথা: at night।"
+              }
+            ],
+            "explain": "মনে রাখো: in the morning, in the evening, কিন্তু at night।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir নদীর এক পাড় থেকে সাঁতরে অন্য পাড়ে গেল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Sabbir swam across the river.",
+                "correct": true,
+                "feedback": "ঠিক! এক পাশ থেকে অন্য পাশে যাওয়া মানে across।"
+              },
+              {
+                "text": "Sabbir swam along the river.",
+                "correct": false,
+                "feedback": "along মানে নদীর লম্বা দিক ধরে সাঁতার। তাতে Sabbir অন্য পাড়ে পৌঁছায় না।"
+              },
+              {
+                "text": "Sabbir swam into the river.",
+                "correct": false,
+                "feedback": "into মানে বাইরে থেকে ভেতরে যাওয়া। Sabbir তো পার হয়ে অন্য পাড়ে গেছে।"
+              }
+            ],
+            "explain": "এক পাশ থেকে অন্য পাশে যাওয়া বোঝাতে across বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Grandfather has been ill ___ three days.",
+            "options": [
+              {
+                "text": "since",
+                "correct": false,
+                "feedback": "since বসে শুরুর সময়ের আগে, যেমন since Monday। three days হলো কতক্ষণ, মানে সময়ের দৈর্ঘ্য।"
+              },
+              {
+                "text": "for",
+                "correct": true,
+                "feedback": "ঠিক! কতদিন ধরে, তা বোঝাতে for: for three days."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "at বসে ঘড়ির সময়ে। এখানে Grandfather কতদিন ধরে অসুস্থ, সেই কথা।"
+              }
+            ],
+            "explain": "কতক্ষণ ধরে বোঝাতে for, কখন থেকে বোঝাতে since।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Please do not talk ___ the exam.",
+            "options": [
+              {
+                "text": "across",
+                "correct": false,
+                "feedback": "across দিক বোঝায়, এক পাশ থেকে অন্য পাশে। এখানে সময়ের কথা।"
+              },
+              {
+                "text": "since",
+                "correct": false,
+                "feedback": "since বলে কখন থেকে কিছু চলছে। এখানে বলা হচ্ছে পরীক্ষা চলার সময়ে।"
+              },
+              {
+                "text": "during",
+                "correct": true,
+                "feedback": "ঠিক! পরীক্ষা চলার সময়ে বোঝাতে during।"
+              }
+            ],
+            "explain": "কোনো কিছু চলার সময়ে বোঝাতে during বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি preposition আছে? The children ran out of the classroom, across the field and towards the pond.",
+            "answer": "3",
+            "hint": "দিক বোঝানো শব্দগুলো খোঁজো। দুটি শব্দ মিলে একটি preposition হতে পারে।",
+            "explain": "out of, across আর towards, মোট ৩টি। out of দুটি শব্দ, কিন্তু একটি preposition।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "out of দুটি শব্দ হলেও মিলে একটি preposition। একে একবার গোনো।"
+              },
+              {
+                "value": "2",
+                "feedback": "out of-কেও গোনো। এটি বলে শিশুরা ঘরের ভেতর থেকে বাইরে গেল।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "ঘড়ির সময়ে at, দিন আর তারিখে on, মাস, বছর, ঋতু আর দিনের অংশে in; কিন্তু at night।",
+          "before আগে, after পরে, during চলার সময়ে।",
+          "for কতক্ষণ ধরে, since কখন থেকে।",
+          "দিক বোঝাতে to, from, into, out of, across, through, along, up, down, over, towards।"
+        ]
+      }
+    }
+  ]
+}

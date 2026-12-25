@@ -1,0 +1,203 @@
+{
+  "title": "Using Interjections Well",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "পরিস্থিতি বুঝে মানানসই interjection বেছে নিতে পারব।",
+          "interjection-এর পরে ! আর comma ঠিক জায়গায় বসাতে পারব।",
+          "কোথায় interjection ভদ্র শোনায় না, আর লেখায় কেন কম ব্যবহার করি, তা বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Anik and his cousin Keya were on the roof with a new kite.\nKeya: Oh, what a lovely kite!\nAnik: Thanks! Uncle made it for me.\nThe wind lifted the kite high.\nKeya: Wow! It is above the coconut tree now.\nSuddenly the string got stuck in a branch.\nAnik: Oh no! What shall we do?\nGrandfather came up the stairs.\nGrandfather: Hello, children! Let me help.\nHe pulled the string gently, and the kite was free.\nAnik: Hurray! Thank you, Grandfather."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "interjection লেখার দুটি নিয়ম:\n১. interjection-এর পরেই ! দিয়ে নতুন বাক্য শুরু করা যায়। তখন পরের বাক্যের প্রথম অক্ষর বড় হাতের (capital) হয়: Wow! It is above the coconut tree now.\n২. interjection-এর পরে comma দিয়ে একই বাক্য চালিয়ে যাওয়া যায়। তখন ! বসে পুরো বাক্যের শেষে: Oh, what a lovely kite!\ncomma-র পরে বাক্য চলতে থাকে, তাই what ছোট হাতের অক্ষরে লিখি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক বিরামচিহ্ন আর capital letter দিয়ে লেখো: wow you won the race",
+        "steps": [
+          {
+            "text": "Wow একটি interjection, বাক্যের শুরুতে আছে। প্রথম অক্ষর capital, তারপর !",
+            "math": "Wow!"
+          },
+          {
+            "text": "! এর পরে নতুন বাক্য শুরু হলো, তাই You-এর Y capital। শেষে full stop।",
+            "math": "Wow! You won the race."
+          }
+        ],
+        "answer": "Wow! You won the race.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক বিরামচিহ্ন দিয়ে একটি বাক্যে লেখো: oh what a big cake",
+        "steps": [
+          {
+            "text": "Oh-এর পরে comma দিই, কারণ বাক্যটি এক টানে চলবে।",
+            "math": "Oh,"
+          },
+          {
+            "text": "বাক্যের বাকিটা লিখি। শেষে ! দিই, কারণ পুরো বাক্যটি অবাক হওয়া বোঝায়।",
+            "math": "Oh, what a big cake!"
+          }
+        ],
+        "answer": "Oh, what a big cake!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোন পরিস্থিতিতে কোন interjection মানায়, ভেবে বেছে নাও। দুঃখের খবরে Hurray বা Bravo মানায় না।\nভদ্রতা মনে রাখো: Hey বলি বন্ধুকে ডাকতে। শিক্ষক বা বড়দের Hey বললে ভদ্র শোনায় না। তাদের মনোযোগ চাইলে বলি Excuse me, Ms Dola.\nলেখায় interjection অল্প ব্যবহার করো। প্রতিটি বাক্যে Wow! বা ! থাকলে লেখা পড়তে ক্লান্ত লাগে, আর আসল আনন্দের জায়গাটি আলাদা করে বোঝা যায় না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Wow! you won.",
+        "why": "! দিয়ে Wow শেষ হয়েছে, তাই পরের কথাটি নতুন বাক্য। নতুন বাক্যের প্রথম অক্ষর ছোট হাতের হতে পারে না।",
+        "fix": "লেখো: Wow! You won. আর এক বাক্যে চাইলে লেখো: Wow, you won!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sumon ক্লাসে Ms Dola-কে একটি প্রশ্ন করতে চায়। কোন কথাটি দিয়ে শুরু করলে ভালো শোনাবে?",
+            "options": [
+              {
+                "text": "Hey, Ms Dola!",
+                "correct": false,
+                "feedback": "Hey বন্ধুদের ডাকতে বলি। শিক্ষককে Hey বললে Sumon-এর কথা ভদ্র শোনাবে না।"
+              },
+              {
+                "text": "Excuse me, Ms Dola.",
+                "correct": true,
+                "feedback": "ঠিক! শিক্ষকের মনোযোগ চাইতে Sumon বলবে Excuse me।"
+              },
+              {
+                "text": "Hey you, listen!",
+                "correct": false,
+                "feedback": "এটি শিক্ষককে বলা খুবই অভদ্র। Sumon-এর উচিত নম্রভাবে কথা শুরু করা।"
+              }
+            ],
+            "explain": "শিক্ষক বা বড়দের Hey বলি না। বলি Excuse me।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya বান্ধবীর নতুন জামা দেখে অবাক। কোন লেখায় বিরামচিহ্ন আর capital letter ঠিক আছে?",
+            "options": [
+              {
+                "text": "Wow! what a pretty dress!",
+                "correct": false,
+                "feedback": "Wow-এর পরে ! দিলে নতুন বাক্য শুরু হয়, তখন What-এর W বড় হাতের হতে হবে।"
+              },
+              {
+                "text": "wow, what a pretty dress.",
+                "correct": false,
+                "feedback": "বাক্যের প্রথম অক্ষর W বড় হাতের হবে। আর Priya অবাক হয়েছে, তাই শেষে ! দরকার।"
+              },
+              {
+                "text": "Wow, what a pretty dress!",
+                "correct": true,
+                "feedback": "ঠিক! Wow-এর পরে comma, বাক্য চলেছে, আর শেষে !"
+              }
+            ],
+            "explain": "interjection-এর পরে comma দিলে বাক্য চলতে থাকে, আর শেষে ! বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan-এর আইসক্রিম হাত থেকে মাটিতে পড়ে গেল। কোন বাক্যটি সবচেয়ে মানানসই?",
+            "options": [
+              {
+                "text": "Bravo! My ice cream fell down.",
+                "correct": false,
+                "feedback": "Bravo প্রশংসার শব্দ। আইসক্রিম পড়ে যাওয়ায় প্রশংসার কিছু নেই।"
+              },
+              {
+                "text": "Hurray! My ice cream fell down.",
+                "correct": false,
+                "feedback": "Hurray আনন্দের শব্দ। আইসক্রিম পড়ে গেলে Hasan দুঃখ পায়।"
+              },
+              {
+                "text": "Oh no! My ice cream fell down.",
+                "correct": true,
+                "feedback": "ঠিক! দুঃখের মুহূর্তে Hasan বলবে Oh no!"
+              }
+            ],
+            "explain": "পরিস্থিতি বুঝে interjection বাছি: দুঃখে Oh no।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Hurray-এর পরে ! বসিয়ে ঠিক করে লিখলে এই কথায় কয়টি capital letter লাগবে? hurray we won the match",
+            "answer": "2",
+            "hint": "আগে ! বসাও, তারপর দেখো কয়টি বাক্য শুরু হলো।",
+            "explain": "ঠিক লেখা: Hurray! We won the match. Hurray-এর H আর ! এর পরে নতুন বাক্যের W, মোট ২টি capital letter।",
+            "mistakes": [
+              {
+                "value": "1",
+                "feedback": "Hurray-এর পরে ! দিলে নতুন বাক্য শুরু হয়। তাই We-এর W-ও capital হবে।"
+              },
+              {
+                "value": "5",
+                "feedback": "শুধু বাক্যের শুরুর অক্ষর capital হয়। won, the, match ছোট হাতের অক্ষরে থাকবে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu তার গল্পে লিখল: Wow! The river was big! Wow! The boat was fast! Wow! The fish jumped! লেখাটি ভালো করার উপায় কোনটি?",
+            "options": [
+              {
+                "text": "প্রতিটি বাক্যে আরও একটি Wow! যোগ করা",
+                "correct": false,
+                "feedback": "এতে Dipu-র লেখা আরও ক্লান্তিকর হবে। বেশি ! থাকলে আসল আনন্দের জায়গাটি হারিয়ে যায়।"
+              },
+              {
+                "text": "একটি Wow! রেখে বাকি বাক্যগুলো সাধারণভাবে full stop দিয়ে লেখা",
+                "correct": true,
+                "feedback": "ঠিক! interjection অল্প থাকলে Dipu-র লেখার সবচেয়ে অবাক করা জায়গাটি আলাদা করে চোখে পড়বে।"
+              },
+              {
+                "text": "সব Wow ছোট হাতের অক্ষরে লেখা",
+                "correct": false,
+                "feedback": "বাক্যের শুরুর অক্ষর capital-ই থাকবে। Dipu-র লেখার আসল সমস্যা হলো খুব বেশি interjection।"
+              }
+            ],
+            "explain": "লেখায় interjection অল্প ব্যবহার করি, যাতে অনুভূতিটি জোরালো শোনায়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "interjection-এর পরে ! দিলে পরের বাক্য capital letter দিয়ে শুরু হয়: Wow! You won.",
+          "interjection-এর পরে comma দিলে বাক্য চলে, ! বসে শেষে: Oh, what a lovely kite!",
+          "পরিস্থিতি বুঝে interjection বাছো; শিক্ষক বা বড়দের Hey না বলে Excuse me বলো।",
+          "লেখায় interjection অল্প ব্যবহার করো।"
+        ]
+      }
+    }
+  ]
+}
