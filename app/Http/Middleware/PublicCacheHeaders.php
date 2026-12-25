@@ -4,6 +4,7 @@ namespace App\Http\Middleware;
 
 use Closure;
 use Illuminate\Http\Request;
+use Symfony\Component\HttpFoundation\BinaryFileResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
@@ -15,7 +16,8 @@ class PublicCacheHeaders
     {
         $response = $next($request);
 
-        if ($response->isSuccessful()) {
+        // Audio files set their own, longer caching.
+        if ($response->isSuccessful() && ! $response instanceof BinaryFileResponse) {
             $response->headers->set('Cache-Control', 'public, max-age=300');
         }
 

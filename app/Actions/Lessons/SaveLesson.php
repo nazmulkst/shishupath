@@ -80,7 +80,7 @@ class SaveLesson
                 throw ValidationException::withMessages(["blocks.{$index}" => __('admin.lessons.invalid_block')]);
             }
 
-            $content = self::normalise(is_array($block['data'] ?? null) ? $block['data'] : []);
+            $content = $type->prepare(self::normalise(is_array($block['data'] ?? null) ? $block['data'] : []));
             $validator = Validator::make($content, $type->rules());
 
             if ($validator->fails()) {

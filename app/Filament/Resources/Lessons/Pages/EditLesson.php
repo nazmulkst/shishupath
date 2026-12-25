@@ -7,11 +7,13 @@ use App\Actions\Lessons\RequestLessonChanges;
 use App\Actions\Lessons\SaveLesson;
 use App\Actions\Lessons\SubmitLessonForReview;
 use App\Actions\Lessons\UnpublishLesson;
+use App\Enums\BlockType;
 use App\Filament\Resources\Lessons\LessonResource;
 use App\Models\Lesson;
 use App\Models\LessonBlock;
 use App\Models\User;
 use Filament\Actions\Action;
+use Filament\Forms\Components\Checkbox;
 use Filament\Forms\Components\Textarea;
 use Filament\Notifications\Notification;
 use Filament\Resources\Pages\EditRecord;
@@ -50,7 +52,14 @@ class EditLesson extends EditRecord
                 ->color('success')
                 ->visible(fn (): bool => $this->user()->can('publish', $this->record))
                 ->requiresConfirmation()
-                ->action(fn () => $this->runWorkflow(fn () => app(PublishLesson::class)->handle($this->user(), $this->record))),
+                ->schema(fn (): array => $this->hasAudioLines() ? [
+                    Checkbox::make('audio_checked')->label(__('admin.lessons.audio_checked'))->accepted(),
+                ] : [])
+                ->action(fn (array $data) => $this->runWorkflow(fn () => app(PublishLesson::class)->handle(
+                    $this->user(),
+                    $this->record,
+                    audioChecked: (bool) ($data['audio_checked'] ?? false),
+                ))),
             Action::make('unpublish')
                 ->label(__('admin.lessons.unpublish'))
                 ->color('danger')
@@ -102,6 +111,11 @@ class EditLesson extends EditRecord
         Notification::make()->title(__('admin.lessons.done'))->success()->send();
         $this->record->refresh();
         $this->refreshFormData(['status']);
+    }
+
+    private function hasAudioLines(): bool
+    {
+        return $this->record->blocks()->where('type', BlockType::Audio)->exists();
     }
 
     private function user(): User

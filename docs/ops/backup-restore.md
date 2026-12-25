@@ -3,9 +3,12 @@
 ## What is backed up
 
 Only the PostgreSQL database. The app container keeps no files of its own:
-the code comes from GitHub, and lessons and staff accounts live in the
-database. There are no uploads yet. When uploads arrive, this page must add
-them.
+the code comes from GitHub, and lessons, staff accounts and **audio clips**
+live in the database (audio bytes in the `media_contents` table).
+
+The container keeps a disk copy of each clip in `storage/app/audio-cache/`
+for fast playback. It is throwaway: a new container rebuilds each file from
+the database on its first play. Don't back it up.
 
 ## How backups run
 
@@ -54,8 +57,8 @@ drops it.
    ```
 
    - The report shows only counts, the newest publish time, the newest
-     migration and a fingerprint of all published lessons. It has no names
-     and no emails.
+     migration and a fingerprint of all published lessons and audio files.
+     It has no names and no emails.
    - "REPORTS MATCH" means the backup holds the same content as the live
      site.
 

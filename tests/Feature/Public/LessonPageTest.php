@@ -87,4 +87,16 @@ class LessonPageTest extends TestCase
     {
         return Lesson::where('slug', $slug)->sole();
     }
+
+    public function test_the_audio_block_plays_english_words_on_tap(): void
+    {
+        $html = (string) $this->get(self::LESSON)->assertOk()->getContent();
+
+        $this->assertStringContainsString(__('lesson.headings.audio'), $html);
+        $this->assertStringContainsString('<p lang="en" class="text-2xl font-bold text-slate-900">equal groups</p>', $html);
+        $this->assertStringContainsString('সমান সমান দল', $html);
+        $this->assertSame(3, substr_count($html, '<audio controls preload="none"'));
+        $this->assertMatchesRegularExpression('#<audio controls preload="none" src="http://[^"]+/audio/[0-9a-f]{64}\.mp3"#', $html);
+        $this->assertStringNotContainsString('<script', $html);
+    }
 }

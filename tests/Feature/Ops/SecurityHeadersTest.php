@@ -46,10 +46,6 @@ class SecurityHeadersTest extends TestCase
     {
         $this->seed(DatabaseSeeder::class);
 
-        // An admin page rendered earlier in this PHP process leaves Livewire
-        // ready to inject its scripts; a real request always starts clean.
-        app('livewire')->flushState();
-
         foreach (self::PUBLIC_PAGES as $url) {
             $this->assertStringNotContainsString('<script', $this->get($url)->getContent());
         }

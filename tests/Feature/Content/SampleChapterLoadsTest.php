@@ -38,11 +38,11 @@ class SampleChapterLoadsTest extends TestCase
         $this->assertSame(['equal-groups', '24-times-3'], $lessons->pluck('slug')->all());
 
         $this->assertSame(
-            ['objectives', 'story', 'visual', 'explanation', 'steps', 'mistake', 'summary'],
+            ['objectives', 'story', 'visual', 'explanation', 'steps', 'mistake', 'audio', 'summary'],
             $lessons[0]->blocks->map(fn (LessonBlock $block) => $block->type->value)->all(),
         );
         $this->assertSame(
-            ['objectives', 'story', 'methods', 'explanation', 'mistake', 'summary'],
+            ['objectives', 'story', 'methods', 'explanation', 'mistake', 'audio', 'summary'],
             $lessons[1]->blocks->map(fn (LessonBlock $block) => $block->type->value)->all(),
         );
     }
