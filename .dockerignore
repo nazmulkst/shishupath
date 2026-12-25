@@ -1,0 +1,45 @@
+# Secrets and local settings never go into the image.
+.env
+.env.*
+auth.json
+storage/*.key
+
+# Version control, editors, tooling
+.git
+.github
+.claude
+.idea
+.vscode
+.DS_Store
+
+# Rebuilt inside the image
+node_modules
+vendor
+public/build
+public/hot
+public/storage
+public/css/filament
+public/js/filament
+public/fonts/filament
+bootstrap/cache/*.php
+
+# Not needed to run the site
+tests
+docs
+phpunit.xml
+phpstan.neon
+.phpunit.cache
+.phpunit.result.cache
+Dockerfile
+.dockerignore
+
+# Runtime files: keep the folders, drop what is in them
+storage/logs/*
+!storage/logs/.gitignore
+storage/framework/cache/data/*
+!storage/framework/cache/data/.gitignore
+storage/framework/sessions/*
+!storage/framework/sessions/.gitignore
+storage/framework/views/*
+!storage/framework/views/.gitignore
+storage/pail

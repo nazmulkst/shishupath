@@ -1,0 +1,19 @@
+<?php
+
+return [
+    'report' => [
+        'item' => 'বিষয়',
+        'value' => 'মান',
+        'curriculum_years' => 'শিক্ষাক্রম বছর',
+        'courses' => 'কোর্স',
+        'chapters' => 'অধ্যায়',
+        'lessons' => 'পাঠ',
+        'live_lessons' => 'প্রকাশিত পাঠ',
+        'lesson_blocks' => 'পাঠের অংশ',
+        'versions' => 'প্রকাশিত সংস্করণ',
+        'staff' => 'কর্মী অ্যাকাউন্ট',
+        'latest_publish' => 'শেষ প্রকাশ',
+        'latest_migration' => 'শেষ মাইগ্রেশন',
+        'fingerprint' => 'বিষয়বস্তুর ছাপ',
+    ],
+];

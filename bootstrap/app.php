@@ -1,6 +1,8 @@
 <?php
 
 use App\Http\Middleware\PublicCacheHeaders;
+use App\Http\Middleware\SecurityHeaders;
+use App\Http\Middleware\StrictContentSecurityPolicy;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -22,7 +24,11 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->group('public', [
             SubstituteBindings::class,
             PublicCacheHeaders::class,
+            StrictContentSecurityPolicy::class,
         ]);
+
+        // Trusted proxies come from config/trustedproxy.php (TRUSTED_PROXIES).
+        $middleware->append(SecurityHeaders::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(
