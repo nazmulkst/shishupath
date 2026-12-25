@@ -29,6 +29,8 @@ class LessonFilesTest extends TestCase
         'division' => ['sharing-and-remainder', 'one-digit-divisor', 'two-digit-divisor', 'checking-division', 'multiply-and-divide'],
         'number-sentences' => ['math-symbols', 'right-or-wrong', 'unknown-number', 'order-of-operations', 'make-number-sentences'],
         'multiples-and-factors' => ['multiples', 'factors', 'prime-numbers', 'prime-factors', 'divisible-by-2-5-10'],
+        'fractions' => ['proper-and-improper', 'mixed-numbers', 'equivalent-fractions', 'lowest-terms', 'comparing-fractions', 'add-and-subtract-fractions'],
+        'decimals' => ['tenths', 'decimals-in-measuring', 'comparing-decimals', 'add-and-subtract-decimals'],
     ];
 
     /**
@@ -144,6 +146,10 @@ class LessonFilesTest extends TestCase
         $this->assertSame(['12 ≯ 12' => true, '9 ≮ 12' => false], Arithmetic::statements('১২ ≯ ১২ আর ৯ ≮ ১২'));
         $this->assertSame(['8 + 4 ≠ 12' => false], Arithmetic::statements('৮ + ৪ ≠ ১২'));
         $this->assertSame(['(90 - (25 + 15)) / 5 = 10' => true], Arithmetic::statements('{৯০ − (২৫ + ১৫)} ÷ ৫ = ১০'));
+        $this->assertSame(['(3/8) + (2/8) = (5/8)' => true], Arithmetic::statements('৩/৮ + ২/৮ = ৫/৮'));
+        $this->assertSame(['(1+3/4) = (7/4)' => true], Arithmetic::statements('১ ৩/৪ = ৭/৪'));
+        $this->assertSame(['(2/9) + (5/9) = (7/18)' => false], Arithmetic::statements('২/৯ + ৫/৯ = ৭/১৮'));
+        $this->assertSame([], Arithmetic::statements('২৩/৭ = ৩ ☐/৭, আর ৫/৭ = ২৫/☐'));
         $this->assertSame([], Arithmetic::statements('☐ + ২৫ = ৭০, আর ক = ৫'));
     }
 

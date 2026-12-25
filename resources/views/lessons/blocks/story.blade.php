@@ -1,3 +1,3 @@
 @component('lessons.blocks._card', ['type' => 'story', 'content' => $content])
-    <p>{{ $content['text'] }}</p>
+    <p>@math($content['text'])</p>
 @endcomponent

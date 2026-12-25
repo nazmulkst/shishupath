@@ -6,6 +6,7 @@ namespace App\Support;
  * Lays out a sum the way it is written in a notebook, one digit per
  * column. The answer, carried digits and borrowed digits are worked out
  * here, so the picture can never show a wrong sum. LongDivision lays out ÷.
+ * Sums with + and − may have decimals; the points stand in one column.
  */
 final class ColumnSum
 {
@@ -18,11 +19,12 @@ final class ColumnSum
     {
         $op = is_array($sum) ? ($sum['op'] ?? null) : null;
         $numbers = is_array($sum) && is_array($sum['numbers'] ?? null) ? array_values($sum['numbers']) : [];
-        $valid = collect($numbers)->every(fn (mixed $n): bool => is_string($n) && preg_match('/^(0|[1-9]\d{0,6})$/', $n) === 1);
+        $shape = in_array($op, ['+', '-'], true) ? '/^(0|[1-9]\d{0,6})(\.\d{1,2})?$/' : '/^(0|[1-9]\d{0,6})$/';
+        $valid = collect($numbers)->every(fn (mixed $n): bool => is_string($n) && preg_match($shape, $n) === 1);
 
         $fits = $valid && match ($op) {
             '+' => count($numbers) >= 2 && count($numbers) <= 4,
-            '-' => count($numbers) === 2 && (int) $numbers[0] >= (int) $numbers[1],
+            '-' => count($numbers) === 2 && (float) $numbers[0] >= (float) $numbers[1],
             'x' => count($numbers) === 2 && strlen($numbers[0]) <= 5 && strlen($numbers[1]) <= 2,
             '/' => count($numbers) === 2 && LongDivision::fits($numbers[0], $numbers[1]),
             default => false,
@@ -35,11 +37,20 @@ final class ColumnSum
      * Rows of digits, right-aligned to the same width ('' where empty).
      *
      * @param  array{op: string, numbers: list<string>}  $sum  One that passed problem(), not a division.
-     * @return array{operator: string, notes: list<string>, rows: list<list<string>>, partials: list<list<string>>, result: list<string>, label: string}
+     * @return array{operator: string, notes: list<string>, rows: list<list<string>>, partials: list<list<string>>, result: list<string>, point: int|null, label: string}
      */
     public static function layout(array $sum): array
     {
-        ['op' => $op, 'numbers' => $numbers] = $sum;
+        ['op' => $op, 'numbers' => $written] = $sum;
+
+        // Work in whole hundredths or tenths (2.7 and 5 become 27 and 50),
+        // and put the point back at the end.
+        $places = max(array_map(fn (string $n): int => strlen(explode('.', $n)[1] ?? ''), $written));
+        $numbers = array_map(function (string $n) use ($places): string {
+            [$whole, $part] = [...explode('.', $n), ''];
+
+            return $whole.str_pad($part, $places, '0');
+        }, $written);
         $values = array_map(intval(...), $numbers);
 
         $answer = (string) match ($op) {
@@ -47,6 +58,7 @@ final class ColumnSum
             '-' => $values[0] - $values[1],
             default => $values[0] * $values[1],
         };
+        $answer = str_pad($answer, $places + 1, '0', STR_PAD_LEFT);
 
         $width = max(strlen($answer), ...array_map(strlen(...), $numbers));
         $row = fn (string $number): array => array_slice([...array_fill(0, $width, ''), ...str_split($number)], -$width);
@@ -67,13 +79,18 @@ final class ColumnSum
             default => array_fill(0, $width, ''),
         };
 
+        $point = $places === 0 ? null : $width - $places;
+        $withPoint = fn (array $cells, string $mark): array => $point === null ? $cells : [...array_slice($cells, 0, $point), $mark, ...array_slice($cells, $point)];
+        $result = $withPoint($row($answer), '.');
+
         return [
             'operator' => self::OPERATORS[$op],
-            'notes' => $notes,
-            'rows' => array_map($row, $numbers),
+            'notes' => $withPoint($notes, ''),
+            'rows' => array_map(fn (string $number): array => $withPoint($row($number), '.'), $numbers),
             'partials' => $partials,
-            'result' => $row($answer),
-            'label' => BanglaDigits::convert(implode(' '.self::OPERATORS[$op].' ', $numbers).' = '.$answer),
+            'result' => $result,
+            'point' => $point,
+            'label' => BanglaDigits::convert(implode(' '.self::OPERATORS[$op].' ', $written).' = '.implode('', $result)),
         ];
     }
 
