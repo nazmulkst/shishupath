@@ -9,5 +9,6 @@
         <x-parents.button>{{ __('parents.register.submit') }}</x-parents.button>
     </form>
     <x-parents.google />
+    <x-parents.phone :label="__('parents.register.with_phone')" />
     <p class="mt-6">{{ __('parents.register.have_account') }} <x-parents.link href="{{ route('login') }}">{{ __('parents.login.submit') }}</x-parents.link></p>
 </x-parents.page>

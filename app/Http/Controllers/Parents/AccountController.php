@@ -5,6 +5,8 @@ namespace App\Http\Controllers\Parents;
 use App\Http\Controllers\Controller;
 use App\Models\ChildProfile;
 use App\Models\User;
+use App\Support\Phone\PhoneCodes;
+use App\Support\Phone\PhoneNumber;
 use Illuminate\Container\Attributes\CurrentUser;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -19,7 +21,8 @@ class AccountController extends Controller
         $children = $user->childProfiles()->with('schoolClass')->oldest('id')->get();
 
         return view('parents.home', [
-            'email' => $user->email,
+            'signsInWith' => $user->email ?? PhoneNumber::display((string) $user->phone),
+            'phoneAccount' => $user->email === null,
             'children' => $children,
             'canAddMore' => $children->count() < ChildProfile::MAX_PER_PARENT,
         ]);
@@ -32,7 +35,7 @@ class AccountController extends Controller
 
     /**
      * Deletes the parent and, through the database, everything of theirs:
-     * children, consents and the Google link.
+     * children, consents and the Google link. Also its SMS codes.
      */
     public function destroy(Request $request, #[CurrentUser] User $user): RedirectResponse
     {
@@ -44,7 +47,12 @@ class AccountController extends Controller
         Auth::logout();
 
         DB::transaction(function () use ($user): void {
-            DB::table('password_reset_tokens')->where('email', $user->email)->delete();
+            if ($user->email !== null) {
+                DB::table('password_reset_tokens')->where('email', $user->email)->delete();
+            }
+            if ($user->phone !== null) {
+                PhoneCodes::forget($user->phone);
+            }
             DB::table((string) config('session.table'))->where('user_id', $user->id)->delete();
             $user->delete();
         });

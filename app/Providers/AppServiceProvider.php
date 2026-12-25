@@ -9,6 +9,9 @@ use App\Models\LessonVersion;
 use App\Models\User;
 use App\Observers\AuditObserver;
 use App\Support\MathText;
+use App\Support\Phone\PhoneNumber;
+use App\Support\Sms\Sms;
+use App\Support\Sms\SmsSender;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Blade;
@@ -25,6 +28,8 @@ class AppServiceProvider extends ServiceProvider
     {
         // Keep function arguments (emails, passwords) out of logged errors.
         ini_set('zend.exception_ignore_args', '1');
+
+        $this->app->singleton(SmsSender::class, fn (): SmsSender => Sms::make());
     }
 
     /**
@@ -50,9 +55,12 @@ class AppServiceProvider extends ServiceProvider
     {
         $tooMany = fn () => back()->withErrors(['limit' => __('parents.too_many')])->exceptInput('password', 'password_confirmation');
 
-        $email = fn (Request $request): string => hash('sha256', is_string($request->input('email'))
-            ? Str::lower(trim($request->input('email')))
-            : (string) $request->user()?->getAuthIdentifier());
+        // The email address or mobile number being tried, else the parent.
+        $email = fn (Request $request): string => hash('sha256', match (true) {
+            is_string($request->input('email')) => Str::lower(trim($request->input('email'))),
+            $request->has('phone') => PhoneNumber::normalize($request->input('phone')) ?? 'bad-phone',
+            default => (string) $request->user()?->getAuthIdentifier(),
+        });
 
         RateLimiter::for('parent-login', fn (Request $request): array => [
             Limit::perMinute(5)->by('login|'.$email($request).'|'.$request->ip())->response($tooMany),
@@ -63,6 +71,14 @@ class AppServiceProvider extends ServiceProvider
             Limit::perHour(6)->by('mail|'.$email($request))->response($tooMany),
             Limit::perMinute(20)->by('mail|'.$request->ip())->response($tooMany),
         ]);
+        // SMS codes have their own limits per number and per day
+        // (App\Support\Phone\PhoneCodes). These are per internet address.
+        RateLimiter::for('parent-sms', fn (Request $request): array => [
+            Limit::perMinute(5)->by('sms|'.$request->ip())->response($tooMany),
+            Limit::perHour(30)->by('sms-hour|'.$request->ip())->response($tooMany),
+        ]);
+        // Each code also dies after five wrong tries.
+        RateLimiter::for('parent-code', fn (Request $request): Limit => Limit::perMinute(30)->by('code|'.$request->ip())->response($tooMany));
         RateLimiter::for('parent-google', fn (Request $request): Limit => Limit::perMinute(30)->by($request->ip()));
         RateLimiter::for('parent-progress', fn (Request $request): Limit => Limit::perMinute(60)->by($request->user()?->getAuthIdentifier()));
         RateLimiter::for('parent-confirm', fn (Request $request): Limit => Limit::perMinute(5)->by($request->user()?->getAuthIdentifier())->response($tooMany));

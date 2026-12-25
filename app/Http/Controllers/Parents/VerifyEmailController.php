@@ -14,14 +14,14 @@ class VerifyEmailController extends Controller
 {
     public function notice(#[CurrentUser] User $user): View|RedirectResponse
     {
-        return $user->hasVerifiedEmail()
+        return $user->hasVerifiedContact()
             ? redirect()->route('parent.home')
             : view('parents.verify-email', ['email' => $user->email]);
     }
 
     public function send(#[CurrentUser] User $user): RedirectResponse
     {
-        if (! $user->hasVerifiedEmail()) {
+        if ($user->email !== null && ! $user->hasVerifiedEmail()) {
             AccountMail::send(fn () => $user->sendEmailVerificationNotification());
         }
 
@@ -34,7 +34,7 @@ class VerifyEmailController extends Controller
      */
     public function verify(#[CurrentUser] User $user, string $id, string $hash): RedirectResponse
     {
-        abort_unless($id === (string) $user->id && hash_equals(VerifyParentEmail::hash($user), $hash), 403);
+        abort_unless($user->email !== null && $id === (string) $user->id && hash_equals(VerifyParentEmail::hash($user), $hash), 403);
 
         if (! $user->hasVerifiedEmail()) {
             $user->markEmailAsVerified();
