@@ -21,7 +21,7 @@ class Consent extends Model
      * its meaning. Parents are then asked again before adding or changing
      * a child.
      */
-    public const CURRENT_VERSION = '2026-12-25';
+    public const CURRENT_VERSION = '2026-12-25.2';
 
     public $timestamps = false;
 

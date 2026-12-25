@@ -8,7 +8,7 @@ use Tests\TestCase;
 
 /**
  * CLAUDE.md: a lesson's first load stays under 150 KB without audio.
- * Counts the HTML plus the built CSS and practice script (uncompressed, the worst case).
+ * Counts the HTML plus the built CSS and both scripts (uncompressed, the worst case).
  */
 class PageWeightTest extends TestCase
 {
@@ -29,7 +29,8 @@ class PageWeightTest extends TestCase
         /** @var array<string, array{file: string}> $entries */
         $entries = json_decode((string) file_get_contents($manifest), true);
         $css = (int) filesize(public_path('build/'.$entries['resources/css/app.css']['file']))
-            + (int) filesize(public_path('build/'.$entries['resources/js/practice.js']['file']));
+            + (int) filesize(public_path('build/'.$entries['resources/js/practice.js']['file']))
+            + (int) filesize(public_path('build/'.$entries['resources/js/progress.js']['file']));
 
         foreach (['equal-groups', '24-times-3', 'quiz'] as $slug) {
             $html = strlen((string) $this->get("/class-4/math/multiplication/{$slug}")->assertOk()->getContent());

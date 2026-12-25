@@ -12,6 +12,7 @@ use App\Support\PracticeState;
 use App\Support\QuizState;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Illuminate\Support\Str;
 use Illuminate\View\View;
 
 class CatalogController extends Controller
@@ -68,7 +69,8 @@ class CatalogController extends Controller
 
     /**
      * The chapter quiz. A POST is scored here and forgotten: nothing about
-     * the child or the answers is stored or logged.
+     * the child or the answers is stored or logged. The phone may keep the
+     * attempt (resources/js/progress.js), under the id it sent along.
      */
     public function quiz(Request $request, int $level, string $subject, string $chapter): Response
     {
@@ -84,6 +86,7 @@ class CatalogController extends Controller
             'chapter' => $chapter,
             'version' => $version,
             'questions' => $questions,
+            'attempt' => self::attemptId($request),
             'quiz' => QuizState::make(
                 $questions,
                 $request,
@@ -110,6 +113,13 @@ class CatalogController extends Controller
             : null;
 
         return $seen ?? $quiz->publishedVersion;
+    }
+
+    private static function attemptId(Request $request): ?string
+    {
+        $id = $request->isMethod('post') ? $request->input('attempt') : null;
+
+        return is_string($id) && Str::isUuid($id) ? $id : null;
     }
 
     /**

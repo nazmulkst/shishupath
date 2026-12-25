@@ -64,6 +64,7 @@ class AppServiceProvider extends ServiceProvider
             Limit::perMinute(20)->by('mail|'.$request->ip())->response($tooMany),
         ]);
         RateLimiter::for('parent-google', fn (Request $request): Limit => Limit::perMinute(30)->by($request->ip()));
+        RateLimiter::for('parent-progress', fn (Request $request): Limit => Limit::perMinute(60)->by($request->user()?->getAuthIdentifier()));
         RateLimiter::for('parent-confirm', fn (Request $request): Limit => Limit::perMinute(5)->by($request->user()?->getAuthIdentifier())->response($tooMany));
     }
 }

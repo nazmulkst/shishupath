@@ -40,7 +40,8 @@ class QuizPageTest extends TestCase
 
         $html = (string) $response->getContent();
         $this->assertSame(5, substr_count($html, 'id="q'));
-        $this->assertStringNotContainsString('<script', $html);
+        // The quiz works without a script; progress.js only keeps the result.
+        $this->assertSame(0, preg_match('/<script(?![^>]*\/progress-)/', $html));
         $this->assertStringNotContainsString('name="_token"', $html);
     }
 
