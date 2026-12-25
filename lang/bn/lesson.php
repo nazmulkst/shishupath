@@ -28,6 +28,7 @@ return [
         'hundred_thousand_int' => 'শত হাজার',
         'ten_thousand_int' => 'দশ হাজার',
     ],
+    'division_label' => ':dividend ÷ :divisor, ভাগফল :quotient, ভাগশেষ :remainder',
     'problem' => 'সমস্যা',
     'answer' => 'উত্তর',
     'wrong' => 'ভুল',

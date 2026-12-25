@@ -114,6 +114,17 @@ class LessonBlocksBuilder
             $number('step', 'number_line'),
             $number('jumps', 'number_line'),
             $number('mark', 'number_line')->required(false),
+            TextInput::make('of')->label(__('admin.diagram.of'))->integer()->required()
+                ->visible(fn (Get $get): bool => in_array($get('kind'), ['factor_pairs', 'factor_tree'], true)),
+            $number('last', 'number_grid'),
+            Select::make('marked')
+                ->label(__('admin.diagram.marked'))
+                ->options(collect(Diagram::MARKED)->mapWithKeys(fn (string $what): array => [$what => __('admin.diagram.marks.'.$what)])->all())
+                ->live()
+                ->required()
+                ->visible($is('number_grid')),
+            TextInput::make('multiples_of')->label(__('admin.diagram.multiples_of'))->integer()->required()
+                ->visible(fn (Get $get): bool => $get('kind') === 'number_grid' && $get('marked') === 'multiples'),
         ])->statePath('diagram')->columns(4);
     }
 

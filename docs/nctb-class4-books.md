@@ -57,6 +57,17 @@ The contents page lists chapters only. The headings below are read from the chap
 - **১০ জ্যামিতি:** কোণ পরিমাপ (p143; protractor; acute, right, obtuse and straight angles) · লম্বরেখা (p150) · সমান্তরাল রেখা (p152) · দেখি পারি কি না (p156) · ত্রিভুজ (p157) · বাহুভেদে ত্রিভুজ (p158) · কোণভেদে ত্রিভুজ (p159) · (topic) drawing triangles (p160–162) · আয়ত ও বর্গ (p163) · দেখি পারি কি না (p165) · জ্যামিতিক প্যাটার্ন (p166) · নিজে করি (p168)
 - **১১ উপাত্ত সংগ্রহ ও বিন্যস্তকরণ:** সারণি তৈরি (p169; tally marks) · স্তম্ভলেখ (p171; bar graphs) · নিজে করি (p174)
 
+### Classroom conventions seen in chapters 4–6 (read for Phase 10b)
+
+Our lessons use the same terms and layouts, with our own words, stories and numbers.
+
+- **Long division:** divisor on the left, quotient written **above** the dividend, no minus signs. If a digit is brought down and the divisor does not fit, 0 goes into the quotient.
+- **Checking a division:** ভাজ্য = ভাজক × ভাগফল + ভাগশেষ.
+- **Number sentences:** সঠিক or ভুল (not সত্য/মিথ্যা), বামপক্ষ and ডানপক্ষ. Signs include ≠, ≮ and ≯. Unknowns are ☐ or ক.
+- **Order of operations:** ( ), then { }, then × and ÷ from left to right, then + and − from left to right.
+- **Factors:** গুণনীয়ক বা উৎপাদক. Prime factors are found with a factor tree. 1 is neither prime nor composite. 0 is usually not counted as a multiple.
+- Common multiples and common factors are not in the pages read for chapter 6 (p81–92).
+
 ---
 
 ## 2. English for Today, Class Four, academic year 2026

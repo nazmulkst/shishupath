@@ -5,6 +5,8 @@ namespace Tests\Feature\Lessons;
 use App\Enums\BlockType;
 use App\Support\BanglaDigits;
 use App\Support\ColumnSum;
+use App\Support\Factors;
+use App\Support\LongDivision;
 use Illuminate\Support\Facades\Validator;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
@@ -53,6 +55,55 @@ class DiagramTest extends TestCase
     }
 
     /**
+     * @return array<string, array{string, string, string, int, list<string>}>
+     */
+    public static function divisions(): array
+    {
+        // Dividend, divisor, quotient over the dividend, remainder, rows.
+        return [
+            'every place divides' => ['852', '4', '213', 0, ['8..', '.5.', '.4.', '.12', '.12', '..0']],
+            'first digit too small' => ['1476', '6', '.246', 0, ['12..', '.27.', '.24.', '..36', '..36', '...0']],
+            'zero inside the quotient' => ['618', '6', '103', 0, ['6..', '.18', '.18', '..0']],
+            'zero at the end' => ['857', '42', '.20', 17, ['84.', '.17']],
+            'two zeros' => ['804', '8', '100', 4, ['8..', '..4']],
+            'two-digit divisor' => ['896', '28', '.32', 0, ['84.', '.56', '.56', '..0']],
+            'whole dividend at once' => ['368', '46', '..8', 0, ['368', '..0']],
+        ];
+    }
+
+    /**
+     * @param  list<string>  $rows
+     */
+    #[DataProvider('divisions')]
+    public function test_a_long_division_is_worked_out(string $dividend, string $divisor, string $quotient, int $remainder, array $rows): void
+    {
+        $sum = LongDivision::layout([$dividend, $divisor]);
+        $cells = fn (array $row): string => implode('', array_map(fn (string $cell): string => $cell === '' ? '.' : $cell, $row));
+
+        $this->assertSame($quotient, $cells($sum['quotient']));
+        $this->assertSame($remainder, $sum['remainder']);
+        $this->assertSame($rows, array_map($cells, array_column($sum['rows'], 'digits')));
+    }
+
+    public function test_long_division_agrees_with_php_for_many_numbers(): void
+    {
+        foreach ([1, 3, 7, 10, 24, 99] as $divisor) {
+            for ($dividend = $divisor; $dividend <= 99999; $dividend += 97) {
+                $sum = LongDivision::layout([(string) $dividend, (string) $divisor]);
+                $this->assertSame([intdiv($dividend, $divisor), $dividend % $divisor], [(int) implode('', $sum['quotient']), $sum['remainder']]);
+            }
+        }
+    }
+
+    public function test_factors_and_primes_are_worked_out(): void
+    {
+        $this->assertSame([[1, 18], [2, 9], [3, 6]], Factors::pairs(18));
+        $this->assertSame([[1, 16], [2, 8], [4, 4]], Factors::pairs(16));
+        $this->assertSame([2, 2, 3, 5], Factors::primes(60));
+        $this->assertSame([2, 3, 5, 7, 11, 13, 17, 19, 23, 29], array_values(array_filter(range(0, 30), Factors::isPrime(...))));
+    }
+
+    /**
      * @return array<string, array{array<string, mixed>, string}>
      */
     public static function pictures(): array
@@ -63,6 +114,11 @@ class DiagramTest extends TestCase
             'international places' => [['kind' => 'place_value', 'number' => '3247580', 'system' => 'international'], 'মিলিয়ন'],
             'column' => [['kind' => 'column', 'op' => '+', 'numbers' => ['৪৭', '35']], 'aria-label="৪৭ + ৩৫ = ৮২"'],
             'line' => [['kind' => 'number_line', 'from' => 56000, 'step' => 100, 'jumps' => 4, 'mark' => 56300], '৫৬,৩০০'],
+            'division' => [['kind' => 'column', 'op' => '/', 'numbers' => ['৮৯৭', '28']], 'aria-label="৮৯৭ ÷ ২৮, ভাগফল ৩২, ভাগশেষ ১"'],
+            'factor pairs' => [['kind' => 'factor_pairs', 'of' => 18], '৩ × ৬'],
+            'factor tree' => [['kind' => 'factor_tree', 'of' => 60], '>১৫</text>'],
+            'multiples' => [['kind' => 'number_grid', 'last' => 60, 'marked' => 'multiples', 'multiples_of' => 6], 'font-bold text-white">৫৪<'],
+            'primes' => [['kind' => 'number_grid', 'last' => 50, 'marked' => 'primes'], 'font-bold text-white">৪৭<'],
         ];
     }
 
@@ -92,7 +148,14 @@ class DiagramTest extends TestCase
             'not a number' => [['kind' => 'place_value', 'number' => 'বারো', 'system' => 'local']],
             'answer below zero' => [['kind' => 'column', 'op' => '-', 'numbers' => ['3', '5']]],
             'one number' => [['kind' => 'column', 'op' => '+', 'numbers' => ['3']]],
-            'unknown operator' => [['kind' => 'column', 'op' => '/', 'numbers' => ['6', '3']]],
+            'unknown operator' => [['kind' => 'column', 'op' => '%', 'numbers' => ['6', '3']]],
+            'divide by zero' => [['kind' => 'column', 'op' => '/', 'numbers' => ['6', '0']]],
+            'divisor bigger than dividend' => [['kind' => 'column', 'op' => '/', 'numbers' => ['3', '6']]],
+            'dividend too long' => [['kind' => 'column', 'op' => '/', 'numbers' => ['123456', '6']]],
+            'too many dots' => [['kind' => 'factor_pairs', 'of' => 25]],
+            'tree of a prime' => [['kind' => 'factor_tree', 'of' => 13]],
+            'grid that ends mid-row' => [['kind' => 'number_grid', 'last' => 55, 'marked' => 'primes']],
+            'grid without a number to mark' => [['kind' => 'number_grid', 'last' => 50, 'marked' => 'multiples']],
             'multiplier too long' => [['kind' => 'column', 'op' => 'x', 'numbers' => ['12', '345']]],
             'too many long labels' => [['kind' => 'number_line', 'from' => 5600000, 'step' => 100, 'jumps' => 10]],
             'mark off the line' => [['kind' => 'number_line', 'from' => 0, 'step' => 10, 'jumps' => 5, 'mark' => 35]],

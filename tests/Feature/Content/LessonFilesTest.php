@@ -26,6 +26,9 @@ class LessonFilesTest extends TestCase
         'addition-and-subtraction' => ['adding-with-carrying', 'subtracting-with-borrowing', 'add-and-subtract-related', 'word-problems'],
         // equal-groups and 24-times-3 come from the sample seeder, with the quiz.
         'multiplication' => ['by-10-100-1000', 'two-digit-multiplier', 'easy-ways-and-word-problems'],
+        'division' => ['sharing-and-remainder', 'one-digit-divisor', 'two-digit-divisor', 'checking-division', 'multiply-and-divide'],
+        'number-sentences' => ['math-symbols', 'right-or-wrong', 'unknown-number', 'order-of-operations', 'make-number-sentences'],
+        'multiples-and-factors' => ['multiples', 'factors', 'prime-numbers', 'prime-factors', 'divisible-by-2-5-10'],
     ];
 
     /**
@@ -51,9 +54,8 @@ class LessonFilesTest extends TestCase
             $found[$file->chapter][] = $file->slug;
         }
 
-        $expected = self::TOPICS;
-        $expected['number-and-place-value'][] = LessonKind::QUIZ_SLUG;
-        $expected['addition-and-subtraction'][] = LessonKind::QUIZ_SLUG;
+        $expected = array_map(fn (array $slugs): array => [...$slugs, LessonKind::QUIZ_SLUG], self::TOPICS);
+        array_pop($expected['multiplication']);
 
         $this->assertEqualsCanonicalizing(array_keys($expected), array_keys($found));
 
@@ -139,12 +141,16 @@ class LessonFilesTest extends TestCase
         $this->assertSame(['7 * 5 = 35' => true], Arithmetic::statements('৭ × ৫ = ৩৫-এর ৩ দশক'));
         $this->assertSame(['2 + 3 * 4 = 14' => true, '14 = 20' => false], Arithmetic::statements('২ + ৩ × ৪ = ১৪ = ২০'));
         $this->assertSame([], Arithmetic::statements('৩,৪৫৬ < ৩,৪☐৬'));
+        $this->assertSame(['12 ≯ 12' => true, '9 ≮ 12' => false], Arithmetic::statements('১২ ≯ ১২ আর ৯ ≮ ১২'));
+        $this->assertSame(['8 + 4 ≠ 12' => false], Arithmetic::statements('৮ + ৪ ≠ ১২'));
+        $this->assertSame(['(90 - (25 + 15)) / 5 = 10' => true], Arithmetic::statements('{৯০ − (২৫ + ১৫)} ÷ ৫ = ১০'));
         $this->assertSame([], Arithmetic::statements('☐ + ২৫ = ৭০, আর ক = ৫'));
     }
 
     /**
      * All text that must be true: not the wrong example of a "mistake"
-     * block, and not the wrong options of a question.
+     * block, not the wrong options of a question, and not the sentences
+     * listed under "false", which must really be false.
      *
      * @param  array<mixed>  $value
      * @return list<string>
@@ -155,6 +161,13 @@ class LessonFilesTest extends TestCase
             unset($value['text']);
         }
 
+        $false = $value['false'] ?? [];
+        unset($value['false']);
+
+        foreach ($false as $sentence) {
+            $this->assertSame([false], array_values(Arithmetic::statements($sentence)), $sentence);
+        }
+
         unset($value['wrong'], $value['check'], $value['kind'], $value['type'], $value['op']);
         $texts = [];
 
@@ -162,7 +175,7 @@ class LessonFilesTest extends TestCase
             if (is_array($item)) {
                 $texts = [...$texts, ...$this->trueTexts($item)];
             } elseif (is_string($item)) {
-                $texts[] = $item;
+                $texts[] = str_replace($false, '', $item);
             }
         }
 
