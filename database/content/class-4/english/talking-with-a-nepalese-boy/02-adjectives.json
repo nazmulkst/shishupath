@@ -1,0 +1,200 @@
+{
+  "title": "Adjectives: Describing Words",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "adjective কী, তা বুঝব: যে শব্দ কোনো noun সম্পর্কে আরও কিছু বলে।",
+          "বাক্য থেকে adjective খুঁজে বের করতে পারব।",
+          "noun-এর আগে বা is/are-এর পরে ঠিক adjective বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Sujan shows the class some photos from Nepal.\n\"Look at this photo. It is a tall mountain. The snow on top is white and cold. This is a small village near my home. The houses are old and beautiful. Here is a big yak. It has long, thick hair. And this is my kind grandmother. She makes delicious momo. In autumn, we enjoy Tihar. It is a colourful festival with bright lamps.\"\nThe children clap. \"What lovely photos!\" says Toma."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আগে শিখেছি, কোনো মানুষ, জায়গা বা জিনিসের নাম হলো noun: mountain, yak, grandmother।\nযে শব্দ noun-টি কেমন, তা বলে দেয়, তাকে বলে adjective (বিশেষণ)। যেমন: a tall mountain। এখানে tall বলছে পর্বতটি কেমন।\nকিছু adjective: big বড়, small ছোট, tall লম্বা, high উঁচু, beautiful সুন্দর, cold ঠান্ডা, colourful রঙিন, delicious খুব মজার (খাবার), kind দয়ালু, old পুরোনো বা বুড়ো।\nadjective সাধারণত দুই জায়গায় বসে:\n১. noun-এর ঠিক আগে: a big yak, delicious momo।\n২. is, are, am-এর পরে: The snow is cold. The houses are old.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটি থেকে adjective খুঁজে বের করো: My grandmother is kind.",
+        "steps": [
+          {
+            "text": "আগে noun খুঁজি। এখানে মানুষের নাম বোঝাচ্ছে grandmother।",
+            "math": "grandmother"
+          },
+          {
+            "text": "এবার দেখি, grandmother কেমন, তা কোন শব্দ বলছে। is-এর পরে আছে kind, মানে দয়ালু।",
+            "math": "is kind"
+          },
+          {
+            "text": "kind শব্দটি grandmother সম্পর্কে আরও কিছু বলছে, তাই এটিই adjective।",
+            "math": "kind"
+          }
+        ],
+        "answer": "kind",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক adjective বেছে ফাঁকা ঘর পূরণ করো (cold, delicious): In winter, the water in the river is ___.",
+        "steps": [
+          {
+            "text": "ফাঁকা ঘরটি is-এর পরে, তাই এখানে এমন শব্দ বসবে যা water কেমন, তা বলে।",
+            "math": "the water is ___"
+          },
+          {
+            "text": "শীতকালে নদীর পানি কেমন থাকে? ঠান্ডা। delicious বলি মজার খাবারকে, পানিকে নয়।",
+            "math": "cold"
+          }
+        ],
+        "answer": "In winter, the water in the river is cold.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I can see two talls mountains.",
+        "why": "একের বেশি হলে noun-এর শেষে s বসে: mountains। কিন্তু adjective-এর সাথে কখনো s বসে না। একটি হোক বা অনেক, tall সবসময় tall থাকে।",
+        "fix": "s শুধু noun-এ বসাও: I can see two tall mountains.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে adjective কোনটি? Moni has a colourful kite.",
+            "options": [
+              {
+                "text": "Moni",
+                "correct": false,
+                "feedback": "Moni একজনের নাম, তাই এটি noun। ঘুড়িটি কেমন, তা কোন শব্দ বলছে, খোঁজো।"
+              },
+              {
+                "text": "colourful",
+                "correct": true,
+                "feedback": "ঠিক! colourful বলছে Moni-র ঘুড়িটি কেমন: রঙিন।"
+              },
+              {
+                "text": "kite",
+                "correct": false,
+                "feedback": "kite একটি জিনিসের নাম, তাই এটি noun। এর ঠিক আগের শব্দটি দেখো।"
+              }
+            ],
+            "explain": "adjective বলে noun-টি কেমন। a colourful kite: kite কেমন? colourful।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে adjective কোনটি? The yaks are strong.",
+            "options": [
+              {
+                "text": "yaks",
+                "correct": false,
+                "feedback": "yaks একটি প্রাণীর নাম, তাই এটি noun। are-এর পরের শব্দটি দেখো।"
+              },
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "are বাক্যের verb, এটি কিছু বর্ণনা করে না। yak কেমন, তা বলছে are-এর পরের শব্দ।"
+              },
+              {
+                "text": "strong",
+                "correct": true,
+                "feedback": "ঠিক! strong মানে শক্তিশালী। এটি বলছে yak কেমন।"
+              }
+            ],
+            "explain": "adjective অনেক সময় is বা are-এর পরে বসে: The yaks are strong."
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন adjective বসালে বাক্যটি ঠিক অর্থ দেবে? Mount Everest is a very ___ mountain.",
+            "options": [
+              {
+                "text": "high",
+                "correct": true,
+                "feedback": "ঠিক! Mount Everest পৃথিবীর সবচেয়ে উঁচু পর্বত, তাই a very high mountain।"
+              },
+              {
+                "text": "small",
+                "correct": false,
+                "feedback": "Mount Everest একেবারেই ছোট নয়, এটি পৃথিবীর সবচেয়ে উঁচু পর্বত।"
+              },
+              {
+                "text": "delicious",
+                "correct": false,
+                "feedback": "delicious বলি মজার খাবারকে। পর্বত তো খাওয়া যায় না!"
+              }
+            ],
+            "explain": "noun-এর সাথে মানানসই adjective বেছে নিই। পর্বতের জন্য high বা tall মানায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla তার নানুর রান্না করা পিঠার কথা লিখছে। কোন বাক্যে adjective ঠিক জায়গায় বসেছে?",
+            "options": [
+              {
+                "text": "My grandmother cooks pitha delicious.",
+                "correct": false,
+                "feedback": "Shapla-র বাক্যে delicious বসেছে noun-এর পরে, কোনো is ছাড়া। adjective noun-এর আগে বসাও।"
+              },
+              {
+                "text": "My grandmother cooks delicious pitha.",
+                "correct": true,
+                "feedback": "ঠিক! Shapla-র বাক্যে delicious বসেছে noun pitha-এর ঠিক আগে।"
+              },
+              {
+                "text": "My grandmother delicious cooks pitha.",
+                "correct": false,
+                "feedback": "Shapla-র বাক্যে delicious বসেছে verb cooks-এর আগে। কিন্তু adjective বর্ণনা করে noun-কে।"
+              }
+            ],
+            "explain": "adjective বসে noun-এর ঠিক আগে (delicious pitha), অথবা is/are-এর পরে (The pitha is delicious.)।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি adjective আছে, গুনে লেখো: The old man has a small house and a big garden.",
+            "answer": "3",
+            "hint": "প্রতিটি noun (man, house, garden) দেখো। তার ঠিক আগে কোনো বর্ণনার শব্দ আছে কি?",
+            "explain": "old man, small house, big garden: এখানে old, small আর big, মোট ৩টি adjective।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "small আর big ঠিক ধরেছ। বাক্যের শুরুতে man-এর আগেও একটি adjective আছে।"
+              },
+              {
+                "value": "6",
+                "feedback": "man, house, garden হলো noun, adjective নয়। শুধু বর্ণনার শব্দগুলো গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "adjective হলো বর্ণনার শব্দ: এটি বলে noun-টি কেমন।",
+          "noun-এর আগে বসে: a tall mountain, delicious momo।",
+          "is, are, am-এর পরেও বসে: The snow is cold.",
+          "adjective-এর সাথে s বসে না: two tall mountains।"
+        ]
+      }
+    }
+  ]
+}

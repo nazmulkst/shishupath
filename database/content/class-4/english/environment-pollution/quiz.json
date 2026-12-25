@@ -1,0 +1,132 @@
+{
+  "title": "Unit 15 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Shapla-র লেখায় পুকুরে হাঁস সাঁতার কাটে, মানুষ কাপড় ধোয়। তবু আজ পুকুরের পানিতে দুর্গন্ধ কেন? (Why does the pond smell bad today?)",
+            "options": [
+              {
+                "text": "Because the ducks are swimming in it.",
+                "correct": false,
+                "feedback": "হাঁস তো রোজই সাঁতার কাটে, এতে দুর্গন্ধ হয় না। Shapla লিখেছে মানুষ পুকুরে কী ফেলে।"
+              },
+              {
+                "text": "Because rubbish, plastic and waste go into it.",
+                "correct": true,
+                "feedback": "ঠিক! ময়লা, প্লাস্টিক ব্যাগ আর tea stall-এর waste পানিতে পড়ে, তাই দুর্গন্ধ।"
+              },
+              {
+                "text": "Because a man is burning dry leaves.",
+                "correct": false,
+                "feedback": "পাতা পোড়ানো থেকে ধোঁয়া হয়, তাতে বাতাস নোংরা হয়। পানির দুর্গন্ধের কারণ অন্য।"
+              }
+            ],
+            "explain": "Some people throw rubbish and plastic bags into it. Waste from a tea stall goes into the water too. Now the water has a bad smell."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila-র পাশের বাড়িতে বিয়ের অনুষ্ঠান। সারা রাত খুব জোরে মাইকে গান বাজছে, Nila ঘুমাতে পারছে না। এটি কোন ধরনের দূষণ?",
+            "options": [
+              {
+                "text": "air pollution",
+                "correct": false,
+                "feedback": "মাইক থেকে ধোঁয়া বের হয় না। Nila-র কষ্ট হচ্ছে জোরে আওয়াজের জন্য।"
+              },
+              {
+                "text": "land pollution",
+                "correct": false,
+                "feedback": "এখানে মাটিতে ময়লা ফেলার কথা নেই। সমস্যা হলো খুব জোরে আওয়াজ।"
+              },
+              {
+                "text": "sound pollution",
+                "correct": true,
+                "feedback": "ঠিক! অনেক জোরে আর অনেকক্ষণ আওয়াজ শব্দদূষণ। এতে Nila-র ঘুমের ক্ষতি হচ্ছে।"
+              }
+            ],
+            "explain": "খুব জোরে মাইক, গান বা horn-এর আওয়াজ হলো sound pollution।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola বললেন, \"Our town has a lot of smoke.\" কোন কাজটি এই সমস্যা কমাবে না, বরং বাড়াবে?",
+            "options": [
+              {
+                "text": "Planting trees along the road",
+                "correct": false,
+                "feedback": "গাছ বাতাস পরিষ্কার রাখে। এটি ধোঁয়ার সমস্যা কমায়।"
+              },
+              {
+                "text": "Burning plastic bags in the yard",
+                "correct": true,
+                "feedback": "ঠিক! প্লাস্টিক পোড়ালে কালো, বিষাক্ত ধোঁয়া হয়। এতে বায়ুদূষণ বাড়ে।"
+              },
+              {
+                "text": "Cycling to the market",
+                "correct": false,
+                "feedback": "সাইকেল ধোঁয়া ছাড়ে না। এতে ধোঁয়ার সমস্যা কমে।"
+              },
+              {
+                "text": "Walking to school",
+                "correct": false,
+                "feedback": "হেঁটে গেলে কোনো ধোঁয়া হয় না। এটি ভালো কাজ।"
+              }
+            ],
+            "explain": "গাছ লাগানো, হাঁটা আর সাইকেল চালানো বায়ুদূষণ কমায়। কিছু পোড়ালে ধোঁয়া হয়, তাই দূষণ বাড়ে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন প্রশ্ন আর ছোট উত্তরের জোড়াটি পুরো ঠিক? (throwing waste in the drain)",
+            "options": [
+              {
+                "text": "Is they throwing waste in the drain? No, they aren't.",
+                "correct": false,
+                "feedback": "উত্তর ঠিক আছে, কিন্তু they-এর সাথে প্রশ্ন শুরু হবে Are দিয়ে, Is দিয়ে নয়।"
+              },
+              {
+                "text": "Are they throwing waste in the drain? No, they isn't.",
+                "correct": false,
+                "feedback": "প্রশ্ন ঠিক আছে, কিন্তু they-এর সাথে isn't নয়, aren't বসে।"
+              },
+              {
+                "text": "Are they throwing waste in the drain? No, they aren't.",
+                "correct": true,
+                "feedback": "ঠিক! they-এর সাথে প্রশ্নে Are, আর না-বাচক ছোট উত্তরে aren't।"
+              },
+              {
+                "text": "Do they throwing waste in the drain? No, they don't.",
+                "correct": false,
+                "feedback": "-ing রূপের প্রশ্নে Do বসে না। এখানে লাগবে Are ... throwing?"
+              }
+            ],
+            "explain": "they, we, you-এর সাথে: Are ... verb-ing? Yes, they are. বা No, they aren't."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya রোজ সকালে উঠোনের লেবু গাছে পানি দেয়, আর এই মুহূর্তেও দিচ্ছে। কোন দুটি বাক্য এটি ঠিকভাবে বলে?",
+            "options": [
+              {
+                "text": "Keya is watering the lemon tree every morning. Right now, she waters it.",
+                "correct": false,
+                "feedback": "রূপ দুটি উল্টে গেছে। every morning-এর সাথে present simple, right now-এর সাথে is + -ing।"
+              },
+              {
+                "text": "Keya waters the lemon tree every morning. Right now, she is watering it.",
+                "correct": true,
+                "feedback": "ঠিক! রোজের অভ্যাসে waters, আর এই মুহূর্তের কাজে is watering।"
+              },
+              {
+                "text": "Keya water the lemon tree every morning. Right now, she watering it.",
+                "correct": false,
+                "feedback": "Keya একজন, তাই present simple-এ waters লাগবে। আর watering-এর আগে is লাগবে।"
+              }
+            ],
+            "explain": "every morning মানে রোজের কাজ: Keya waters ...। right now মানে এখন: she is watering ...।"
+          }
+        ]
+      }
+    }
+  ]
+}

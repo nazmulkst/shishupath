@@ -1,0 +1,127 @@
+{
+  "title": "Unit 13 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Shapla বইমেলায় যেতে চায় না। সে বলল, Sorry, I don't think so. I don't like long books. Jamal তাকে ভদ্রভাবে রাজি করাতে চায়। কোন উত্তরটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "You must come with us!",
+                "correct": false,
+                "feedback": "এটি জোর করার মতো শোনায়। Shapla-কে রাজি করাতে মজার কারণ বলো, হুকুম নয়।"
+              },
+              {
+                "text": "Come on, it will be fun! There are short comics and picture books.",
+                "correct": true,
+                "feedback": "ঠিক! Jamal নরম করে ডাকল, আর Shapla-র কথা মাথায় রেখে ছোট বইয়ের কথা বলল।"
+              },
+              {
+                "text": "All right. I'll come too.",
+                "correct": false,
+                "feedback": "এটি রাজি হওয়ার কথা, রাজি করানোর নয়। আর Jamal তো যাচ্ছেই, Shapla-কেই রাজি করাতে হবে।"
+              },
+              {
+                "text": "Come on, it will be fun! There are lots of long books.",
+                "correct": false,
+                "feedback": "Come on ঠিক আছে, কিন্তু Shapla তো long books পছন্দ করে না। এই কারণে সে রাজি হবে না।"
+              }
+            ],
+            "explain": "রাজি করাতে Come on, it will be fun! বলি, তারপর বন্ধুর পছন্দের সাথে মেলে এমন কারণ দিই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বইমেলায় একটি stall-এ কথা হচ্ছে। Joy: How much is this magazine? Seller: It is forty taka. Joy আসলে কী জানতে চাইল?",
+            "options": [
+              {
+                "text": "magazine-টির দাম (price)",
+                "correct": true,
+                "feedback": "ঠিক! How much is …? দিয়ে Joy দাম জানতে চাইল, আর উত্তর এল forty taka।"
+              },
+              {
+                "text": "stall-টি কোথায়",
+                "correct": false,
+                "feedback": "জায়গা জানতে Where দিয়ে প্রশ্ন করতে হয়। Joy বলেছে How much।"
+              },
+              {
+                "text": "মেলা কখন শুরু হবে",
+                "correct": false,
+                "feedback": "সময় জানতে When বা What time বলি। আর seller-এর উত্তর forty taka, তা টাকার কথা।"
+              }
+            ],
+            "explain": "How much is this …? আর What is the price of this …? দুটোই দাম (price) জানতে চায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif লিখছে গতকাল তার ক্লাস কীভাবে স্কুলের বইমেলার জন্য তৈরি হয়েছিল। কোন লেখাটি ক্রম আর verb দুদিক থেকেই ঠিক?",
+            "options": [
+              {
+                "text": "First, we put up the tables. Then, we arrange the books. Finally, we hang a big banner.",
+                "correct": false,
+                "feedback": "ক্রম ঠিক আছে, কিন্তু Arif গতকালের কথা বলছে। arrange আর hang এখনকার রূপ, past রূপ লাগবে।"
+              },
+              {
+                "text": "Finally, we put up the tables. Then, we arranged the books. First, we hung a big banner.",
+                "correct": false,
+                "feedback": "verb ঠিক আছে, কিন্তু Finally শুরুতে আর First শেষে। ক্রম শব্দগুলো উল্টে গেছে।"
+              },
+              {
+                "text": "First, we put up the tables. Then, we arranged the books. Finally, we hung a big banner.",
+                "correct": true,
+                "feedback": "ঠিক! First শুরুতে, Finally শেষে, আর সব verb past রূপে: put, arranged, hung।"
+              }
+            ],
+            "explain": "আগে ঘটে যাওয়া ঘটনা বলতে ঠিক ক্রমে First, Then, Finally বসাই, আর verb রাখি past রূপে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Babu গত শুক্রবারের কথা চারটি বাক্যে লিখেছে। বাক্যগুলো এলোমেলো: (1) Finally, I read a story book. (2) First, I made my bed. (3) Next, I fed the cat. (4) Then, I helped Ma in the kitchen. সবার আগে ঘটেছে কোন নম্বরের বাক্যটি?",
+            "answer": "2",
+            "hint": "লেখার ক্রম দেখো না, ক্রম শব্দগুলো দেখো। কোনটির মানে \"প্রথমে\"?",
+            "explain": "First মানে প্রথমে। তাই (2) First, I made my bed সবার আগের ঘটনা।",
+            "mistakes": [
+              {
+                "value": "1",
+                "feedback": "(1) নম্বর বাক্যটি তালিকায় প্রথমে লেখা, কিন্তু এর শুরুতে Finally, মানে সবশেষে।"
+              },
+              {
+                "value": "3",
+                "feedback": "Next মানে এরপর। এটি মাঝের ঘটনা, প্রথমটি নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu স্কুলের drawing club-এর ফর্ম পূরণ করেছে। কোন ঘরটি সে ভুলভাবে পূরণ করেছে?",
+            "options": [
+              {
+                "text": "Name: DIPU SARKAR",
+                "correct": false,
+                "feedback": "এটি ঠিক আছে। Dipu পুরো নাম বড় হাতের অক্ষরে লিখেছে।"
+              },
+              {
+                "text": "Hobby: Drawing",
+                "correct": false,
+                "feedback": "এটি ঠিক আছে। Hobby মানে শখ, আর Dipu-র শখ ছবি আঁকা।"
+              },
+              {
+                "text": "Phone (parent): 01XXX-XXXXXX",
+                "correct": false,
+                "feedback": "এটি ঠিক আছে। Phone ঘরে Dipu মা বা বাবার নম্বর লিখেছে।"
+              },
+              {
+                "text": "Date of birth: Class Four",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! Date of birth ঘরে জন্মতারিখ বসে, যেমন 2 July 2016। Class Four যাবে Class ঘরে।"
+              }
+            ],
+            "explain": "ফর্মের প্রতিটি ঘর একটি নির্দিষ্ট কথা জানতে চায়। ঘরের নাম পড়ে ঠিক কথাটি ঠিক ঘরে লিখি।"
+          }
+        ]
+      }
+    }
+  ]
+}

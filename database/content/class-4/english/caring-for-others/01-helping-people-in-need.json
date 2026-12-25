@@ -1,0 +1,195 @@
+{
+  "title": "Helping People in Need",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "We can, We should আর Let's দিয়ে কোনো কাজের প্রস্তাব দিতে পারব।",
+          "That's a good idea বা Yes, let's বলে বন্ধুর প্রস্তাবে রাজি হতে পারব।",
+          "in need, collect, share, donate, warm clothes, blanket, kind, poster শব্দগুলোর মানে বলতে পারব।",
+          "মানুষকে সম্মান রেখে সাহায্য করার কথা ইংরেজিতে বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Winter is coming. Some families in our town need warm clothes.\nBithi: We should help them, Ms Dola.\nRatul: We can collect clothes and blankets at school.\nToma: That's a good idea! Let's ask our parents first.\nAnik: My mother can donate two warm sweaters.\nBithi: Let's make a poster for the school gate.\nMs Dola: Good. On Thursday, we can sort the clothes together.\nRatul: Then our teachers and parents can take them to the families.\nMs Dola: Thank you, Class Four. You are all very kind."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "শীত আসছে। Ms Dola-র ক্লাসের সবাই মিলে ঠিক করল, যেসব পরিবারের গরম কাপড় দরকার, তাদের সাহায্য করবে।\nকোনো কাজের প্রস্তাব দিতে তিনভাবে বলা যায়:\nWe can ... মানে \"আমরা ... করতে পারি\": We can collect clothes.\nWe should ... মানে \"আমাদের ... করা উচিত\": We should help them.\nLet's ... মানে \"চলো ... করি\": Let's make a poster.\nতিনটির পরেই বসে verb-এর মূল রূপ: collect, help, make। কোনো to বা -ing বসে না।\nবন্ধুর প্রস্তাব ভালো লাগলে বলি: That's a good idea! বা Yes, let's! বা Sure!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বন্ধুদের কাছে প্রস্তাব দাও: চলো, পরিবারগুলোর জন্য কম্বল জোগাড় করি। (collect, blankets, families in need)",
+        "steps": [
+          {
+            "text": "\"চলো ... করি\" বোঝাতে শুরুতে বসাই Let's।",
+            "math": "Let's"
+          },
+          {
+            "text": "Let's-এর পরে verb-এর মূল রূপ বসাই। কাজটি হলো জোগাড় করা, তাই collect।",
+            "math": "Let's collect"
+          },
+          {
+            "text": "কী জোগাড় করব? blankets।",
+            "math": "Let's collect blankets"
+          },
+          {
+            "text": "কাদের জন্য? যাদের সাহায্য দরকার, সেই পরিবারগুলোর জন্য: for families in need।",
+            "math": "Let's collect blankets for families in need."
+          }
+        ],
+        "answer": "Let's collect blankets for families in need.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নতুন শব্দগুলো শিখি:\nin need: যাদের সাহায্য দরকার। আমরা বলি people in need বা families who need help।\ncollect: জোগাড় করা। share: ভাগ করে দেওয়া। donate: দান করা।\nwarm clothes: গরম কাপড়। blanket: কম্বল। kind: দয়ালু। poster: পোস্টার।\nসাহায্য করার সময় সবাইকে সম্মান করি। কাউকে খারাপ নামে ডাকি না, কারো দিকে করুণার চোখে তাকাই না। আর মনে রাখো, তুমি কখনো একা অচেনা কারো কাছে যাবে না। শিক্ষক আর মা-বাবার সাথে মিলে সাহায্য করবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: We should to help them.",
+        "why": "should-এর পরে to বসে না। should-এর পরে সরাসরি verb-এর মূল রূপ বসে। can আর Let's-এর বেলাতেও একই নিয়ম।",
+        "fix": "to বাদ দাও: We should help them. একইভাবে: We can share. Let's donate.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Shapla বন্ধুদের প্রস্তাব দিচ্ছে, বন্যার পরে পরিবারগুলোর জন্য বই-খাতা জোগাড় করবে। ফাঁকা ঘরে কোনটি বসবে? ___ collect books and notebooks for the families.",
+            "options": [
+              {
+                "text": "Let us to",
+                "correct": false,
+                "feedback": "Let us-এর পরে to বসে না। Shapla বলবে Let's, তারপর সরাসরি collect।"
+              },
+              {
+                "text": "Let's",
+                "correct": true,
+                "feedback": "ঠিক! Shapla বলছে \"চলো জোগাড় করি\", তাই Let's collect।"
+              },
+              {
+                "text": "We should to",
+                "correct": false,
+                "feedback": "should-এর পরে to বসে না। Shapla চাইলে বলতে পারে We should collect, কিন্তু to ছাড়া।"
+              }
+            ],
+            "explain": "Let's, We can আর We should-এর পরে verb-এর মূল রূপ বসে, মাঝে to বসে না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu বলল, We can make a poster for the clothes drive. প্রস্তাবটি তোমার খুব ভালো লাগল। Dipu-কে কী বলবে?",
+            "options": [
+              {
+                "text": "No, thank you.",
+                "correct": false,
+                "feedback": "No, thank you বললে Dipu ভাববে তুমি রাজি নও। কিন্তু তোমার তো প্রস্তাবটি ভালো লেগেছে।"
+              },
+              {
+                "text": "Good night, Dipu.",
+                "correct": false,
+                "feedback": "Good night বলি রাতে বিদায় নেওয়ার সময়। Dipu-র প্রস্তাবে রাজি হওয়ার কথা এটি নয়।"
+              },
+              {
+                "text": "That's a good idea!",
+                "correct": true,
+                "feedback": "ঠিক! That's a good idea বলে তুমি Dipu-র প্রস্তাবে খুশি হয়ে রাজি হলে।"
+              }
+            ],
+            "explain": "কারো প্রস্তাবে রাজি হতে বলি That's a good idea!, Yes, let's! বা Sure!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our family will donate a blanket. এই বাক্যে donate শব্দের মানে কী?",
+            "options": [
+              {
+                "text": "দান করা",
+                "correct": true,
+                "feedback": "ঠিক! donate মানে কারো উপকারের জন্য কিছু দিয়ে দেওয়া, দান করা।"
+              },
+              {
+                "text": "কিনে আনা",
+                "correct": false,
+                "feedback": "কিনে আনাকে বলে buy। পরিবারটি কম্বলটি অন্যকে দিয়ে দিচ্ছে, সেটি ভাবো।"
+              },
+              {
+                "text": "লুকিয়ে রাখা",
+                "correct": false,
+                "feedback": "লুকিয়ে রাখাকে বলে hide। এখানে পরিবারটি কম্বলটি অন্যের জন্য দিচ্ছে।"
+              }
+            ],
+            "explain": "donate মানে দান করা। We donate clothes, books or food to people in need."
+          },
+          {
+            "kind": "choice",
+            "prompt": "স্কুলে কাপড় জোগাড় শেষ হলো। Hasan একা একা অচেনা এলাকায় গিয়ে কাপড় দিয়ে আসতে চায়। Hasan-কে কোন কথাটি বলা ঠিক হবে?",
+            "options": [
+              {
+                "text": "Let's go there alone after dark.",
+                "correct": false,
+                "feedback": "ছোটরা একা, বিশেষ করে অন্ধকারে, অচেনা জায়গায় যাবে না। Hasan-কে বড়দের সাথে যেতে বলো।"
+              },
+              {
+                "text": "We should go with our teachers and parents.",
+                "correct": true,
+                "feedback": "ঠিক! Hasan আর বন্ধুরা শিক্ষক আর মা-বাবার সাথে গেলেই সাহায্য নিরাপদ হবে।"
+              },
+              {
+                "text": "We can give the clothes to any stranger on the road.",
+                "correct": false,
+                "feedback": "ছোটরা নিজেরা অচেনা মানুষের কাছে যাবে না। Hasan-কে বলো, বড়রাই ঠিক পরিবারের কাছে কাপড় পৌঁছে দেবেন।"
+              }
+            ],
+            "explain": "সাহায্য করি সবাই মিলে, বড়দের সাথে। ছোটরা কখনো একা অচেনা কারো কাছে যাবে না।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Lima-র পোস্টারে কয়টি জিনিসের নাম আছে, গুনে লেখো: Please donate sweaters, blankets, shawls and socks.",
+            "answer": "4",
+            "hint": "donate-এর পরে যে জিনিসগুলোর নাম আছে, সেগুলো একটি একটি করে গোনো। and-এর পরের জিনিসটিও গুনবে।",
+            "explain": "Lima-র পোস্টারে আছে sweaters, blankets, shawls আর socks, মোট ৪টি জিনিস।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "and-এর পরের socks-ও একটি জিনিস। Lima-র তালিকার শেষটিও গুনতে হবে।"
+              },
+              {
+                "value": "5",
+                "feedback": "donate একটি কাজ (verb), কোনো জিনিস নয়। শুধু জিনিসের নামগুলো গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "প্রস্তাব দিতে বলি We can ..., We should ... বা Let's ...।",
+          "এগুলোর পরে verb-এর মূল রূপ বসে, to বসে না: We should help them.",
+          "রাজি হতে বলি That's a good idea! বা Yes, let's!",
+          "সম্মান রেখে বলি people in need বা families who need help।",
+          "সাহায্য করি সবাই মিলে, শিক্ষক আর মা-বাবার সাথে।"
+        ]
+      }
+    }
+  ]
+}

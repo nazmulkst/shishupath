@@ -1,0 +1,213 @@
+{
+  "title": "Telling the Sequence",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "First, Next, Then, After that আর Finally দিয়ে আগে ঘটে যাওয়া ঘটনা ঠিক ক্রমে বলতে পারব।",
+          "ঘটনা আগে ঘটে থাকলে verb-এর past রূপ বসাতে পারব: went, met, bought।",
+          "এলোমেলো ঘটনা সাজিয়ে ছোট একটি লেখা লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "My name is Moni. Last Saturday, my friends and I went to the book fair at the district stadium.\nFirst, we met at Tisha's house at ten o'clock. Next, we walked to the stadium with Tisha's father. Then, we visited many stalls and looked at story books, comics and magazines. After that, we watched a funny puppet show. Finally, I bought a comic about a clever fox.\nAt first, I did not want to go. Now I want to go again next year!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Unit 5-এ আমরা First, Then, Next, After that, Finally দিয়ে নির্দেশ দিতে শিখেছি: First, wash your hands. এবার একই শব্দ দিয়ে বলব, আগে কী কী ঘটেছিল, কোনটির পর কোনটি।\nFirst মানে প্রথমে। সবচেয়ে আগের ঘটনার আগে বসে।\nNext, Then, After that মানে এরপর বা তারপর। মাঝের ঘটনাগুলোর আগে বসে।\nFinally মানে সবশেষে। শেষ ঘটনার আগে বসে।\nঘটনাগুলো আগেই ঘটে গেছে, তাই verb থাকে past রূপে: we met, we walked, we visited, I bought।\nক্রম শব্দের পরে একটি comma (,) দিই: First, we met at Tisha's house.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "গত শুক্রবার Rumi বাসায় মাকে সাহায্য করেছে। ঘটনাগুলো এই ক্রমে ঘটেছিল: make her bed, sweep the floor, wash the plates, water the plants। ক্রম শব্দ আর past রূপ দিয়ে লেখো।",
+        "steps": [
+          {
+            "text": "সবচেয়ে আগের কাজের আগে First। make-এর past রূপ made।",
+            "math": "First, Rumi made her bed."
+          },
+          {
+            "text": "দ্বিতীয় কাজের আগে Next। sweep-এর past রূপ swept। নাম আবার না লিখে she লিখি।",
+            "math": "Next, she swept the floor."
+          },
+          {
+            "text": "তৃতীয় কাজের আগে Then। wash-এর শেষে -ed।",
+            "math": "Then, she washed the plates."
+          },
+          {
+            "text": "শেষ কাজের আগে Finally। water-এর শেষে -ed।",
+            "math": "Finally, she watered the plants."
+          }
+        ],
+        "answer": "First, Rumi made her bed. Next, she swept the floor. Then, she washed the plates. Finally, she watered the plants.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Mr Karim বইমেলার আগে ক্লাসকে নির্দেশ দিয়েছিলেন: First, clean the bookshelf. Then, put the new books on it. Finally, write a name card. ক্লাস কাজগুলো গতকাল করেছে। এবার ঘটনা হিসেবে লেখো, শুরু করো We দিয়ে।",
+        "steps": [
+          {
+            "text": "ক্রম শব্দগুলো একই থাকবে। শুধু কে করেছে (We) যোগ করি আর verb-এর past রূপ বসাই। clean → cleaned।",
+            "math": "First, we cleaned the bookshelf."
+          },
+          {
+            "text": "put-এর past রূপও put, এটি বদলায় না।",
+            "math": "Then, we put the new books on it."
+          },
+          {
+            "text": "write একটি বিশেষ verb, এর past রূপ wrote।",
+            "math": "Finally, we wrote a name card."
+          }
+        ],
+        "answer": "First, we cleaned the bookshelf. Then, we put the new books on it. Finally, we wrote a name card.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Last Friday, first, I go to the market with Baba. Then, I buy some fish.",
+        "why": "Last Friday মানে গত শুক্রবার, ঘটনা আগেই ঘটে গেছে। কিন্তু go আর buy এখনকার রূপে লেখা হয়েছে। ক্রম ঠিক, কিন্তু verb-এর রূপ ভুল।",
+        "fix": "past রূপ বসাও: Last Friday, first, I went to the market with Baba. Then, I bought some fish.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Moni-র বইমেলার লেখাটি মনে করো। Tisha-র বাসায় দেখা হওয়ার ঠিক পরে বন্ধুরা কী করেছিল?",
+            "options": [
+              {
+                "text": "They watched a puppet show.",
+                "correct": false,
+                "feedback": "puppet show এসেছে After that-এর পরে, অনেক পরে। Next-এর পরে কী আছে, দেখো।"
+              },
+              {
+                "text": "They walked to the stadium.",
+                "correct": true,
+                "feedback": "ঠিক! First, we met at Tisha's house. Next, we walked to the stadium."
+              },
+              {
+                "text": "Moni bought a comic.",
+                "correct": false,
+                "feedback": "comic কেনা হয়েছে Finally-র পরে, সবশেষে।"
+              }
+            ],
+            "explain": "First-এর ঘটনার ঠিক পরের ঘটনাটি আছে Next-এর পরে: Next, we walked to the stadium."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন ক্রম শব্দ বসবে? First, Dipu fed the hens. Then, he swept the yard. ___, he went to bed at nine o'clock.",
+            "options": [
+              {
+                "text": "First",
+                "correct": false,
+                "feedback": "First বসে সবচেয়ে আগের ঘটনার আগে। Dipu-র ঘুমাতে যাওয়া তো দিনের শেষ কাজ।"
+              },
+              {
+                "text": "After",
+                "correct": false,
+                "feedback": "শুধু After একা ক্রম শব্দ হিসেবে বসে না। বলতে হয় After that। আর এটি Dipu-র শেষ কাজ।"
+              },
+              {
+                "text": "Finally",
+                "correct": true,
+                "feedback": "ঠিক! ঘুমাতে যাওয়া Dipu-র দিনের শেষ কাজ, তাই Finally।"
+              }
+            ],
+            "explain": "শেষ ঘটনার আগে Finally বসে, মানে সবশেষে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir গত শনিবার বইমেলায় গিয়েছিল। তার লেখার জন্য কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Then, we visit a big stall.",
+                "correct": false,
+                "feedback": "visit এখনকার রূপ। Sabbir তো গত শনিবারের কথা বলছে।"
+              },
+              {
+                "text": "Then, we visiting a big stall.",
+                "correct": false,
+                "feedback": "visiting একা বসে না, আর এটি past রূপও নয়।"
+              },
+              {
+                "text": "Then, we visited a big stall.",
+                "correct": true,
+                "feedback": "ঠিক! গত শনিবারের ঘটনা, তাই visit-এর past রূপ visited।"
+              }
+            ],
+            "explain": "আগে ঘটে যাওয়া ঘটনা বলতে ক্রম শব্দের পরে verb-এর past রূপ বসাই: Then, we visited …"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গত শুক্রবার Lima সকালে চা বানাতে দাদিকে সাহায্য করেছে। কোন লেখায় ঘটনাগুলো ঠিক ক্রমে আছে?",
+            "options": [
+              {
+                "text": "First, she poured the tea into cups. Next, she boiled the water. Finally, she filled the kettle.",
+                "correct": false,
+                "feedback": "কেতলিতে পানি না ভরলে পানি ফুটবে কীভাবে? Lima-র কাজগুলো এখানে উল্টো ক্রমে।"
+              },
+              {
+                "text": "First, she filled the kettle. Next, she boiled the water. Finally, she poured the tea into cups.",
+                "correct": true,
+                "feedback": "ঠিক! আগে কেতলি ভরা, তারপর পানি ফোটানো, সবশেষে কাপে চা ঢালা।"
+              },
+              {
+                "text": "First, she boiled the water. Next, she poured the tea into cups. Finally, she filled the kettle.",
+                "correct": false,
+                "feedback": "কেতলি ভরা সবার আগের কাজ, শেষের নয়। Lima-র কাজের ক্রমটি আবার ভাবো।"
+              }
+            ],
+            "explain": "ঘটনাগুলো আসলে যে ক্রমে ঘটেছে, সেই ক্রমেই First, Next, Finally বসাই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "buy শব্দের past রূপ দিয়ে বাক্যটি শেষ করো: Finally, Toma ___ a magazine about birds.",
+            "options": [
+              {
+                "text": "bought",
+                "correct": true,
+                "feedback": "ঠিক! buy একটি বিশেষ verb: buy → bought। Toma bought a magazine."
+              },
+              {
+                "text": "buyed",
+                "correct": false,
+                "feedback": "buy-এর শেষে -ed বসে না। এটি বিশেষ verb, এর past রূপ মনে রাখতে হয়।"
+              },
+              {
+                "text": "buy",
+                "correct": false,
+                "feedback": "buy এখনকার রূপ। Finally দিয়ে Toma আগে ঘটে যাওয়া ঘটনা বলছে।"
+              }
+            ],
+            "explain": "buy একটি বিশেষ verb, এর past রূপ bought। একইভাবে meet → met, go → went।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "ঘটনা ক্রমে বলতে: First, Next, Then, After that, Finally।",
+          "First সবার আগের ঘটনায়, Finally শেষ ঘটনায়, মাঝে Next, Then, After that।",
+          "আগে ঘটে যাওয়া ঘটনায় verb-এর past রূপ: walked, visited, met, went, bought।",
+          "ক্রম শব্দের পরে comma দিই: Finally, I bought a comic."
+        ]
+      }
+    }
+  ]
+}

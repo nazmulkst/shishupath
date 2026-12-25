@@ -1,0 +1,231 @@
+{
+  "title": "Rhyming Words",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "rhyming words বা মিলের শব্দ কী, তা বুঝতে পারব: tree আর free।",
+          "বানান নয়, শেষের ধ্বনি শুনে মিল খুঁজতে পারব: blue আর two।",
+          "কবিতার লাইনের শেষে মিলের শব্দের জোড়া খুঁজে বের করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Let's play a rhyming game. I say a word. You say a word with the same ending sound.\nMs Dola: Tree.\nNila: Free!\nMs Dola: Sky.\nArif: High!\nMs Dola: Clean.\nToma: Green!\nMs Dola: Day.\nNila: Play!\nMs Dola: Blue.\nArif: Two!\nToma: But blue and two do not look the same.\nMs Dola: You are right, Toma. In a rhyme, the sound matters, not the spelling."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "দুটি শব্দের শেষের অংশ শুনতে একই রকম হলে বলি শব্দ দুটি rhyme করে, মানে মিলে যায়। এমন শব্দকে বলি rhyming words।\ntree আর free: দুটোর শেষেই \"ঈ\" ধ্বনি। sky আর high: দুটোর শেষেই \"আই\"। clean আর green: দুটোর শেষেই \"ঈন\"।\nমনে রাখো, মিল হয় কানে, চোখে নয়। blue আর two-এর বানান একদম আলাদা, কিন্তু দুটোর শেষেই \"উ\" ধ্বনি, তাই মিলে যায়। grey আর play-ও তেমন, দুটোর শেষে \"এই\"।\nকবিতায় সাধারণত পাশাপাশি দুই লাইনের শেষ শব্দে মিল থাকে। Our Green Home কবিতাতেও তাই: day আর away, on আর gone।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Our Green Home কবিতার শেষ দুই লাইন থেকে মিলের শব্দ জোড়াটি খুঁজে বের করো: We'll pick up plastic, keep it clean, And make our home so fresh and green!",
+        "steps": [
+          {
+            "text": "প্রথম লাইনের শেষ শব্দটি দেখি।",
+            "math": "clean"
+          },
+          {
+            "text": "দ্বিতীয় লাইনের শেষ শব্দটি দেখি।",
+            "math": "green"
+          },
+          {
+            "text": "দুটো মুখে বলি: \"ক্লিন\", \"গ্রিন\"। শেষের \"ঈন\" একই, তাই এরা rhyming words।",
+            "math": "clean - green"
+          }
+        ],
+        "answer": "clean and green rhyme.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "sky-এর সাথে মেলে এমন একটি শব্দ বানাও।",
+        "steps": [
+          {
+            "text": "sky মুখে বলি: \"স্কাই\"। শেষের ধ্বনি \"আই\"।",
+            "math": "sky"
+          },
+          {
+            "text": "সামনের অংশ বদলে দেখি, শেষে \"আই\" রাখি: \"ফ্লাই\", \"ট্রাই\", \"হাই\"।",
+            "math": "fly, try, high"
+          },
+          {
+            "text": "বানান আলাদা হলেও high মিলে যায়, কারণ gh পড়া হয় না।",
+            "math": "sky - high"
+          }
+        ],
+        "answer": "sky rhymes with fly, try and high.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল, cat আর cut মিলে যায়, কারণ দুটোই t দিয়ে শেষ।",
+        "why": "শুধু শেষ অক্ষর এক হলে মিল হয় না। cat পড়ি \"ক্যাট\", cut পড়ি \"কাট\"। মাঝের স্বরধ্বনি আলাদা, তাই শেষের অংশ শুনতে আলাদা।",
+        "fix": "শেষের স্বরধ্বনিসহ পুরো শেষ অংশ মেলাও: cat-এর সাথে মেলে hat, mat; cut-এর সাথে মেলে nut, hut।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "bee (মৌমাছি) শব্দটির সাথে কোনটি মেলে? by, sea, bed",
+            "options": [
+              {
+                "text": "by",
+                "correct": false,
+                "feedback": "by পড়ি \"বাই\"। এর শেষে \"আই\", তাই এটি sky-এর সাথে মেলে, bee-এর সাথে নয়।"
+              },
+              {
+                "text": "sea",
+                "correct": true,
+                "feedback": "ঠিক! bee আর sea দুটোর শেষেই \"ঈ\"। বানান আলাদা হলেও শুনতে মেলে।"
+              },
+              {
+                "text": "bed",
+                "correct": false,
+                "feedback": "bed শুরু হয় b দিয়ে, কিন্তু মিল দেখতে হয় শেষে। bed-এর শেষে \"এড\", bee-এর শেষে \"ঈ\"।"
+              }
+            ],
+            "explain": "মিল খুঁজতে শব্দের শেষের ধ্বনি শুনি। bee, sea, tree, free সবগুলোর শেষে \"ঈ\"।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতার প্রথম লাইনের সাথে মিল রেখে দ্বিতীয় লাইনের শেষ শব্দটি বসাও: I walk beside the canal each day, And see old bottles float ___.",
+            "options": [
+              {
+                "text": "down",
+                "correct": false,
+                "feedback": "down-এর শেষে \"আউন\", day-এর শেষে \"এই\"। এরা মেলে না।"
+              },
+              {
+                "text": "off",
+                "correct": false,
+                "feedback": "off-এর শেষে \"অফ\"। day-এর \"এই\"-এর সাথে এটি মেলে না।"
+              },
+              {
+                "text": "away",
+                "correct": true,
+                "feedback": "ঠিক! day আর away দুটোর শেষেই \"এই\"। কবিতাতেও এটিই আছে।"
+              }
+            ],
+            "explain": "পাশাপাশি দুই লাইনের শেষ শব্দ মেলে: day আর away।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই চার জোড়া শব্দের কোনটিতে মিল (rhyme) নেই? tree-free, blue-two, cat-cut, grey-play",
+            "options": [
+              {
+                "text": "tree - free",
+                "correct": false,
+                "feedback": "tree আর free দুটোর শেষেই \"ঈ\"। এরা মেলে।"
+              },
+              {
+                "text": "blue - two",
+                "correct": false,
+                "feedback": "বানান আলাদা, কিন্তু দুটোর শেষেই \"উ\"। কানে শুনলে এরা মেলে।"
+              },
+              {
+                "text": "grey - play",
+                "correct": false,
+                "feedback": "grey আর play দুটোর শেষেই \"এই\"। বানান আলাদা হলেও মেলে।"
+              },
+              {
+                "text": "cat - cut",
+                "correct": true,
+                "feedback": "ঠিক! \"ক্যাট\" আর \"কাট\" শেষে t থাকলেও মাঝের স্বরধ্বনি আলাদা, তাই মেলে না।"
+              }
+            ],
+            "explain": "মিল হয় শেষের পুরো ধ্বনিতে, শুধু শেষ অক্ষরে নয়। বানান দেখে নয়, মুখে বলে শুনে ঠিক করো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "two শব্দটির সাথে কোনটি মেলে? toe, blue, ten",
+            "options": [
+              {
+                "text": "toe",
+                "correct": false,
+                "feedback": "toe পড়ি \"টো\", শেষে \"ও\"। two পড়ি \"টু\", শেষে \"উ\"। শুরু এক হলেও শেষ আলাদা।"
+              },
+              {
+                "text": "blue",
+                "correct": true,
+                "feedback": "ঠিক! \"টু\" আর \"ব্লু\", দুটোর শেষেই \"উ\"।"
+              },
+              {
+                "text": "ten",
+                "correct": false,
+                "feedback": "ten-ও একটি সংখ্যা, কিন্তু এর শেষে \"এন\"। two-এর শেষে \"উ\"।"
+              }
+            ],
+            "explain": "two আর blue বানানে মেলে না, কিন্তু শুনতে মেলে। rhyme-এ ধ্বনিই আসল।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Green Home কবিতার দ্বিতীয় স্তবকে wall শব্দটির সাথে কোন শব্দের মিল আছে?",
+            "options": [
+              {
+                "text": "grey",
+                "correct": false,
+                "feedback": "grey মেলে play-এর সাথে। wall-এর শেষে \"অল\", grey-এর শেষে \"এই\"।"
+              },
+              {
+                "text": "all",
+                "correct": true,
+                "feedback": "ঠিক! One lonely tree stands near the wall, No birds are singing there at all।"
+              },
+              {
+                "text": "tree",
+                "correct": false,
+                "feedback": "tree আছে wall-এর লাইনেই, কিন্তু লাইনের শেষে নয়। tree মেলে see-এর সাথে।"
+              }
+            ],
+            "explain": "পাশাপাশি দুই লাইনের শেষ শব্দ দেখো: wall আর all, দুটোর শেষে \"অল\"।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই শব্দগুলোর মধ্যে কয়টি cake শব্দের সাথে মেলে, গুনে লেখো: lake, cat, make, take, cook",
+            "answer": "3",
+            "hint": "প্রতিটি শব্দ মুখে বলো। শেষে \"এইক\" শোনা যায় কোনগুলোতে?",
+            "explain": "lake, make আর take-এর শেষে \"এইক\", ঠিক cake-এর মতো। cat আর cook শুধু c দিয়ে শুরু, কিন্তু শেষ মেলে না।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "cat আর cook cake-এর মতো c দিয়ে শুরু, কিন্তু মিল দেখতে হয় শেষে। এদের শেষ মেলে না।"
+              },
+              {
+                "value": "4",
+                "feedback": "cook-এর শেষে k আছে, কিন্তু পড়ি \"কুক\"। cake-এর \"এইক\"-এর সাথে এটি মেলে না।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দুটি শব্দের শেষের অংশ শুনতে একই হলে তারা rhyming words: tree-free, sky-high, clean-green।",
+          "মিল হয় ধ্বনিতে, বানানে নয়: blue-two, grey-play।",
+          "শুধু শেষ অক্ষর এক হলে হয় না: cat আর cut মেলে না।",
+          "কবিতায় পাশাপাশি দুই লাইনের শেষ শব্দে সাধারণত মিল থাকে।"
+        ]
+      }
+    }
+  ]
+}

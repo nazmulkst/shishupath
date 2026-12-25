@@ -121,7 +121,7 @@ Our lessons use the same terms and layouts, with our own words, stories and numb
 | 17 | The Land of Mountains | 77 | 5 |
 | 18 | Caring for Others | 82 | 10 (to p91) |
 
-Sub-topics: the Contents page lists unit titles only. Unit 18's grammar topic is "3.1 Language Focus: Past Continuous Tense". Units 1–12 were read for Phases 16a and 16b (below); units 13–17 are read in Phase 16c.
+Sub-topics: the Contents page lists unit titles only. Unit 18's grammar topic is "3.1 Language Focus: Past Continuous Tense". Units 1–18 were read for Phases 16a, 16b and 16c (below).
 
 Page numbers: book page N = PDF page N+6 (book page 1 is PDF page 7).
 
@@ -147,6 +147,16 @@ Headings are quoted; everything else is our summary. Our lessons follow these to
 - **11 A Holiday Trip:** pictures of famous places, a letter about a family trip (about 190 words). **Language Focus: Present Perfect Tense** (have/has + past participle). Writing: planning a group visit.
 - **12 Making Friends:** a dialogue in which children befriend a new classmate, and a word web of a friend's qualities. **Language Focus: Forms of Request** (expressions to greet, get to know someone, make plans, agree, say no politely and close).
 - Our lessons use other stories and settings: the book's garden is tomatoes and beans, its letter is about a vegetable garden, its trip is to a safari park, and its new-friend scene is a football invitation.
+
+### Units 13–18 (read for Phase 16c)
+
+- **13 Planning to Visit the Book Fair (p57–63):** a dialogue of four friends planning a book fair visit (inviting, refusing, persuading). **Language Focus: Telling the Sequence** (First, Next, Then, After that, Finally). Filling in forms (library, competition, club).
+- **14 Poem: Tears of the Earth (p64–66):** a 12-line poem in couplets about harm to nature, with a hopeful end. **Language Focus: Rhyming Words.** Happy and sad earth; a promise poster.
+- **15 Environment Pollution (p67–70):** pictures and a reading about two friends who see rubbish, smoke and noise beside a city river. **Language Focus: Present Continuous Tense.** Water, air and sound pollution.
+- **16 Talking with a Nepalese Boy (p71–76):** a Bangladeshi girl visiting Nepal talks with a Nepali boy about mountains, the capital and a festival. **Language Focus: Adjective.** **Language Focus: Making Question** (yes/no and Wh- questions).
+- **17 The Land of Mountains (p77–81):** a description of Nepal's peaks, lakes, forests and temples. **Language Focus: Use of Punctuation Marks** (capitals, full stop, comma in lists, question mark). Writing about tourist places in Bangladesh.
+- **18 Caring for Others (p82–91):** a dialogue about helping people on the street, and a retold folk tale about a water jug and kindness. **Language Focus: Past Continuous Tense.**
+- Our lessons use our own poem ("Our Green Home"), our own kindness story (no folk tale), a village pond instead of a city river, a Nepali visitor to Bangladesh instead of a trip to Nepal, and other places: Lumbini and Tihar in Nepal; Paharpur, Sreemangal, Kuakata and Ratargul in Bangladesh.
 
 ---
 

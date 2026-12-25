@@ -1,0 +1,137 @@
+{
+  "title": "Unit 18 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "A Kind Heart গল্পটি মনে করো। কোন বাক্যটি গল্পের সাথে মেলে না?",
+            "options": [
+              {
+                "text": "The old man was Lima's grandfather.",
+                "correct": false,
+                "feedback": "এটি গল্পের সাথে মেলে। Lima বলেছিল: My grandfather met a kind boy from our school."
+              },
+              {
+                "text": "The old man gave Sabbir a red bag.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি মেলে না। লাল ব্যাগটি Sabbir-এর নিজের, দাদা পাঠিয়েছিলেন পিঠা।"
+              },
+              {
+                "text": "Sabbir carried the bag to the old man's gate.",
+                "correct": false,
+                "feedback": "এটি গল্পে আছে: Sabbir carried the bag to his gate. তাই এটি মেলে।"
+              }
+            ],
+            "explain": "গল্পে লাল ব্যাগটি Sabbir-এর। দাদা ধন্যবাদ হিসেবে পাঠিয়েছিলেন a box of pitha।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বন্যার পরে Arif আর Priya পরিবারগুলোকে সাহায্য করার পরিকল্পনা করছে। কোন কথোপকথনটি ঠিক ইংরেজিতে লেখা?",
+            "options": [
+              {
+                "text": "Arif: We should collecting books for them. Priya: That's a good idea!",
+                "correct": false,
+                "feedback": "Priya-র উত্তর ঠিক, কিন্তু Arif-এর should-এর পরে -ing নয়, মূল রূপ collect বসবে।"
+              },
+              {
+                "text": "Arif: Let's to collect books for them. Priya: Yes, let's!",
+                "correct": false,
+                "feedback": "Priya-র উত্তর ঠিক, কিন্তু Arif-এর Let's-এর পরে to বসে না।"
+              },
+              {
+                "text": "Arif: We can collects books for them. Priya: Sure!",
+                "correct": false,
+                "feedback": "Priya-র উত্তর ঠিক, কিন্তু Arif-এর can-এর পরে collects নয়, collect বসবে।"
+              },
+              {
+                "text": "Arif: We should collect books for them. Priya: That's a good idea!",
+                "correct": true,
+                "feedback": "ঠিক! Arif should-এর পরে মূল রূপ collect বলেছে, আর Priya সুন্দরভাবে রাজি হয়েছে।"
+              }
+            ],
+            "explain": "We can, We should, Let's-এর পরে verb-এর মূল রূপ বসে, কোনো to, -s বা -ing ছাড়া।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "দুটি ফাঁকা ঘরে কী বসবে? I ___ sorting the warm clothes, and my friends ___ folding the blankets.",
+            "options": [
+              {
+                "text": "were, was",
+                "correct": false,
+                "feedback": "দুটোই উল্টে গেছে। I-এর সাথে was, আর my friends অনেকজন বলে were।"
+              },
+              {
+                "text": "was, were",
+                "correct": true,
+                "feedback": "ঠিক! I-এর সাথে was, my friends (they)-এর সাথে were।"
+              },
+              {
+                "text": "was, was",
+                "correct": false,
+                "feedback": "প্রথমটি ঠিক। কিন্তু my friends অনেকজন, তাদের সাথে was বসে না।"
+              },
+              {
+                "text": "were, were",
+                "correct": false,
+                "feedback": "দ্বিতীয়টি ঠিক। কিন্তু I-এর সাথে past continuous-এ were নয়, was বসে।"
+              }
+            ],
+            "explain": "I, he, she, it-এর সাথে was; you, we, they আর একাধিক জনের সাথে were।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola জিজ্ঞেস করলেন, What were you doing when the bell rang? Moni তখন ছবি আঁকছিল। Moni-র ঠিক উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "I was drawing a picture.",
+                "correct": true,
+                "feedback": "ঠিক! ঘণ্টা বাজার সময় Moni-র আঁকা চলছিল, তাই I was drawing।"
+              },
+              {
+                "text": "I am drawing a picture.",
+                "correct": false,
+                "feedback": "am drawing মানে এখন আঁকছি। Ms Dola অতীতের কথা জিজ্ঞেস করেছেন, তাই Moni বলবে was drawing।"
+              },
+              {
+                "text": "I were drawing a picture.",
+                "correct": false,
+                "feedback": "I-এর সাথে were বসে না। Moni বলবে I was drawing।"
+              },
+              {
+                "text": "I was draw a picture.",
+                "correct": false,
+                "feedback": "was ঠিক আছে, কিন্তু Moni-র কাজটির -ing রূপ লাগবে: drawing।"
+              }
+            ],
+            "explain": "What were you doing? প্রশ্নের উত্তরে বলি I was + verb-ing। I-এর সাথে was।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma শীতের কাপড় জোগাড়ের পোস্টারের জন্য একটি লাইন লিখছে। কোন লাইনটি ঠিক ইংরেজিতে লেখা?",
+            "options": [
+              {
+                "text": "Let's sharing warm clothes with families in need.",
+                "correct": false,
+                "feedback": "Let's-এর পরে -ing বসে না। Toma লিখবে Let's share।"
+              },
+              {
+                "text": "Let share warm clothes with families in need.",
+                "correct": false,
+                "feedback": "Let-এর পরে 's বাদ পড়েছে। \"চলো করি\" বোঝাতে Toma লিখবে Let's।"
+              },
+              {
+                "text": "Let's share warm clothes with families in need.",
+                "correct": true,
+                "feedback": "ঠিক! Toma-র লাইনে Let's-এর পরে মূল রূপ share, আর সম্মান রেখে families in need।"
+              }
+            ],
+            "explain": "Let's + verb-এর মূল রূপ। আর সাহায্যের কথা বলি সম্মান রেখে: people in need, families in need।"
+          }
+        ]
+      }
+    }
+  ]
+}
