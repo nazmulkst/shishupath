@@ -54,21 +54,26 @@ class SecurityHeadersTest extends TestCase
             preg_match_all('/<script\b[^>]*>/i', $html, $tags);
 
             foreach ($tags[0] as $tag) {
-                // Only our own built module, never inline code.
-                $this->assertMatchesRegularExpression('#^<script type="module" src="'.preg_quote(url('/build/assets'), '#').'/practice-[A-Za-z0-9_-]+\.js"( data-navigate-track="reload")?>$#', $tag, $url);
+                // Only our own built modules, never inline code.
+                $this->assertMatchesRegularExpression('#^<script type="module" src="'.preg_quote(url('/build/assets'), '#').'/(practice|progress)-[A-Za-z0-9_-]+\.js"( data-navigate-track="reload")?>$#', $tag, $url);
             }
 
             $this->assertDoesNotMatchRegularExpression('/<script(?![^>]*\bsrc=)[^>]*>/i', $html, $url);
         }
     }
 
-    public function test_pages_without_practice_load_no_script(): void
+    public function test_pages_load_only_the_scripts_they_need(): void
     {
         $this->seed(DatabaseSeeder::class);
 
-        foreach (['/', '/class-4/math', '/class-4/math/multiplication'] as $url) {
+        foreach (['/', '/class-4/math', '/privacy'] as $url) {
             $this->assertStringNotContainsString('<script', (string) $this->get($url)->getContent(), $url);
         }
+
+        // Ticks and stars only.
+        $chapter = (string) $this->get('/class-4/math/multiplication')->getContent();
+        $this->assertSame(1, substr_count($chapter, '<script'));
+        $this->assertStringContainsString('/progress-', $chapter);
     }
 
     public function test_the_admin_login_page_has_the_basic_headers_but_not_the_strict_policy(): void

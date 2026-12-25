@@ -21,6 +21,17 @@ class ChildProfilePolicy
         return $user->isParent() && $user->hasVerifiedEmail() && $user->hasCurrentConsent();
     }
 
+    /**
+     * Seeing the child's progress.
+     */
+    public function view(User $user, ChildProfile $child): Response
+    {
+        return $this->owns($user, $child) ? Response::allow() : Response::denyAsNotFound();
+    }
+
+    /**
+     * Changing the profile or adding progress: both need a current consent.
+     */
     public function update(User $user, ChildProfile $child): Response
     {
         if (! $this->owns($user, $child)) {

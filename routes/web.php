@@ -5,6 +5,7 @@
 
 use App\Http\Controllers\Parents\AccountController;
 use App\Http\Controllers\Parents\ChildProfileController;
+use App\Http\Controllers\Parents\ChildProgressController;
 use App\Http\Controllers\Parents\ConsentController;
 use App\Http\Controllers\Parents\GoogleController;
 use App\Http\Controllers\Parents\PasswordResetController;
@@ -66,6 +67,13 @@ Route::middleware([NeverStore::class, StrictContentSecurityPolicy::class])->grou
                     Route::delete('/{child}', 'destroy')->name('destroy');
                 });
             });
+
+            Route::controller(ChildProgressController::class)->prefix('children/{child}')->name('children.')->scopeBindings()
+                ->where(['child' => '[0-9]{1,18}', 'attempt' => '[0-9]{1,18}'])->group(function (): void {
+                    Route::get('/progress', 'show')->name('progress');
+                    Route::post('/progress', 'store')->middleware('throttle:parent-progress');
+                    Route::get('/attempts/{attempt}', 'attempt')->name('attempt');
+                });
         });
     });
 });

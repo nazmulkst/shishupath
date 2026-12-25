@@ -16,6 +16,7 @@
                 <a href="{{ route('home') }}" class="flex min-h-12 items-center gap-2 text-xl font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-300">
                     <x-baghu class="h-9 w-9" />{{ config('app.name') }}
                 </a>
+                <span data-child-name hidden class="ml-auto max-w-40 truncate rounded-full bg-emerald-50 px-3 py-1 font-bold text-emerald-900"></span>
             </div>
         </header>
         <main class="mx-auto max-w-2xl px-4 py-6" @if ($contentLang) lang="{{ $contentLang }}" @endif>
