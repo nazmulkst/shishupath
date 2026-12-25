@@ -1,0 +1,132 @@
+{
+  "title": "Unit 2 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "How are you? দিয়ে শুরু হওয়া কোন কথোপকথনটি ঠিক ক্রমে আছে?",
+            "options": [
+              {
+                "text": "A: How are you? B: And you? A: I'm fine, thank you.",
+                "correct": false,
+                "feedback": "B আগে নিজের উত্তর না দিয়েই And you? বলেছে। আগে উত্তর, পরে প্রশ্ন ফেরানো।"
+              },
+              {
+                "text": "A: How are you? B: I'm fine, thank you. And you? A: I'm very well.",
+                "correct": true,
+                "feedback": "ঠিক! প্রশ্ন, উত্তর, প্রশ্ন ফেরানো, তারপর উত্তর।"
+              },
+              {
+                "text": "A: I'm fine, thank you. B: How are you? A: And you?",
+                "correct": false,
+                "feedback": "প্রশ্নের আগেই উত্তর এসে গেছে। কথোপকথন শুরু হয় How are you? দিয়ে।"
+              }
+            ],
+            "explain": "ক্রম হলো: How are you? → I'm fine, thank you. And you? → I'm very well."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya জিজ্ঞেস করল, How are you, Hasan? আজ Hasan একটু ক্লান্ত, ভালো লাগছে না। সত্যি আর ভদ্র উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "I'm very well, thank you.",
+                "correct": false,
+                "feedback": "কথাটা ভদ্র, কিন্তু সত্যি নয়। Hasan আজ ভালো নেই।"
+              },
+              {
+                "text": "Have a nice day, Keya.",
+                "correct": false,
+                "feedback": "এটা বিদায়ের শুভকামনা। Keya জানতে চেয়েছে Hasan কেমন আছে।"
+              },
+              {
+                "text": "I'm not very well today, Keya.",
+                "correct": true,
+                "feedback": "ঠিক! সত্যি কথাটা ভদ্রভাবে বলা হলো।"
+              }
+            ],
+            "explain": "ভালো না থাকলে বলা যায় I'm not very well today. সত্যি কথা ভদ্রভাবে বলাই ভালো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha বলল, I'm going to Sylhet with my family. We will visit the tea gardens! কোন উত্তরটি সবচেয়ে মানানসই?",
+            "options": [
+              {
+                "text": "Same to you!",
+                "correct": false,
+                "feedback": "Same to you বলি কেউ শুভকামনা জানালে। Tisha তো খবর দিয়েছে, শুভকামনা দেয়নি।"
+              },
+              {
+                "text": "Not bad, thank you.",
+                "correct": false,
+                "feedback": "Not bad হলো How are you?-এর উত্তর। এখানে কেউ খোঁজ নেয়নি।"
+              },
+              {
+                "text": "Good evening, Tisha.",
+                "correct": false,
+                "feedback": "এটা দেখা হওয়ার greeting। Tisha বেড়াতে যাচ্ছে, তাকে শুভকামনা জানাও।"
+              },
+              {
+                "text": "Have a good time, Tisha!",
+                "correct": true,
+                "feedback": "ঠিক! বেড়াতে যাওয়ার কথা শুনলে Have a good time বলি।"
+              }
+            ],
+            "explain": "কেউ বেড়াতে বা মজার কোথাও গেলে বলি Have a good time."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ক্লাস শেষে Mr Karim বললেন, Goodbye, class. Enjoy your day! পুরো ক্লাস কী বলবে?",
+            "options": [
+              {
+                "text": "You're welcome, Sir.",
+                "correct": false,
+                "feedback": "You're welcome হলো Thank you-এর উত্তর। শিক্ষক শুভকামনা জানিয়েছেন।"
+              },
+              {
+                "text": "How are you, Sir?",
+                "correct": false,
+                "feedback": "এটা দেখা হওয়ার পরের প্রশ্ন। এখন তো বিদায়ের সময়।"
+              },
+              {
+                "text": "Thank you, Sir. You too!",
+                "correct": true,
+                "feedback": "ঠিক! ধন্যবাদ দিয়ে শুভকামনা ফিরিয়ে দিলে, সাথে Sir।"
+              },
+              {
+                "text": "Good morning, Sir.",
+                "correct": false,
+                "feedback": "Good morning দেখা হওয়ার greeting, বিদায়ের নয়।"
+              }
+            ],
+            "explain": "Enjoy your day-এর উত্তরে বলি Thank you, তারপর You too বা Same to you."
+          },
+          {
+            "kind": "choice",
+            "prompt": "সকাল ৯টায় পথে Joy-এর সাথে দেখা। Joy-এর সাথে কোন সংলাপটি পুরোপুরি ঠিক?",
+            "options": [
+              {
+                "text": "Good morning, Joy! How are you? / I'm fine, thank you. And you?",
+                "correct": true,
+                "feedback": "ঠিক! সকালের greeting, খোঁজ নেওয়া আর ভদ্র উত্তর, সবই ঠিক।"
+              },
+              {
+                "text": "Good night, Joy! How are you? / I'm fine, thank you. And you?",
+                "correct": false,
+                "feedback": "উত্তরটা ঠিক, কিন্তু সকালে দেখা হলে Good night নয়, Good morning বলি।"
+              },
+              {
+                "text": "Good morning, Joy! How are you? / I'm Joy. And you?",
+                "correct": false,
+                "feedback": "greeting ঠিক, কিন্তু How are you?-এর উত্তরে নাম নয়, কেমন আছি বলতে হয়।"
+              }
+            ],
+            "explain": "সকালে দেখা হলে Good morning, তারপর How are you?, আর উত্তরে I'm fine, thank you. And you?"
+          }
+        ]
+      }
+    }
+  ]
+}

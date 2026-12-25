@@ -25,7 +25,7 @@ final class ChildProgress
     /**
      * For the parent: every open chapter of the child's class this year.
      *
-     * @return list<array{title: string, position: int, done: int, total: int, hasQuiz: bool, stars: int}>
+     * @return list<array{title: string, position: int, number: string, done: int, total: int, hasQuiz: bool, stars: int}>
      */
     public static function chapters(ChildProfile $child): array
     {
@@ -37,7 +37,7 @@ final class ChildProgress
             ->whereHas('course', fn ($query) => $query
                 ->where('class_id', $child->class_id)
                 ->whereRelation('curriculumYear', 'is_current', true))
-            ->with(['lessons' => fn ($query) => $query->whereNotNull('published_version_id')])
+            ->with(['course.subject', 'lessons' => fn ($query) => $query->whereNotNull('published_version_id')])
             ->orderBy('course_id')->orderBy('position')
             ->get();
 
@@ -52,6 +52,7 @@ final class ChildProgress
             $rows[] = [
                 'title' => $chapter->title,
                 'position' => $chapter->position,
+                'number' => $chapter->course->subject->name.' · '.$chapter->course->chapterNumber($chapter->position),
                 'done' => $lessons->filter(fn (Lesson $lesson): bool => isset($done[$lesson->id]))->count(),
                 'total' => $lessons->count(),
                 'hasQuiz' => $quiz !== null,

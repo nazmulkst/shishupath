@@ -1,0 +1,178 @@
+{
+  "title": "Clap the Beats",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "তালি দিয়ে একটি শব্দে কয়টি beat (অংশ) আছে, গুনতে পারব।",
+          "pencil, table, tiger-এর মতো দুই অংশের শব্দ ভাগ করে বলতে পারব।",
+          "কোন অংশটি জোরে ও লম্বা করে বলতে হয়, চিনতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Today we are going to clap words. Listen. Ti-ger.\nJoy: Clap, clap! Tiger has two claps.\nMs Dola: Yes. Tiger has two beats. Now try pencil.\nNila: Pen-cil. Clap, clap! Two beats again.\nMs Dola: Good. Which beat is louder?\nNila: The first one. PEN-cil.\nMs Dola: Right. Now say garden and teacher.\nJoy: GAR-den. TEA-cher. The first beat is strong again!\nMs Dola: Well done. You have good ears."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "অনেক English শব্দ একবারে না বলে দুই টুকরো করে বলি। প্রতিটি টুকরোকে বলে beat বা syllable। যেমন pencil = pen + cil, table = ta + ble।\nকয়টি beat আছে বুঝতে শব্দটি আস্তে বলো আর প্রতিটি টুকরোর সাথে একটি তালি দাও। tiger বললে দুটি তালি পড়ে, তাই tiger-এ দুটি beat।\nমনে রেখো, beat গোনা আর অক্ষর গোনা এক নয়। table-এ অক্ষর পাঁচটি, কিন্তু beat মাত্র দুটি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "morning শব্দটি ভাগ করো, beat গোনো, আর কোন অংশ জোরে বলবে তা ঠিক করো।",
+        "steps": [
+          {
+            "text": "শব্দটি আস্তে বলো আর দুই টুকরো করো।",
+            "math": "mor-ning"
+          },
+          {
+            "text": "প্রতিটি টুকরোর সাথে একটি তালি দাও। দুটি তালি, তাই দুটি beat।",
+            "math": "mor (clap) ning (clap)"
+          },
+          {
+            "text": "প্রথম অংশটি একটু জোরে আর লম্বা করে বলো, দ্বিতীয়টি হালকা করে।",
+            "math": "MOR-ning"
+          }
+        ],
+        "answer": "MOR-ning: two beats, the first beat is strong.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "pencil, table, tiger, garden, morning, teacher, mango, river: এই সব শব্দে প্রথম অংশটি জোরে আর লম্বা, দ্বিতীয় অংশটি ছোট আর হালকা।\nআমরা বড় হাতের অক্ষরে জোরের অংশটি দেখাই: PEN-cil, TA-ble, TI-ger, RI-ver।\nজোরের অংশে তালিটাও একটু জোরে দাও। তাহলে মুখ আর হাত একসাথে শিখবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ কেউ table বলে ta-BLE, বা pencil বলে pen-CIL, মানে দ্বিতীয় অংশটি জোরে বলে।",
+        "why": "এতে শব্দটি অচেনা শোনায়। যে শুনছে সে হয়তো বুঝতেই পারবে না তুমি কী বললে।",
+        "fix": "প্রথম অংশ জোরে, দ্বিতীয় অংশ হালকা: TA-ble, PEN-cil। বলার সময় প্রথম তালিটা জোরে দাও।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "number",
+            "prompt": "তালি দিয়ে গোনো: table শব্দে কয়টি beat আছে?",
+            "answer": "2",
+            "hint": "ta বলে একটি তালি, ble বলে আরেকটি।",
+            "explain": "table = TA-ble। দুটি টুকরো, তাই দুটি beat।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি অক্ষর গুনেছ: t, a, b, l, e। beat গুনতে শব্দটি বলে তালি দাও।"
+              },
+              {
+                "value": "1",
+                "feedback": "শব্দটি আস্তে বলো: ta... ble। দুবার মুখ খোলে, তাই তালিও দুটি।"
+              }
+            ]
+          },
+          {
+            "kind": "number",
+            "prompt": "তালি দিয়ে গোনো: cat শব্দে কয়টি beat আছে?",
+            "answer": "1",
+            "hint": "cat বলতে কয়বার তালি পড়ে, দেখো।",
+            "explain": "cat একবারেই বলা হয়, ভাঙে না। তাই এতে একটি beat।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "তুমি অক্ষর গুনেছ: c, a, t। কিন্তু cat বলতে একটি তালিই পড়ে।"
+              },
+              {
+                "value": "2",
+                "feedback": "cat শব্দটি দুই টুকরো হয় না। একবার বলো আর একটি তালি দাও।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "garden শব্দটি দুই beat-এ কীভাবে ভাগ করে বলব?",
+            "options": [
+              {
+                "text": "ga-rden",
+                "correct": false,
+                "feedback": "rden একসাথে বলা খুব কঠিন। r শব্দটি প্রথম অংশের সাথে থাকে।"
+              },
+              {
+                "text": "gar-den",
+                "correct": true,
+                "feedback": "ঠিক! gar একটি তালি, den আরেকটি তালি।"
+              },
+              {
+                "text": "gard-e-n",
+                "correct": false,
+                "feedback": "এখানে তিন টুকরো হয়ে গেছে, আর n একা বলা যায় না। garden-এ দুটি beat।"
+              }
+            ],
+            "explain": "garden = GAR-den। দুটি beat, প্রথমটি জোরে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "tiger শব্দটি বলার সময় কোন অংশটি জোরে আর লম্বা করে বলি?",
+            "options": [
+              {
+                "text": "ti-GER",
+                "correct": false,
+                "feedback": "এভাবে বললে শব্দটি অচেনা শোনায়। ger অংশটি হালকা করে বলো।"
+              },
+              {
+                "text": "TI-ger",
+                "correct": true,
+                "feedback": "ঠিক! প্রথম অংশ ti জোরে, ger হালকা।"
+              }
+            ],
+            "explain": "tiger-এর মতো দুই beat-এর বেশির ভাগ নামবাচক শব্দে প্রথম অংশটি জোরে বলি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন শব্দে দুটি beat আছে: book, mango, না cup?",
+            "options": [
+              {
+                "text": "book",
+                "correct": false,
+                "feedback": "book একবারে বলা হয়, একটি তালি। এতে একটি beat।"
+              },
+              {
+                "text": "cup",
+                "correct": false,
+                "feedback": "cup-ও একবারে বলা হয়। এতে একটি beat।"
+              },
+              {
+                "text": "mango",
+                "correct": true,
+                "feedback": "ঠিক! MAN-go, দুটি তালি।"
+              }
+            ],
+            "explain": "mango = MAN-go, দুটি beat। book আর cup এক তালির শব্দ।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "শব্দের প্রতিটি টুকরো একটি beat। তালি দিয়ে beat গুনি।",
+          "beat আর অক্ষর এক নয়: table-এ পাঁচ অক্ষর, কিন্তু দুটি beat।",
+          "pencil, table, tiger, garden, morning, teacher-এ প্রথম অংশ জোরে: PEN-cil, TA-ble।"
+        ]
+      }
+    }
+  ]
+}

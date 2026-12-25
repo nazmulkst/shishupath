@@ -1,0 +1,142 @@
+{
+  "title": "Unit 1 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "সন্ধ্যা ৭টায় বন্ধুর বাসায় গিয়ে তার বাবার সাথে দেখা হলো। রাত ৯টায় তুমি বিদায় নিচ্ছ। দুই সময়ে কী বলবে? Good evening আর Good night-এর ঠিক জোড়াটি বেছে নাও।",
+            "options": [
+              {
+                "text": "দেখা হলে Good night, Uncle. বিদায়ে Good evening, Uncle.",
+                "correct": false,
+                "feedback": "জোড়াটা উল্টে গেছে। Good night দেখা হওয়ার greeting নয়, বিদায়ের কথা।"
+              },
+              {
+                "text": "দেখা হলে Good afternoon, Uncle. বিদায়ে Good night, Uncle.",
+                "correct": false,
+                "feedback": "বিদায়ের অংশটা ঠিক। কিন্তু সন্ধ্যা ৭টায় সূর্য ডুবে গেছে, তাই afternoon নয়।"
+              },
+              {
+                "text": "দেখা হলে Good evening, Uncle. বিদায়ে Good night, Uncle.",
+                "correct": true,
+                "feedback": "ঠিক! সন্ধ্যায় দেখা হলে Good evening, রাতে বিদায়ে Good night।"
+              }
+            ],
+            "explain": "সূর্য ডোবার পর দেখা হলে Good evening বলি। রাতে বিদায় নেওয়ার সময় বা ঘুমের আগে বলি Good night."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ক্লাসে ঢুকে Mr Karim বললেন, Good morning, class. সবাই মিলে কী উত্তর দেবে?",
+            "options": [
+              {
+                "text": "Good morning, Mr Karim.",
+                "correct": true,
+                "feedback": "ঠিক! একই greeting ফিরিয়ে দিয়ে শিক্ষকের নাম বললে।"
+              },
+              {
+                "text": "Good morning, class.",
+                "correct": false,
+                "feedback": "class বলেন শিক্ষক, কারণ তিনি পুরো ক্লাসকে বলছেন। তোমরা বলবে শিক্ষকের নাম।"
+              },
+              {
+                "text": "Hi, Karim!",
+                "correct": false,
+                "feedback": "শিক্ষককে Hi আর শুধু নাম ধরে ডাকা ভদ্র নয়। Mr Karim বলতে হয়।"
+              },
+              {
+                "text": "Good night, Mr Karim.",
+                "correct": false,
+                "feedback": "Good night রাতের বিদায়ের কথা। সকালে ক্লাস শুরুর সময় এটা মানায় না।"
+              }
+            ],
+            "explain": "শিক্ষক greeting দিলে একই greeting ফিরিয়ে দিয়ে Mr বা Ms সহ নাম বলি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "নিজের ক্লাসের কথা বলতে চাও: I ___ in Class Four. ফাঁকা ঘরে কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "studies",
+                "correct": false,
+                "feedback": "s লাগানো রূপ বসে He বা She-এর সাথে। I-এর সাথে নয়।"
+              },
+              {
+                "text": "am study",
+                "correct": false,
+                "feedback": "এখানে am আর study একসাথে বসে না। শুধু study যথেষ্ট।"
+              },
+              {
+                "text": "study",
+                "correct": true,
+                "feedback": "ঠিক! I study in Class Four."
+              },
+              {
+                "text": "studying",
+                "correct": false,
+                "feedback": "studying একা বাক্য বানাতে পারে না। নিজের রোজকার কথায় সহজ রূপ study বসে।"
+              }
+            ],
+            "explain": "I-এর সাথে কাজের মূল রূপ বসে: I study, I live, I like."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila নিজের কথা বলল: I live in Khulna. I like to read. তুমি বন্ধু হিসেবে ক্লাসে Nila-র কথা বলবে। কোনটি পুরোপুরি ঠিক?",
+            "options": [
+              {
+                "text": "She live in Khulna. She like to read.",
+                "correct": false,
+                "feedback": "She ঠিক আছে, কিন্তু live আর like-এর শেষে s বাদ পড়েছে।"
+              },
+              {
+                "text": "She lives in Khulna. She like to read.",
+                "correct": false,
+                "feedback": "প্রথম বাক্যটি ঠিক। দ্বিতীয় বাক্যে like-এর শেষে s লাগবে।"
+              },
+              {
+                "text": "He lives in Khulna. He likes to read.",
+                "correct": false,
+                "feedback": "s ঠিক আছে। কিন্তু Nila মেয়ে, তাই He নয়, She।"
+              },
+              {
+                "text": "She lives in Khulna. She likes to read.",
+                "correct": true,
+                "feedback": "ঠিক! She আর দুটো কাজের শব্দেই s।"
+              }
+            ],
+            "explain": "অন্যের কথা বলতে I-এর বদলে He বা She, আর কাজের শব্দে s: She lives, She likes."
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই চারটি বাক্যের কোনটিতে ভুল আছে? My hobby is gardening. / He go to school by boat. / She has two brothers. / I'm ten years old.",
+            "options": [
+              {
+                "text": "My hobby is gardening.",
+                "correct": false,
+                "feedback": "এই বাক্যটি ঠিক আছে। শখ বলার ছাঁচ My hobby is …"
+              },
+              {
+                "text": "She has two brothers.",
+                "correct": false,
+                "feedback": "এটি ঠিক। She-এর সাথে have হয় has।"
+              },
+              {
+                "text": "He go to school by boat.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! He-এর পরে go হবে goes: He goes to school by boat."
+              },
+              {
+                "text": "I'm ten years old.",
+                "correct": false,
+                "feedback": "এটি ঠিক। দশ বছর, তাই years।"
+              }
+            ],
+            "explain": "He বা She-এর পরে go হয় goes। বাকি তিনটি বাক্য ঠিক।"
+          }
+        ]
+      }
+    }
+  ]
+}

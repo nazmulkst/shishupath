@@ -1,0 +1,180 @@
+{
+  "title": "Good Morning, Good Evening",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "দিনের সময় দেখে ঠিক greeting বেছে নিতে পারব: Good morning, Good afternoon, Good evening।",
+          "greeting-এর সাথে নাম বা Sir, Madam জুড়ে ভদ্রভাবে বলতে পারব।",
+          "Good night কখন বলি আর কখন বলি না, বুঝতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila: Good morning, Ms Dola.\nMs Dola: Good morning, Nila. You are early today!\nNila: Good morning, Joy. Hi, Arif!\nJoy and Arif: Hi, Nila!\nIn the afternoon, Nila goes to the market with her father. She meets Mr Karim there.\nNila: Good afternoon, Mr Karim.\nMr Karim: Good afternoon, Nila. Nice to see you!\nIn the evening, Nila's grandmother comes to visit.\nNila: Good evening, Grandma.\nGrandma: Good evening, my dear."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কারো সাথে দেখা হলে আমরা শুভেচ্ছা জানাই। ইংরেজিতে একে বলে greeting। দিনের সময় দেখে greeting বদলায়।\nসকাল থেকে দুপুর ১২টা পর্যন্ত বলি Good morning.\nদুপুর ১২টার পর থেকে মোটামুটি বিকেল ৫টা পর্যন্ত বলি Good afternoon. অনেক স্কুলে দুপুর ২টার পর থেকে Good afternoon বলা হয়।\nসূর্য ডোবার পর সন্ধ্যায় আর রাতে দেখা হলে বলি Good evening.\ngreeting-এর পরে কমা দিয়ে নাম জুড়ে দিলে আরও সুন্দর শোনায়: Good morning, Ms Dola. বড় কারো নাম না জানলে বলি Sir বা Madam: Good evening, Sir.\nবন্ধুদের Hi বা Hello বলা যায়। কিন্তু শিক্ষক আর বড়দের Good morning বা Good afternoon বলাই ভদ্রতা।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বিকেল ৩টায় স্কুলের মাঠে Mr Karim-এর সাথে তোমার দেখা হলো। কীভাবে শুভেচ্ছা জানাবে?",
+        "steps": [
+          {
+            "text": "আগে সময় দেখি। বিকেল ৩টা দুপুর ১২টার পরে, আবার সূর্য ডোবার আগে। তাই greeting হবে:",
+            "math": "Good afternoon"
+          },
+          {
+            "text": "এবার কমা দিয়ে নাম জুড়ি, আর শেষে দাঁড়ি (full stop) দিই।",
+            "math": "Good afternoon, Mr Karim."
+          }
+        ],
+        "answer": "Good afternoon, Mr Karim.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "সকালে Ms Dola ক্লাসে ঢুকে বললেন, Good morning, class. পুরো ক্লাস কী বলবে?",
+        "steps": [
+          {
+            "text": "শিক্ষক যে greeting বললেন, আমরাও সেটাই ফিরিয়ে বলি।",
+            "math": "Good morning"
+          },
+          {
+            "text": "class শব্দটি বলবেন শিক্ষক। আমরা বলব শিক্ষকের নাম।",
+            "math": "Good morning, Ms Dola."
+          }
+        ],
+        "answer": "Good morning, Ms Dola.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "রাত ৮টায় চাচার বাসায় গিয়ে দরজায় দেখা হতেই কেউ বলল, Good night, Uncle.",
+        "why": "Good night দেখা হওয়ার greeting নয়। রাতে বিদায় নেওয়ার সময় বা ঘুমাতে যাওয়ার আগে আমরা Good night বলি।",
+        "fix": "দেখা হলে বলি Good evening, Uncle. বাসা থেকে ফেরার সময় বলি Good night, Uncle.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "সকাল ৮টায় স্কুলের গেটে Ms Dola-র সাথে দেখা হলো। কী বলবে: Good evening, Good morning না Good night?",
+            "options": [
+              {
+                "text": "Good evening, Ms Dola.",
+                "correct": false,
+                "feedback": "Good evening বলি সূর্য ডোবার পর। সকাল ৮টা তো দিনের শুরু।"
+              },
+              {
+                "text": "Good morning, Ms Dola.",
+                "correct": true,
+                "feedback": "ঠিক! দুপুর ১২টার আগে আমরা Good morning বলি।"
+              },
+              {
+                "text": "Good night, Ms Dola.",
+                "correct": false,
+                "feedback": "Good night বলি রাতে বিদায় নেওয়ার সময়। দেখা হলে এটা বলি না।"
+              }
+            ],
+            "explain": "সকাল থেকে দুপুর ১২টা পর্যন্ত দেখা হলে বলি Good morning."
+          },
+          {
+            "kind": "choice",
+            "prompt": "বিকেল ৪টায় বাজারে Mr Karim-এর সাথে দেখা। কোন greeting ঠিক: morning, afternoon না evening?",
+            "options": [
+              {
+                "text": "Good morning, Mr Karim.",
+                "correct": false,
+                "feedback": "দুপুর ১২টা পেরিয়ে গেছে, তাই এখন আর morning নয়।"
+              },
+              {
+                "text": "Good evening, Mr Karim.",
+                "correct": false,
+                "feedback": "বিকেল ৪টায় সূর্য এখনো ডোবেনি। evening শুরু হয় সূর্য ডোবার পর।"
+              },
+              {
+                "text": "Good afternoon, Mr Karim.",
+                "correct": true,
+                "feedback": "ঠিক! দুপুর ১২টার পর থেকে বিকেল পর্যন্ত Good afternoon বলি।"
+              }
+            ],
+            "explain": "বিকেল ৪টা দুপুর ১২টার পরে আর সূর্য ডোবার আগে। তাই বলি Good afternoon."
+          },
+          {
+            "kind": "choice",
+            "prompt": "রাত ৯টায় ঘুমাতে যাওয়ার আগে মাকে কী বলবে: Good evening, Mum না Good night, Mum?",
+            "options": [
+              {
+                "text": "Good night, Mum.",
+                "correct": true,
+                "feedback": "ঠিক! ঘুমাতে যাওয়ার আগে আমরা Good night বলি।"
+              },
+              {
+                "text": "Good evening, Mum.",
+                "correct": false,
+                "feedback": "Good evening বলি সন্ধ্যায় কারো সাথে দেখা হলে। এখন তো তুমি ঘুমাতে যাচ্ছ।"
+              },
+              {
+                "text": "Good afternoon, Mum.",
+                "correct": false,
+                "feedback": "afternoon মানে দুপুর থেকে বিকেল। রাত ৯টা অনেক পরের সময়।"
+              }
+            ],
+            "explain": "Good night হলো রাতের বিদায় বা ঘুমের আগের শুভকামনা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "সন্ধ্যা ৭টায় এক অচেনা ভদ্রমহিলার সাথে দেখা হলো। তুমি তাঁর নাম জানো না। কোনটি সবচেয়ে ভদ্র: Hi!, Good afternoon, Madam না Good evening, Madam?",
+            "options": [
+              {
+                "text": "Hi!",
+                "correct": false,
+                "feedback": "Hi বন্ধুদের জন্য ভালো। অচেনা বড় কাউকে আরও ভদ্রভাবে বলা উচিত।"
+              },
+              {
+                "text": "Good evening, Madam.",
+                "correct": true,
+                "feedback": "ঠিক! সন্ধ্যার greeting, আর নাম না জানায় Madam বললে।"
+              },
+              {
+                "text": "Good afternoon, Madam.",
+                "correct": false,
+                "feedback": "Madam বলা ভালো হয়েছে। কিন্তু সন্ধ্যা ৭টায় সূর্য ডুবে গেছে, তাই afternoon নয়।"
+              }
+            ],
+            "explain": "নাম না জানলে বড় মহিলাকে Madam আর বড় পুরুষকে Sir বলি। সন্ধ্যায় বলি Good evening."
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "সকাল থেকে দুপুর ১২টা: Good morning.",
+          "দুপুর ১২টার পর থেকে বিকেল: Good afternoon.",
+          "সূর্য ডোবার পর দেখা হলে: Good evening.",
+          "Good night দেখা হওয়ার greeting নয়, রাতের বিদায় বা ঘুমের আগে বলি।",
+          "greeting-এর পর কমা দিয়ে নাম, Sir বা Madam জুড়ে দিই: Good morning, Sir."
+        ]
+      }
+    }
+  ]
+}

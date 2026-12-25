@@ -82,3 +82,4 @@ Rules:
 | 13 | Mobile number and SMS sign-in | Code limits stop abuse |
 | 14 | PWA and offline chapters | A saved lesson opens without internet |
 | 15 | Security review, trial with children, launch | All checks pass |
+| 16 | All English units | Every unit of the NCTB Class 4 English for Today book (2027 edition when online) has published lessons covering its reading, Language Focus and writing topics, with practice, and every unit a quiz. In three parts: 16a units 1–6, 16b 7–12, 16c 13–18. Explanations are in Bangla; English words and sentences stay in English. Lessons are written as text first; staff add checked English audio clips in the admin panel later. Lesson files are imported for review; a person publishes each one (owner decision, Phase 16) |

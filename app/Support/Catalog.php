@@ -25,6 +25,19 @@ class Catalog
     }
 
     /**
+     * Whether children can open any lesson of a class's subject this year.
+     */
+    public function hasLiveLessons(int $level, string $subject): bool
+    {
+        return Lesson::query()->live()->ofKind(LessonKind::Lesson)
+            ->whereHas('chapter.course', fn ($course) => $course
+                ->whereRelation('curriculumYear', 'is_current', true)
+                ->whereRelation('schoolClass', 'level', $level)
+                ->whereRelation('subject', 'slug', $subject))
+            ->exists();
+    }
+
+    /**
      * @return Collection<int, Chapter>
      */
     public function chapters(Course $course): Collection

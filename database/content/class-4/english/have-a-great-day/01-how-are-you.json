@@ -1,0 +1,166 @@
+{
+  "title": "How Are You?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "greeting-এর পরে How are you? দিয়ে কারো খোঁজ নিতে পারব।",
+          "I'm fine, thank you., I'm very well. বা Not bad. দিয়ে উত্তর দিতে পারব।",
+          "And you? বলে ভদ্রভাবে প্রশ্নটি ফিরিয়ে দিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Rumi meets her friend Tisha on the way to school.\nTisha: Hi, Rumi! How are you?\nRumi: I'm fine, thank you. And you?\nTisha: I'm very well, thanks.\nAt the school gate, they see Mr Karim.\nRumi and Tisha: Good morning, Mr Karim. How are you, Sir?\nMr Karim: Not bad, thank you. I have a little cold today. How are you both?\nRumi: We're very well, thank you, Sir.\nMr Karim: Good! Now hurry to your class."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "greeting-এর পরে আমরা প্রায়ই জানতে চাই, কেউ কেমন আছে। ইংরেজিতে জিজ্ঞেস করি How are you?\nউত্তর দেওয়ার কয়েকটি সহজ উপায়:\nI'm fine, thank you. মানে আমি ভালো আছি, ধন্যবাদ।\nI'm very well, thank you. মানে আমি খুব ভালো আছি।\nNot bad. মানে মোটামুটি ভালো আছি।\nউত্তরের পরে প্রশ্নটি ফিরিয়ে দিই: And you? এতে বোঝায় তুমিও তার কথা জানতে চাও।\nশিক্ষক বা বড়দের সাথে কথা বললে শেষে Sir বা Madam জুড়ে দিই: I'm fine, thank you, Sir.\nভালো না থাকলে সত্যি কথাটাই ভদ্রভাবে বলা যায়: I'm not very well today.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "সকালে খেলার মাঠে বন্ধু Anik বলল, Good morning! How are you? তুমি ভালো আছ। ভদ্রভাবে উত্তর দাও, আর Anik-কেও জিজ্ঞেস করো।",
+        "steps": [
+          {
+            "text": "প্রথমে greeting ফিরিয়ে দিই।",
+            "math": "Good morning, Anik."
+          },
+          {
+            "text": "কেমন আছি বলি, সাথে ধন্যবাদ দিই।",
+            "math": "I'm fine, thank you."
+          },
+          {
+            "text": "শেষে প্রশ্নটি Anik-কে ফিরিয়ে দিই।",
+            "math": "And you?"
+          }
+        ],
+        "answer": "Good morning, Anik. I'm fine, thank you. And you?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Ms Dola জিজ্ঞেস করলেন, How are you, Joy? Joy উত্তর দিল, I'm ten.",
+        "why": "How are you? মানে তুমি কেমন আছ। বয়স জানতে চাইলে প্রশ্ন হয় How old are you? দুটো প্রশ্ন দেখতে কাছাকাছি, কিন্তু মানে আলাদা।",
+        "fix": "Joy বলবে: I'm fine, thank you, Ms Dola.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Lima জিজ্ঞেস করল, How are you? কোন উত্তরটি ঠিক?",
+            "options": [
+              {
+                "text": "I'm Lima.",
+                "correct": false,
+                "feedback": "এটা নাম বলা। Lima জানতে চেয়েছে তুমি কেমন আছ।"
+              },
+              {
+                "text": "I'm fine, thank you.",
+                "correct": true,
+                "feedback": "ঠিক! কেমন আছ, তার সুন্দর উত্তর।"
+              },
+              {
+                "text": "I'm in Class Four.",
+                "correct": false,
+                "feedback": "এটা ক্লাসের কথা। প্রশ্নটি ছিল তুমি কেমন আছ।"
+              }
+            ],
+            "explain": "How are you?-এর উত্তরে বলি কেমন আছি: I'm fine, thank you."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘর পূরণ করো: I'm very well, thank you. ___ you?",
+            "options": [
+              {
+                "text": "But",
+                "correct": false,
+                "feedback": "But মানে কিন্তু। প্রশ্ন ফিরিয়ে দিতে এটা বসে না।"
+              },
+              {
+                "text": "Or",
+                "correct": false,
+                "feedback": "Or মানে অথবা। এখানে মানে মেলে না।"
+              },
+              {
+                "text": "And",
+                "correct": true,
+                "feedback": "ঠিক! And you? মানে আর তুমি কেমন আছ?"
+              }
+            ],
+            "explain": "নিজের উত্তরের পরে And you? বলে প্রশ্নটি ফিরিয়ে দিই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim জিজ্ঞেস করলেন, How are you, Babu? সবচেয়ে ভদ্র উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "Fine.",
+                "correct": false,
+                "feedback": "কথাটা ঠিক, কিন্তু শিক্ষককে শুধু এক শব্দে উত্তর দিলে ভদ্র শোনায় না। thank you আর Sir জুড়ে দাও।"
+              },
+              {
+                "text": "Not bad. And you, Karim?",
+                "correct": false,
+                "feedback": "শিক্ষককে শুধু নাম ধরে ডাকি না। Sir বা Mr Karim বলতে হয়।"
+              },
+              {
+                "text": "I'm fine, thank you, Sir.",
+                "correct": true,
+                "feedback": "ঠিক! উত্তর, ধন্যবাদ আর Sir, তিনটিই আছে।"
+              }
+            ],
+            "explain": "বড়দের উত্তর দিতে thank you আর Sir বা Madam জুড়ে দিই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কেউ How are you? জিজ্ঞেস করলে তুমি বললে Not bad. এর মানে কী?",
+            "options": [
+              {
+                "text": "আমি খুব খারাপ আছি।",
+                "correct": false,
+                "feedback": "bad মানে খারাপ, কিন্তু Not bad মানে খারাপ নয়, মানে মোটামুটি ভালো।"
+              },
+              {
+                "text": "আমি মোটামুটি ভালো আছি।",
+                "correct": true,
+                "feedback": "ঠিক! Not bad মানে খারাপ না, মোটামুটি ভালো।"
+              },
+              {
+                "text": "তুমি খারাপ নও।",
+                "correct": false,
+                "feedback": "এটা নিজের কথা, অন্যের কথা নয়। প্রশ্নটি ছিল তুমি কেমন আছ।"
+              }
+            ],
+            "explain": "Not bad হলো How are you?-এর একটি ছোট উত্তর, মানে মোটামুটি ভালো আছি।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "কেমন আছে জানতে: How are you?",
+          "উত্তর: I'm fine, thank you. / I'm very well. / Not bad.",
+          "প্রশ্ন ফিরিয়ে দিতে: And you?",
+          "বড়দের উত্তরে Sir বা Madam জুড়ে দিই।",
+          "How are you? আর How old are you? আলাদা প্রশ্ন।"
+        ]
+      }
+    }
+  ]
+}

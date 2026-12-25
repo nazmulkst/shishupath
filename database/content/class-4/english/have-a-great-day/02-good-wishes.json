@@ -1,0 +1,208 @@
+{
+  "title": "Have a Nice Day!",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কথা শেষে বিদায়ের সময় শুভকামনা জানাতে পারব: Have a nice day., Have a great day., Enjoy your day.",
+          "কেউ মজার কোথাও গেলে বলতে পারব: Have a good time.",
+          "শুভকামনার উত্তরে বলতে পারব: Thank you. You too. বা Same to you.",
+          "See you tomorrow., Goodbye. আর Good night. কখন বলি, বুঝতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is a holiday morning. Babu's mother is going to the market.\nMother: Goodbye, Babu. Have a nice day!\nBabu: Thanks, Mum. You too!\nThen Babu's friend Priya comes to the door.\nPriya: Babu, my uncle is taking me to the river fair today!\nBabu: Wow! Have a good time, Priya.\nPriya: Thank you! Enjoy your day, Babu.\nBabu: Same to you. See you tomorrow at school.\nPriya: Goodbye!\nLater, Grandpa goes out to visit his old friends.\nBabu: Have a great day, Grandpa!\nGrandpa: Thank you, my boy."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কথা শেষ করে বিদায় নেওয়ার সময় আমরা একে অপরকে শুভকামনা জানাই।\nদিনের বেলা বিদায়ের সময় বলি Have a nice day. বা Have a great day. একই কথা অন্যভাবে: Enjoy your day.\nকেউ মজার কোথাও গেলে, যেমন মেলা, পিকনিক বা বেড়াতে, বলি Have a good time.\nকেউ তোমাকে শুভকামনা জানালে আগে ধন্যবাদ দাও, তারপর শুভকামনাটি ফিরিয়ে দাও: Thank you. You too! অথবা Thanks. Same to you!\nআবার দেখা হবে জানলে বলি See you tomorrow. বা See you later.\nযেকোনো সময় বিদায় নিতে বলি Goodbye. বা ছোট করে Bye. আর রাতে বিদায় বা ঘুমের আগে বলি Good night.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ছুটির পর Jamal বলল, I'm going to my cousin's birthday party now. Goodbye! কাল স্কুলে আবার দেখা হবে। তুমি কী বলবে?",
+        "steps": [
+          {
+            "text": "Jamal মজার জায়গায় যাচ্ছে, তাই Have a good time বলি।",
+            "math": "Have a good time, Jamal!"
+          },
+          {
+            "text": "কাল আবার দেখা হবে, তাই বলি:",
+            "math": "See you tomorrow."
+          },
+          {
+            "text": "শেষে বিদায়।",
+            "math": "Goodbye!"
+          }
+        ],
+        "answer": "Have a good time, Jamal! See you tomorrow. Goodbye!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "সকালে বাজারে যাওয়ার পথে Shapla বলল, Have a nice day! তুমি কী উত্তর দেবে?",
+        "steps": [
+          {
+            "text": "আগে ধন্যবাদ দিই, সাথে নাম।",
+            "math": "Thank you, Shapla."
+          },
+          {
+            "text": "এবার শুভকামনাটি ফিরিয়ে দিই।",
+            "math": "You too!"
+          }
+        ],
+        "answer": "Thank you, Shapla. You too!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Ms Dola বললেন, Have a nice day, Toma! Toma উত্তর দিল, You're welcome.",
+        "why": "You're welcome বলি তখন, যখন কেউ আমাকে Thank you বলে। এখানে Ms Dola শুভকামনা জানিয়েছেন, ধন্যবাদ দেননি।",
+        "fix": "Toma বলবে: Thank you, Ms Dola. You too!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Ratul বলল, We are going on a picnic today! Ratul-কে কোন কথাটি বলা মানাবে?",
+            "options": [
+              {
+                "text": "Have a good time!",
+                "correct": true,
+                "feedback": "ঠিক! মজার কোথাও গেলে Have a good time বলি।"
+              },
+              {
+                "text": "Good night!",
+                "correct": false,
+                "feedback": "Good night রাতের বিদায়ের কথা। এখানে পিকনিকের শুভকামনা দরকার।"
+              },
+              {
+                "text": "How are you?",
+                "correct": false,
+                "feedback": "এটা খোঁজ নেওয়ার প্রশ্ন, শুভকামনা নয়।"
+              }
+            ],
+            "explain": "পিকনিক, মেলা বা বেড়াতে যাওয়ার কথা শুনলে বলি Have a good time."
+          },
+          {
+            "kind": "choice",
+            "prompt": "বিদায়ের সময় Nila বলল, Have a great day! তুমি কী উত্তর দেবে?",
+            "options": [
+              {
+                "text": "You're welcome.",
+                "correct": false,
+                "feedback": "You're welcome হলো Thank you-এর উত্তর। Nila শুভকামনা জানিয়েছে।"
+              },
+              {
+                "text": "Good morning.",
+                "correct": false,
+                "feedback": "Good morning দেখা হওয়ার greeting। এখন তো বিদায়ের সময়।"
+              },
+              {
+                "text": "Thanks. You too!",
+                "correct": true,
+                "feedback": "ঠিক! ধন্যবাদ দিয়ে শুভকামনাটি ফিরিয়ে দিলে।"
+              }
+            ],
+            "explain": "শুভকামনার উত্তরে বলি Thank you বা Thanks, তারপর You too বা Same to you."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ছুটির পর বন্ধু Dipu বাড়ি যাচ্ছে। কাল আবার স্কুলে দেখা হবে। Dipu-কে বিদায়ের সময় কোনটি বলবে?",
+            "options": [
+              {
+                "text": "Nice to meet you, Dipu.",
+                "correct": false,
+                "feedback": "এটা প্রথমবার পরিচয় হলে বলি। Dipu তো তোমার পুরোনো বন্ধু।"
+              },
+              {
+                "text": "See you tomorrow, Dipu.",
+                "correct": true,
+                "feedback": "ঠিক! কাল দেখা হবে, তাই See you tomorrow।"
+              },
+              {
+                "text": "Good morning, Dipu.",
+                "correct": false,
+                "feedback": "Good morning দেখা হওয়ার greeting, বিদায়ের নয়।"
+              }
+            ],
+            "explain": "আবার দেখা হবে জানলে বিদায়ের সময় বলি See you tomorrow বা See you later."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘর পূরণ করো: Thanks, Moni. ___ to you!",
+            "options": [
+              {
+                "text": "Thank",
+                "correct": false,
+                "feedback": "ধন্যবাদ তো আগেই Thanks দিয়ে দেওয়া হয়েছে। এখানে শুভকামনা ফেরানোর শব্দ লাগবে।"
+              },
+              {
+                "text": "Same",
+                "correct": true,
+                "feedback": "ঠিক! Same to you মানে তোমারও তাই হোক।"
+              },
+              {
+                "text": "Have",
+                "correct": false,
+                "feedback": "Have to you কোনো অর্থ দেয় না।"
+              }
+            ],
+            "explain": "শুভকামনা ফিরিয়ে দিতে বলি Same to you বা You too."
+          },
+          {
+            "kind": "choice",
+            "prompt": "রাত ১০টায় খালার বাসা থেকে বিদায় নিচ্ছ। খালাকে কোনটি বলা সবচেয়ে মানায়?",
+            "options": [
+              {
+                "text": "Have a nice day, Auntie.",
+                "correct": false,
+                "feedback": "রাত ১০টায় দিন তো শেষ। এটা দিনের বেলার শুভকামনা।"
+              },
+              {
+                "text": "Good afternoon, Auntie.",
+                "correct": false,
+                "feedback": "এটা দুপুর বা বিকেলে দেখা হওয়ার greeting। এখন রাত, আর তুমি বিদায় নিচ্ছ।"
+              },
+              {
+                "text": "Good night, Auntie. See you soon.",
+                "correct": true,
+                "feedback": "ঠিক! রাতে বিদায় নিতে Good night বলি।"
+              }
+            ],
+            "explain": "রাতে বিদায় নেওয়ার সময় বলি Good night. দিনের বেলা বলি Have a nice day."
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দিনের বেলা বিদায়ে: Have a nice day. / Have a great day. / Enjoy your day.",
+          "মজার কোথাও গেলে: Have a good time.",
+          "শুভকামনার উত্তর: Thank you. You too! / Same to you!",
+          "আবার দেখা হবে: See you tomorrow.",
+          "বিদায়: Goodbye. রাতে বিদায়: Good night.",
+          "You're welcome শুধু Thank you-এর উত্তর।"
+        ]
+      }
+    }
+  ]
+}

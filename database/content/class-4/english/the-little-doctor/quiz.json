@@ -1,0 +1,127 @@
+{
+  "title": "Unit 5 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "The Little Doctor of Our Class লেখাটি মনে করো। কোন বাক্যটি লেখার সাথে মেলে না?",
+            "options": [
+              {
+                "text": "Toma checked Arif's temperature.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি লেখার সাথে মেলে না। Toma খবর দিয়েছিল, আর temperature দেখেছিলেন Ms Dola।"
+              },
+              {
+                "text": "Toma helps Ms Dola measure height and weight.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে: she helps Ms Dola measure her classmates' height and weight. তাই এটি মেলে।"
+              },
+              {
+                "text": "Toma keeps the first aid box clean and tidy.",
+                "correct": false,
+                "feedback": "এটিও লেখায় আছে: Toma keeps it clean and tidy. তাই এটি মেলে।"
+              }
+            ],
+            "explain": "লেখায় আছে: Toma told Ms Dola at once. Ms Dola checked his temperature. তাই temperature দেখেছিলেন Ms Dola, Toma নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "a, an আর the কোন বাক্যে সবগুলো ঠিক বসেছে? (owl, eagle, sky)",
+            "options": [
+              {
+                "text": "An owl and a eagle are in the sky.",
+                "correct": false,
+                "feedback": "eagle পড়ি \"ঈগল\"। শুরুতে স্বরধ্বনি, তাই a নয়, an eagle।"
+              },
+              {
+                "text": "A owl and an eagle are in the sky.",
+                "correct": false,
+                "feedback": "owl পড়ি \"আউল\"। শুরুতে স্বরধ্বনি, তাই a নয়, an owl।"
+              },
+              {
+                "text": "An owl and an eagle are in the sky.",
+                "correct": true,
+                "feedback": "ঠিক! owl আর eagle দুটোই স্বরধ্বনি দিয়ে শুরু, তাই an। আর আকাশ একটিই, তাই the sky।"
+              },
+              {
+                "text": "An owl and an eagle are in a sky.",
+                "correct": false,
+                "feedback": "an দুটো ঠিক আছে। কিন্তু আকাশ একটিই, তাই a sky নয়, the sky।"
+              }
+            ],
+            "explain": "স্বরধ্বনির আগে an: an owl, an eagle। একটিমাত্র জিনিসের আগে the: the sky।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "হাঁচি বা কাশি এলে কী করতে হয়? কোন নির্দেশগুলো ঠিক ক্রমে আছে? (handkerchief)",
+            "options": [
+              {
+                "text": "First, wash your hands with soap. Then, sneeze into a handkerchief. Next, take out a clean handkerchief.",
+                "correct": false,
+                "feedback": "হাঁচি দেওয়ার আগেই রুমাল বের করতে হবে, আর হাত ধোয়া হবে সবশেষে। ক্রমটি উল্টে গেছে।"
+              },
+              {
+                "text": "First, take out a clean handkerchief. Then, cover your nose and mouth. Finally, wash your hands with soap.",
+                "correct": true,
+                "feedback": "ঠিক! আগে রুমাল বের করি, তারপর নাক-মুখ ঢাকি, সবশেষে সাবান দিয়ে হাত ধুই।"
+              },
+              {
+                "text": "First, cover your nose and mouth. Then, wash your hands with soap. Finally, take out a clean handkerchief.",
+                "correct": false,
+                "feedback": "রুমাল বের না করে নাক-মুখ ঢাকবে কী দিয়ে? আর রুমাল বের করা শেষ কাজ হতে পারে না।"
+              }
+            ],
+            "explain": "কাজগুলো যে ক্রমে আসলে করি, সেই ক্রমেই First, Then, Finally বসাই। কোনটির আগে কোনটি করতে হবে, ভেবে দেখো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif-এর দুই হাতে একটি ভারী বাক্স। দরজার পাশে একজন অচেনা বড় মানুষ দাঁড়িয়ে আছেন। তাঁকে দরজা খুলে দিতে বলার ঠিক ও সবচেয়ে ভদ্র অনুরোধ কোনটি?",
+            "options": [
+              {
+                "text": "Open the door!",
+                "correct": false,
+                "feedback": "এটি হুকুমের মতো শোনায়। অচেনা বড় কাউকে Could you দিয়ে অনুরোধ করো।"
+              },
+              {
+                "text": "Can you opens the door?",
+                "correct": false,
+                "feedback": "Can-এর পরে opens নয়, মূল রূপ open বসে। আর অচেনা বড় কারো সাথে Could বেশি ভদ্র।"
+              },
+              {
+                "text": "Could you to open the door, please?",
+                "correct": false,
+                "feedback": "Could-এর পরে to বসে না। সরাসরি verb-এর মূল রূপ বসাও: Could you open ...?"
+              },
+              {
+                "text": "Could you open the door, please?",
+                "correct": true,
+                "feedback": "ঠিক! অচেনা বড় মানুষের জন্য Could, তারপর মূল রূপ open, শেষে please।"
+              }
+            ],
+            "explain": "ভদ্র অনুরোধ: Could you + verb-এর মূল রূপ ..., please? অচেনা বা বয়সে বড় কারো সাথে Could বলি।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই নির্দেশগুলোতে কয়টি ক্রম শব্দ আছে, গুনে লেখো: First, take a clean towel. Then, wet it with water. After that, wipe your face. Finally, hang the towel in the sun.",
+            "answer": "4",
+            "hint": "First, Then, Next, After that আর Finally থেকে কোনগুলো এখানে আছে, একটি একটি করে খোঁজো।",
+            "explain": "এখানে আছে First, Then, After that আর Finally, মোট ৪টি। Next এখানে নেই।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "After that দুটি শব্দ মিলে একটি ক্রম শব্দ। এটিও গুনতে হবে।"
+              },
+              {
+                "value": "5",
+                "feedback": "ক্রম শব্দের তালিকায় পাঁচটি শব্দ আছে, কিন্তু এই নির্দেশগুলোতে Next নেই।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

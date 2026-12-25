@@ -1,0 +1,202 @@
+{
+  "title": "Good Luck, Friend!",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "বন্ধুদের সাথে সহজ, ঘরোয়া English কথা বলতে পারব।",
+          "কখন Good luck! আর কখন Well done! বলতে হয়, বুঝতে পারব।",
+          "How are you doing? বা How's everything? শুনলে উত্তর দিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is the morning of sports day. Anik meets Rumi in the field.\nAnik: Hi, Rumi! How are you doing?\nRumi: I'm fine, thanks. I'm so excited!\nAnik: Me too. How's everything at home?\nRumi: Everything is great. My parents are coming to watch.\nAnik: Your race is next. Good luck!\nRumi: Thanks! All the best for your long jump.\nAfter the race:\nAnik: What a great race, Rumi! Well done!\nRumi: Thanks, Anik! See you at the prize table."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "বন্ধুদের সাথে আমরা ছোট আর সহজ কথা বলি।\nHi! = দেখা হলে হালকা সম্ভাষণ।\nHow are you doing? বা How's everything? = কেমন আছ, সব কেমন চলছে?\nI'm so excited! = আমি খুব উত্তেজিত, খুব আনন্দ লাগছে!\nGood luck! আর All the best! = কোনো কাজের আগে শুভকামনা।\nWell done! = কাজ ভালোভাবে শেষ হলে প্রশংসা।\nThanks! = ধন্যবাদ। See you! = আবার দেখা হবে।\nশিক্ষকের সাথে একটু ভদ্রভাবে বলি: Good morning, Ms Dola. Thank you, Mr Karim.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "তোমার বন্ধু Priya এখনই skipping race-এ যাচ্ছে। তাকে কী বলবে?",
+        "steps": [
+          {
+            "text": "কাজটি এখনো হয়নি, সামনে হবে। কাজের আগে শুভকামনা জানাই।",
+            "math": "Good luck!"
+          },
+          {
+            "text": "চাইলে নাম আর আরেকটি শুভকামনা জুড়ে দিই।",
+            "math": "Good luck, Priya! All the best!"
+          }
+        ],
+        "answer": "Good luck, Priya! All the best!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Priya-র race শেষ, সে খুব ভালো করেছে। এখন তাকে কী বলবে, আর সে কী উত্তর দেবে?",
+        "steps": [
+          {
+            "text": "কাজ শেষ আর ভালো হয়েছে, তাই প্রশংসা করি।",
+            "math": "Well done, Priya!"
+          },
+          {
+            "text": "প্রশংসা শুনলে Priya ধন্যবাদ জানায়।",
+            "math": "Thanks!"
+          }
+        ],
+        "answer": "Well done, Priya! / Thanks!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "race জেতার পরে বন্ধুকে কেউ বলল Good luck!",
+        "why": "Good luck! বলি কাজ শুরুর আগে। race শেষ হয়ে গেছে, এখন আর ভাগ্যের শুভকামনা লাগে না।",
+        "fix": "কাজ ভালোভাবে শেষ হলে বলি Well done! বা Well done, Rumi!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "মাঠে দেখা হতেই Sumon জিজ্ঞেস করল: How are you doing? তোমার ঠিক উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "I'm fine, thanks.",
+                "correct": true,
+                "feedback": "ঠিক! কেমন আছ জানতে চাইলে বলি I'm fine, thanks."
+              },
+              {
+                "text": "Well done!",
+                "correct": false,
+                "feedback": "Well done! প্রশংসা। এখানে Sumon জানতে চায় তুমি কেমন আছ।"
+              },
+              {
+                "text": "See you!",
+                "correct": false,
+                "feedback": "See you! বলি বিদায়ের সময়। এখানে কেমন আছ বলতে হবে।"
+              }
+            ],
+            "explain": "How are you doing? মানে কেমন আছ। উত্তর: I'm fine, thanks. বা I'm great!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma কাল English পরীক্ষা দেবে। আজ তাকে কী বলবে? (before her test)",
+            "options": [
+              {
+                "text": "Well done, Toma!",
+                "correct": false,
+                "feedback": "পরীক্ষা এখনো হয়নি। Well done! বলি কাজ শেষ হলে।"
+              },
+              {
+                "text": "All the best, Toma!",
+                "correct": true,
+                "feedback": "ঠিক! কাজের আগে শুভকামনা: All the best!"
+              },
+              {
+                "text": "Thanks, Toma!",
+                "correct": false,
+                "feedback": "Thanks! বলি কেউ কিছু দিলে বা ভালো কিছু বললে।"
+              }
+            ],
+            "explain": "কোনো কাজের আগে Good luck! বা All the best!, পরে ভালো হলে Well done!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul সুন্দর একটি ছবি এঁকে শেষ করেছে। তাকে কী বলবে? (finished drawing)",
+            "options": [
+              {
+                "text": "Good luck, Ratul!",
+                "correct": false,
+                "feedback": "ছবি আঁকা শেষ। Good luck! বলি কাজ শুরুর আগে।"
+              },
+              {
+                "text": "How's everything, Ratul?",
+                "correct": false,
+                "feedback": "এটি কুশল জানার প্রশ্ন, প্রশংসা নয়।"
+              },
+              {
+                "text": "Well done, Ratul!",
+                "correct": true,
+                "feedback": "ঠিক! ভালো কাজ শেষ হলে বলি Well done!"
+              }
+            ],
+            "explain": "Well done! দিয়ে ভালোভাবে শেষ হওয়া কাজের প্রশংসা করি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "খেলা শেষে বাড়ি যাওয়ার সময় বন্ধু Joy-কে কী বলবে? (going home)",
+            "options": [
+              {
+                "text": "See you tomorrow, Joy!",
+                "correct": true,
+                "feedback": "ঠিক! বিদায় নিতে বলি See you! বা See you tomorrow!"
+              },
+              {
+                "text": "Hi, Joy!",
+                "correct": false,
+                "feedback": "Hi! বলি দেখা হলে, বিদায়ের সময় নয়।"
+              },
+              {
+                "text": "I'm so excited, Joy!",
+                "correct": false,
+                "feedback": "এটি নিজের আনন্দের কথা, বিদায় জানানো নয়।"
+              }
+            ],
+            "explain": "দেখা হলে Hi!, বিদায়ের সময় See you!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "I'm so excited! বাক্যটি দিয়ে কী বোঝায়?",
+            "options": [
+              {
+                "text": "আমার খুব ঘুম পাচ্ছে।",
+                "correct": false,
+                "feedback": "ঘুম পেলে বলি I'm sleepy. excited মানে খুব আনন্দ আর উৎসাহ।"
+              },
+              {
+                "text": "আমার খুব আনন্দ লাগছে, আর অপেক্ষা করতে পারছি না।",
+                "correct": true,
+                "feedback": "ঠিক! excited মানে খুব আনন্দিত আর উৎসাহী।"
+              },
+              {
+                "text": "আমি খুব ক্লান্ত।",
+                "correct": false,
+                "feedback": "ক্লান্ত হলে বলি I'm tired. excited মানে উৎসাহী।"
+              }
+            ],
+            "explain": "ভালো কিছু ঘটতে যাচ্ছে বলে খুব আনন্দ হলে বলি I'm so excited!"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দেখা হলে Hi!, কুশল জানতে How are you doing? বা How's everything?",
+          "কাজের আগে Good luck! বা All the best!",
+          "কাজ ভালোভাবে শেষ হলে Well done!",
+          "ধন্যবাদ জানাতে Thanks!, বিদায়ে See you!",
+          "শিক্ষকের সাথে আরও ভদ্রভাবে বলি: Good morning, Mr Karim."
+        ]
+      }
+    }
+  ]
+}

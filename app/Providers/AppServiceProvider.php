@@ -46,6 +46,8 @@ class AppServiceProvider extends ServiceProvider
 
         // Lesson text with fractions drawn properly; escapes everything else.
         Blade::directive('math', fn (string $text): string => '<?php echo \\'.MathText::class."::html({$text}); ?>");
+        // lang="en" on an element whose text is English only, such as an English unit's title.
+        Blade::directive('langOf', fn (string $text): string => '<?php if ($__lang = \\'.MathText::class."::lang({$text})) echo ' lang=\"'.\$__lang.'\"'; ?>");
 
         Event::listen(Login::class, [FreshSignIn::class, 'record']);
 

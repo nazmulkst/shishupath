@@ -1,0 +1,199 @@
+{
+  "title": "A, An and The",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "পরের শব্দের প্রথম ধ্বনি শুনে a না an বসবে, ঠিক করতে পারব।",
+          "নির্দিষ্ট জিনিস বা একটিমাত্র জিনিসের আগে the বসাতে পারব।",
+          "বাক্যে a, an আর the ঠিক জায়গায় লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Joy, please bring the first aid box.\nJoy: Here it is, Ms Dola.\nMs Dola: Thank you. Now, what is in your tiffin box today?\nNila: I have an egg and a banana.\nJoy: I have an orange and a roti.\nMs Dola: Very good! Eggs and fruit keep us healthy.\nNila: Look outside! The sun is very hot today.\nMs Dola: Yes. Take an umbrella or a cap when you go home."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "a আর an দুটোরই মানে \"একটি\"। কোনটি বসবে, তা ঠিক হয় পরের শব্দের প্রথম ধ্বনি (sound) দিয়ে। শুধু অক্ষর দেখলে হবে না, শব্দটি মুখে বলে শোনো।\nপরের শব্দ যদি অ, আ, ই, এ, ও-এর মতো স্বরধ্বনি (vowel sound) দিয়ে শুরু হয়, তবে বসে an: an egg, an orange, an umbrella, an ant।\nঅন্য ধ্বনি (consonant sound) দিয়ে শুরু হলে বসে a: a banana, a cap, a roti, a nurse।\nমজার কথা: uniform শব্দটি u দিয়ে শুরু, কিন্তু আমরা পড়ি \"ইউনিফর্ম\"। এর শুরুটা you শব্দের মতো শোনায়, তাই বলি a uniform। আবার hour শব্দের h পড়া হয় না, পড়ি \"আওয়ার\", তাই বলি an hour।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে a না an বসবে? Nila has ___ orange.",
+        "steps": [
+          {
+            "text": "ফাঁকা ঘরের ঠিক পরের শব্দটি দেখি।",
+            "math": "orange"
+          },
+          {
+            "text": "শব্দটি মুখে বলি: \"অরেঞ্জ\"। শুরুতে স্বরধ্বনি \"অ\"।"
+          },
+          {
+            "text": "স্বরধ্বনির আগে an বসে।",
+            "math": "an orange"
+          }
+        ],
+        "answer": "Nila has an orange.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে a না an বসবে? Joy wears ___ uniform to school.",
+        "steps": [
+          {
+            "text": "পরের শব্দ uniform। এটি u অক্ষর দিয়ে শুরু, কিন্তু আমাদের দেখতে হবে ধ্বনি।",
+            "math": "uniform"
+          },
+          {
+            "text": "মুখে বলি: \"ইউনিফর্ম\"। শুরুটা you-এর মতো শোনায়, অ, আ, এ-এর মতো নয়।"
+          },
+          {
+            "text": "তাই এখানে a বসে।",
+            "math": "a uniform"
+          }
+        ],
+        "answer": "Joy wears a uniform to school.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "এবার the। the বসে নির্দিষ্ট কোনো জিনিসের আগে, যেটির কথা বলছি তা সবাই চেনে। যেমন: Bring the first aid box. মানে আমাদের ক্লাসের ওই বাক্সটি।\nযে জিনিস একটিই আছে, তার আগেও the বসে: the sun, the moon, the sky।\nপ্রথমবার কোনো জিনিসের কথা বললে a বা an বসে। পরে সেই জিনিসের কথা আবার বললে বসে the: Toma has a notebook. The notebook is blue.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: I saw a elephant in the zoo.",
+        "why": "elephant শব্দটি শুরু হয় \"এ\" ধ্বনি দিয়ে। এটি স্বরধ্বনি। স্বরধ্বনির আগে a বললে মুখেও আটকে যায়: \"আ এলিফ্যান্ট\"।",
+        "fix": "স্বরধ্বনির আগে an বসাও: I saw an elephant in the zoo.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে a না an বসবে? Please give me ___ egg.",
+            "options": [
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "egg মুখে বলো: \"এগ\"। শুরুতে স্বরধ্বনি, তাই a বসবে না।"
+              },
+              {
+                "text": "an",
+                "correct": true,
+                "feedback": "ঠিক! egg শুরু হয় স্বরধ্বনি \"এ\" দিয়ে, তাই an egg।"
+              }
+            ],
+            "explain": "স্বরধ্বনি (vowel sound) দিয়ে শুরু হওয়া শব্দের আগে an বসে: an egg।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে a না an বসবে? Mitu has ___ red umbrella.",
+            "options": [
+              {
+                "text": "a",
+                "correct": true,
+                "feedback": "ঠিক! ফাঁকা ঘরের ঠিক পরের শব্দ red। এটি শুরু হয় \"র\" ধ্বনি দিয়ে, তাই a red umbrella।"
+              },
+              {
+                "text": "an",
+                "correct": false,
+                "feedback": "umbrella-র আগে an বসে ঠিকই, কিন্তু এখানে ঠিক পরের শব্দ red। red-এর শুরুর ধ্বনি দেখো।"
+              }
+            ],
+            "explain": "a না an, তা ঠিক হয় ঠিক পরের শব্দটির ধ্বনি দিয়ে। এখানে পরের শব্দ red, তাই a।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? ___ sun gives us light and heat.",
+            "options": [
+              {
+                "text": "A",
+                "correct": false,
+                "feedback": "আকাশে সূর্য একটিই। একটিমাত্র জিনিসের আগে a বসে না।"
+              },
+              {
+                "text": "An",
+                "correct": false,
+                "feedback": "sun শুরু হয় \"স\" ধ্বনি দিয়ে, আর সূর্য একটিই। তাই an বসবে না।"
+              },
+              {
+                "text": "The",
+                "correct": true,
+                "feedback": "ঠিক! সূর্য একটিই, তাই the sun।"
+              }
+            ],
+            "explain": "যে জিনিস একটিই আছে, যেমন সূর্য, চাঁদ, আকাশ, তার আগে the বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যটি ঠিক? মনে রাখো, hour শব্দের h পড়া হয় না।",
+            "options": [
+              {
+                "text": "We play for a hour after school.",
+                "correct": false,
+                "feedback": "hour পড়ি \"আওয়ার\"। শুরুতে স্বরধ্বনি, তাই a নয়।"
+              },
+              {
+                "text": "We play for an hour after school.",
+                "correct": true,
+                "feedback": "ঠিক! h চুপ থাকে, শুরুর ধ্বনি \"আ\", তাই an hour।"
+              }
+            ],
+            "explain": "অক্ষর নয়, ধ্বনি দেখি। hour-এর শুরুর ধ্বনি \"আ\", তাই an hour।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Sumon has a kite. ___ kite is yellow.",
+            "options": [
+              {
+                "text": "A",
+                "correct": false,
+                "feedback": "ঘুড়িটির কথা আগেই একবার বলা হয়েছে। এখন সেই নির্দিষ্ট ঘুড়ির কথা, তাই a নয়।"
+              },
+              {
+                "text": "The",
+                "correct": true,
+                "feedback": "ঠিক! প্রথমবার a kite, আবার বলার সময় the kite।"
+              },
+              {
+                "text": "An",
+                "correct": false,
+                "feedback": "kite শুরু হয় \"ক\" ধ্বনি দিয়ে, স্বরধ্বনি নয়। আর এটি সেই আগের ঘুড়িটিই।"
+              }
+            ],
+            "explain": "প্রথমবার কোনো জিনিসের কথা বললে a বা an, পরে সেই জিনিসের কথা আবার বললে the।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "a বা an বেছে নিতে পরের শব্দটি মুখে বলে শুরুর ধ্বনি শুনি।",
+          "স্বরধ্বনির আগে an: an egg, an umbrella, an hour।",
+          "অন্য ধ্বনির আগে a: a banana, a cap, a uniform।",
+          "নির্দিষ্ট জিনিস বা একটিমাত্র জিনিসের আগে the: the first aid box, the sun।"
+        ]
+      }
+    }
+  ]
+}

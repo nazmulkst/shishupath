@@ -1,0 +1,173 @@
+{
+  "title": "Prices at the Market",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "১০১ থেকে ১০০০ পর্যন্ত সংখ্যা English-এ পড়তে ও বলতে পারব।",
+          "hundred-এর পরে and বসিয়ে বলতে পারব, যেমন one hundred and five।",
+          "thirteen আর thirty-র মতো কাছাকাছি শোনা সংখ্যা আলাদা করে বলতে ও শুনতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Rumi goes to the market with her father on Friday.\nSeller: These shoes are one hundred and fifty taka.\nRumi: One hundred and fifteen?\nSeller: No, fifty, not fifteen. One hundred and fifty.\nFather: How much is this school bag?\nSeller: It is four hundred and forty taka.\nRumi: Look! The big blanket is nine hundred and ninety taka.\nFather: We have one thousand taka. We can buy the bag and the shoes.\nRumi: That is five hundred and ninety taka. We still have four hundred and ten taka!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "তিন অঙ্কের সংখ্যা পড়তে আগে শতকের অঙ্কটি বলি, তারপর hundred, তারপর and, তারপর বাকি দুই অঙ্ক।\n101 = one hundred and one\n115 = one hundred and fifteen\n340 = three hundred and forty\n706 = seven hundred and six\nশুধু শতক হলে and লাগে না: 500 = five hundred। আর 1000 = one thousand।\nমনে রেখো, hundred-এর পরে s বসে না: two hundred, nine hundred।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "দোকানে একটি ছাতার দাম লেখা আছে 615 taka। দামটি English-এ বলো।",
+        "steps": [
+          {
+            "text": "শতকের ঘরে ৬, তাই প্রথমে বলি six hundred।",
+            "math": "six hundred"
+          },
+          {
+            "text": "বাকি দুই অঙ্ক ১৫, এটি fifteen।",
+            "math": "fifteen"
+          },
+          {
+            "text": "মাঝে and বসিয়ে জোড়া দিই, শেষে taka বলি।",
+            "math": "six hundred and fifteen taka"
+          }
+        ],
+        "answer": "It is six hundred and fifteen taka.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু সংখ্যা শুনতে প্রায় একই রকম: thirteen আর thirty, fourteen আর forty, fifteen আর fifty, sixteen আর sixty।\n-teen দিয়ে শেষ হলে শেষ অংশটি জোরে আর লম্বা করে বলি: thir-TEEN, four-TEEN, fif-TEEN।\n-ty দিয়ে শেষ হলে প্রথম অংশটি জোরে বলি, শেষে ছোট্ট ty: THIR-ty, FOR-ty, FIF-ty।\nদোকানে দাম শোনার সময় শেষটা ভালো করে শোনো। ভুল শুনলে অনেক বেশি টাকা দিয়ে ফেলতে পারো!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ কেউ ৪০০ বলে four hundreds, আর ৪৪০ বলে four hundreds forty।",
+        "why": "hundred-এর আগে সংখ্যা থাকলেও hundred-এর সাথে s বসে না। আর hundred-এর পরে বাকি অংশ থাকলে মাঝে and লাগে।",
+        "fix": "400 = four hundred, 440 = four hundred and forty।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "number",
+            "prompt": "Digit-এ লেখো: one hundred and five",
+            "answer": "105",
+            "hint": "one hundred মানে শতকের ঘরে ১। দশকের ঘরে কিছু নেই।",
+            "explain": "one hundred = 100, তার সাথে five = 5। দশকের ঘর খালি, তাই সেখানে 0: 105।",
+            "mistakes": [
+              {
+                "value": "1005",
+                "feedback": "100 আর 5 পাশাপাশি বসিয়ে দিয়েছ। 100-এর শূন্যগুলোর জায়গায় 5 বসে: 105।"
+              },
+              {
+                "value": "150",
+                "feedback": "five মানে 5, fifty নয়। 5 বসে এককের ঘরে।"
+              }
+            ]
+          },
+          {
+            "kind": "number",
+            "prompt": "Toma-র বইয়ের দাম three hundred and seventy taka। দামটি digit-এ লেখো।",
+            "answer": "370",
+            "hint": "three hundred = 300, seventy = 70।",
+            "explain": "300 + 70 = 370। তাই three hundred and seventy = 370।",
+            "mistakes": [
+              {
+                "value": "3070",
+                "feedback": "300 আর 70 পাশাপাশি বসিয়েছ। দুটি যোগ করো: 370।"
+              },
+              {
+                "value": "317",
+                "feedback": "seventy মানে 70, seventeen নয়। শেষে ty শুনলে দশকের সংখ্যা।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "৯১৪ সংখ্যাটি English-এ কীভাবে বলি?",
+            "options": [
+              {
+                "text": "nine hundred and forty",
+                "correct": false,
+                "feedback": "forty মানে 40। এখানে শেষের দুই অঙ্ক 14, তাই fourteen লাগবে।"
+              },
+              {
+                "text": "nine hundreds and fourteen",
+                "correct": false,
+                "feedback": "hundred-এর সাথে s বসে না। বলো nine hundred।"
+              },
+              {
+                "text": "nine hundred and fourteen",
+                "correct": true,
+                "feedback": "ঠিক! nine hundred, তারপর and, তারপর fourteen।"
+              }
+            ],
+            "explain": "914 = nine hundred and fourteen। hundred-এ s নেই, আর মাঝে and আছে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "thirteen আর thirty, এই দুটির মধ্যে কোনটির শেষ অংশ জোরে আর লম্বা করে বলি?",
+            "options": [
+              {
+                "text": "thirteen",
+                "correct": true,
+                "feedback": "ঠিক! thir-TEEN, শেষের teen জোরে আর লম্বা।"
+              },
+              {
+                "text": "thirty",
+                "correct": false,
+                "feedback": "thirty বলি THIR-ty। এখানে প্রথম অংশ জোরে, শেষের ty ছোট।"
+              }
+            ],
+            "explain": "-teen শব্দে শেষ অংশ জোরে (thir-TEEN), -ty শব্দে প্রথম অংশ জোরে (THIR-ty)।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Digit-এ লেখো: one thousand",
+            "answer": "1000",
+            "hint": "one thousand হলো দশটি one hundred মিলে।",
+            "explain": "one thousand = 1000। এক-এর পরে তিনটি শূন্য।",
+            "mistakes": [
+              {
+                "value": "100",
+                "feedback": "100 হলো one hundred। one thousand-এ আরও একটি শূন্য লাগে।"
+              },
+              {
+                "value": "10000",
+                "feedback": "শূন্য একটি বেশি হয়ে গেছে। one thousand-এ তিনটি শূন্য।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "তিন অঙ্কের সংখ্যা: শতক + hundred + and + বাকি অংশ, যেমন 115 = one hundred and fifteen।",
+          "hundred-এ কখনো s বসে না। 1000 = one thousand।",
+          "thir-TEEN আর THIR-ty আলাদা: -teen-এ শেষ অংশ জোরে, -ty-তে প্রথম অংশ জোরে।"
+        ]
+      }
+    }
+  ]
+}

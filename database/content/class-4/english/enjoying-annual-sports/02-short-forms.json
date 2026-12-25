@@ -1,0 +1,212 @@
+{
+  "title": "Short Forms",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কথা বলার সময় ব্যবহার করা ছোট রূপ, যেমন I'm, it's, let's চিনতে পারব।",
+          "কোন ছোট রূপের পুরো রূপ কী, বলতে পারব: I'm = I am।",
+          "apostrophe (') চিহ্নটি ঠিক জায়গায় বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Jamal: Hi, Shapla! How's your practice?\nShapla: It's going well. I'm faster now.\nJamal: Good! We're in the same race.\nShapla: Yes. You're a good runner too.\nJamal: Thanks! I'll practise again tomorrow.\nShapla: We'll practise together. Let's meet at the school gate at four.\nJamal: What's the time now?\nShapla: It's five o'clock. We've worked hard today. Let's go home."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কথা বলার সময় দুটি শব্দ জুড়ে ছোট করে বলি। বাদ পড়া অক্ষরের জায়গায় বসে apostrophe (')।\nI am → I'm, you are → you're, he is → he's, she is → she's, it is → it's।\nwe are → we're, they are → they're।\nI will → I'll, we will → we'll, we have → we've।\nhow is → how's, what is → what's, let us → let's।\nযেমন I am-এ a বাদ পড়েছে, তাই সেখানে ' বসে: I'm।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ছোট রূপে লেখো: They are ready for the race.",
+        "steps": [
+          {
+            "text": "কোন দুটি শব্দ জুড়বে? They আর are।",
+            "math": "They are"
+          },
+          {
+            "text": "are থেকে a বাদ দিই। বাদ পড়া a-এর জায়গায় ' বসাই।",
+            "math": "They're"
+          },
+          {
+            "text": "বাকি বাক্যটি আগের মতোই থাকে।",
+            "math": "They're ready for the race."
+          }
+        ],
+        "answer": "They're ready for the race.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "পুরো রূপে লেখো: We'll win, and we've got a plan!",
+        "steps": [
+          {
+            "text": "We'll-এ ll আছে। এটি will-এর ছোট রূপ।",
+            "math": "We'll = We will"
+          },
+          {
+            "text": "we've-এ ve আছে। এটি have-এর ছোট রূপ।",
+            "math": "we've = we have"
+          },
+          {
+            "text": "পুরো বাক্যটি লিখি।",
+            "math": "We will win, and we have got a plan!"
+          }
+        ],
+        "answer": "We will win, and we have got a plan!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "সাবধান! it's আর its আলাদা।\nit's = it is: It's a sunny day.\nits মানে এর বা তার, কোনো জিনিস বা প্রাণীর: The cat is licking its paw.\nবুঝতে না পারলে it is বসিয়ে দেখো। বাক্যটি ঠিক শোনালে it's লেখো।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল I'am ready.",
+        "why": "I'am লিখলে কোনো অক্ষর বাদ পড়েনি, তবু ' বসেছে। ছোট রূপে a বাদ যায়, আর সেই জায়গায় ' বসে।",
+        "fix": "a বাদ দিয়ে লিখি: I'm ready. পুরো রূপে লিখলে I am ready.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "she is-এর ছোট রূপ কোনটি?",
+            "options": [
+              {
+                "text": "she's",
+                "correct": true,
+                "feedback": "ঠিক! is-এর i বাদ দিয়ে she's।"
+              },
+              {
+                "text": "shes",
+                "correct": false,
+                "feedback": "বাদ পড়া i-এর জায়গায় ' বসাতে হবে।"
+              },
+              {
+                "text": "she'is",
+                "correct": false,
+                "feedback": "এখানে কোনো অক্ষর বাদ পড়েনি। i বাদ দিয়ে ' বসাও।"
+              }
+            ],
+            "explain": "she is থেকে i বাদ যায়, আর সেখানে বসে ': she's।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? Look at the bird. ___ building a nest.",
+            "options": [
+              {
+                "text": "Its",
+                "correct": false,
+                "feedback": "its মানে এর। এখানে বলতে চাই It is building, তাই it's।"
+              },
+              {
+                "text": "It's",
+                "correct": true,
+                "feedback": "ঠিক! It's = It is: It is building a nest."
+              }
+            ],
+            "explain": "it is বসিয়ে দেখো। It is building a nest ঠিক শোনায়, তাই It's।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Let's go to the field. এখানে Let's-এর পুরো রূপ কী?",
+            "options": [
+              {
+                "text": "Let is",
+                "correct": false,
+                "feedback": "এখানে 's মানে is নয়। Let's দিয়ে সবাইকে মিলে কিছু করতে ডাকি।"
+              },
+              {
+                "text": "Let has",
+                "correct": false,
+                "feedback": "has এখানে মানে দেয় না। Let's মানে চলো আমরা।"
+              },
+              {
+                "text": "Let us",
+                "correct": true,
+                "feedback": "ঠিক! Let us go to the field. মানে চলো মাঠে যাই।"
+              }
+            ],
+            "explain": "let's = let us। কাউকে সাথে নিয়ে কিছু করতে বলি: Let's play."
+          },
+          {
+            "kind": "choice",
+            "prompt": "I'll help you carry the mats. এখানে I'll-এর পুরো রূপ কী?",
+            "options": [
+              {
+                "text": "I will",
+                "correct": true,
+                "feedback": "ঠিক! I'll = I will।"
+              },
+              {
+                "text": "I all",
+                "correct": false,
+                "feedback": "all এখানে মানে দেয় না। 'll হলো will-এর ছোট রূপ।"
+              },
+              {
+                "text": "I am",
+                "correct": false,
+                "feedback": "I am-এর ছোট রূপ I'm। এখানে 'll আছে, তাই will।"
+              }
+            ],
+            "explain": "'ll মানে will: I'll, we'll।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে ছোট রূপটি ঠিক লেখা? (you are / happy)",
+            "options": [
+              {
+                "text": "Youre happy today.",
+                "correct": false,
+                "feedback": "' চিহ্নটি বাদ পড়েছে। You're লিখতে হবে।"
+              },
+              {
+                "text": "You're happy today.",
+                "correct": true,
+                "feedback": "ঠিক! you are থেকে a বাদ দিয়ে You're।"
+              },
+              {
+                "text": "Your happy today.",
+                "correct": false,
+                "feedback": "your মানে তোমার। এখানে চাই you are, মানে You're।"
+              }
+            ],
+            "explain": "you're = you are, আর your মানে তোমার। দুটো আলাদা শব্দ।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "ছোট রূপে বাদ পড়া অক্ষরের জায়গায় বসে '।",
+          "I'm, you're, he's, she's, it's, we're, they're: am / is / are-এর ছোট রূপ।",
+          "I'll, we'll = will; we've = we have; let's = let us।",
+          "how's = how is, what's = what is।",
+          "it's = it is, কিন্তু its মানে এর। I'am কখনো লিখি না, লিখি I'm।"
+        ]
+      }
+    }
+  ]
+}

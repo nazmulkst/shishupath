@@ -53,4 +53,40 @@ class MathTextTest extends TestCase
         $this->assertStringNotContainsString('<b>', $html);
         $this->assertSame(1, substr_count($html, 'class="fraction"'));
     }
+
+    public function test_english_inside_bangla_text_is_marked_as_english(): void
+    {
+        $this->assertSame(
+            'সকালে বলি <span lang="en">Good morning, Ms Dola!</span> আর হাসি।',
+            (string) MathText::html('সকালে বলি Good morning, Ms Dola! আর হাসি।'),
+        );
+        $this->assertSame('<span lang="en">I&#039;m nine. It&#039;s fun.</span>', (string) MathText::html("I'm nine. It's fun."));
+        $this->assertSame('<span lang="en">cm</span> আর <span lang="en">kg</span>', (string) MathText::html('cm আর kg'));
+    }
+
+    public function test_marking_english_never_breaks_escaped_html_or_fractions(): void
+    {
+        $this->assertSame('<span lang="en">a</span> &amp; <span lang="en">b</span> &lt;<span lang="en">i</span>&gt;', (string) MathText::html('a & b <i>'));
+
+        $html = (string) MathText::html('ইংরেজি V অক্ষর ৩/৪');
+        $this->assertStringContainsString('<span lang="en">V</span>', $html);
+        $this->assertSame(1, substr_count($html, 'class="fraction" role="img"'));
+    }
+
+    public function test_a_title_in_english_only_gets_lang_en(): void
+    {
+        $this->assertSame('en', MathText::lang('Have a Great Day'));
+        $this->assertNull(MathText::lang('Unit ১-এর কুইজ'));
+        $this->assertNull(MathText::lang('গুণ'));
+        $this->assertNull(MathText::lang(null));
+        $this->assertSame('<h1 class="t" lang="en">Hi</h1><h1 class="t">গুণ</h1>', Blade::render('<h1 class="t"@langOf($a)>{{ $a }}</h1><h1 class="t"@langOf($b)>{{ $b }}</h1>', ['a' => 'Hi', 'b' => 'গুণ']));
+    }
+
+    public function test_each_line_of_a_story_is_its_own_paragraph(): void
+    {
+        $html = view('lessons.blocks.story', ['content' => ['text' => "Mitu: Hello!\nJoy: Hi, Mitu.\n"]])->render();
+
+        $this->assertSame(2, substr_count($html, '<p>'));
+        $this->assertStringContainsString('<p><span lang="en">Joy: Hi, Mitu.</span></p>', $html);
+    }
 }

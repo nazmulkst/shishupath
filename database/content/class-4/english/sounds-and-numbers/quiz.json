@@ -1,0 +1,112 @@
+{
+  "title": "Unit 6 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "teacher শব্দটি কীভাবে বলব? beat আর জোরের অংশ দুটোই দেখো।",
+            "options": [
+              {
+                "text": "tea-CHER",
+                "correct": false,
+                "feedback": "beat দুটি ঠিক আছে, কিন্তু জোর পড়েছে শেষ অংশে। teacher-এ প্রথম অংশ জোরে।"
+              },
+              {
+                "text": "TEA-cher",
+                "correct": true,
+                "feedback": "ঠিক! দুটি beat, প্রথম অংশ tea জোরে আর লম্বা।"
+              },
+              {
+                "text": "TE-a-cher",
+                "correct": false,
+                "feedback": "এখানে তিনটি টুকরো হয়ে গেছে। teacher বলতে দুটি তালিই পড়ে।"
+              }
+            ],
+            "explain": "teacher = TEA-cher। দুটি beat, আর প্রথম অংশটি জোরে বলি।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Shapla-র নতুন জুতার দাম four hundred and nineteen taka। দামটি digit-এ লেখো।",
+            "answer": "419",
+            "hint": "four hundred = 400, আর nineteen কত, ভাবো।",
+            "explain": "400 + 19 = 419। nineteen শেষ হয় teen দিয়ে, তাই এটি 19, 90 নয়।",
+            "mistakes": [
+              {
+                "value": "490",
+                "feedback": "তুমি nineteen-কে ninety শুনেছ। nine-TEEN মানে 19।"
+              },
+              {
+                "value": "40019",
+                "feedback": "400 আর 19 পাশাপাশি বসিয়েছ। দুটি যোগ করো: 419।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "92 সংখ্যাটি English শব্দে লিখলে ঠিক কোনটি: ninty-two, ninety-two, না nienty-two?",
+            "options": [
+              {
+                "text": "ninty-two",
+                "correct": false,
+                "feedback": "nine-এর e বাদ পড়ে গেছে। ninety-তে e থাকে।"
+              },
+              {
+                "text": "nienty-two",
+                "correct": false,
+                "feedback": "i আর e-এর জায়গা গোলমাল হয়েছে। আগে nine লেখো, তারপর ty।"
+              },
+              {
+                "text": "ninety-two",
+                "correct": true,
+                "feedback": "ঠিক! nine + ty = ninety, তারপর hyphen আর two।"
+              }
+            ],
+            "explain": "92 = ninety-two। nine-এর পুরো বানান রেখে শেষে ty বসাই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mitu-র জন্মদিন মার্চ মাসের ২৩ তারিখে। English-এ তারিখটি ঠিকভাবে লেখা কোনটি?",
+            "options": [
+              {
+                "text": "the 23rd of March",
+                "correct": true,
+                "feedback": "ঠিক! শেষের শব্দ third, তাই 23rd।"
+              },
+              {
+                "text": "the 23th of March",
+                "correct": false,
+                "feedback": "23 পড়ি twenty-third। শেষে third, তাই th নয়, rd বসে।"
+              },
+              {
+                "text": "the 23nd of March",
+                "correct": false,
+                "feedback": "nd বসে second-এর বেলায়, যেমন 22nd। 23-এর শেষে third।"
+              }
+            ],
+            "explain": "তারিখে ordinal বসে। 23 = twenty-third = 23rd, তাই the 23rd of March।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Babu-র কাছে one thousand taka আছে। সে three hundred and fifty taka দিয়ে একটি বই কিনল। তার কাছে কত taka রইল? digit-এ লেখো।",
+            "answer": "650",
+            "hint": "আগে দুটি সংখ্যা digit-এ লেখো: 1000 আর 350। তারপর বিয়োগ করো।",
+            "explain": "one thousand = 1000, three hundred and fifty = 350। 1000 থেকে 350 বাদ দিলে থাকে 650, মানে six hundred and fifty taka।",
+            "mistakes": [
+              {
+                "value": "1350",
+                "feedback": "তুমি যোগ করেছ। বই কিনলে টাকা কমে যায়, তাই বিয়োগ করো।"
+              },
+              {
+                "value": "750",
+                "feedback": "বিয়োগে একটু ভুল হয়েছে। 1000 থেকে 300 বাদ দিলে 700, তারপর আরও 50 বাদ দাও।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

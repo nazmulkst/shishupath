@@ -1,0 +1,122 @@
+{
+  "title": "Unit 4 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যটি ঠিক? (my cousins / watch the sack race / tomorrow)",
+            "options": [
+              {
+                "text": "My cousins is going to watch the sack race tomorrow.",
+                "correct": false,
+                "feedback": "My cousins মানে অনেকে। অনেকের সাথে is নয়, are।"
+              },
+              {
+                "text": "My cousins are going to watching the sack race tomorrow.",
+                "correct": false,
+                "feedback": "are ঠিক আছে। কিন্তু going to-এর পরে মূল রূপ watch, watching নয়।"
+              },
+              {
+                "text": "My cousins are going to watch the sack race tomorrow.",
+                "correct": true,
+                "feedback": "ঠিক! অনেকের সাথে are, আর going to-এর পরে মূল রূপ watch।"
+              }
+            ],
+            "explain": "কে + am / is / are + going to + কাজের মূল রূপ। অনেকের সাথে are।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই প্রশ্নের ঠিক উত্তর কোনটি? Is Hasan going to join the long jump? (হ্যাঁ, যোগ দেবে)",
+            "options": [
+              {
+                "text": "Yes, he is.",
+                "correct": true,
+                "feedback": "ঠিক! প্রশ্নে is আছে, তাই উত্তরেও is: Yes, he is."
+              },
+              {
+                "text": "Yes, he does.",
+                "correct": false,
+                "feedback": "প্রশ্ন শুরু হয়েছে Is দিয়ে, Does দিয়ে নয়। তাই উত্তরে is।"
+              },
+              {
+                "text": "Yes, he going.",
+                "correct": false,
+                "feedback": "এটি পুরো বাক্য নয়। ছোট উত্তরে বলি Yes, he is."
+              }
+            ],
+            "explain": "Is ... going to ...? প্রশ্নের ছোট উত্তর: Yes, he is. বা No, he isn't."
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে কোন ছোট রূপ ঠিক বসবে? ___ the time? The race starts soon.",
+            "options": [
+              {
+                "text": "What's",
+                "correct": true,
+                "feedback": "ঠিক! What's = What is: What is the time?"
+              },
+              {
+                "text": "Whats'",
+                "correct": false,
+                "feedback": "' ভুল জায়গায় বসেছে। বাদ পড়া i-এর জায়গায় বসে: What's।"
+              },
+              {
+                "text": "What're",
+                "correct": false,
+                "feedback": "What're = What are। the time একটি জিনিস, তাই চাই What is, মানে What's।"
+              }
+            ],
+            "explain": "what is → what's। ' বসে বাদ পড়া অক্ষরের জায়গায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে its আর it's দুটোই ঠিক বসেছে? (the school / flag / windy)",
+            "options": [
+              {
+                "text": "The school is proud of it's flag. Its windy today.",
+                "correct": false,
+                "feedback": "দুটোই উল্টে গেছে। এর পতাকা বোঝাতে its, আর it is বোঝাতে it's।"
+              },
+              {
+                "text": "The school is proud of its flag. It's windy today.",
+                "correct": true,
+                "feedback": "ঠিক! its flag মানে স্কুলের পতাকা, It's windy মানে It is windy।"
+              },
+              {
+                "text": "The school is proud of its flag. Its windy today.",
+                "correct": false,
+                "feedback": "its flag ঠিক আছে। কিন্তু Its windy-তে চাই It is, তাই It's।"
+              }
+            ],
+            "explain": "it is বসিয়ে দেখো। ঠিক শোনালে it's, আর এর বা তার বোঝালে its।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র race শুরু হতে যাচ্ছে, আর একটু পরে সে race জিতে গেল। ঠিক ক্রমে তুমি কী কী বলবে? (before and after Lima's race)",
+            "options": [
+              {
+                "text": "Well done, Lima! ... Good luck, Lima!",
+                "correct": false,
+                "feedback": "ক্রম উল্টে গেছে। race-এর আগে Good luck!, পরে Well done!"
+              },
+              {
+                "text": "Good luck, Lima! ... See you, Lima!",
+                "correct": false,
+                "feedback": "শুরুটা ঠিক। কিন্তু জেতার পরে প্রশংসা করতে বলি Well done!"
+              },
+              {
+                "text": "Good luck, Lima! ... Well done, Lima!",
+                "correct": true,
+                "feedback": "ঠিক! আগে শুভকামনা Good luck!, জেতার পরে প্রশংসা Well done!"
+              }
+            ],
+            "explain": "কাজের আগে Good luck! বা All the best!, ভালোভাবে শেষ হলে Well done!"
+          }
+        ]
+      }
+    }
+  ]
+}

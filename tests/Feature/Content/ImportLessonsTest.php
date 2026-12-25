@@ -45,10 +45,12 @@ class ImportLessonsTest extends TestCase
         $this->artisan('shishupath:import-lessons')->assertSuccessful();
 
         $imported = Lesson::query()->where('status', LessonStatus::InReview)->get();
-        $this->assertCount(count(LessonFile::paths(database_path('content/class-4/math'))), $imported);
+        $files = [...LessonFile::paths(database_path('content/class-4/math')), ...LessonFile::paths(database_path('content/class-4/english'))];
+        $this->assertCount(count($files), $imported);
         $this->assertSame($live, Lesson::query()->live()->count());
         $this->withoutVite()->get('/class-4/math/division')->assertNotFound();
         $this->get('/class-4/math/addition-and-subtraction')->assertNotFound();
+        $this->get('/class-4/english/the-little-doctor')->assertNotFound();
 
         foreach ($imported as $lesson) {
             $this->assertNull($lesson->updated_by);
@@ -166,8 +168,8 @@ class ImportLessonsTest extends TestCase
             app(PublishLesson::class)->asSystem($lesson);
         }
 
-        foreach (Lesson::query()->with('chapter')->get() as $lesson) {
-            $html = (string) $this->get("/class-4/math/{$lesson->chapter->slug}/{$lesson->slug}")->assertOk()->getContent();
+        foreach (Lesson::query()->with('chapter.course.subject')->get() as $lesson) {
+            $html = (string) $this->get("/class-4/{$lesson->chapter->course->subject->slug}/{$lesson->chapter->slug}/{$lesson->slug}")->assertOk()->getContent();
             $this->assertLessThan(150 * 1024, strlen($html) + $assets, $lesson->slug);
         }
     }

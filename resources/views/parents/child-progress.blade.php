@@ -12,7 +12,7 @@
         <ol class="mt-3 space-y-3">
             @foreach ($chapters as $row)
                 <li class="rounded-2xl border-2 border-emerald-200 bg-white p-4">
-                    <p class="text-sm font-semibold text-emerald-700">{{ __('public.chapter_number', ['number' => $digits($row['position'])]) }}</p>
+                    <p class="text-sm font-semibold text-emerald-700">{{ $row['number'] }}</p>
                     <p class="text-lg font-bold">{{ $row['title'] }}</p>
                     <p>{{ __('parents.progress.lessons_done', ['done' => $digits($row['done']), 'total' => $digits($row['total'])]) }}</p>
                     <div class="mt-1 h-3 rounded-full bg-emerald-100" aria-hidden="true"><div class="h-3 rounded-full bg-emerald-600" style="width: {{ intdiv(100 * $row['done'], $row['total']) }}%"></div></div>

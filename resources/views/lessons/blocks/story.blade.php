@@ -1,3 +1,6 @@
 @component('lessons.blocks._card', ['type' => 'story', 'content' => $content])
-    <p>@math($content['text'])</p>
+    {{-- One paragraph per line, so a dialogue keeps its lines. --}}
+    @foreach (preg_split('/\R+/', trim($content['text'])) as $paragraph)
+        <p>@math($paragraph)</p>
+    @endforeach
 @endcomponent

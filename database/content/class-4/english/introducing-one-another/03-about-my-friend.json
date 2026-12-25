@@ -1,0 +1,195 @@
+{
+  "title": "Talking About My Friend",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "This is my friend … দিয়ে ক্লাসে বন্ধুর পরিচয় করিয়ে দিতে পারব।",
+          "ছেলের জন্য He আর মেয়ের জন্য She ঠিকভাবে বসাতে পারব।",
+          "He বা She-এর পরে কাজের শব্দে -s বা -es লাগাতে পারব: She likes, He goes।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Today, each of you will introduce a friend. Joy, you go first.\nJoy: This is my friend Hasan. He is ten years old. He lives in a village across the river. He comes to school by boat. He likes mangoes and kites. His hobby is reading stories. He helps his mother in the garden every evening.\nMs Dola: Thank you, Joy. Keya, it's your turn.\nKeya: This is my friend Shapla. She is nine. She lives with her grandparents. She sings very well. Her hobby is making paper flowers."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "বন্ধুর পরিচয় শুরু করি This is my friend … দিয়ে।\nবন্ধু ছেলে হলে বলি He, মেয়ে হলে বলি She। তার জিনিস বোঝাতে ছেলের জন্য His, মেয়ের জন্য Her: His hobby is reading. Her hobby is singing.\nএখন খুব দরকারি নিয়মটি দেখো। নিজের কথা বলতে বলি I live, I like। কিন্তু He বা She-এর কথা বলতে কাজের শব্দের শেষে s লাগে: He lives, She likes।\nকিছু শব্দে es লাগে: go হয় goes, watch হয় watches।\nআর have বদলে হয় has: I have a kite. কিন্তু She has a kite.\nam আর is-এর কথাও মনে রাখো: I am, কিন্তু He is, She is।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Priya নিজের কথা বলল: My name is Priya. I live in Sylhet. I like to sing. এবার তুমি Priya-কে ক্লাসে পরিচয় করিয়ে দাও।",
+        "steps": [
+          {
+            "text": "শুরু করি This is my friend দিয়ে।",
+            "math": "This is my friend Priya."
+          },
+          {
+            "text": "Priya মেয়ে, তাই I-এর বদলে She। She-এর পরে live হয় lives।",
+            "math": "She lives in Sylhet."
+          },
+          {
+            "text": "একইভাবে like হয় likes। to-এর পরের sing বদলায় না।",
+            "math": "She likes to sing."
+          }
+        ],
+        "answer": "This is my friend Priya. She lives in Sylhet. She likes to sing.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একটা সহজ কৌশল: বন্ধুর কথা বলার পর প্রতিটি বাক্যে He বা She খুঁজে দেখো। তার ঠিক পরের কাজের শব্দে s আছে কি না, মিলিয়ে নাও। ৩টি বাক্যে ৩টি s চাই: She lives, She likes, She goes।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Keya তার বন্ধুর কথা বলতে বলল, She like mangoes.",
+        "why": "She-এর পরে কাজের শব্দে s লাগাতে হয়। like-এর শেষে s বাদ পড়ে গেছে।",
+        "fix": "ঠিক বাক্য: She likes mangoes.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Ratul is my friend. ___ lives near the river. ফাঁকা ঘরে কোনটি বসবে?",
+            "options": [
+              {
+                "text": "She",
+                "correct": false,
+                "feedback": "Ratul একটি ছেলের নাম। মেয়ের জন্য She বলি।"
+              },
+              {
+                "text": "He",
+                "correct": true,
+                "feedback": "ঠিক! Ratul ছেলে, তাই He।"
+              },
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "I মানে আমি। এখানে বন্ধুর কথা বলা হচ্ছে, আর I-এর সাথে lives বসে না।"
+              }
+            ],
+            "explain": "ছেলের কথা বলতে He, মেয়ের কথা বলতে She।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ঠিক শব্দটি বেছে নাও: Moni ___ to sing.",
+            "options": [
+              {
+                "text": "like",
+                "correct": false,
+                "feedback": "Moni একজন মানুষ, মানে She। She-এর পরে like-এর শেষে s লাগবে।"
+              },
+              {
+                "text": "liking",
+                "correct": false,
+                "feedback": "liking এখানে বসে না। সহজ রূপে s লাগিয়ে বলতে হবে।"
+              },
+              {
+                "text": "likes",
+                "correct": true,
+                "feedback": "ঠিক! Moni likes to sing."
+              }
+            ],
+            "explain": "একজনের নাম বা He, She-এর পরে কাজের শব্দে s লাগে: Moni likes."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif ___ a red bicycle. ফাঁকা ঘরে কোনটি ঠিক: have, has না haves?",
+            "options": [
+              {
+                "text": "has",
+                "correct": true,
+                "feedback": "ঠিক! He বা একজনের নামের পরে have হয়ে যায় has।"
+              },
+              {
+                "text": "have",
+                "correct": false,
+                "feedback": "have বসে I, you, we, they-এর সাথে। Arif একজন, তাই has।"
+              },
+              {
+                "text": "haves",
+                "correct": false,
+                "feedback": "haves বলে কোনো শব্দ নেই। have-এর বদলে has হয়।"
+              }
+            ],
+            "explain": "I have, কিন্তু He has, She has, Arif has."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-কে ক্লাসে পরিচয় করিয়ে দিতে কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "This are my friend Keya.",
+                "correct": false,
+                "feedback": "একজনের কথা বলতে This-এর সাথে is বসে, are নয়।"
+              },
+              {
+                "text": "This is my friend Keya.",
+                "correct": true,
+                "feedback": "ঠিক! বন্ধুর পরিচয় এভাবেই শুরু করি।"
+              },
+              {
+                "text": "This my friend Keya.",
+                "correct": false,
+                "feedback": "বাক্যে is বাদ পড়েছে। This is লাগবে।"
+              }
+            ],
+            "explain": "পরিচয় করিয়ে দেওয়ার ছাঁচ: This is my friend, তারপর নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র শখ গান করা। ফাঁকা ঘরে কোনটি বসবে? ___ hobby is singing.",
+            "options": [
+              {
+                "text": "His",
+                "correct": false,
+                "feedback": "His বলি ছেলের জিনিস বোঝাতে। Lima মেয়ে।"
+              },
+              {
+                "text": "She",
+                "correct": false,
+                "feedback": "She মানে সে। কিন্তু এখানে লাগবে তার বোঝানোর শব্দ।"
+              },
+              {
+                "text": "Her",
+                "correct": true,
+                "feedback": "ঠিক! মেয়ের কোনো জিনিস বোঝাতে Her: Her hobby."
+              }
+            ],
+            "explain": "ছেলের জিনিস: His hobby. মেয়ের জিনিস: Her hobby."
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "বন্ধুর পরিচয় শুরু: This is my friend …",
+          "ছেলে হলে He আর His, মেয়ে হলে She আর Her।",
+          "He বা She-এর পরে কাজের শব্দে s: He lives, She likes।",
+          "go হয় goes, আর have হয় has।",
+          "He is, She is, কিন্তু I am।"
+        ]
+      }
+    }
+  ]
+}

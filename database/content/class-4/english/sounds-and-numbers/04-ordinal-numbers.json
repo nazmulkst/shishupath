@@ -1,0 +1,210 @@
+{
+  "title": "First, Second, Third",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "one, two আর first, second-এর পার্থক্য বুঝতে পারব।",
+          "first থেকে thirtieth পর্যন্ত ক্রমবাচক সংখ্যা বলতে ও লিখতে পারব।",
+          "1st, 2nd, 3rd, 4th-এর মতো ছোট রূপ ঠিকভাবে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Today is the school race. Keya runs very fast. She comes first. Ratul comes second, and Dipu comes third. Mr Karim gives them each a star.\nAfter school, Dipu goes home. He lives on the fourth floor of a tall building in Khulna. He climbs the stairs slowly.\nAt home, his sister Moni says, \"My birthday is on the 21st of May. It will be my eleventh birthday!\"\nDipu smiles. \"I will make a card for you.\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "one, two, three দিয়ে আমরা গুনি, মানে কয়টি আছে। এগুলো cardinal number।\nfirst, second, third দিয়ে বলি কে কোন জায়গায়, মানে ক্রম। এগুলো ordinal number। যেমন দৌড়ে প্রথম হলে বলি first, দ্বিতীয় হলে second।\nপ্রথম তিনটি আলাদা: first (1st), second (2nd), third (3rd)।\nবাকিগুলোতে সাধারণত শেষে th বসে: fourth (4th), sixth (6th), seventh (7th), tenth (10th)।\nকয়েকটির বানান একটু বদলায়: fifth (5th), eighth (8th), ninth (9th), twelfth (12th), twentieth (20th), thirtieth (30th)।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "22 সংখ্যাটির ordinal শব্দে আর ছোট রূপে লেখো।",
+        "steps": [
+          {
+            "text": "দশকের অংশ twenty, এটি যেমন আছে তেমনই থাকে।",
+            "math": "twenty"
+          },
+          {
+            "text": "এককের অংশ two-কে ordinal করি: second।",
+            "math": "second"
+          },
+          {
+            "text": "hyphen দিয়ে জোড়া দিই।",
+            "math": "twenty-second"
+          },
+          {
+            "text": "ছোট রূপে শেষ শব্দ second-এর শেষ দুই অক্ষর nd বসাই।",
+            "math": "22nd"
+          }
+        ],
+        "answer": "twenty-second = 22nd",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "ছোট রূপ লেখার সহজ নিয়ম: শেষের শব্দটি দেখো।\nfirst হলে st: 1st, 21st। second হলে nd: 2nd, 22nd। third হলে rd: 3rd, 23rd। বাকি সবগুলোতে th: 4th, 20th, 30th।\nসাবধান! 11th (eleventh), 12th (twelfth), 13th (thirteenth)-এ th বসে, কারণ এদের শেষে first, second বা third নেই।\nতারিখ বলতেও ordinal লাগে: My birthday is on the 21st of May. মুখে বলি the twenty-first of May।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ কেউ 21 থেকে লেখে twenty-oneth বা 21th।",
+        "why": "শেষের শব্দ one। one-এর ordinal হলো first, oneth বলে কোনো শব্দ নেই।",
+        "fix": "21 = twenty-first = 21st। তেমনি 22 = twenty-second = 22nd, 23 = twenty-third = 23rd।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "12th শব্দে লিখলে ঠিক বানান কোনটি: twelveth, twelfth, না twelvth?",
+            "options": [
+              {
+                "text": "twelveth",
+                "correct": false,
+                "feedback": "twelve-এর ve বাদ দিয়ে f বসে। twelveth বলে কোনো শব্দ নেই।"
+              },
+              {
+                "text": "twelvth",
+                "correct": false,
+                "feedback": "কাছাকাছি হয়েছে, কিন্তু v নয়, f বসে: twelfth।"
+              },
+              {
+                "text": "twelfth",
+                "correct": true,
+                "feedback": "ঠিক! t-w-e-l-f-t-h।"
+              }
+            ],
+            "explain": "12th = twelfth। five থেকে fifth-এর মতো, twelve থেকে twelfth।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "thirteenth-এর ছোট রূপ কোনটি: 13rd, 13th, না 13st?",
+            "options": [
+              {
+                "text": "13rd",
+                "correct": false,
+                "feedback": "শেষে 3 আছে, কিন্তু শব্দটি thirteenth, third নয়। তাই th বসে।"
+              },
+              {
+                "text": "13th",
+                "correct": true,
+                "feedback": "ঠিক! thirteenth শেষ হয় th দিয়ে।"
+              },
+              {
+                "text": "13st",
+                "correct": false,
+                "feedback": "st বসে শুধু first-এর বেলায়, যেমন 1st, 21st।"
+              }
+            ],
+            "explain": "11th, 12th, 13th: এই তিনটিতে সবসময় th বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "দৌড়ে Joy হলো 5th। Joy-এর আগে কয়জন শিশু দৌড় শেষ করেছে?",
+            "answer": "4",
+            "hint": "first, second, third, fourth: এরা Joy-এর আগে।",
+            "explain": "5th মানে পঞ্চম। তার আগে first থেকে fourth, মোট ৪ জন।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "Joy নিজেই পঞ্চম। তার আগে আছে আরও কম জন।"
+              },
+              {
+                "value": "6",
+                "feedback": "৬ জন হলে Joy হতো seventh। আগে কারা আছে গুনে দেখো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কী বসবে? My birthday is on the ___ of May. (21)",
+            "options": [
+              {
+                "text": "twenty-one",
+                "correct": false,
+                "feedback": "তারিখ বলতে ordinal লাগে, শুধু গোনার সংখ্যা নয়।"
+              },
+              {
+                "text": "twenty-oneth",
+                "correct": false,
+                "feedback": "oneth বলে কোনো শব্দ নেই। one-এর ordinal হলো first।"
+              },
+              {
+                "text": "twenty-first",
+                "correct": true,
+                "feedback": "ঠিক! the twenty-first of May, ছোট করে the 21st of May।"
+              }
+            ],
+            "explain": "তারিখে ordinal বসে। 21 = twenty-first = 21st।"
+          },
+          {
+            "kind": "number",
+            "prompt": "thirtieth কোন সংখ্যা থেকে এসেছে? সংখ্যাটি digit-এ লেখো।",
+            "answer": "30",
+            "hint": "thirtieth-এর শুরুর অংশটি জোরে পড়ো: thirti... কোন দশকের শব্দ মনে পড়ে?",
+            "explain": "thirty = 30, তাই thirtieth = 30th। শুধু সংখ্যাটি লিখলে 30।",
+            "mistakes": [
+              {
+                "value": "13",
+                "feedback": "13 হলো thirteenth। thirtieth শব্দে teen নেই, এটি thirty থেকে এসেছে।"
+              },
+              {
+                "value": "3",
+                "feedback": "3 হলো third। thirtieth অনেক বড়, এটি দশকের সংখ্যা।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon থাকে second floor-এর ঠিক ওপরের তলায়। সে কোন floor-এ থাকে?",
+            "options": [
+              {
+                "text": "the third floor",
+                "correct": true,
+                "feedback": "ঠিক! second-এর পরে third।"
+              },
+              {
+                "text": "the threeth floor",
+                "correct": false,
+                "feedback": "threeth বলে কোনো শব্দ নেই। three-এর ordinal হলো third।"
+              },
+              {
+                "text": "the three floor",
+                "correct": false,
+                "feedback": "তলার ক্রম বলতে ordinal লাগে: first, second, third।"
+              }
+            ],
+            "explain": "ক্রম বোঝাতে ordinal: the first floor, the second floor, the third floor।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "cardinal দিয়ে গুনি (one, two), ordinal দিয়ে ক্রম বলি (first, second)।",
+          "first 1st, second 2nd, third 3rd, বাকিগুলোতে th: 4th, 20th, 30th।",
+          "11th, 12th, 13th-এ th বসে। 21st = twenty-first, twenty-oneth নয়।",
+          "দৌড়ের স্থান, তলা আর তারিখে ordinal লাগে: the 21st of May।"
+        ]
+      }
+    }
+  ]
+}

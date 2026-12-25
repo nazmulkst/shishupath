@@ -9,7 +9,7 @@ use JsonException;
 
 /**
  * One lesson or quiz written as a file:
- * database/content/class-4/math/{chapter}/{position}-{slug}.json or quiz.json.
+ * database/content/class-4/{subject}/{chapter}/{position}-{slug}.json or quiz.json.
  */
 final readonly class LessonFile
 {
