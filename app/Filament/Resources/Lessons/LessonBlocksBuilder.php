@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Lessons;
 
 use App\Actions\Media\StoreAudio;
 use App\Enums\BlockType;
+use App\Enums\LessonKind;
 use App\Models\Media;
 use App\Models\User;
 use App\Support\AudioCheck;
@@ -31,7 +32,11 @@ class LessonBlocksBuilder
         return Builder::make('content_blocks')
             ->label(__('admin.lessons.blocks'))
             ->addActionLabel(__('admin.lessons.add_block'))
-            ->blocks(array_map(fn (BlockType $type): Block => self::block($type), BlockType::cases()))
+            ->blocks(fn (Get $get): array => array_map(
+                fn (BlockType $type): Block => self::block($type),
+                BlockType::allowedIn(LessonResource::kind($get)),
+            ))
+            ->maxItems(fn (Get $get): ?int => LessonResource::kind($get) === LessonKind::Quiz ? 1 : null)
             ->collapsible()
             ->cloneable()
             ->columnSpanFull();
@@ -77,15 +82,16 @@ class LessonBlocksBuilder
                 ],
                 BlockType::Mistake => [self::text('wrong'), self::text('why'), self::text('fix'), self::character()],
                 BlockType::Audio => [self::audioLines()],
-                BlockType::Practice => [self::practiceQuestions()],
+                BlockType::Practice => [self::questions(1, BlockType::MAX_PRACTICE_QUESTIONS)],
+                BlockType::Quiz => [self::questions(BlockType::MIN_QUIZ_QUESTIONS, BlockType::MAX_QUIZ_QUESTIONS)],
             });
     }
 
     /**
-     * Practice questions. Every wrong choice and each common wrong number
+     * Practice or quiz questions. Every wrong choice and each common wrong number
      * carries its own explanation, so a wrong answer teaches too.
      */
-    private static function practiceQuestions(): Repeater
+    private static function questions(int $min, int $max): Repeater
     {
         $isChoice = fn (Get $get): bool => $get('kind') === 'choice';
         $isNumber = fn (Get $get): bool => $get('kind') === 'number';
@@ -127,8 +133,9 @@ class LessonBlocksBuilder
                 Textarea::make('hint')->label(__('admin.blocks.hint'))->rows(2)->maxLength(500)->required()->visible($isNumber),
                 Textarea::make('explain')->label(__('admin.blocks.explain'))->rows(2)->maxLength(1000)->required(),
             ])
-            ->minItems(1)
-            ->maxItems(BlockType::MAX_PRACTICE_QUESTIONS)
+            ->minItems($min)
+            ->maxItems($max)
+            ->defaultItems($min)
             ->collapsible()
             ->required();
     }

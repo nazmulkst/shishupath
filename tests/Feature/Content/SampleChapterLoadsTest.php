@@ -3,6 +3,7 @@
 namespace Tests\Feature\Content;
 
 use App\Enums\BlockType;
+use App\Enums\LessonKind;
 use App\Models\Course;
 use App\Models\Lesson;
 use App\Models\LessonBlock;
@@ -35,7 +36,7 @@ class SampleChapterLoadsTest extends TestCase
         $this->assertSame(3, $chapter->position);
 
         $lessons = $chapter->lessons;
-        $this->assertSame(['equal-groups', '24-times-3'], $lessons->pluck('slug')->all());
+        $this->assertSame(['equal-groups', '24-times-3', 'quiz'], $lessons->pluck('slug')->all());
 
         $this->assertSame(
             ['objectives', 'story', 'visual', 'explanation', 'steps', 'mistake', 'practice', 'audio', 'summary'],
@@ -45,6 +46,8 @@ class SampleChapterLoadsTest extends TestCase
             ['objectives', 'story', 'methods', 'explanation', 'mistake', 'practice', 'audio', 'summary'],
             $lessons[1]->blocks->map(fn (LessonBlock $block) => $block->type->value)->all(),
         );
+        $this->assertSame(LessonKind::Quiz, $lessons[2]->kind);
+        $this->assertSame(['quiz'], $lessons[2]->blocks->map(fn (LessonBlock $block) => $block->type->value)->all());
     }
 
     public function test_sample_lessons_are_live_at_version_one(): void

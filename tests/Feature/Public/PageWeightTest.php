@@ -31,7 +31,7 @@ class PageWeightTest extends TestCase
         $css = (int) filesize(public_path('build/'.$entries['resources/css/app.css']['file']))
             + (int) filesize(public_path('build/'.$entries['resources/js/practice.js']['file']));
 
-        foreach (['equal-groups', '24-times-3'] as $slug) {
+        foreach (['equal-groups', '24-times-3', 'quiz'] as $slug) {
             $html = strlen((string) $this->get("/class-4/math/multiplication/{$slug}")->assertOk()->getContent());
 
             $this->assertLessThan(self::LIMIT_BYTES, $html + $css, "{$slug}: HTML {$html} B + CSS and JS {$css} B");

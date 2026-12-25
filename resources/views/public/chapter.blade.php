@@ -28,4 +28,11 @@
             </li>
         @endforeach
     </ol>
+    @if ($quiz)
+        <a href="{{ route('quiz', [$course->schoolClass->level, $course->subject->slug, $chapter->slug]) }}"
+           class="mt-6 flex min-h-16 items-center gap-4 rounded-2xl border-2 border-amber-400 bg-amber-100 p-4 shadow-sm focus-visible:outline-4 focus-visible:outline-amber-400">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-xl font-bold text-white" aria-hidden="true">★</span>
+            <span><span class="block text-sm font-semibold text-amber-900">{{ __('public.quiz') }}</span><span class="text-xl font-bold">{{ $quiz->publishedVersion->title }}</span></span>
+        </a>
+    @endif
 </x-layouts.public>

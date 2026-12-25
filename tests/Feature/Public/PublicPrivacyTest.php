@@ -33,6 +33,7 @@ class PublicPrivacyTest extends TestCase
             'home' => ['/'],
             'course' => ['/class-4/math'],
             'chapter' => ['/class-4/math/multiplication'],
+            'quiz' => ['/class-4/math/multiplication/quiz'],
             'lesson' => ['/class-4/math/multiplication/24-times-3'],
         ];
     }

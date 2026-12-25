@@ -2,6 +2,7 @@
 
 namespace App\Support;
 
+use App\Enums\LessonKind;
 use App\Models\Chapter;
 use App\Models\Course;
 use App\Models\Lesson;
@@ -29,7 +30,7 @@ class Catalog
     public function chapters(Course $course): Collection
     {
         return $course->chapters()
-            ->withCount(['lessons as live_lessons_count' => fn ($query) => $query->whereNotNull('published_version_id')])
+            ->withCount(['lessons as live_lessons_count' => fn ($query) => $query->whereNotNull('published_version_id')->where('kind', LessonKind::Lesson)])
             ->get();
     }
 
@@ -47,11 +48,16 @@ class Catalog
      */
     public function liveLessons(Chapter $chapter): Collection
     {
-        return $chapter->lessons()->live()->with('publishedVersion')->get();
+        return $chapter->lessons()->live()->ofKind(LessonKind::Lesson)->with('publishedVersion')->get();
     }
 
     public function liveLesson(Chapter $chapter, string $slug): Lesson
     {
-        return $chapter->lessons()->live()->where('slug', $slug)->with('publishedVersion')->firstOrFail();
+        return $chapter->lessons()->live()->ofKind(LessonKind::Lesson)->where('slug', $slug)->with('publishedVersion')->firstOrFail();
+    }
+
+    public function liveQuiz(Chapter $chapter): ?Lesson
+    {
+        return $chapter->lessons()->live()->ofKind(LessonKind::Quiz)->with('publishedVersion')->first();
     }
 }

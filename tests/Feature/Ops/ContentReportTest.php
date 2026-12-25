@@ -22,7 +22,8 @@ class ContentReportTest extends TestCase
 
         $this->assertMatchesRegularExpression('/অধ্যায়\s*\|\s*11\s/u', $output);
         $this->assertMatchesRegularExpression('/প্রকাশিত পাঠ\s*\|\s*2\s/u', $output);
-        $this->assertMatchesRegularExpression('/প্রকাশিত সংস্করণ\s*\|\s*2\s/u', $output);
+        $this->assertMatchesRegularExpression('/প্রকাশিত কুইজ\s*\|\s*1\s/u', $output);
+        $this->assertMatchesRegularExpression('/প্রকাশিত সংস্করণ\s*\|\s*3\s/u', $output);
         $this->assertMatchesRegularExpression('/অডিও ফাইল\s*\|\s*5\s/u', $output);
         $this->assertMatchesRegularExpression('/অডিওর মোট বাইট\s*\|\s*[1-9][0-9]*\s/u', $output);
 

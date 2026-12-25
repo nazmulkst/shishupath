@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Chapters;
 
+use App\Enums\LessonKind;
 use App\Filament\Resources\Chapters\Pages\CreateChapter;
 use App\Filament\Resources\Chapters\Pages\EditChapter;
 use App\Filament\Resources\Chapters\Pages\ListChapters;
@@ -98,7 +99,7 @@ class ChapterResource extends Resource
     public static function table(Table $table): Table
     {
         return $table
-            ->modifyQueryUsing(fn (Builder $query): Builder => $query->with(['course.curriculumYear', 'course.schoolClass', 'course.subject'])->withCount('lessons'))
+            ->modifyQueryUsing(fn (Builder $query): Builder => $query->with(['course.curriculumYear', 'course.schoolClass', 'course.subject'])->withCount(['lessons' => fn (Builder $query): Builder => $query->where('kind', LessonKind::Lesson)]))
             ->defaultSort('position')
             ->columns([
                 TextColumn::make('course_id')
@@ -120,7 +121,7 @@ class ChapterResource extends Resource
     }
 
     /**
-     * Deleting is refused while the chapter still has lessons.
+     * Deleting is refused while the chapter still has lessons or a quiz.
      */
     public static function deleteAction(): DeleteAction
     {

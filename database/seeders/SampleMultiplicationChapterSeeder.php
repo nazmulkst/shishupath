@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Actions\Lessons\PublishLesson;
 use App\Actions\Media\StoreAudio;
 use App\Enums\BlockType;
+use App\Enums\LessonKind;
 use App\Enums\LessonStatus;
 use App\Models\Chapter;
 use App\Models\Course;
@@ -13,7 +14,7 @@ use App\Models\LessonBlock;
 use Illuminate\Database\Seeder;
 
 /**
- * Sample Class 4 Math chapter "গুণ" (multiplication) with two lessons.
+ * Sample Class 4 Math chapter "গুণ" (multiplication) with two lessons and a quiz.
  * All text is original to Shishupath. Needs CurriculumSeeder first.
  * Safe to run more than once.
  */
@@ -38,16 +39,17 @@ class SampleMultiplicationChapterSeeder extends Seeder
 
         $this->lesson($chapter, 'equal-groups', 'সমান সমান দলে গুণ', 1, $this->equalGroupsBlocks());
         $this->lesson($chapter, '24-times-3', '২৪ × ৩ তিনভাবে', 2, $this->threeWaysBlocks());
+        $this->lesson($chapter, LessonKind::QUIZ_SLUG, 'গুণের কুইজ', LessonKind::QUIZ_POSITION, $this->quizBlocks(), LessonKind::Quiz);
     }
 
     /**
      * @param  list<array{0: BlockType, 1: array<string, mixed>}>  $blocks
      */
-    private function lesson(Chapter $chapter, string $slug, string $title, int $position, array $blocks): void
+    private function lesson(Chapter $chapter, string $slug, string $title, int $position, array $blocks, LessonKind $kind = LessonKind::Lesson): void
     {
         $lesson = Lesson::firstOrCreate(
             ['chapter_id' => $chapter->id, 'slug' => $slug],
-            ['title' => $title, 'position' => $position, 'status' => LessonStatus::Draft],
+            ['kind' => $kind, 'title' => $title, 'position' => $position, 'status' => LessonStatus::Draft],
         );
         $lesson->update(['title' => $title, 'position' => $position]);
 
@@ -262,6 +264,71 @@ class SampleMultiplicationChapterSeeder extends Seeder
                 'সংখ্যা ভেঙে গুণ করলে প্রতিটি অংশ আলাদা গুণ করে পরে যোগ করি।',
                 'নিয়মমতো গুণে হাতে থাকা সংখ্যা আসলে দশক, তাই তা দশকের ঘরে যোগ হয়।',
                 'উত্তর মিলিয়ে দেখতে অন্য একটি উপায়ে আবার করো।',
+            ]]],
+        ];
+    }
+
+    /**
+     * @return list<array{0: BlockType, 1: array<string, mixed>}>
+     */
+    private function quizBlocks(): array
+    {
+        return [
+            [BlockType::Quiz, ['questions' => [
+                [
+                    'kind' => 'number',
+                    'prompt' => '৬টি ফুলদানিতে ৪টি করে ফুল আছে। মোট কয়টি ফুল?',
+                    'answer' => '24',
+                    'mistakes' => [
+                        ['value' => '10', 'feedback' => 'তুমি ৬ আর ৪ যোগ করেছ। কিন্তু প্রতিটি ফুলদানিতে ৪টি করে ফুল, মানে ৪ আছে ৬ বার।'],
+                        ['value' => '64', 'feedback' => 'তুমি ৬ আর ৪ পাশাপাশি লিখেছ। ৬ × ৪ মানে ৪ সংখ্যাটি ৬ বার যোগ করা।'],
+                    ],
+                    'hint' => '৪ করে গুনে দেখো: ৪, ৮, ১২ … এভাবে ৬ বার।',
+                    'explain' => '৬টি দল, প্রতিটিতে ৪টি: ৪ + ৪ + ৪ + ৪ + ৪ + ৪ = ২৪, অর্থাৎ ৬ × ৪ = ২৪।',
+                ],
+                [
+                    'kind' => 'choice',
+                    'prompt' => '৫ × ৬ বের করতে মিতু লিখল ৬ + ৬ + ৬ + ৬। এখন তাকে কী করতে হবে?',
+                    'options' => [
+                        ['text' => 'কিছুই না, হিসাব শেষ', 'correct' => false, 'feedback' => 'গুনে দেখো: মিতু ৬ লিখেছে ৪ বার, কিন্তু লাগবে ৫ বার।'],
+                        ['text' => 'আরও একবার ৫ যোগ করতে হবে', 'correct' => false, 'feedback' => 'এখানে প্রতিটি দলে ৬টি করে আছে। তাই ৫ নয়, আরেকটি ৬ যোগ হবে।'],
+                        ['text' => 'আরও একবার ৬ যোগ করতে হবে', 'correct' => true, 'feedback' => '৪ বার ৬ লেখা আছে, আরেকবার লিখলে ৫ বার হয়।'],
+                    ],
+                    'explain' => '৫ × ৬ মানে ৬ সংখ্যাটি ৫ বার: ৬ + ৬ + ৬ + ৬ + ৬ = ৩০।',
+                ],
+                [
+                    'kind' => 'number',
+                    'prompt' => '৩৬ × ২ সহজে করতে ৩৬ ভেঙে নিই: ৩০ × ২ আর ☐ × ২। ☐ ঘরে কত বসবে?',
+                    'answer' => '6',
+                    'mistakes' => [
+                        ['value' => '36', 'feedback' => '৩৬-এর ৩০ অংশটি আগেই নেওয়া হয়েছে। এখন শুধু বাকি অংশটুকু লাগবে।'],
+                        ['value' => '12', 'feedback' => '১২ হলো ৬ × ২-এর গুণফল। ☐ ঘরে বসবে গুণ করার আগের সংখ্যাটি।'],
+                    ],
+                    'hint' => 'ভেবে দেখো: ৩০-এর সাথে কত যোগ করলে ৩৬ হয়?',
+                    'explain' => '৩৬ = ৩০ + ৬। তাই ৩৬ × ২ = ৩০ × ২ + ৬ × ২ = ৬০ + ১২ = ৭২।',
+                ],
+                [
+                    'kind' => 'number',
+                    'prompt' => '১৭ × ৫ = কত?',
+                    'answer' => '85',
+                    'mistakes' => [
+                        ['value' => '55', 'feedback' => '৭ × ৫ = ৩৫-এর ৩ দশক হাতে ছিল। দশকের ঘরে সেটি যোগ করতে ভুলে গেছ।'],
+                        ['value' => '535', 'feedback' => 'তুমি ৫ আর ৩৫ পাশাপাশি লিখেছ। ৩৫-এর ৩ আসলে ৩ দশক, তাই সেটি দশকের ঘরের ৫-এর সাথে যোগ হবে।'],
+                        ['value' => '22', 'feedback' => 'তুমি গুণের বদলে যোগ করেছ: ১৭ + ৫ = ২২। ১৭ × ৫ মানে ১৭ সংখ্যাটি ৫ বার।'],
+                    ],
+                    'hint' => 'ভেঙে নাও: ১০ × ৫ আর ৭ × ৫ আলাদা করে বের করে যোগ করো।',
+                    'explain' => '৭ × ৫ = ৩৫, এককের ঘরে ৫ আর হাতে ৩ দশক। ১ × ৫ = ৫ দশক, তার সাথে ৩ দশক মিলে ৮ দশক। উত্তর ৮৫।',
+                ],
+                [
+                    'kind' => 'choice',
+                    'prompt' => 'একটি বাসে ২৬ জন বসতে পারে। ৪টি বাস পুরো ভরা। মোট কতজন যাত্রী?',
+                    'options' => [
+                        ['text' => '৮৪ জন', 'correct' => false, 'feedback' => '৬ × ৪ = ২৪-এর ২ দশক দশকের ঘরে যোগ করতে ভুলে গেছ: ৮ + ২ = ১০ দশক।'],
+                        ['text' => '১০৪ জন', 'correct' => true, 'feedback' => 'প্রতিটি বাসে ২৬ জন, এমন ৪টি বাস।'],
+                        ['text' => '৩০ জন', 'correct' => false, 'feedback' => '২৬ + ৪ = ৩০ হলো যোগ। কিন্তু প্রতিটি বাসেই ২৬ জন আছে, তাই ২৬ লাগবে ৪ বার।'],
+                    ],
+                    'explain' => '২৬ × ৪ = ২০ × ৪ + ৬ × ৪ = ৮০ + ২৪ = ১০৪।',
+                ],
             ]]],
         ];
     }
