@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Lesson;
 use App\Models\LessonBlock;
+use App\Support\AudioSources;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\View\View;
 
@@ -19,9 +20,9 @@ class LessonPreviewController extends Controller
 
         return view('lessons.preview', [
             'lesson' => $lesson,
-            'blocks' => $lesson->blocks()->get()
+            'blocks' => AudioSources::attach($lesson->blocks()->get()
                 ->map(fn (LessonBlock $block): array => ['type' => $block->type->value, 'content' => $block->content])
-                ->all(),
+                ->all(), preview: true),
         ]);
     }
 }

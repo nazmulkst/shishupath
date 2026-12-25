@@ -287,6 +287,31 @@ counts, dates and a fingerprint.
 Claude then adds the drill to [restore-drills.md](restore-drills.md) and
 closes Phase 6.
 
+## Step 10 (Phase 7): audio plays on a phone
+
+After Phase 7 is merged and deployed:
+
+1. On a low-cost Android phone, open
+   `https://<TEST_DOMAIN>/class-4/math/multiplication/equal-groups`.
+2. Scroll to "শুনি ও বলি". Tap play on each line and check you hear it.
+3. On a laptop in Chrome, open the same page and press F12. In the
+   **Network** tab, set the speed to **Slow 3G**. Reload, then tap each play
+   button.
+4. Check where the clips came from and how big they are:
+
+   ```sh
+   curl -s https://<TEST_DOMAIN>/class-4/math/multiplication/equal-groups | grep -o '/audio/[0-9a-f]*\.mp3' | head -1
+   curl -s -o /dev/null -w '%{http_code} %{size_download} bytes %{time_total}s\n' https://<TEST_DOMAIN><PATH FROM ABOVE>
+   ```
+
+**Expected:**
+- Every line plays when tapped.
+- On Slow 3G, sound starts within about 2 seconds of the tap.
+- The curl prints `200` and less than 20000 bytes.
+
+**Paste back:** what you heard on the phone (all lines, or which ones
+failed), and the curl output.
+
 ---
 
 ## Undo

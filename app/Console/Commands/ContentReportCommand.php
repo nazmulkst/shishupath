@@ -31,6 +31,8 @@ class ContentReportCommand extends Command
             [__('ops.report.live_lessons'), $db->table('lessons')->whereNotNull('published_version_id')->count()],
             [__('ops.report.lesson_blocks'), $db->table('lesson_blocks')->count()],
             [__('ops.report.versions'), $db->table('lesson_versions')->count()],
+            [__('ops.report.audio_files'), $db->table('media')->where('mime_type', 'audio/mpeg')->count()],
+            [__('ops.report.audio_bytes'), (int) $db->table('media_contents')->sum($db->raw('octet_length(content)'))],
             [__('ops.report.staff'), $db->table('users')->whereNotNull('role')->count()],
             [__('ops.report.latest_publish'), $latestPublish ?? '-'],
             [__('ops.report.latest_migration'), $db->table('migrations')->max('migration') ?? '-'],
@@ -41,8 +43,8 @@ class ContentReportCommand extends Command
     }
 
     /**
-     * One hash over every published version, so two databases with the same
-     * counts but different content still show different reports.
+     * One hash over every published version and every stored file, so two
+     * databases with the same counts but different content still differ.
      */
     private function fingerprint(ConnectionInterface $db): string
     {
@@ -54,6 +56,14 @@ class ContentReportCommand extends Command
             from lesson_versions
             SQL);
 
-        return substr($row->hash, 0, 16);
+        $media = $db->selectOne(<<<'SQL'
+            select md5(coalesce(string_agg(
+                m.id || ':' || coalesce(m.sha256, '') || ':' || md5(coalesce(c.content, ''::bytea)),
+                ',' order by m.id
+            ), '')) as hash
+            from media m left join media_contents c on c.media_id = m.id
+            SQL);
+
+        return substr(md5($row->hash.$media->hash), 0, 16);
     }
 }

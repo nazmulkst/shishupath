@@ -12,7 +12,7 @@
     ]" />
     <h1 class="mb-6 text-3xl font-bold text-emerald-800">{{ $version->title }}</h1>
     <div class="space-y-6">
-        @foreach ($version->blocks as $block)
+        @foreach ($blocks as $block)
             @include('lessons.blocks.'.$block['type'], ['content' => $block['content']])
         @endforeach
     </div>

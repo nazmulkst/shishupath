@@ -3,11 +3,13 @@
 namespace Database\Seeders;
 
 use App\Actions\Lessons\PublishLesson;
+use App\Actions\Media\StoreAudio;
 use App\Enums\BlockType;
 use App\Enums\LessonStatus;
 use App\Models\Chapter;
 use App\Models\Course;
 use App\Models\Lesson;
+use App\Models\LessonBlock;
 use Illuminate\Database\Seeder;
 
 /**
@@ -58,10 +60,33 @@ class SampleMultiplicationChapterSeeder extends Seeder
 
         $lesson->blocks()->where('position', '>', count($blocks))->delete();
 
-        // Publish once; running the seeder again keeps version 1 live.
-        if (! $lesson->isLive()) {
+        // Publish when new or when the sample content changed; running the
+        // seeder again with the same content keeps the live version.
+        if (! $lesson->isLive() || $this->changedSincePublish($lesson)) {
             app(PublishLesson::class)->asSystem($lesson);
         }
+    }
+
+    private function changedSincePublish(Lesson $lesson): bool
+    {
+        $published = collect($lesson->publishedVersion->blocks ?? [])
+            ->map(fn (array $block): array => [$block['type'], $block['content']]);
+        $current = $lesson->blocks()->get()
+            ->map(fn (LessonBlock $block): array => [$block->type->value, $block->content]);
+
+        return $published->toJson() !== $current->toJson();
+    }
+
+    /**
+     * A placeholder English clip from database/seeders/audio, made with the
+     * open-source espeak-ng voice. Staff replace it with a checked AI voice
+     * clip before the children's trial.
+     */
+    private function clip(string $name): int
+    {
+        $bytes = (string) file_get_contents(database_path('seeders/audio/'.$name.'.mp3'));
+
+        return app(StoreAudio::class)->asSystem($bytes)->id;
     }
 
     /**
@@ -98,6 +123,11 @@ class SampleMultiplicationChapterSeeder extends Seeder
                 'fix' => 'নিজেকে প্রশ্ন করো: একই সংখ্যা কি বারবার আসছে? উত্তর হ্যাঁ হলে গুণ করো: ৩ × ৪ = ৪ + ৪ + ৪ = ১২।',
                 'character' => 'guide',
             ]],
+            [BlockType::Audio, ['lines' => [
+                ['en' => 'times', 'bn' => 'গুণ (৩ times ৪ মানে ৩ × ৪)', 'audio' => $this->clip('times')],
+                ['en' => 'equal groups', 'bn' => 'সমান সমান দল', 'audio' => $this->clip('equal-groups')],
+                ['en' => 'Three groups of four make twelve.', 'bn' => '৪টি করে ৩টি দলে মোট ১২টি।', 'audio' => $this->clip('three-groups-of-four')],
+            ]]],
             [BlockType::Summary, ['items' => [
                 'সমান সমান দল থাকলে গুণ কাজে লাগে।',
                 'গুণ মানে একই সংখ্যা বারবার যোগ করা।',
@@ -156,6 +186,10 @@ class SampleMultiplicationChapterSeeder extends Seeder
                 'fix' => 'এককের ঘরের গুণফল ৯-এর বেশি হলে দশকটি হাতে রাখো, চাইলে ছোট করে উপরে লিখে রাখো, আর দশকের গুণের পর তা যোগ করো: ৬ + ১ = ৭, তাই উত্তর ৭২। মিলিয়ে দেখতে সংখ্যা ভেঙে আবার করো: ৬০ + ১২ = ৭২।',
                 'character' => 'guide',
             ]],
+            [BlockType::Audio, ['lines' => [
+                ['en' => 'multiply', 'bn' => 'গুণ করা', 'audio' => $this->clip('multiply')],
+                ['en' => 'Four times three is twelve.', 'bn' => '৪ গুণ ৩ সমান ১২।', 'audio' => $this->clip('four-times-three')],
+            ]]],
             [BlockType::Summary, ['items' => [
                 'একই গুণ নানাভাবে করা যায়, উত্তর সবসময় একই।',
                 'সংখ্যা ভেঙে গুণ করলে প্রতিটি অংশ আলাদা গুণ করে পরে যোগ করি।',

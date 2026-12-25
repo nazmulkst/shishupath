@@ -43,3 +43,4 @@ storage/framework/sessions/*
 storage/framework/views/*
 !storage/framework/views/.gitignore
 storage/pail
+storage/app/audio-cache

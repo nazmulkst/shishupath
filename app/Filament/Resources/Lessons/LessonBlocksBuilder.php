@@ -2,14 +2,21 @@
 
 namespace App\Filament\Resources\Lessons;
 
+use App\Actions\Media\StoreAudio;
 use App\Enums\BlockType;
+use App\Models\Media;
+use App\Models\User;
+use App\Support\AudioCheck;
+use Closure;
 use Filament\Forms\Components\Builder;
 use Filament\Forms\Components\Builder\Block;
+use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Group;
+use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 /**
  * The lesson block editor. One Builder block per BlockType; the fields
@@ -67,8 +74,66 @@ class LessonBlocksBuilder
                     TextInput::make('answer')->label(__('admin.blocks.answer'))->required(),
                 ],
                 BlockType::Mistake => [self::text('wrong'), self::text('why'), self::text('fix'), self::character()],
-                BlockType::Audio => [self::text('transcript')],
+                BlockType::Audio => [self::audioLines()],
             });
+    }
+
+    /**
+     * English words or sentences, each with an optional Bangla meaning and
+     * its own MP3 clip. Clips are stored in the database by StoreAudio; the
+     * field keeps only the clip's id.
+     */
+    private static function audioLines(): Repeater
+    {
+        return Repeater::make('lines')
+            ->label(__('admin.blocks.lines'))
+            ->schema([
+                TextInput::make('en')->label(__('admin.blocks.en'))->maxLength(200)->required(),
+                TextInput::make('bn')->label(__('admin.blocks.bn'))->maxLength(200),
+                FileUpload::make('audio')
+                    ->label(__('admin.blocks.audio_file'))
+                    ->helperText(__('admin.blocks.audio_help', [
+                        'kb' => intdiv(AudioCheck::MAX_BYTES, 1024),
+                        'seconds' => intdiv(AudioCheck::MAX_MS, 1000),
+                    ]))
+                    ->acceptedFileTypes(['audio/mpeg'])
+                    // Clips live in the database, not on a disk.
+                    ->fetchFileInformation(false)
+                    ->maxSize(intdiv(AudioCheck::MAX_BYTES, 1024))
+                    ->rules([
+                        fn (): Closure => function (string $attribute, mixed $value, Closure $fail): void {
+                            if ($value instanceof TemporaryUploadedFile) {
+                                $problem = AudioCheck::problem((string) $value->get());
+
+                                if ($problem !== null) {
+                                    $fail($problem);
+                                }
+                            }
+                        },
+                    ])
+                    ->saveUploadedFileUsing(function (TemporaryUploadedFile $file): string {
+                        /** @var User $user */
+                        $user = auth()->user();
+
+                        return (string) app(StoreAudio::class)->handle($user, (string) $file->get())->id;
+                    })
+                    ->getUploadedFileUsing(function (string|int $file): ?array {
+                        $media = Media::query()->whereKey((int) $file)->where('mime_type', 'audio/mpeg')->first();
+
+                        return $media === null ? null : [
+                            'name' => 'audio-'.$media->id.'.mp3',
+                            'size' => $media->size_bytes,
+                            'type' => 'audio/mpeg',
+                            'url' => route('filament.admin.media.audio', $media),
+                        ];
+                    })
+                    // Clips are never deleted from the database here: a
+                    // published version may still play them.
+                    ->deleteUploadedFileUsing(fn (): null => null),
+            ])
+            ->minItems(1)
+            ->maxItems(BlockType::MAX_AUDIO_LINES)
+            ->required();
     }
 
     private static function text(string $name): Textarea

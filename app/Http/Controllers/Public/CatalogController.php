@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
+use App\Support\AudioSources;
 use App\Support\Catalog;
 use Illuminate\View\View;
 
@@ -45,6 +46,7 @@ class CatalogController extends Controller
             'chapter' => $chapter,
             'lesson' => $current,
             'version' => $current->publishedVersion,
+            'blocks' => AudioSources::attach($current->publishedVersion->blocks, preview: false),
             'previous' => $index > 0 ? $lessons[$index - 1] : null,
             'next' => $lessons[$index + 1] ?? null,
         ]);

@@ -4,6 +4,7 @@ namespace App\Providers\Filament;
 
 use App\Filament\AvatarProviders\InitialsAvatarProvider;
 use App\Http\Controllers\Admin\LessonPreviewController;
+use App\Http\Controllers\Admin\MediaAudioController;
 use App\Http\Middleware\EnsureMfaForPublishers;
 use Filament\Auth\MultiFactor\App\AppAuthentication;
 use Filament\Http\Middleware\Authenticate;
@@ -45,6 +46,9 @@ class AdminPanelProvider extends PanelProvider
                 Route::get('lessons/{lesson}/preview', LessonPreviewController::class)
                     ->middleware(EnsureMfaForPublishers::class)
                     ->name('lessons.preview');
+                Route::get('media/{media}/audio', MediaAudioController::class)
+                    ->middleware(EnsureMfaForPublishers::class)
+                    ->name('media.audio');
             })
             ->colors([
                 'primary' => Color::Emerald,
