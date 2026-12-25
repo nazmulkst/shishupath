@@ -1,6 +1,6 @@
 // Practice questions: instant feedback in the browser.
 // App\Support\PracticeAnswer does exactly the same on the server, which
-// answers when this script is not running. Nothing is stored or sent.
+// answers when this script is not running. Nothing is sent from here.
 
 const BANGLA_ZERO = 0x09e6;
 
@@ -84,6 +84,10 @@ function wire(form) {
         const solution = form.querySelector('[data-solution]');
         if (solution) solution.hidden = result.correct || tries < 2;
         if (form.elements.tries) form.elements.tries.value = String(tries);
+        if (result.correct) {
+            // progress.js listens, when the page loads it.
+            form.dispatchEvent(new CustomEvent('practice:right', { bubbles: true, detail: { key: form.elements.question.value } }));
+        }
     });
 }
 

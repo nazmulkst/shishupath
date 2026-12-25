@@ -13,14 +13,25 @@ use Illuminate\Auth\Access\Response;
 class ChildProfilePolicy
 {
     /**
-     * Adding needs a confirmed email address and a current consent.
+     * Adding needs a confirmed email address or mobile number and a current consent.
      * The limit per parent is checked while saving.
      */
     public function create(User $user): bool
     {
-        return $user->isParent() && $user->hasVerifiedEmail() && $user->hasCurrentConsent();
+        return $user->isParent() && $user->hasVerifiedContact() && $user->hasCurrentConsent();
     }
 
+    /**
+     * Seeing the child's progress.
+     */
+    public function view(User $user, ChildProfile $child): Response
+    {
+        return $this->owns($user, $child) ? Response::allow() : Response::denyAsNotFound();
+    }
+
+    /**
+     * Changing the profile or adding progress: both need a current consent.
+     */
     public function update(User $user, ChildProfile $child): Response
     {
         if (! $this->owns($user, $child)) {

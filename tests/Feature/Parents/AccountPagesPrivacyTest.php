@@ -103,7 +103,9 @@ class AccountPagesPrivacyTest extends TestCase
         $response->assertHeader('Content-Security-Policy', StrictContentSecurityPolicy::POLICY);
         $this->assertStringContainsString('no-store', (string) $response->headers->get('Cache-Control'), $url);
         $this->assertStringContainsString('noindex', $html, $url);
-        $this->assertStringNotContainsString('<script', $html, $url);
+        // Only the parent's own page has a script: choosing the child on this phone.
+        $this->assertSame($url === '/parent' ? 1 : 0, substr_count($html, '<script'), $url);
+        $this->assertSame(0, preg_match('/<script(?![^>]*\/progress-)/', $html), $url);
         $this->assertDoesNotMatchRegularExpression('/parents\.[a-z_]+\.?[a-z_]*</', $html, "Missing text on {$url}");
         $this->assertLessThan(51200, strlen($html), $url);
     }

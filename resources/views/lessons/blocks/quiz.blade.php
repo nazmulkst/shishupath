@@ -21,6 +21,10 @@
             @if ($quiz['csrf'])
                 @csrf
             @endif
+            @isset($progress)
+                {{-- Filled by progress.js; kept when gaps send the form back. --}}
+                <input type="hidden" name="attempt" value="{{ $attempt ?? '' }}">
+            @endisset
             @if ($quiz['version'] !== null)
                 <input type="hidden" name="version" value="{{ $quiz['version'] }}">
             @endif
@@ -53,7 +57,10 @@
     @endcomponent
 @else
     @php($score = $quiz['score'])
-    <section class="rounded-3xl border-2 border-amber-300 bg-white p-5 text-center shadow-sm" data-score>
+    <section class="rounded-3xl border-2 border-amber-300 bg-white p-5 text-center shadow-sm" data-score
+        @if (isset($progress) && ($attempt ?? null) !== null)
+            data-progress-attempt="{{ json_encode(['attempt' => $attempt, ...$progress, 'answers' => array_values($quiz['answers']), 'stars' => $score['stars']]) }}"
+        @endif>
         <h2 class="text-xl font-bold text-emerald-800">{{ __('lesson.quiz.result') }}</h2>
         <p class="mt-2 text-5xl text-amber-500" role="img" aria-label="{{ __('lesson.quiz.stars', ['stars' => $digits($score['stars']), 'max' => $digits(\App\Support\QuizScore::MAX_STARS)]) }}">{{ str_repeat('★', $score['stars']) }}<span class="text-slate-300">{{ str_repeat('★', \App\Support\QuizScore::MAX_STARS - $score['stars']) }}</span></p>
         <p class="mt-2 text-2xl font-bold">{{ __('lesson.quiz.score', ['right' => $digits($score['right']), 'total' => $digits($score['total'])]) }}</p>

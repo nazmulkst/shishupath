@@ -42,4 +42,12 @@ return [
         'client_secret' => env('GOOGLE_CLIENT_SECRET'),
     ],
 
+    // Parents' sign-in by mobile number. Hidden until a driver is set:
+    // see App\Support\Sms\Sms::DRIVERS. "log" is for your own computer.
+    // daily_limit: SMS codes the whole site may send in 24 hours.
+    'sms' => [
+        'driver' => env('SMS_DRIVER'),
+        'daily_limit' => (int) env('SMS_DAILY_LIMIT', 300),
+    ],
+
 ];
