@@ -14,8 +14,8 @@ class LogSms implements SmsSender
 {
     public function send(string $to, #[SensitiveParameter] string $text): void
     {
-        if (app()->isProduction()) {
-            throw new SmsFailed('The log SMS driver is not allowed in production.');
+        if (! app()->environment('local', 'testing')) {
+            throw new SmsFailed('The log SMS driver only works on a developer\'s computer.');
         }
 
         Log::debug('SMS (log driver, local only)', ['to' => $to, 'text' => $text]);

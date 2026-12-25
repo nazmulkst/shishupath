@@ -21,8 +21,10 @@ class PublishLesson
 {
     /**
      * @param  bool  $audioChecked  The publisher confirms they listened to every clip.
+     * @param  string|null  $seen  Lesson::revision() when the reviewer opened it. Publishing
+     *                             stops if the lesson changed since, so only what they saw goes live.
      */
-    public function handle(User $user, Lesson $lesson, bool $audioChecked = false): LessonVersion
+    public function handle(User $user, Lesson $lesson, bool $audioChecked = false, ?string $seen = null): LessonVersion
     {
         Gate::forUser($user)->authorize('publish', $lesson);
 
@@ -34,7 +36,14 @@ class PublishLesson
 
         $override = $lesson->updated_by === $user->id && LessonPolicy::isSoleAdminPublisher($user);
 
-        return DB::transaction(function () use ($user, $lesson, $override, $hasAudio): LessonVersion {
+        return DB::transaction(function () use ($user, $lesson, $override, $hasAudio, $seen): LessonVersion {
+            // Nobody saves or submits it while it is being published.
+            $locked = Lesson::query()->whereKey($lesson->id)->lockForUpdate()->firstOrFail();
+
+            if ($locked->status !== LessonStatus::InReview || ($seen !== null && ! hash_equals($locked->revision(), $seen))) {
+                throw ValidationException::withMessages(['lesson' => __('admin.lessons.changed_since_opened')]);
+            }
+
             $version = $this->snapshot($lesson, $user);
 
             $lesson->reviews()->create([

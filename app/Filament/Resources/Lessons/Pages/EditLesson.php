@@ -28,6 +28,15 @@ class EditLesson extends EditRecord
 {
     protected static string $resource = LessonResource::class;
 
+    /** Lesson::revision() as this page last showed it. */
+    public ?string $seenRevision = null;
+
+    public function mount(int|string $record): void
+    {
+        parent::mount($record);
+        $this->seenRevision = $this->record->revision();
+    }
+
     protected function getHeaderActions(): array
     {
         return [
@@ -59,6 +68,7 @@ class EditLesson extends EditRecord
                     $this->user(),
                     $this->record,
                     audioChecked: (bool) ($data['audio_checked'] ?? false),
+                    seen: (string) $this->seenRevision,
                 ))),
             Action::make('unpublish')
                 ->label(__('admin.lessons.unpublish'))
@@ -90,7 +100,10 @@ class EditLesson extends EditRecord
     {
         /** @var Lesson $record */
         try {
-            return app(SaveLesson::class)->handle($this->user(), $record, $data, array_values($data['content_blocks'] ?? []));
+            $saved = app(SaveLesson::class)->handle($this->user(), $record, $data, array_values($data['content_blocks'] ?? []));
+            $this->seenRevision = $saved->revision();
+
+            return $saved;
         } catch (ValidationException $e) {
             Notification::make()->title($e->validator->errors()->first())->danger()->send();
 

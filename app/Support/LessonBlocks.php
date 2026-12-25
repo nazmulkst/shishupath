@@ -68,7 +68,8 @@ final class LessonBlocks
      */
     public static function replace(Lesson $lesson, array $blocks): void
     {
-        $lesson->blocks()->delete();
+        // One by one, so the audit log records each removed block.
+        $lesson->blocks()->get()->each(fn (LessonBlock $block) => $block->delete());
 
         foreach ($blocks as $index => $block) {
             $lesson->blocks()->create([

@@ -8,13 +8,16 @@ use App\Models\LessonBlock;
 use App\Models\LessonVersion;
 use App\Models\User;
 use App\Observers\AuditObserver;
+use App\Support\FreshSignIn;
 use App\Support\MathText;
 use App\Support\Phone\PhoneNumber;
 use App\Support\Sms\Sms;
 use App\Support\Sms\SmsSender;
+use Illuminate\Auth\Events\Login;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Blade;
+use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
@@ -44,7 +47,14 @@ class AppServiceProvider extends ServiceProvider
         // Lesson text with fractions drawn properly; escapes everything else.
         Blade::directive('math', fn (string $text): string => '<?php echo \\'.MathText::class."::html({$text}); ?>");
 
+        Event::listen(Login::class, [FreshSignIn::class, 'record']);
+
         $this->limitParentForms();
+
+        // Answers sent without the script (quiz, practice). Pages themselves are never limited.
+        RateLimiter::for('public-answers', fn (Request $request): Limit => $request->isMethod('post')
+            ? Limit::perMinute(60)->by('answers|'.$request->ip())
+            : Limit::none());
     }
 
     /**
@@ -65,6 +75,8 @@ class AppServiceProvider extends ServiceProvider
         RateLimiter::for('parent-login', fn (Request $request): array => [
             Limit::perMinute(5)->by('login|'.$email($request).'|'.$request->ip())->response($tooMany),
             Limit::perMinute(60)->by('login|'.$request->ip())->response($tooMany),
+            // Guessing one parent's password from many addresses at once.
+            Limit::perHour(30)->by('login-account|'.$email($request))->response($tooMany),
         ]);
         RateLimiter::for('parent-register', fn (Request $request): Limit => Limit::perMinute(20)->by($request->ip())->response($tooMany));
         RateLimiter::for('parent-mail', fn (Request $request): array => [
@@ -76,6 +88,8 @@ class AppServiceProvider extends ServiceProvider
         RateLimiter::for('parent-sms', fn (Request $request): array => [
             Limit::perMinute(5)->by('sms|'.$request->ip())->response($tooMany),
             Limit::perHour(30)->by('sms-hour|'.$request->ip())->response($tooMany),
+            // One address must not use up the whole site's daily SMS budget.
+            Limit::perDay(20)->by('sms-day|'.$request->ip())->response($tooMany),
         ]);
         // Each code also dies after five wrong tries.
         RateLimiter::for('parent-code', fn (Request $request): Limit => Limit::perMinute(30)->by('code|'.$request->ip())->response($tooMany));

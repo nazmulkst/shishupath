@@ -33,7 +33,7 @@ Route::prefix('class-{level}/{subject}')
         Route::get('/', 'course')->name('course');
         Route::get('/{chapter}', 'chapter')->where('chapter', '[a-z0-9-]+')->name('chapter');
         // POST: the whole quiz, scored on the server and not stored.
-        Route::match(['get', 'head', 'post'], '/{chapter}/quiz', 'quiz')->where('chapter', '[a-z0-9-]+')->name('quiz');
+        Route::match(['get', 'head', 'post'], '/{chapter}/quiz', 'quiz')->where('chapter', '[a-z0-9-]+')->middleware('throttle:public-answers')->name('quiz');
         // POST: a practice answer sent without the script (see PracticeState).
-        Route::match(['get', 'head', 'post'], '/{chapter}/{lesson}', 'lesson')->where(['chapter' => '[a-z0-9-]+', 'lesson' => '[a-z0-9-]+'])->name('lesson');
+        Route::match(['get', 'head', 'post'], '/{chapter}/{lesson}', 'lesson')->where(['chapter' => '[a-z0-9-]+', 'lesson' => '[a-z0-9-]+'])->middleware('throttle:public-answers')->name('lesson');
     });

@@ -6,9 +6,11 @@ use App\Models\Consent;
 use App\Models\PhoneCode;
 use App\Models\User;
 use App\Support\BanglaDigits;
+use App\Support\FreshSignIn;
 use App\Support\Phone\PhoneCodes;
 use App\Support\Phone\PhoneNumber;
 use App\Support\Sms\ArraySms;
+use App\Support\Sms\LogSms;
 use App\Support\Sms\SmsFailed;
 use App\Support\Sms\SmsSender;
 use Illuminate\Database\QueryException;
@@ -189,7 +191,9 @@ class PhoneSignInTest extends TestCase
         $this->post('/phone', ['phone' => '01744444444'])->assertSessionHasErrors('limit');
 
         $this->assertCount(3, $this->sms->sent);
-        Log::shouldHaveReceived('warning')->once()->withArgs(fn (string $message, array $context = []): bool => ! str_contains($message.json_encode($context), '0174'));
+        // A warning at half the budget, then one when it stops; never a number.
+        Log::shouldHaveReceived('warning')->twice()->withArgs(fn (string $message, array $context = []): bool => ! preg_match('/01[37]\d/', $message.json_encode($context)));
+        Log::shouldHaveReceived('warning')->with('Half of the daily limit of SMS codes is used.')->once();
     }
 
     public function test_one_address_can_ask_for_few_codes(): void
@@ -200,6 +204,32 @@ class PhoneSignInTest extends TestCase
 
         $this->post('/phone', ['phone' => '01711111119'])->assertSessionHasErrors('limit');
         $this->assertCount(5, $this->sms->sent);
+    }
+
+    public function test_one_address_cannot_use_up_the_daily_budget(): void
+    {
+        for ($i = 0; $i < 20; $i++) {
+            $this->post('/phone', ['phone' => '017111111'.str_pad((string) $i, 2, '0', STR_PAD_LEFT)])->assertSessionHasNoErrors();
+            $this->travel(13)->minutes();
+        }
+
+        $this->post('/phone', ['phone' => '01811111111'])->assertSessionHasErrors('limit');
+        $this->assertCount(20, $this->sms->sent);
+
+        // Another address still gets codes.
+        $this->withServerVariables(['REMOTE_ADDR' => '10.1.2.3'])->post('/phone', ['phone' => '01811111111'])->assertSessionHasNoErrors();
+    }
+
+    public function test_the_log_driver_never_runs_on_a_server(): void
+    {
+        $this->app['env'] = 'staging';
+
+        try {
+            $this->expectException(SmsFailed::class);
+            (new LogSms)->send(self::PHONE, 'code');
+        } finally {
+            $this->app['env'] = 'testing';
+        }
     }
 
     public function test_guessing_codes_quickly_is_stopped(): void
@@ -333,11 +363,22 @@ class PhoneSignInTest extends TestCase
         $this->assertTrue(Hash::check('a-new-password', (string) $parent->fresh()?->password));
     }
 
-    public function test_a_parent_without_a_password_sets_one_freely(): void
+    public function test_without_a_password_setting_one_needs_a_recent_sign_in(): void
     {
         $parent = User::factory()->create(['email' => null, 'phone' => self::PHONE, 'phone_verified_at' => now(), 'password' => null]);
 
         $this->actingAs($parent)->put('/parent/password', ['password' => 'a-new-password', 'password_confirmation' => 'a-new-password'])
+            ->assertRedirect('/login');
+
+        $this->assertGuest();
+        $this->assertNull($parent->fresh()?->password);
+    }
+
+    public function test_a_parent_without_a_password_sets_one_freely(): void
+    {
+        $parent = User::factory()->create(['email' => null, 'phone' => self::PHONE, 'phone_verified_at' => now(), 'password' => null]);
+
+        $this->actingAs($parent)->withSession([FreshSignIn::KEY => now()->getTimestamp()])->put('/parent/password', ['password' => 'a-new-password', 'password_confirmation' => 'a-new-password'])
             ->assertRedirect('/parent');
 
         $this->assertTrue(Hash::check('a-new-password', (string) $parent->fresh()?->password));

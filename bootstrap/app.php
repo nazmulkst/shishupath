@@ -34,6 +34,10 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->redirectGuestsTo(fn (): string => route('login'));
         $middleware->redirectUsersTo(fn (): string => route('parent.home'));
 
+        // Only requests for APP_URL's own host are answered, so a forged Host
+        // header never ends up in links or form addresses.
+        $middleware->trustHosts(subdomains: false);
+
         // Trusted proxies come from config/trustedproxy.php (TRUSTED_PROXIES).
         $middleware->append(SecurityHeaders::class);
     })

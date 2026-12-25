@@ -45,9 +45,9 @@ class PhoneCodes
         $code = str_pad((string) random_int(0, 999_999), 6, '0', STR_PAD_LEFT);
 
         $refusal = DB::transaction(function () use ($hash, $code): ?CodeRefusal {
-            // One request at a time for each number, so two taps at once
-            // can't both pass the limits.
-            DB::select('select pg_advisory_xact_lock(hashtext(?))', ['phone_codes|'.$hash]);
+            // One send at a time for the whole site, so requests that arrive
+            // together can't pass the number or daily limits twice.
+            DB::select('select pg_advisory_xact_lock(hashtext(?))', ['phone_codes']);
 
             PhoneCode::query()->where('sent_at', '<', now()->subDays(2))->delete();
 
@@ -61,7 +61,14 @@ class PhoneCodes
                 return CodeRefusal::NumberLimit;
             }
 
-            if (PhoneCode::query()->where('sent_at', '>', now()->subDay())->count() >= (int) config('services.sms.daily_limit')) {
+            $sentToday = PhoneCode::query()->where('sent_at', '>', now()->subDay())->count();
+            $limit = (int) config('services.sms.daily_limit');
+
+            if ($sentToday === intdiv($limit, 2)) {
+                Log::warning('Half of the daily limit of SMS codes is used.');
+            }
+
+            if ($sentToday >= $limit) {
                 Log::warning('The daily limit of SMS codes was reached. Phone sign-in is paused until it resets.');
 
                 return CodeRefusal::SiteLimit;

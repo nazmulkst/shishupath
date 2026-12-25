@@ -23,9 +23,18 @@ class ChapterPolicy
         return $user->role !== null;
     }
 
+    /**
+     * Chapters have no drafts: their title, summary and address are live as
+     * soon as a lesson in them is. So once children can see a chapter, only
+     * a reviewer or admin changes it. Editors still set up new chapters.
+     */
     public function update(User $user, Chapter $chapter): bool
     {
-        return $user->role !== null;
+        if ($user->role === null) {
+            return false;
+        }
+
+        return $user->role->canPublish() || ! $chapter->lessons()->whereNotNull('published_version_id')->exists();
     }
 
     public function delete(User $user, Chapter $chapter): bool

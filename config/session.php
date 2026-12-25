@@ -127,9 +127,13 @@ return [
     |
     */
 
+    // On HTTPS with no shared domain the name starts with __Host-: then no
+    // other site under the same parent domain (while the test site is a
+    // subdomain) can set or replace this cookie.
     'cookie' => env(
         'SESSION_COOKIE',
-        Str::slug((string) env('APP_NAME', 'laravel')).'-session'
+        (env('SESSION_SECURE_COOKIE') && ! env('SESSION_DOMAIN') ? '__Host-' : '')
+            .Str::slug((string) env('APP_NAME', 'laravel')).'-session'
     ),
 
     /*

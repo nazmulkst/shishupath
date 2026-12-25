@@ -17,6 +17,9 @@ use Illuminate\View\View;
 
 class CatalogController extends Controller
 {
+    /** How long a replaced quiz version may still be answered. */
+    private const SEEN_MINUTES = 30;
+
     public function __construct(private Catalog $catalog) {}
 
     public function course(int $level, string $subject): View
@@ -101,18 +104,25 @@ class CatalogController extends Controller
 
     /**
      * Pages are cached for a few minutes, so a child may send answers to a
-     * version that was just replaced. Score the one they saw, if it is a
-     * published version of this quiz; otherwise the live one.
+     * version that was just replaced. Score the one they saw if it is live,
+     * or was replaced less than SEEN_MINUTES ago; otherwise the live one.
+     * An older version (perhaps withdrawn for a mistake) is never shown again.
      */
     private function answeredVersion(Request $request, Lesson $quiz): LessonVersion
     {
         $number = $request->isMethod('post') ? $request->input('version') : null;
 
-        $seen = is_string($number) && preg_match('/^\d{1,6}$/', $number) === 1
-            ? $quiz->versions()->where('version', (int) $number)->first()
-            : null;
+        $live = $quiz->publishedVersion;
 
-        return $seen ?? $quiz->publishedVersion;
+        if (! is_string($number) || preg_match('/^\d{1,6}$/', $number) !== 1 || (int) $number === $live->version) {
+            return $live;
+        }
+
+        // The version that replaced it, and when.
+        $next = $quiz->versions()->where('version', '>', (int) $number)->orderBy('version')->first();
+        $replacedRecently = $next !== null && $next->published_at >= now()->subMinutes(self::SEEN_MINUTES);
+
+        return ($replacedRecently ? $quiz->versions()->where('version', (int) $number)->first() : null) ?? $live;
     }
 
     private static function attemptId(Request $request): ?string
