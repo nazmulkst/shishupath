@@ -29,6 +29,10 @@ class DiagramTest extends TestCase
             'no borrow' => ['-', ['58', '23'], '..', '35'],
             'carry when multiplying' => ['x', ['24', '3'], '1.', '72'],
             'last carry goes straight into the answer' => ['x', ['99', '7'], '.6.', '693'],
+            'tenths carry past the point' => ['+', ['2.7', '1.6'], '1..', '4.3'],
+            'a whole number gets a zero' => ['-', ['5', '1.4'], '4||10', '3.6'],
+            'zero stays before the point' => ['-', ['1.2', '0.7'], '0||12', '0.5'],
+            'uneven places line up' => ['+', ['12.5', '3'], '....', '15.5'],
         ];
     }
 
@@ -119,6 +123,11 @@ class DiagramTest extends TestCase
             'factor tree' => [['kind' => 'factor_tree', 'of' => 60], '>১৫</text>'],
             'multiples' => [['kind' => 'number_grid', 'last' => 60, 'marked' => 'multiples', 'multiples_of' => 6], 'font-bold text-white">৫৪<'],
             'primes' => [['kind' => 'number_grid', 'last' => 50, 'marked' => 'primes'], 'font-bold text-white">৪৭<'],
+            'decimal places' => [['kind' => 'place_value', 'number' => '২৪.৬', 'system' => 'local'], 'দশমাংশ'],
+            'decimal column' => [['kind' => 'column', 'op' => '-', 'numbers' => ['৫', '1.4']], 'aria-label="৫ − ১.৪ = ৩.৬"'],
+            'fraction bars' => [['kind' => 'fraction_bars', 'fractions' => ['২/৩', '4/6']], '<span>৪</span><span>৬</span>'],
+            'fraction circles' => [['kind' => 'fraction_circles', 'fractions' => ['5/4']], '<span>৫</span><span>৪</span>'],
+            'decimal line' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 2, 'points' => ['২.৮', '3.1']], '৩.১'],
         ];
     }
 
@@ -160,6 +169,17 @@ class DiagramTest extends TestCase
             'too many long labels' => [['kind' => 'number_line', 'from' => 5600000, 'step' => 100, 'jumps' => 10]],
             'mark off the line' => [['kind' => 'number_line', 'from' => 0, 'step' => 10, 'jumps' => 5, 'mark' => 35]],
             'no jumps' => [['kind' => 'number_line', 'from' => 0, 'step' => 10]],
+            'two decimal digits in a place table' => [['kind' => 'place_value', 'number' => '2.46', 'system' => 'local']],
+            'decimals when multiplying' => [['kind' => 'column', 'op' => 'x', 'numbers' => ['1.2', '3']]],
+            'decimal answer below zero' => [['kind' => 'column', 'op' => '-', 'numbers' => ['1.2', '1.3']]],
+            'fraction over zero' => [['kind' => 'fraction_bars', 'fractions' => ['1/0']]],
+            'too many parts' => [['kind' => 'fraction_bars', 'fractions' => ['1/13']]],
+            'too many whole circles' => [['kind' => 'fraction_circles', 'fractions' => ['13/4']]],
+            'too many fractions' => [['kind' => 'fraction_bars', 'fractions' => ['1/2', '1/3', '1/4', '1/5', '1/6']]],
+            'no fractions' => [['kind' => 'fraction_bars', 'fractions' => []]],
+            'point off the line' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 1, 'points' => ['3.1']]],
+            'points too close' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 2, 'points' => ['2.8', '2.9']]],
+            'hundredths on the line' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 1, 'points' => ['2.85']]],
         ];
     }
 

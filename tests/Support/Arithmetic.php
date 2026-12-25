@@ -74,8 +74,16 @@ final class Arithmetic
 
     private static function normalise(string $text): string
     {
+        // A fraction with a blank in it is unknown as a whole.
+        $text = (string) preg_replace('~(?:\d+ )?(?:☐/(?:\d+|☐)|\d+/☐)~u', '☐', BanglaDigits::toEnglish($text));
+
+        // Any other fraction is one number ("1 3/4" is 1 + 3/4). Do this
+        // before ÷ becomes / too.
+        $text = (string) preg_replace('~(?<![\d.,/])(\d+) (\d+)/(\d+)~', '($1+$2/$3)', $text);
+        $text = (string) preg_replace('~(?<![\d.,/+])(\d+)/(\d+)~', '($1/$2)', $text);
+
         // A hyphen joins words ("৩৫-এর"); the minus sign is "−".
-        $text = str_replace(['-', '×', '÷', '−', '{', '}'], ['|', '*', '/', '-', '(', ')'], BanglaDigits::toEnglish($text));
+        $text = str_replace(['-', '×', '÷', '−', '{', '}'], ['|', '*', '/', '-', '(', ')'], $text);
 
         $text = (string) preg_replace('/(?<=\d),(?=\d)/', '', $text);
 

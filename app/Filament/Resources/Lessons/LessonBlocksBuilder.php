@@ -116,6 +116,20 @@ class LessonBlocksBuilder
             $number('mark', 'number_line')->required(false),
             TextInput::make('of')->label(__('admin.diagram.of'))->integer()->required()
                 ->visible(fn (Get $get): bool => in_array($get('kind'), ['factor_pairs', 'factor_tree'], true)),
+            Repeater::make('fractions')
+                ->label(__('admin.diagram.fractions'))
+                ->simple(TextInput::make('fraction')->placeholder('৩/৪')->maxLength(10)->required())
+                ->minItems(1)
+                ->maxItems(Diagram::MAX_FRACTIONS)
+                ->visible(fn (Get $get): bool => in_array($get('kind'), ['fraction_bars', 'fraction_circles'], true)),
+            $number('start', 'decimal_line'),
+            $number('wholes', 'decimal_line'),
+            Repeater::make('points')
+                ->label(__('admin.diagram.points'))
+                ->simple(TextInput::make('point')->placeholder('২.৮')->maxLength(10)->required())
+                ->minItems(1)
+                ->maxItems(3)
+                ->visible($is('decimal_line')),
             $number('last', 'number_grid'),
             Select::make('marked')
                 ->label(__('admin.diagram.marked'))

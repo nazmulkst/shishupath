@@ -29,16 +29,16 @@
                 <div id="q{{ $qi }}" class="scroll-mt-4 space-y-3 rounded-2xl border-2 {{ $problem ? 'border-amber-400' : 'border-sky-100' }} bg-white p-4">
                     @if ($question['kind'] === 'choice')
                         <fieldset class="space-y-2" @if ($problem) aria-describedby="p{{ $qi }}" @endif>
-                            <legend class="mb-2 font-bold">{{ $digits($qi + 1) }}. {{ $question['prompt'] }}</legend>
+                            <legend class="mb-2 font-bold">{{ $digits($qi + 1) }}. @math($question['prompt'])</legend>
                             @foreach ($question['options'] as $oi => $option)
                                 <label class="flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border-2 border-slate-200 p-3 has-checked:border-sky-500 has-checked:bg-sky-50">
                                     <input type="radio" name="answers[{{ $qi }}]" value="{{ $oi }}" required class="h-6 w-6 shrink-0 accent-sky-600" @checked(($quiz['answers'][$qi] ?? null) === (string) $oi)>
-                                    <span>{{ $option['text'] }}</span>
+                                    <span>@math($option['text'])</span>
                                 </label>
                             @endforeach
                         </fieldset>
                     @else
-                        <label for="a{{ $qi }}" class="block font-bold">{{ $digits($qi + 1) }}. {{ $question['prompt'] }}</label>
+                        <label for="a{{ $qi }}" class="block font-bold">{{ $digits($qi + 1) }}. @math($question['prompt'])</label>
                         <input type="text" id="a{{ $qi }}" name="answers[{{ $qi }}]" value="{{ $quiz['answers'][$qi] ?? '' }}" required
                                inputmode="decimal" maxlength="12" autocomplete="off" @if ($problem) aria-invalid="true" aria-describedby="p{{ $qi }}" @endif
                                class="h-12 w-40 rounded-xl border-2 border-slate-300 px-3 text-2xl focus:border-emerald-500 focus:outline-none">
@@ -67,17 +67,17 @@
         @foreach ($content['questions'] as $qi => $question)
             @php($result = $score['results'][$qi])
             <div data-result="{{ $result['correct'] ? 'right' : 'wrong' }}" class="space-y-2 rounded-2xl border-2 {{ $result['correct'] ? 'border-emerald-300' : 'border-rose-200' }} bg-white p-4">
-                <h3 class="font-bold">{{ $digits($qi + 1) }}. {{ $question['prompt'] }}</h3>
+                <h3 class="font-bold">{{ $digits($qi + 1) }}. @math($question['prompt'])</h3>
                 <p class="{{ $result['correct'] ? 'text-emerald-800' : 'text-rose-800' }} font-bold">{{ $result['correct'] ? '✔ '.__('lesson.practice.right') : '✗ '.__('lesson.practice.wrong') }}</p>
-                <p>{{ __('lesson.quiz.given', ['answer' => $result['given']]) }}</p>
+                <p>@math(__('lesson.quiz.given', ['answer' => $result['given']]))</p>
                 @if ($result['feedback'] !== null)
-                    <p>{{ $result['feedback'] }}</p>
+                    <p>@math($result['feedback'])</p>
                 @endif
                 <div class="rounded-xl bg-sky-50 p-3">
                     @if (! $result['correct'])
-                        <p class="font-bold">{{ __('lesson.quiz.right_answer', ['answer' => $result['answer']]) }}</p>
+                        <p class="font-bold">@math(__('lesson.quiz.right_answer', ['answer' => $result['answer']]))</p>
                     @endif
-                    <p>{{ $question['explain'] }}</p>
+                    <p>@math($question['explain'])</p>
                 </div>
             </div>
         @endforeach
