@@ -93,6 +93,19 @@ class Lesson extends Model
         return $this->belongsTo(User::class, 'updated_by');
     }
 
+    /**
+     * A fingerprint of the working copy: what a reviewer sees. Changes with
+     * any edit to the fields or blocks (PublishLesson compares it).
+     */
+    public function revision(): string
+    {
+        $blocks = $this->blocks()->get()
+            ->map(fn (LessonBlock $block): array => [$block->type->value, $block->content, $block->media_id])
+            ->all();
+
+        return hash('sha256', (string) json_encode([$this->chapter_id, $this->slug, $this->title, $this->position, $blocks]));
+    }
+
     public function isLive(): bool
     {
         return $this->published_version_id !== null;

@@ -43,6 +43,12 @@ class SaveLesson
             $lesson ??= new Lesson(['kind' => $kind, 'status' => LessonStatus::Draft, 'created_by' => $user->id]);
             $lesson->fill(collect($attributes)->only(['chapter_id', 'slug', 'title', 'position'])->all());
 
+            // A live lesson's address and place come from these columns, not
+            // from its published version: moving it would go live unreviewed.
+            if ($lesson->exists && $lesson->isLive() && ! ($user->role?->canPublish() ?? false) && $lesson->isDirty(['chapter_id', 'slug', 'position'])) {
+                throw ValidationException::withMessages(['slug' => __('admin.lessons.live_place_locked')]);
+            }
+
             $blocksChanged = ! $lesson->exists || LessonBlocks::differ($lesson, $blocks);
 
             if ($lesson->isDirty() || $blocksChanged) {

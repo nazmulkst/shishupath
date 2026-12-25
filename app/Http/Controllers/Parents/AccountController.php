@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Parents;
 use App\Http\Controllers\Controller;
 use App\Models\ChildProfile;
 use App\Models\User;
+use App\Support\FreshSignIn;
 use App\Support\Phone\PhoneCodes;
 use App\Support\Phone\PhoneNumber;
 use Illuminate\Container\Attributes\CurrentUser;
@@ -28,8 +29,12 @@ class AccountController extends Controller
         ]);
     }
 
-    public function confirmDestroy(#[CurrentUser] User $user): View
+    public function confirmDestroy(Request $request, #[CurrentUser] User $user): View|RedirectResponse
     {
+        if ($user->password === null && ! FreshSignIn::isFresh($request)) {
+            return FreshSignIn::again($request, route('parent.delete'));
+        }
+
         return view('parents.account-delete', ['hasPassword' => $user->password !== null]);
     }
 
@@ -39,6 +44,10 @@ class AccountController extends Controller
      */
     public function destroy(Request $request, #[CurrentUser] User $user): RedirectResponse
     {
+        if ($user->password === null && ! FreshSignIn::isFresh($request)) {
+            return FreshSignIn::again($request, route('parent.delete'));
+        }
+
         $request->validate([
             'confirm' => ['accepted'],
             'password' => $user->password === null ? ['exclude'] : ['required', 'string', 'current_password'],

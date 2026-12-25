@@ -8,6 +8,7 @@ namespace App\Support\Sms;
 class Sms
 {
     public const DRIVERS = [
+        'alpha' => AlphaSms::class,
         'array' => ArraySms::class,
         'log' => LogSms::class,
     ];

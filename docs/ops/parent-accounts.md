@@ -49,14 +49,21 @@ The first right code opens the account. Later they can add a password and
 sign in with number and password, without SMS.
 
 ```
-SMS_DRIVER=<driver name>
+SMS_DRIVER=alpha
 SMS_DAILY_LIMIT=300
+ALPHA_SMS_API_KEY=<from the API page of the Alpha SMS panel>
+ALPHA_SMS_SENDER_ID=
 ```
 
-- No provider is connected yet. The drivers are listed in
-  `App\Support\Sms\Sms::DRIVERS`; a provider driver is a small class that
-  implements `SmsSender`. Until one exists, leave `SMS_DRIVER` empty on
-  servers: the phone buttons stay hidden.
+- The provider is Alpha SMS (https://sms.bd/api). Leave `ALPHA_SMS_SENDER_ID`
+  empty unless Alpha SMS has approved a sender name for us: an unapproved
+  one makes every message fail. Without it, codes come from a number.
+- The code text is Bangla and stays under 70 letters, so each code costs
+  one SMS. Keep a low balance and a spending alert in the Alpha SMS panel.
+- If sending fails, the log says "A sign-in SMS could not be sent." with
+  Alpha SMS's error number: 405 wrong key, 416 number refused, 417 no
+  balance. The log never holds the number or the code.
+- Leave `SMS_DRIVER` empty to hide the phone buttons.
 - Never use `SMS_DRIVER=log` on a server. It writes numbers and codes to the
   log, and it refuses to send when `APP_ENV=production`.
 - `SMS_DAILY_LIMIT` is how many codes the whole site may send in 24 hours.

@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Parents;
 
 use App\Http\Controllers\Controller;
 use App\Models\User;
+use App\Support\FreshSignIn;
 use App\Support\ParentRules;
 use Illuminate\Container\Attributes\CurrentUser;
 use Illuminate\Http\RedirectResponse;
@@ -22,13 +23,21 @@ class PasswordController extends Controller
 
     private const CODE_COUNTS_MINUTES = 15;
 
-    public function edit(Request $request, #[CurrentUser] User $user): View
+    public function edit(Request $request, #[CurrentUser] User $user): View|RedirectResponse
     {
+        if ($user->password === null && ! $this->provedJustNow($request)) {
+            return FreshSignIn::again($request, route('parent.password'));
+        }
+
         return view('parents.password', ['needsCurrent' => $this->needsCurrent($request, $user)]);
     }
 
     public function update(Request $request, #[CurrentUser] User $user): RedirectResponse
     {
+        if ($user->password === null && ! $this->provedJustNow($request)) {
+            return FreshSignIn::again($request, route('parent.password'));
+        }
+
         $data = $request->validate([
             'current_password' => $this->needsCurrent($request, $user) ? ['required', 'string', 'current_password'] : ['exclude'],
             'password' => ParentRules::newPassword(),
@@ -51,6 +60,17 @@ class PasswordController extends Controller
      * just proven the number with a code (which is how a forgotten password
      * is replaced).
      */
+    /**
+     * No password to type: a sign-in or SMS code in the last few minutes instead.
+     */
+    private function provedJustNow(Request $request): bool
+    {
+        $codeAt = $request->session()->get(self::CODE_AT);
+
+        return FreshSignIn::isFresh($request)
+            || (is_int($codeAt) && $codeAt >= now()->subMinutes(self::CODE_COUNTS_MINUTES)->getTimestamp());
+    }
+
     private function needsCurrent(Request $request, User $user): bool
     {
         if ($user->password === null) {

@@ -48,6 +48,12 @@ return [
     'sms' => [
         'driver' => env('SMS_DRIVER'),
         'daily_limit' => (int) env('SMS_DAILY_LIMIT', 300),
+        // SMS_DRIVER=alpha: Alpha SMS (docs/ops/parent-accounts.md).
+        'alpha' => [
+            'api_key' => env('ALPHA_SMS_API_KEY'),
+            'sender_id' => env('ALPHA_SMS_SENDER_ID'),
+            'url' => env('ALPHA_SMS_URL', 'https://api.sms.net.bd/sendsms'),
+        ],
     ],
 
 ];

@@ -7,6 +7,7 @@ use App\Models\ChildProfile;
 use App\Models\User;
 use App\Notifications\ResetParentPassword;
 use App\Notifications\VerifyParentEmail;
+use App\Support\FreshSignIn;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
@@ -143,6 +144,20 @@ class ParentSignInTest extends TestCase
         $this->post('/login', ['email' => $parent->email, 'password' => 'password'])->assertRedirect('/parent');
     }
 
+    public function test_guessing_one_password_from_many_addresses_is_stopped(): void
+    {
+        $parent = User::factory()->create();
+
+        for ($i = 0; $i < 30; $i++) {
+            $this->withServerVariables(['REMOTE_ADDR' => '10.0.'.intdiv($i, 4).'.'.$i])
+                ->post('/login', ['email' => $parent->email, 'password' => 'wrong'])->assertSessionHasErrors('email');
+        }
+
+        $this->withServerVariables(['REMOTE_ADDR' => '10.9.9.9'])
+            ->post('/login', ['email' => $parent->email, 'password' => 'password'])->assertSessionHasErrors('limit');
+        $this->assertGuest();
+    }
+
     public function test_a_forgotten_password_is_replaced_and_other_devices_are_signed_out(): void
     {
         Notification::fake();
@@ -220,8 +235,34 @@ class ParentSignInTest extends TestCase
     {
         $parent = User::factory()->unverified()->create(['password' => null]);
 
-        $this->actingAs($parent)->delete('/parent', ['confirm' => '1'])->assertRedirect('/login');
+        $this->actingAs($parent)->withSession([FreshSignIn::KEY => now()->getTimestamp()])
+            ->delete('/parent', ['confirm' => '1'])->assertRedirect('/login');
         $this->assertModelMissing($parent);
+    }
+
+    public function test_without_a_password_deleting_needs_a_recent_sign_in(): void
+    {
+        $parent = User::factory()->create(['password' => null]);
+
+        // A phone left signed in, or brought back by "remember me".
+        $this->actingAs($parent)->withSession([FreshSignIn::KEY => now()->subMinutes(FreshSignIn::MINUTES + 1)->getTimestamp()])
+            ->get('/parent/delete')->assertRedirect('/login')->assertSessionHas('status', __('parents.sign_in_again'));
+        $this->assertGuest();
+
+        $this->actingAs($parent)->delete('/parent', ['confirm' => '1'])->assertRedirect('/login');
+        $this->assertGuest();
+        $this->assertModelExists($parent);
+        $this->assertSame(route('parent.delete'), session('url.intended'));
+    }
+
+    public function test_a_real_sign_in_counts_as_recent(): void
+    {
+        $parent = User::factory()->create(['password' => 'a-good-password']);
+
+        $this->post('/login', ['email' => $parent->email, 'password' => 'a-good-password']);
+
+        $this->assertAuthenticatedAs($parent);
+        $this->assertGreaterThanOrEqual(now()->subMinute()->getTimestamp(), session(FreshSignIn::KEY));
     }
 
     public function test_parents_are_not_in_the_staff_audit_log(): void

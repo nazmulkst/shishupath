@@ -53,7 +53,8 @@ class SaveProgress
     {
         $version = $this->version($item, LessonKind::Lesson);
 
-        if ($version === null || ! is_array($item['right'] ?? null)) {
+        // A lesson has far fewer questions; a longer list is not from our page.
+        if ($version === null || ! is_array($item['right'] ?? null) || count($item['right']) > 100) {
             return;
         }
 
@@ -92,7 +93,7 @@ class SaveProgress
         $version = $this->version($item, LessonKind::Quiz);
         $id = $item['attempt'] ?? null;
 
-        if ($version === null || ! is_string($id) || ! Str::isUuid($id) || ! is_array($item['answers'] ?? null)) {
+        if ($version === null || ! is_string($id) || ! Str::isUuid($id) || ! is_array($item['answers'] ?? null) || count($item['answers']) > 50) {
             return;
         }
 

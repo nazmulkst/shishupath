@@ -110,6 +110,7 @@ class SaveProgressTest extends TestCase
             'right is not a list' => [['right' => 'all'], ['attempt' => 'not-a-uuid']],
             'gaps in the quiz' => [['right' => []], ['answers' => ['24', '', '6', '85', '1']]],
             'answers not a list' => [['right' => [['b1-q0']]], ['answers' => 'all right']],
+            'too many right' => [['right' => array_fill(0, 101, 'b1-q0')], ['answers' => array_fill(0, 51, '1')]],
             'long answer' => [['right' => ['b99-q99']], ['answers' => ['24', '2', '6', str_repeat('8', 21), '1']]],
         ];
     }
