@@ -18,3 +18,25 @@
     --font-sans: 'Shishupath Signs', 'Noto Sans Bengali', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+/* Fractions made by App\Support\MathText. */
+.fraction {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15em;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.fraction-parts {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+    font-size: 0.85em;
+    line-height: 1.35;
+}
+
+.fraction-parts > :first-child {
+    border-bottom: 0.1em solid currentColor;
+    padding-inline: 0.2em;
+}

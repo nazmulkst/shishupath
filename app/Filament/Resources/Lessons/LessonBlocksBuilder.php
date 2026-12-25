@@ -8,8 +8,10 @@ use App\Enums\LessonKind;
 use App\Models\Media;
 use App\Models\User;
 use App\Support\AudioCheck;
+use App\Support\BanglaDigits;
 use App\Support\ColumnSum;
 use App\Support\Diagram;
+use App\Support\Measure;
 use Closure;
 use Filament\Forms\Components\Builder;
 use Filament\Forms\Components\Builder\Block;
@@ -108,7 +110,7 @@ class LessonBlocksBuilder
                 ->default('local')
                 ->required()
                 ->visible($is('place_value')),
-            self::operator()->required()->visible($is('column')),
+            self::operator()->required()->visible(fn (Get $get): bool => in_array($get('kind'), ['column', 'measure_sum'], true)),
             self::sumNumbers()->visible($is('column')),
             $number('from', 'number_line'),
             $number('step', 'number_line'),
@@ -116,6 +118,20 @@ class LessonBlocksBuilder
             $number('mark', 'number_line')->required(false),
             TextInput::make('of')->label(__('admin.diagram.of'))->integer()->required()
                 ->visible(fn (Get $get): bool => in_array($get('kind'), ['factor_pairs', 'factor_tree'], true)),
+            Repeater::make('fractions')
+                ->label(__('admin.diagram.fractions'))
+                ->simple(TextInput::make('fraction')->placeholder('৩/৪')->maxLength(10)->required())
+                ->minItems(1)
+                ->maxItems(Diagram::MAX_FRACTIONS)
+                ->visible(fn (Get $get): bool => in_array($get('kind'), ['fraction_bars', 'fraction_circles'], true)),
+            $number('start', 'decimal_line'),
+            $number('wholes', 'decimal_line'),
+            Repeater::make('points')
+                ->label(__('admin.diagram.points'))
+                ->simple(TextInput::make('point')->placeholder('২.৮')->maxLength(10)->required())
+                ->minItems(1)
+                ->maxItems(3)
+                ->visible($is('decimal_line')),
             $number('last', 'number_grid'),
             Select::make('marked')
                 ->label(__('admin.diagram.marked'))
@@ -125,7 +141,68 @@ class LessonBlocksBuilder
                 ->visible($is('number_grid')),
             TextInput::make('multiples_of')->label(__('admin.diagram.multiples_of'))->integer()->required()
                 ->visible(fn (Get $get): bool => $get('kind') === 'number_grid' && $get('marked') === 'multiples'),
+            ...self::measureAndShapeFields($is, $number),
         ])->statePath('diagram')->columns(4);
+    }
+
+    /**
+     * Fields for the pictures of measuring, geometry and data.
+     *
+     * @param  Closure(string): Closure  $is
+     * @param  Closure(string, string): TextInput  $number
+     * @return list<Select|TextInput|Repeater>
+     */
+    private static function measureAndShapeFields(Closure $is, Closure $number): array
+    {
+        $choice = fn (string $name, string $kind, array $options): Select => Select::make($name)
+            ->label(__('admin.diagram.'.$name))->options($options)->required()->visible($is($kind));
+        $list = fn (string $name, string $kind, string $example, int $min, int $max): Repeater => Repeater::make($name)
+            ->label(__('admin.diagram.'.$name))
+            ->simple(TextInput::make('item')->placeholder($example)->maxLength(20)->required())
+            ->minItems($min)->maxItems($max)->defaultItems($min)->visible($is($kind));
+        $hasData = fn (Get $get): bool => in_array($get('kind'), ['tally', 'bar_chart'], true);
+        $unit = fn (string $name): string => __('lesson.units.'.$name);
+
+        return [
+            $choice('measure', 'units', __('admin.diagram.measures')),
+            $choice('columns', 'measure_sum', array_map(
+                fn (array $units): string => implode(' ', array_map($unit, array_keys($units))),
+                Measure::COLUMNS,
+            )),
+            $list('amounts', 'measure_sum', '৩ ৪০০', 2, 3),
+            $number('length', 'rectangle'),
+            $number('width', 'rectangle'),
+            $choice('unit', 'rectangle', ['cm' => $unit('cm'), 'm' => $unit('m')]),
+            $list('rows', 'squares', '১১০', 1, 8),
+            $list('times', 'clocks', '৩:৩০', 1, 2),
+            $number('year', 'calendar'),
+            $number('month', 'calendar'),
+            $number('day', 'calendar')->required(false),
+            $number('angle', 'protractor'),
+            Repeater::make('angles')
+                ->label(__('admin.diagram.angles'))
+                ->simple(TextInput::make('item')->integer()->required())
+                ->minItems(1)->maxItems(4)->visible($is('angles')),
+            $choice('relation', 'lines', __('admin.diagram.relations')),
+            $choice('by', 'triangles', __('admin.diagram.by_options')),
+            $list('triangles', 'triangles', '৭ ৫ ৪', 1, 4),
+            Repeater::make('shapes')
+                ->label(__('admin.diagram.shapes'))
+                ->simple(Select::make('item')->options(__('admin.diagram.shape_names'))->required())
+                ->minItems(3)->maxItems(14)->defaultItems(3)->visible($is('shape_row')),
+            $choice('figure', 'sticks', __('admin.diagram.figure_names')),
+            $number('figures', 'sticks'),
+            TextInput::make('across')->label(__('admin.diagram.across'))->maxLength(30)->required()->visible($hasData),
+            TextInput::make('up')->label(__('admin.diagram.up'))->maxLength(30)->required()->visible($hasData),
+            $choice('scale', 'bar_chart', array_map(BanglaDigits::convert(...), [1 => 1, 2 => 2, 5 => 5, 10 => 10])),
+            Repeater::make('data')
+                ->label(__('admin.diagram.data'))
+                ->schema([
+                    TextInput::make('label')->label(__('admin.diagram.label'))->maxLength(30)->required(),
+                    TextInput::make('value')->label(__('admin.diagram.value'))->integer()->required(),
+                ])
+                ->columns(2)->minItems(2)->maxItems(6)->defaultItems(2)->columnSpanFull()->visible($hasData),
+        ];
     }
 
     /**
