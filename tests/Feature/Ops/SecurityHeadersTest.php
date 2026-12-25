@@ -90,6 +90,12 @@ class SecurityHeadersTest extends TestCase
         $response->assertHeaderMissing('Content-Security-Policy');
     }
 
+    public function test_https_responses_ask_browsers_to_stay_on_https(): void
+    {
+        $this->get('https://localhost/up')->assertOk()->assertHeader('Strict-Transport-Security', 'max-age=31536000');
+        $this->get('http://localhost/up')->assertOk()->assertHeaderMissing('Strict-Transport-Security');
+    }
+
     public function test_the_health_check_has_the_basic_headers(): void
     {
         $this->assertBasicHeaders($this->get('/up')->assertOk());

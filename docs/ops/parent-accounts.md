@@ -1,12 +1,13 @@
 # Parent accounts: email, Google and SMS setup
 
-Parents can't finish signing up until the site can send email. The runbook
-sets `MAIL_MAILER=array`, which sends nothing. Google sign-in is optional:
+Parents can't finish signing up until the site can send email
+(`MAIL_*` in `shared/.env`). Google sign-in is optional:
 its button stays hidden until both keys are set. Sign-in by mobile number
 stays hidden until an SMS driver is set.
 
-Set all values in Coolify, on the app's **Environment Variables** tab, then
-redeploy. Never paste a password or secret into chat or GitHub.
+Set all values in `/var/www/shishupath/shared/.env` on the server
+(`sudo -iu shishupath nano /var/www/shishupath/shared/.env`), then apply them as
+[DEPLOY.md](../DEPLOY.md) → 6 says. Never paste a password or secret into chat or GitHub.
 
 ## Email
 
@@ -38,7 +39,7 @@ arrives, and its link opens your page.
    The only scopes are `openid` and `email`.
 2. Create an OAuth client of type **Web application**. The one allowed
    redirect address is `<APP_URL>/auth/google/callback`.
-3. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in Coolify.
+3. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in `shared/.env`.
 
 A new domain needs its own redirect address here.
 
@@ -87,5 +88,5 @@ in with the code. Then set a password from the account page and sign in at
 - Staff can't see children's profiles. There is no admin page for them.
 - If the meaning of the consent text in `lang/bn/parents.php` changes, change
   `Consent::CURRENT_VERSION` too. Parents are then asked again.
-- `lang/bn/privacy.php` says backups go after about 30 days. If the number of
-  backups kept in Coolify changes, change that text too.
+- `lang/bn/privacy.php` says backups go after about 30 days. If the backups kept
+  (`KEEP_*` in `deploy/backup.sh`) change, change that text too.

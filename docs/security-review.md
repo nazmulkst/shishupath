@@ -28,22 +28,16 @@ take over an account, run script in a page, or publish as an editor.
 | Any old quiz version could be shown again by posting its number | Only the live version, or one replaced in the last 30 minutes | `HardeningTest` |
 | No real SMS provider | Alpha SMS driver (`SMS_DRIVER=alpha`), key sent by POST, no number or code in errors | `AlphaSmsTest` |
 
-## For the deploy (Phase 15b, the safe-shop way)
+## Done in the deploy (Phase 15b, docs/DEPLOY.md)
 
-- Backups: encrypt the database dump before it leaves the server. Use an
-  upload key that can't delete, and keep 30 days of versions. Never download
-  a dump to a laptop for a drill.
-- Nginx: a small body limit (64 KB) on `/class-…` pages, 20 MB only for
-  `/admin` and `/livewire`. Clear any incoming `X-Forwarded-*` headers. Use a
-  default server that answers unknown hosts with 444. HSTS without `preload`
-  until shishupath.com is final.
-- Nginx talks to PHP-FPM directly, so `TRUSTED_PROXIES` stays empty and the
-  per-address limits see the real address. If Cloudflare's proxy is turned
-  on later, its address ranges must be trusted first.
-- `.env`: `APP_ENV=production`, `APP_DEBUG=false`, `SESSION_SECURE_COOKIE=true`,
-  `SESSION_ENCRYPT=true`, `SMS_DRIVER=alpha`.
-- Moving to shishupath.com: change `APP_URL`, and have Nginx redirect the
-  old host, because the app answers only `APP_URL`'s host.
+- **Backups:** encrypted with age before they leave the server, and kept about 30 days to match the privacy page. Drills restore on the server, never on a laptop. Still to set by hand: B2 keeps no old versions (DEPLOY.md → 4).
+- **Nginx:** 2 MB request limit (PHP 4 MB). Visitors' `X-Forwarded-*` headers are dropped before PHP. Unknown hosts never reach this site (Nginx picks sites by name). The app answers only `APP_URL`.
+- **No proxy in between:** Nginx talks to PHP-FPM directly, so `TRUSTED_PROXIES` stays empty and per-address limits see real addresses. The DNS record must stay "DNS only" if Cloudflare is used.
+- **HSTS** (one year, this host only) is sent by the app on HTTPS.
+- **`.env` template:** `APP_ENV=production`, `APP_DEBUG=false`, `SESSION_SECURE_COOKIE=true`, `SESSION_ENCRYPT=true`, no `SESSION_COOKIE` (so the cookie is `__Host-…`), SMS never `log`.
+- **Its own Linux user, PHP pool and database role** (not a superuser), next to the other sites.
+- **Moving to shishupath.com:** the install script redirects the old host (DEPLOY.md → 8).
+- **Docker image and Coolify files removed.** CI now installs and runs the app the deploy way, and checks the deploy scripts with shellcheck.
 
 ## Accepted for now
 

@@ -20,6 +20,12 @@ class SecurityHeaders
         $response->headers->set('Referrer-Policy', 'strict-origin-when-cross-origin');
         $response->headers->set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=()');
 
+        // Over HTTPS, browsers remember to never use plain HTTP here for a year.
+        // Not includeSubDomains or preload: the site's own name only.
+        if ($request->isSecure()) {
+            $response->headers->set('Strict-Transport-Security', 'max-age=31536000');
+        }
+
         if (! config('shishupath.search_indexing')) {
             $response->headers->set('X-Robots-Tag', 'noindex, nofollow');
         }
