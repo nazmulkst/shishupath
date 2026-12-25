@@ -6,6 +6,8 @@ use App\Http\Controllers\Controller;
 use App\Models\Lesson;
 use App\Models\LessonBlock;
 use App\Support\AudioSources;
+use App\Support\PracticeState;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\View\View;
 
@@ -14,15 +16,18 @@ use Illuminate\View\View;
  */
 class LessonPreviewController extends Controller
 {
-    public function __invoke(Lesson $lesson): View
+    public function __invoke(Request $request, Lesson $lesson): View
     {
         Gate::authorize('view', $lesson);
 
+        $blocks = $lesson->blocks()->get()
+            ->map(fn (LessonBlock $block): array => ['type' => $block->type->value, 'content' => $block->content])
+            ->all();
+
         return view('lessons.preview', [
             'lesson' => $lesson,
-            'blocks' => AudioSources::attach($lesson->blocks()->get()
-                ->map(fn (LessonBlock $block): array => ['type' => $block->type->value, 'content' => $block->content])
-                ->all(), preview: true),
+            'blocks' => AudioSources::attach($blocks, preview: true),
+            'practice' => PracticeState::make($request->url(), csrf: true, blocks: $blocks, request: $request),
         ]);
     }
 }

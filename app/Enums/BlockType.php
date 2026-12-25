@@ -2,6 +2,8 @@
 
 namespace App\Enums;
 
+use App\Support\PracticeAnswer;
+use Closure;
 use Illuminate\Validation\Rule;
 
 /**
@@ -18,6 +20,7 @@ enum BlockType: string
     case Mistake = 'mistake';
     case Summary = 'summary';
     case Audio = 'audio';
+    case Practice = 'practice';
 
     /**
      * Cartoon characters that can present a block. Drawn as inline SVG in Phase 5.
@@ -25,6 +28,8 @@ enum BlockType: string
     public const CHARACTERS = ['guide'];
 
     public const MAX_AUDIO_LINES = 8;
+
+    public const MAX_PRACTICE_QUESTIONS = 6;
 
     /**
      * Turns editor form state into stored content. The upload field may
@@ -35,6 +40,10 @@ enum BlockType: string
      */
     public function prepare(array $content): array
     {
+        if ($this === self::Practice) {
+            return self::preparePractice($content);
+        }
+
         if ($this !== self::Audio || ! is_array($content['lines'] ?? null)) {
             return $content;
         }
@@ -58,6 +67,58 @@ enum BlockType: string
 
             return $line;
         }, $content['lines']);
+
+        return $content;
+    }
+
+    /**
+     * Numbers in either script become canonical English digits, so the
+     * server and the browser compare like with like. Fields of the other
+     * question kind are dropped.
+     *
+     * @param  array<mixed>  $content
+     * @return array<mixed>
+     */
+    private static function preparePractice(array $content): array
+    {
+        if (! is_array($content['questions'] ?? null)) {
+            return $content;
+        }
+
+        $number = fn (mixed $value): mixed => is_scalar($value) ? (PracticeAnswer::normalise((string) $value) ?? $value) : $value;
+
+        $content['questions'] = array_map(function (mixed $question) use ($number): mixed {
+            if (! is_array($question)) {
+                return $question;
+            }
+
+            if (($question['kind'] ?? null) === 'choice') {
+                unset($question['answer'], $question['mistakes'], $question['hint']);
+                $question['options'] = array_map(
+                    fn (mixed $option): mixed => is_array($option) ? ['correct' => (bool) ($option['correct'] ?? false)] + $option : $option,
+                    is_array($question['options'] ?? null) ? $question['options'] : [],
+                );
+            }
+
+            if (($question['kind'] ?? null) === 'number') {
+                unset($question['options']);
+
+                if (array_key_exists('answer', $question)) {
+                    $question['answer'] = $number($question['answer']);
+                }
+
+                if (is_array($question['mistakes'] ?? null)) {
+                    $question['mistakes'] = array_map(
+                        fn (mixed $mistake): mixed => is_array($mistake) && array_key_exists('value', $mistake)
+                            ? ['value' => $number($mistake['value'])] + $mistake
+                            : $mistake,
+                        $question['mistakes'],
+                    );
+                }
+            }
+
+            return $question;
+        }, $content['questions']);
 
         return $content;
     }
@@ -139,6 +200,52 @@ enum BlockType: string
                 'lines.*.bn' => ['nullable', 'string', 'max:200'],
                 'lines.*.audio' => ['nullable', 'integer', Rule::exists('media', 'id')->where('mime_type', 'audio/mpeg')],
             ],
+            self::Practice => self::practiceRules(),
         };
+    }
+
+    /**
+     * @return array<string, list<mixed>>
+     */
+    private static function practiceRules(): array
+    {
+        $number = 'regex:/^\d+(\.\d+)?$/';
+
+        return [
+            'questions' => ['required', 'array', 'min:1', 'max:'.self::MAX_PRACTICE_QUESTIONS],
+            'questions.*' => ['array', function (string $attribute, mixed $question, Closure $fail): void {
+                if (! is_array($question)) {
+                    return;
+                }
+
+                if (($question['kind'] ?? null) === 'choice' && is_array($question['options'] ?? null)) {
+                    $correct = collect($question['options'])->filter(fn (mixed $o): bool => is_array($o) && ($o['correct'] ?? false) === true)->count();
+
+                    if ($correct !== 1) {
+                        $fail(__('admin.practice.one_correct'));
+                    }
+                }
+
+                if (($question['kind'] ?? null) === 'number' && is_array($question['mistakes'] ?? null)) {
+                    foreach ($question['mistakes'] as $mistake) {
+                        if (is_array($mistake) && ($mistake['value'] ?? null) === ($question['answer'] ?? false)) {
+                            $fail(__('admin.practice.mistake_is_answer'));
+                        }
+                    }
+                }
+            }],
+            'questions.*.kind' => ['required', 'string', 'in:choice,number'],
+            'questions.*.prompt' => ['required', 'string', 'max:500'],
+            'questions.*.explain' => ['required', 'string', 'max:1000'],
+            'questions.*.options' => ['exclude_unless:questions.*.kind,choice', 'required', 'array', 'min:2', 'max:4'],
+            'questions.*.options.*.text' => ['required', 'string', 'max:200'],
+            'questions.*.options.*.correct' => ['required', 'boolean'],
+            'questions.*.options.*.feedback' => ['required', 'string', 'max:500'],
+            'questions.*.answer' => ['exclude_unless:questions.*.kind,number', 'required', 'string', $number],
+            'questions.*.mistakes' => ['exclude_unless:questions.*.kind,number', 'nullable', 'array', 'max:4'],
+            'questions.*.mistakes.*.value' => ['required', 'string', $number],
+            'questions.*.mistakes.*.feedback' => ['required', 'string', 'max:500'],
+            'questions.*.hint' => ['exclude_unless:questions.*.kind,number', 'required', 'string', 'max:500'],
+        ];
     }
 }

@@ -49,4 +49,30 @@ class PreviewTest extends TestCase
             ->get("/admin/lessons/{$lesson->id}/preview")
             ->assertRedirect('/admin/multi-factor-authentication/set-up');
     }
+
+    public function test_practice_in_the_preview_checks_the_draft_with_a_csrf_token(): void
+    {
+        $editor = User::factory()->editor()->create();
+        $lesson = $this->saveLesson($editor, blocks: [['type' => 'practice', 'data' => ['questions' => [[
+            'kind' => 'number',
+            'prompt' => '২ × ৩ = কত?',
+            'answer' => '6',
+            'hint' => '২ তিনবার যোগ করো।',
+            'explain' => '২ + ২ + ২ = ৬।',
+        ]]]]]);
+        $this->withoutVite();
+
+        $this->actingAs($editor)
+            ->get("/admin/lessons/{$lesson->id}/preview")
+            ->assertOk()
+            ->assertSee('name="_token"', false);
+
+        $html = (string) $this->actingAs($editor)
+            ->post("/admin/lessons/{$lesson->id}/preview", ['question' => 'b0-q0', 'answer' => '৬', 'tries' => 0])
+            ->assertOk()
+            ->getContent();
+
+        $this->assertMatchesRegularExpression('/data-feedback="right"\s+class=/', $html);
+        $this->assertMatchesRegularExpression('/data-feedback="hint"\s+hidden/', $html);
+    }
 }

@@ -8,8 +8,8 @@ use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
- * Children's pages: the browser itself blocks every script and anything
- * from another website. Inline styles stay allowed for the one grid layout
+ * Children's pages: the browser itself blocks inline scripts and anything
+ * from another website. Only our own built files run (practice.js). Inline styles stay allowed for the one grid layout
  * in the picture block.
  *
  * Skipped only while the Vite dev server runs locally (public/hot), because
@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\Response;
  */
 class StrictContentSecurityPolicy
 {
-    public const POLICY = "default-src 'self'; script-src 'none'; img-src 'self' data:; "
+    public const POLICY = "default-src 'self'; script-src 'self'; img-src 'self' data:; "
         ."style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; "
         ."base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 

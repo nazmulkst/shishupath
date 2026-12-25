@@ -6,7 +6,7 @@
     <h1 class="mb-6 text-3xl font-bold text-emerald-800">{{ $lesson->title }}</h1>
     <div class="space-y-6">
         @foreach ($blocks as $block)
-            @include('lessons.blocks.'.$block['type'], ['content' => $block['content']])
+            @include('lessons.blocks.'.$block['type'], ['content' => $block['content'], 'blockIndex' => $loop->index])
         @endforeach
     </div>
 </x-layouts.public>

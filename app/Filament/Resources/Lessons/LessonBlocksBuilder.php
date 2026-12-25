@@ -15,7 +15,9 @@ use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Components\Group;
+use Filament\Schemas\Components\Utilities\Get;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 /**
@@ -75,7 +77,60 @@ class LessonBlocksBuilder
                 ],
                 BlockType::Mistake => [self::text('wrong'), self::text('why'), self::text('fix'), self::character()],
                 BlockType::Audio => [self::audioLines()],
+                BlockType::Practice => [self::practiceQuestions()],
             });
+    }
+
+    /**
+     * Practice questions. Every wrong choice and each common wrong number
+     * carries its own explanation, so a wrong answer teaches too.
+     */
+    private static function practiceQuestions(): Repeater
+    {
+        $isChoice = fn (Get $get): bool => $get('kind') === 'choice';
+        $isNumber = fn (Get $get): bool => $get('kind') === 'number';
+
+        return Repeater::make('questions')
+            ->label(__('admin.blocks.questions'))
+            ->schema([
+                Select::make('kind')
+                    ->label(__('admin.blocks.kind'))
+                    ->options([
+                        'choice' => __('admin.blocks.kinds.choice'),
+                        'number' => __('admin.blocks.kinds.number'),
+                    ])
+                    ->default('choice')
+                    ->live()
+                    ->required(),
+                Textarea::make('prompt')->label(__('admin.blocks.prompt'))->rows(2)->maxLength(500)->required(),
+                Repeater::make('options')
+                    ->label(__('admin.blocks.options'))
+                    ->schema([
+                        TextInput::make('text')->label(__('admin.blocks.option_text'))->maxLength(200)->required(),
+                        Toggle::make('correct')->label(__('admin.blocks.correct'))->default(false),
+                        Textarea::make('feedback')->label(__('admin.blocks.option_feedback'))->rows(2)->maxLength(500)->required(),
+                    ])
+                    ->minItems(2)
+                    ->maxItems(4)
+                    ->defaultItems(3)
+                    ->visible($isChoice),
+                TextInput::make('answer')->label(__('admin.blocks.answer_number'))->maxLength(20)->required()->visible($isNumber),
+                Repeater::make('mistakes')
+                    ->label(__('admin.blocks.mistakes'))
+                    ->schema([
+                        TextInput::make('value')->label(__('admin.blocks.mistake_value'))->maxLength(20)->required(),
+                        Textarea::make('feedback')->label(__('admin.blocks.mistake_feedback'))->rows(2)->maxLength(500)->required(),
+                    ])
+                    ->maxItems(4)
+                    ->defaultItems(0)
+                    ->visible($isNumber),
+                Textarea::make('hint')->label(__('admin.blocks.hint'))->rows(2)->maxLength(500)->required()->visible($isNumber),
+                Textarea::make('explain')->label(__('admin.blocks.explain'))->rows(2)->maxLength(1000)->required(),
+            ])
+            ->minItems(1)
+            ->maxItems(BlockType::MAX_PRACTICE_QUESTIONS)
+            ->collapsible()
+            ->required();
     }
 
     /**

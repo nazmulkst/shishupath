@@ -36,7 +36,7 @@ class SaveLesson
             $lesson ??= new Lesson(['status' => LessonStatus::Draft, 'created_by' => $user->id]);
             $lesson->fill(collect($attributes)->only(['chapter_id', 'slug', 'title', 'position'])->all());
 
-            $blocksChanged = ! $lesson->exists || $this->currentBlocks($lesson) !== $blocks;
+            $blocksChanged = ! $lesson->exists || self::canonical($this->currentBlocks($lesson)) !== self::canonical($blocks);
 
             if ($lesson->isDirty() || $blocksChanged) {
                 $lesson->updated_by = $user->id;
@@ -106,6 +106,22 @@ class SaveLesson
             ->map(fn (LessonBlock $block): array => ['type' => $block->type->value, 'content' => self::normalise($block->content)])
             ->values()
             ->all();
+    }
+
+    /**
+     * Key order carries no meaning (PostgreSQL's jsonb reorders keys), so
+     * sort keys before comparing. List order is kept.
+     *
+     * @param  array<mixed>  $value
+     * @return array<mixed>
+     */
+    private static function canonical(array $value): array
+    {
+        if (! array_is_list($value)) {
+            ksort($value);
+        }
+
+        return array_map(fn (mixed $item): mixed => is_array($item) ? self::canonical($item) : $item, $value);
     }
 
     /**
