@@ -133,7 +133,8 @@ jobs:
 
       - name: Start the app
         run: |
-          php -S 127.0.0.1:8080 -t public vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php > server.log 2>&1 &
+          # Laravel's router reads the public folder from the current directory.
+          (cd public && php -S 127.0.0.1:8080 ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php > ../server.log 2>&1 &)
           for i in $(seq 1 20); do curl -sf http://127.0.0.1:8080/up > /dev/null && exit 0; sleep 1; done
           cat server.log
           exit 1
