@@ -1,0 +1,208 @@
+{
+  "title": "Writing a Personal Letter",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "চিঠির body তিনটি ছোট অনুচ্ছেদে (paragraph) সাজিয়ে লিখতে পারব।",
+          "কাকে লিখছি, সেই অনুযায়ী ঠিক closing বেছে নিতে পারব।",
+          "চিঠিতে তারিখ লিখতে পারব, যেমন 12 March 2027।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Kanchan Nagar, Khulna\n20 May 2027\nDear Grandma,\nI hope you are well. I am writing to tell you about my school prize.\nLast week, our school had a drawing competition. I drew a boat on the river at sunset. I won the first prize! Ms Dola gave me a box of colour pencils.\nHow are you and Grandpa? Is your garden full of flowers now? Please write back soon.\nLots of love,\nRatul"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Ratul তার দাদিকে (Grandma) একটি চিঠি লিখেছে। খেয়াল করো, তার চিঠির body-তে তিনটি ছোট অনুচ্ছেদ (paragraph) আছে।\nপ্রথম অনুচ্ছেদ: কেন লিখছি। শুরু করি কুশল জেনে: I hope you are well. তারপর বলি: I am writing to tell you about my school prize.\nদ্বিতীয় অনুচ্ছেদ: মূল খবর। কী হয়েছে, কে কী করেছে, ছোট ছোট বাক্যে লিখি।\nতৃতীয় অনুচ্ছেদ: তার খবর জানতে চাই আর উত্তর চাই: How are you? Please write back soon.\nনতুন শব্দ: competition মানে প্রতিযোগিতা। prize মানে পুরস্কার। sunset মানে সূর্য ডোবার সময়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Toma তার বন্ধু Lima-কে চিঠি লিখবে। খবর: তার খালাতো বোনের বিয়ে (cousin's wedding)। প্রথম অনুচ্ছেদটি লেখো।",
+        "steps": [
+          {
+            "text": "প্রথমে বন্ধুর কুশল জানতে চাই।",
+            "math": "I hope you are well."
+          },
+          {
+            "text": "এবার বলি কেন লিখছি। I am writing to tell you about-এর পরে খবরটি বসাই।",
+            "math": "I am writing to tell you about my cousin's wedding."
+          }
+        ],
+        "answer": "I hope you are well. I am writing to tell you about my cousin's wedding.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "closing বেছে নিই, কাকে লিখছি দেখে।\nপরিবারের মানুষ বা খুব কাছের বন্ধু: Love, বা Lots of love,\nভালো করে চিনি এমন কেউ, যেমন বন্ধু বা শিক্ষক: Best wishes,\nভালো করে চিনি না এমন কেউ: Yours sincerely,\nতারিখ লেখার নিয়ম: আগে দিন, তারপর মাসের নাম, শেষে বছর। যেমন ১২ মার্চ ২০২৭ লিখি 12 March 2027। সংখ্যার মাঝে কোনো দাগ বা চিহ্ন বসাই না, মাসের নামটি পুরো লিখি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Jamal মামাকে (uncle) চিঠি লিখছে। তারিখ ৩ জুন ২০২৭। তারিখ আর closing লেখো।",
+        "steps": [
+          {
+            "text": "তারিখে আগে দিন, তারপর মাসের নাম, শেষে বছর।",
+            "math": "3 June 2027"
+          },
+          {
+            "text": "মামা পরিবারের মানুষ। তাই closing হবে ভালোবাসার।",
+            "math": "Lots of love,"
+          },
+          {
+            "text": "closing-এর নিচের লাইনে নিজের নাম।",
+            "math": "Jamal"
+          }
+        ],
+        "answer": "3 June 2027 … Lots of love, Jamal",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Ratul দাদিকে লেখা চিঠি শেষ করল এভাবে: Yours sincerely, Ratul",
+        "why": "Yours sincerely, লিখি এমন কাউকে, যাঁকে ভালো করে চিনি না। দাদি তো পরিবারের খুব কাছের মানুষ। তাঁকে Yours sincerely, লিখলে চিঠিটা ঠান্ডা আর দূরের মনে হয়।",
+        "fix": "পরিবারের মানুষকে লেখো Love, বা Lots of love, যেমন: Lots of love, Ratul",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Hasan তার বড় বোনকে (sister) চিঠি লিখছে। চিঠির শেষে কোন closing সবচেয়ে মানাবে?",
+            "options": [
+              {
+                "text": "Yours sincerely,",
+                "correct": false,
+                "feedback": "Yours sincerely, লিখি ভালো করে চিনি না এমন কাউকে। বোন তো পরিবারের মানুষ।"
+              },
+              {
+                "text": "Lots of love,",
+                "correct": true,
+                "feedback": "ঠিক! বোন পরিবারের কাছের মানুষ, তাই Hasan লিখবে Lots of love,"
+              },
+              {
+                "text": "Dear Sister,",
+                "correct": false,
+                "feedback": "Dear দিয়ে চিঠি শুরু করি, এটি salutation। Hasan-এর দরকার চিঠি শেষ করার closing।"
+              }
+            ],
+            "explain": "পরিবারের মানুষ আর খুব কাছের বন্ধুকে লেখা চিঠির closing: Love, বা Lots of love,"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya একজন লেখককে (writer) চিঠি লিখছে। লেখকের সাথে তার কখনো দেখা হয়নি। কোন closing ঠিক?",
+            "options": [
+              {
+                "text": "Love,",
+                "correct": false,
+                "feedback": "Love, লিখি পরিবারের মানুষ বা খুব কাছের বন্ধুকে। Keya তো লেখককে চেনেই না।"
+              },
+              {
+                "text": "Lots of love,",
+                "correct": false,
+                "feedback": "এটিও কাছের মানুষের জন্য। Keya যাঁকে চেনে না, তাঁর জন্য অন্য closing লাগবে।"
+              },
+              {
+                "text": "Yours sincerely,",
+                "correct": true,
+                "feedback": "ঠিক! Keya লেখককে ভালো করে চেনে না, তাই Yours sincerely,"
+              }
+            ],
+            "explain": "যাঁকে ভালো করে চিনি না, তাঁকে লেখা চিঠির closing: Yours sincerely,"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir চিঠিতে ২৮ আগস্ট ২০২৭ তারিখটি ইংরেজিতে লিখবে। কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "28 August 2027",
+                "correct": true,
+                "feedback": "ঠিক! আগে দিন 28, তারপর মাস August, শেষে বছর 2027।"
+              },
+              {
+                "text": "2027 August 28",
+                "correct": false,
+                "feedback": "এখানে বছর আগে চলে এসেছে। আমরা লিখি আগে দিন, তারপর মাস, শেষে বছর।"
+              },
+              {
+                "text": "28 Agust 2027",
+                "correct": false,
+                "feedback": "ক্রম ঠিক আছে, কিন্তু মাসের বানান ভুল। বানানটি হলো August।"
+              }
+            ],
+            "explain": "চিঠির তারিখ: দিন, মাসের পুরো নাম, বছর। যেমন 28 August 2027।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni বন্ধু Rumi-কে চিঠি লিখছে। body-র প্রথম অনুচ্ছেদ শুরু করার জন্য কোন বাক্যটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "Please write back soon.",
+                "correct": false,
+                "feedback": "এই বাক্য দিয়ে Moni উত্তর চাইবে। এটি বসে শেষ অনুচ্ছেদে, শুরুতে নয়।"
+              },
+              {
+                "text": "I hope you are well.",
+                "correct": true,
+                "feedback": "ঠিক! শুরুতেই Moni বন্ধুর কুশল জানতে চাইবে।"
+              },
+              {
+                "text": "Best wishes,",
+                "correct": false,
+                "feedback": "Best wishes, একটি closing। এটি বসে body-র পরে, চিঠির শেষে।"
+              }
+            ],
+            "explain": "body-র প্রথম অনুচ্ছেদ শুরু হয় কুশল দিয়ে: I hope you are well. তারপর বলি কেন লিখছি।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Ratul দাদিকে যে চিঠি লিখেছে, তার body-তে কয়টি অনুচ্ছেদ (paragraph) আছে?",
+            "answer": "3",
+            "hint": "Dear Grandma, আর Lots of love, এর মাঝের অংশটুকুই body। শুধু সেই অংশের অনুচ্ছেদ গোনো।",
+            "explain": "body-তে আছে তিনটি অনুচ্ছেদ: কেন লিখছে, স্কুলের পুরস্কারের খবর, আর দাদির খবর জানতে চাওয়া ও উত্তর চাওয়া।",
+            "mistakes": [
+              {
+                "value": "7",
+                "feedback": "তুমি চিঠির সব লাইন গুনেছ। ঠিকানা, তারিখ, Dear Grandma, closing আর নাম body-র অংশ নয়।"
+              },
+              {
+                "value": "1",
+                "feedback": "body একটি অংশ ঠিকই, কিন্তু Ratul তাকে কয়টি ছোট অনুচ্ছেদে ভাগ করেছে, সেটি গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "body-র তিন অনুচ্ছেদ: কেন লিখছি, মূল খবর, আর উত্তর চাওয়া।",
+          "শুরু করি: I hope you are well. I am writing to tell you about ...",
+          "শেষ করি: Please write back soon.",
+          "পরিবার ও কাছের বন্ধু: Love, বা Lots of love, চেনা কেউ: Best wishes, অচেনা কেউ: Yours sincerely,",
+          "তারিখ লিখি দিন, মাস, বছর ক্রমে: 12 March 2027।"
+        ]
+      }
+    }
+  ]
+}

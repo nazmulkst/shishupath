@@ -1,0 +1,187 @@
+{
+  "title": "Our Family",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "পরিবার নিয়ে একটি ছোট লেখা পড়ে প্রশ্নের উত্তর দিতে পারব।",
+          "grandfather, aunt, cousin-এর মতো পরিবারের শব্দগুলোর মানে বলতে পারব।",
+          "কে কার কী হয়, English-এ বলতে পারব: My father's sister is my aunt."
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "My name is Rumi. I live in a small town near Sylhet with my big family.\nMy grandfather was a farmer. Now he walks by the river every morning. My grandmother tells us stories at night. My father is a teacher, and my mother is a nurse at the town hospital. I have a little brother. His name is Babu.\nMy uncle has a shop in the market. My aunt makes very good pitha. Their son Arif is my cousin. He is in Class Four too.\nWe all help each other. When Mother works late, Grandmother cooks for us. Arif and I help Uncle in the shop on Friday."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "পরিবারের মানুষদের English নাম শিখি:\nfather = বাবা, mother = মা। দুজনকে একসাথে বলি parents।\ngrandfather = দাদা বা নানা, grandmother = দাদি বা নানি। দুজনকে একসাথে বলি grandparents।\nbrother = ভাই, sister = বোন।\nuncle = চাচা, মামা, খালু বা ফুপা। aunt = চাচি, মামি, খালা বা ফুপু।\ncousin = চাচাতো, মামাতো, খালাতো বা ফুপাতো ভাই-বোন।\nবাংলায় আমরা অনেক আলাদা শব্দ বলি, কিন্তু English-এ একটি শব্দেই কাজ চলে। যেমন বাবার বোন (ফুপু) আর মায়ের বোন (খালা), দুজনই aunt।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Rumi-র মায়ের ভাইকে English-এ কী বলব? পুরো বাক্যে লেখো।",
+        "steps": [
+          {
+            "text": "মায়ের ভাই আমাদের মামা। English-এ ভাই হলো brother।",
+            "math": "my mother's brother"
+          },
+          {
+            "text": "বাবা বা মায়ের ভাইকে English-এ বলি uncle।",
+            "math": "uncle"
+          },
+          {
+            "text": "এবার পুরো বাক্য।",
+            "math": "My mother's brother is my uncle."
+          }
+        ],
+        "answer": "My mother's brother is my uncle.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: My uncle's son is my brother.",
+        "why": "বাংলায় আমরা চাচাতো ভাইকেও আদর করে ভাই বলি। কিন্তু English-এ brother মানে নিজের ভাই, যার বাবা-মা আর তোমার বাবা-মা একই।",
+        "fix": "চাচা, মামা, খালা বা ফুপুর ছেলেমেয়েকে বলি cousin: My uncle's son is my cousin.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Rumi-র লেখা পড়ে বলো: Rumi-র মা কী কাজ করেন?",
+            "options": [
+              {
+                "text": "She is a teacher.",
+                "correct": false,
+                "feedback": "লেখায় teacher হলেন Rumi-র বাবা। মায়ের কথা আবার পড়ো।"
+              },
+              {
+                "text": "She is a nurse.",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: my mother is a nurse at the town hospital."
+              },
+              {
+                "text": "She has a shop.",
+                "correct": false,
+                "feedback": "বাজারে দোকান আছে Rumi-র uncle-এর। Rumi-র মা হাসপাতালে কাজ করেন।"
+              }
+            ],
+            "explain": "লেখায় Rumi বলেছে my mother is a nurse at the town hospital. nurse মানে সেবিকা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Rumi-র লেখায় Arif কে?",
+            "options": [
+              {
+                "text": "Rumi's brother",
+                "correct": false,
+                "feedback": "Rumi-র ভাইয়ের নাম Babu। Arif হলো Rumi-র uncle আর aunt-এর ছেলে।"
+              },
+              {
+                "text": "Rumi's uncle",
+                "correct": false,
+                "feedback": "Arif তো Rumi-র মতোই Class Four-এ পড়ে। uncle হলেন Arif-এর বাবা।"
+              },
+              {
+                "text": "Rumi's cousin",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: Their son Arif is my cousin."
+              }
+            ],
+            "explain": "uncle আর aunt-এর ছেলেমেয়ে আমাদের cousin। Arif হলো Rumi-র uncle-এর ছেলে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন family word বসবে? My father's sister is my ___.",
+            "options": [
+              {
+                "text": "uncle",
+                "correct": false,
+                "feedback": "uncle একজন পুরুষ, যেমন চাচা বা মামা। বাবার বোন তো একজন নারী।"
+              },
+              {
+                "text": "cousin",
+                "correct": false,
+                "feedback": "cousin হলো ফুপুর বা চাচার ছেলেমেয়ে। এখানে বলা হচ্ছে বাবার বোনের কথা।"
+              },
+              {
+                "text": "aunt",
+                "correct": true,
+                "feedback": "ঠিক! বাবার বোন আমাদের ফুপু, English-এ aunt।"
+              },
+              {
+                "text": "grandmother",
+                "correct": false,
+                "feedback": "grandmother হলেন বাবার বা মায়ের মা। এখানে বাবার বোনের কথা।"
+              }
+            ],
+            "explain": "বাবা বা মায়ের বোনকে English-এ বলি aunt।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? My mother's father is my ___.",
+            "options": [
+              {
+                "text": "grandfather",
+                "correct": true,
+                "feedback": "ঠিক! মায়ের বাবা আমাদের নানা, English-এ grandfather।"
+              },
+              {
+                "text": "uncle",
+                "correct": false,
+                "feedback": "uncle হলেন মায়ের বা বাবার ভাই। এখানে মায়ের বাবার কথা।"
+              },
+              {
+                "text": "grandmother",
+                "correct": false,
+                "feedback": "grandmother একজন নারী। মায়ের বাবা একজন পুরুষ।"
+              }
+            ],
+            "explain": "বাবার বা মায়ের বাবাকে বলি grandfather, আর মাকে বলি grandmother।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Rumi-র লেখায় Rumi-র grandparents, parents আর brother মিলে কতজন মানুষ আছেন? Rumi-কে গুনবে না।",
+            "answer": "5",
+            "hint": "grandparents মানে দুজন, parents মানে দুজন। brother কয়জন, লেখায় দেখো।",
+            "explain": "grandparents ২ জন (grandfather আর grandmother), parents ২ জন (father আর mother), আর brother ১ জন (Babu)। মোট ৫ জন।",
+            "mistakes": [
+              {
+                "value": "6",
+                "feedback": "তুমি সম্ভবত Rumi-কেও গুনেছ। প্রশ্নে Rumi-কে বাদ দিতে বলা হয়েছে।"
+              },
+              {
+                "value": "3",
+                "feedback": "grandparents আর parents প্রতিটিতে দুজন করে মানুষ। একজন করে ধরলে কম হয়।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "father আর mother মিলে parents; grandfather আর grandmother মিলে grandparents।",
+          "বাবা বা মায়ের ভাই uncle, বোন aunt।",
+          "uncle বা aunt-এর ছেলেমেয়ে আমাদের cousin।",
+          "কে কার কী, এভাবে বলি: My father's sister is my aunt."
+        ]
+      }
+    }
+  ]
+}

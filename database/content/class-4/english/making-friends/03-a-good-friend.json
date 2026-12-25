@@ -1,0 +1,216 @@
+{
+  "title": "A Good Friend",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "ভালো বন্ধুর গুণ বোঝাতে কয়েকটি শব্দ আর তাদের বাংলা মানে জানব: kind, helpful, honest, friendly, polite, brave, funny, smart।",
+          "My friend … is … দিয়ে বন্ধুর গুণ বলতে আর একটি উদাহরণ দিতে পারব।",
+          "কয়েকটি বিপরীত শব্দ চিনব: kind আর unkind, polite আর rude, honest আর dishonest।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola asks the class, \"What makes a good friend?\"\nAnik writes about Ratul. \"Ratul is kind and helpful. When I was sick, he brought me his notes. He is honest. He never tells lies. He is funny too. His jokes make everyone laugh.\"\nMoni writes about Lima. \"Lima is friendly and polite. She always says please and thank you. She is brave. She sang alone at our school concert. She is smart, but she never shows off.\"\nMs Dola smiles. \"Good friends make us better people.\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একজন মানুষ কেমন, তা বোঝাতে আমরা গুণের শব্দ ব্যবহার করি। বন্ধুর ভালো গুণগুলো দেখো:\nkind: দয়ালু, অন্যের প্রতি নরম মনের\nhelpful: যে সাহায্য করে\nhonest: সৎ, যে মিথ্যা বলে না\nfriendly: মিশুক, সহজে সবার সাথে মেশে\npolite: ভদ্র, নম্র\nbrave: সাহসী\nfunny: মজার, যে হাসাতে পারে\nsmart: বুদ্ধিমান, চটপটে\nবাক্যের ছাঁচ: My friend Keya is kind. তারপর একটি উদাহরণ দাও, কেন সে এমন: She always shares her pencils. He বা She-এর পরে কাজের শব্দে -s লাগে, যা আমরা আগেই শিখেছি: shares, helps, tells।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Hasan রোজ তোমার ভারী ব্যাগ বইতে সাহায্য করে। Hasan-কে নিয়ে দুটি বাক্য লেখো।",
+        "steps": [
+          {
+            "text": "Hasan কী করে দেখি: সে সাহায্য করে। সাহায্য করে যে, সে helpful।",
+            "math": "helpful"
+          },
+          {
+            "text": "ছাঁচে বসাই: My friend … is …",
+            "math": "My friend Hasan is helpful."
+          },
+          {
+            "text": "এবার উদাহরণ। Hasan ছেলে, তাই He, আর help-এর সাথে -s।",
+            "math": "He helps me carry my bag."
+          }
+        ],
+        "answer": "My friend Hasan is helpful. He helps me carry my bag.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Priya সবসময় please আর thank you বলে, কখনো কারো কথার মাঝে কথা বলে না। Priya-কে নিয়ে দুটি বাক্য লেখো।",
+        "steps": [
+          {
+            "text": "please আর thank you বলা, অন্যের কথা শোনা, এগুলো ভদ্রতার লক্ষণ। ভদ্র মানে polite।",
+            "math": "polite"
+          },
+          {
+            "text": "ছাঁচে বসাই।",
+            "math": "My friend Priya is polite."
+          },
+          {
+            "text": "Priya মেয়ে, তাই She, আর say-এর সাথে -s।",
+            "math": "She always says please and thank you."
+          }
+        ],
+        "answer": "My friend Priya is polite. She always says please and thank you.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু গুণের শব্দের শুরুতে un বা dis জুড়লে উল্টো মানে হয়:\nkind → unkind (নির্দয়, অন্যকে কষ্ট দেয় এমন)\nhonest → dishonest (অসৎ)\npolite-এর বিপরীত হলো rude (অভদ্র)।\nএই উল্টো শব্দগুলো চিনে রাখা দরকার, তবে বন্ধুকে এসব বলে ডাকব না। কেউ ভুল করলে নরম করে বলি: That was unkind. মানে কাজটা ঠিক হয়নি, মানুষটা খারাপ নয়। সবাই ভুল করে, আবার শিখেও নেয়।\nআর বন্ধুর ভালো গুণ দেখলে তাকে বলেই ফেলো: You are so kind!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "polite-এর বিপরীত লিখতে গিয়ে কেউ লিখল: unpolite",
+        "why": "ইংরেজিতে unpolite বলে কোনো শব্দ নেই। সব শব্দের আগে un বসিয়ে উল্টো মানে হয় না।",
+        "fix": "polite-এর বিপরীত হলো rude। (impolite শব্দটিও ঠিক।) যেমন: Shouting at people is rude.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Tisha রোজ টিফিন ভাগ করে দেয় সেই বন্ধুদের, যারা টিফিন আনতে ভুলে যায়। Tisha-কে কোন শব্দে বোঝাবে? My friend Tisha is ___.",
+            "options": [
+              {
+                "text": "rude",
+                "correct": false,
+                "feedback": "rude মানে অভদ্র। Tisha তো সবার সাথে খাবার ভাগ করে, এটা ভালো কাজ।"
+              },
+              {
+                "text": "kind",
+                "correct": true,
+                "feedback": "ঠিক! Tisha অন্যের কথা ভাবে আর ভাগ করে খায়। সে kind, মানে দয়ালু।"
+              },
+              {
+                "text": "brave",
+                "correct": false,
+                "feedback": "brave মানে সাহসী। খাবার ভাগ করা দয়ার কাজ, সাহসের নয়।"
+              }
+            ],
+            "explain": "যে অন্যের কথা ভাবে আর ভাগ করে, সে kind।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Joy মেঝেতে একটি কলম পেয়ে Ms Dola-কে দিয়ে দিল, নিজের কাছে রাখল না। ফাঁকা ঘরে কোনটি বসবে? My friend Joy is ___.",
+            "options": [
+              {
+                "text": "funny",
+                "correct": false,
+                "feedback": "funny মানে যে হাসায়। Joy এখানে কাউকে হাসায়নি, অন্যের জিনিস ফেরত দিয়েছে।"
+              },
+              {
+                "text": "unkind",
+                "correct": false,
+                "feedback": "unkind মানে নির্দয়। Joy তো একটি ভালো কাজ করেছে।"
+              },
+              {
+                "text": "honest",
+                "correct": true,
+                "feedback": "ঠিক! Joy অন্যের জিনিস নিজের কাছে রাখেনি। সে honest, মানে সৎ।"
+              }
+            ],
+            "explain": "যে মিথ্যা বলে না আর অন্যের জিনিস নেয় না, সে honest।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "polite শব্দটির বিপরীত (opposite) কোনটি?",
+            "options": [
+              {
+                "text": "rude",
+                "correct": true,
+                "feedback": "ঠিক! polite মানে ভদ্র, rude মানে অভদ্র।"
+              },
+              {
+                "text": "kind",
+                "correct": false,
+                "feedback": "kind মানে দয়ালু। এটি polite-এর বিপরীত নয়, বরং দুটোই ভালো গুণ।"
+              },
+              {
+                "text": "honest",
+                "correct": false,
+                "feedback": "honest মানে সৎ। এটিও একটি ভালো গুণ, polite-এর বিপরীত নয়।"
+              }
+            ],
+            "explain": "polite-এর বিপরীত rude। মনে রাখো, unpolite বলে কোনো শব্দ নেই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu-র কৌতুক শুনে পুরো ক্লাস হাসে। ফাঁকা ঘরে কোনটি বসবে? Dipu is ___. His jokes make us laugh.",
+            "options": [
+              {
+                "text": "brave",
+                "correct": false,
+                "feedback": "brave মানে সাহসী। কিন্তু Dipu-র কৌতুক তো সবাইকে হাসায়।"
+              },
+              {
+                "text": "dishonest",
+                "correct": false,
+                "feedback": "dishonest মানে অসৎ। কৌতুক বলা অসততা নয়।"
+              },
+              {
+                "text": "funny",
+                "correct": true,
+                "feedback": "ঠিক! যে সবাইকে হাসাতে পারে, সে funny।"
+              }
+            ],
+            "explain": "funny মানে মজার। যে সবাইকে হাসাতে পারে, তাকে funny বলি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বন্ধু Shapla অঙ্কে তোমাকে সাহায্য করে। Shapla-কে নিয়ে কোন দুটি বাক্য ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "My friend Shapla is helpful. She help me with maths.",
+                "correct": false,
+                "feedback": "প্রথম বাক্য ঠিক আছে। কিন্তু Shapla-র কথা বলতে She-এর পরে help-এর সাথে -s লাগবে।"
+              },
+              {
+                "text": "My friend Shapla is helpful. She helps me with maths.",
+                "correct": true,
+                "feedback": "ঠিক! Shapla helpful, আর She-এর পরে helps।"
+              },
+              {
+                "text": "My friend Shapla helpful. She helps me with maths.",
+                "correct": false,
+                "feedback": "প্রথম বাক্যে is বাদ পড়েছে। বলতে হবে Shapla is helpful।"
+              }
+            ],
+            "explain": "গুণ বলতে My friend … is …, আর He বা She-এর পরে কাজের শব্দে -s: She helps."
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "বন্ধুর গুণ: kind, helpful, honest, friendly, polite, brave, funny, smart।",
+          "ছাঁচ: My friend Keya is kind. She always shares her pencils.",
+          "বিপরীত শব্দ: kind আর unkind, honest আর dishonest, polite আর rude।",
+          "কেউ ভুল করলে নরম করে বলি That was unkind., বন্ধুকে খারাপ নামে ডাকি না।"
+        ]
+      }
+    }
+  ]
+}

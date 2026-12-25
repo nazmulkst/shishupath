@@ -1,0 +1,182 @@
+{
+  "title": "Naming Words: Nouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "noun কী, তা বলতে পারব।",
+          "মানুষ, প্রাণী, জায়গা আর জিনিসের নাম চিনে বাক্য থেকে noun খুঁজে বের করতে পারব।",
+          "কোনো নির্দিষ্ট মানুষ বা জায়গার নাম বড় হাতের অক্ষরে শুরু করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Toma lives in Khulna with her parents. She has a white cat called Moti. Every morning, Moti sits by the window and watches the birds. Toma puts her books and a pencil in her bag. Then she walks to school with her friend Lima. In the classroom, Ms Dola has a big map of Bangladesh on the wall. Toma likes the map very much."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে শব্দ কোনো কিছুর নাম বোঝায়, তাকে বলে noun (নাম শব্দ)। noun হতে পারে চার রকম নাম:\nমানুষের নাম: Tisha, Toma, Ms Dola, teacher, friend।\nপ্রাণীর নাম: cat, bird, cow।\nজায়গার নাম: school, Sylhet, Khulna, Bangladesh।\nজিনিসের নাম: book, pencil, bag, map।\nকোনো নির্দিষ্ট মানুষ বা জায়গার নাম সবসময় বড় হাতের অক্ষরে শুরু হয়: Tisha, Sylhet। কিন্তু সাধারণ নাম ছোট হাতের অক্ষরে: cat, school, book।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "এই বাক্যের noun-গুলো খুঁজে বের করো: Joy feeds the cow in the field.",
+        "steps": [
+          {
+            "text": "কে কাজটি করছে? একজন মানুষ, Joy। এটি মানুষের নাম।",
+            "math": "Joy"
+          },
+          {
+            "text": "Joy কাকে খাওয়াচ্ছে? একটি প্রাণী, cow।",
+            "math": "Joy, cow"
+          },
+          {
+            "text": "কোথায়? field, মানে মাঠ। এটি জায়গার নাম। feeds হলো কাজ, তাই এটি noun নয়।",
+            "math": "Joy, cow, field"
+          }
+        ],
+        "answer": "Joy, cow, field",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Bithi reads a book. বাক্যটি দেখে কেউ বলল: reads একটি noun।",
+        "why": "reads কোনো কিছুর নাম নয়। এটি একটি কাজ, মানে পড়া। কাজ বোঝানো শব্দ noun নয়।",
+        "fix": "নাম খোঁজো: Bithi (মানুষ) আর book (জিনিস)। এই বাক্যের noun দুটি হলো Bithi আর book।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই তিনটি শব্দের মধ্যে কোনটি noun: quickly, Sylhet না run?",
+            "options": [
+              {
+                "text": "quickly",
+                "correct": false,
+                "feedback": "quickly মানে তাড়াতাড়ি। এটি কাজটি কেমন করে হয়, তা বলে, কারো নাম নয়।"
+              },
+              {
+                "text": "Sylhet",
+                "correct": true,
+                "feedback": "ঠিক! Sylhet একটি জায়গার নাম, তাই noun। নাম বলে বড় হাতের S।"
+              },
+              {
+                "text": "run",
+                "correct": false,
+                "feedback": "run মানে দৌড়ানো। এটি একটি কাজ, কোনো কিছুর নাম নয়।"
+              }
+            ],
+            "explain": "মানুষ, প্রাণী, জায়গা বা জিনিসের নামই noun। Sylhet একটি জায়গার নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha has a red ball. এই বাক্যের noun কোনগুলো?",
+            "options": [
+              {
+                "text": "Tisha, red, ball",
+                "correct": false,
+                "feedback": "red একটি রং, এটি বলে বলটি কেমন। red কোনো কিছুর নাম নয়।"
+              },
+              {
+                "text": "has, red",
+                "correct": false,
+                "feedback": "has মানে আছে, আর red একটি রং। দুটোর কোনোটিই কারো নাম নয়।"
+              },
+              {
+                "text": "Tisha, ball",
+                "correct": true,
+                "feedback": "ঠিক! Tisha একজন মানুষের নাম, ball একটি জিনিসের নাম।"
+              }
+            ],
+            "explain": "Tisha (মানুষ) আর ball (জিনিস) হলো noun। has কাজ, red রং।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি noun আছে? Hasan and his sister go to the market by boat.",
+            "answer": "4",
+            "hint": "মানুষ, প্রাণী, জায়গা আর জিনিসের নাম একটি একটি করে খোঁজো।",
+            "explain": "noun চারটি: Hasan (মানুষ), sister (মানুষ), market (জায়গা), boat (জিনিস)। his আর go noun নয়।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি noun বাদ পড়েছে। sister-ও একজন মানুষকে বোঝায়, এটিও noun।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত his বা go-কেও গুনেছ। his নামের বদলে বসেছে, আর go একটি কাজ।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "The parrot sits on the roof. এই বাক্যে কোন noun-টি একটি প্রাণীর নাম?",
+            "options": [
+              {
+                "text": "roof",
+                "correct": false,
+                "feedback": "roof মানে ছাদ। এটি noun ঠিকই, কিন্তু জায়গা বা জিনিসের নাম, প্রাণীর নয়।"
+              },
+              {
+                "text": "parrot",
+                "correct": true,
+                "feedback": "ঠিক! parrot মানে টিয়া পাখি, একটি প্রাণী।"
+              },
+              {
+                "text": "sits",
+                "correct": false,
+                "feedback": "sits মানে বসে। এটি একটি কাজ, তাই noun-ই নয়।"
+              }
+            ],
+            "explain": "এই বাক্যে noun দুটি: parrot (প্রাণী) আর roof (জিনিস বা জায়গা)।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik থাকে Dhaka শহরে। কোন বাক্যে দুটি নামই বড় হাতের অক্ষরে ঠিকভাবে শুরু হয়েছে?",
+            "options": [
+              {
+                "text": "anik lives in dhaka.",
+                "correct": false,
+                "feedback": "Anik একজন মানুষের নাম, Dhaka একটি শহরের নাম। দুটোই বড় হাতের অক্ষরে শুরু হবে।"
+              },
+              {
+                "text": "Anik lives in dhaka.",
+                "correct": false,
+                "feedback": "Anik ঠিক আছে, কিন্তু Dhaka-ও একটি নির্দিষ্ট জায়গার নাম। বড় হাতের D লাগবে।"
+              },
+              {
+                "text": "Anik lives in Dhaka.",
+                "correct": true,
+                "feedback": "ঠিক! মানুষের নাম Anik আর শহরের নাম Dhaka, দুটোই বড় হাতের অক্ষরে।"
+              }
+            ],
+            "explain": "নির্দিষ্ট মানুষ বা জায়গার নাম সবসময় বড় হাতের অক্ষরে শুরু হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "noun হলো নাম শব্দ: মানুষ, প্রাণী, জায়গা বা জিনিসের নাম।",
+          "উদাহরণ: Tisha, cat, school, Sylhet, book।",
+          "কাজ বোঝানো শব্দ, যেমন reads বা run, noun নয়।",
+          "নির্দিষ্ট মানুষ বা জায়গার নাম বড় হাতের অক্ষরে শুরু: Anik, Dhaka।"
+        ]
+      }
+    }
+  ]
+}

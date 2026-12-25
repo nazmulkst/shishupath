@@ -28,6 +28,12 @@ class EnglishLessonFilesTest extends TestCase
         'enjoying-annual-sports' => ['sports-day-plans', 'short-forms', 'good-luck'],
         'the-little-doctor' => ['a-little-doctor', 'a-an-the', 'step-by-step', 'can-and-could'],
         'sounds-and-numbers' => ['two-beat-words', 'numbers-to-1000', 'number-words', 'ordinal-numbers'],
+        'telling-the-time' => ['what-time-is-it', 'am-and-pm', 'my-day'],
+        'my-family' => ['our-family', 'nouns', 'pronouns'],
+        'gardening' => ['our-garden', 'one-and-many', 'opposite-words', 'simple-past'],
+        'a-letter-to-a-friend' => ['parts-of-a-letter', 'writing-a-letter', 'addressing-an-envelope'],
+        'a-holiday-trip' => ['our-trip', 'present-perfect', 'planning-a-trip'],
+        'making-friends' => ['a-new-friend', 'making-plans', 'a-good-friend'],
     ];
 
     /**
@@ -36,6 +42,11 @@ class EnglishLessonFilesTest extends TestCase
     private const BOOK_NAMES = [
         'Fariha', 'Shuvo', 'Razib', 'Ripa', 'Rahat', 'Aliya', 'Nasima', 'Riad', 'Rahim', 'Salma',
         'Safipur', 'Chandpur', 'Azimia', 'Hemayetpur', 'Fulbaria', 'Kaladeba', 'Kapasia',
+        // Units 7 to 13.
+        'Mitu', 'Jerin', 'Rita', 'Rakib', 'Nasrin', 'Amir', 'Razia', 'Sumi', 'Nikhil', 'Mahmud', 'Rina',
+        'Taslima', 'Monir', 'Mamun', 'Hasib', 'Malek', 'Tarek', 'Rubel', 'Rajib', 'Biplob', 'Anika',
+        'Parvin', 'Nipa', 'Joseph', 'Taposi',
+        'Kazipara', 'Savar', 'Buriganga', 'Aftabnagar', 'Badda', 'Garjantali', 'Ramgarh', 'Khagrachari', 'Lalbagh',
     ];
 
     /**

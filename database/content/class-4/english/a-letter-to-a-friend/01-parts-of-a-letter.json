@@ -1,0 +1,195 @@
+{
+  "title": "Parts of a Letter",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি ব্যক্তিগত চিঠি (personal letter) পড়ে বুঝতে পারব।",
+          "চিঠির পাঁচটি অংশ চিনতে পারব: ঠিকানা ও তারিখ, salutation, body, closing আর নাম।",
+          "কোন অংশ চিঠির কোথায় বসে, বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "House 7, Road 3, Shapla Para\nSylhet\n12 March 2027\nDear Priya,\nI hope you are well. I am writing to tell you about our new kitten. Her name is Tuni. She is white with a black tail. She drinks milk from a small blue bowl. At night, she sleeps in a box under my bed. Every evening, I play with her with a ball of paper. My little brother loves her too.\nPlease come to Sylhet in the winter holiday. You can play with Tuni. Please write back soon.\nYour friend,\nNila"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Nila থাকে Sylhet-এ। তার বন্ধু Priya থাকে অন্য শহরে। তাই Nila তাকে একটি চিঠি (letter) লিখেছে। চিঠির খবর: তাদের বাড়িতে নতুন একটি বিড়ালছানা (kitten) এসেছে, নাম Tuni।\nনতুন শব্দ: kitten মানে বিড়ালছানা। tail মানে লেজ। bowl মানে বাটি। write back মানে চিঠির উত্তর লেখা।\nএবার চিঠির অংশগুলো দেখি। প্রতিটি অংশ চিঠিতে নিজের লাইনে বসেছে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "১. ঠিকানা আর তারিখ: যে চিঠি লিখছে, তার নিজের ঠিকানা (address) আর তারিখ (date) বসে কাগজের একদম উপরে, ডানদিকে। Nila-র চিঠিতে: House 7, Road 3, Shapla Para, Sylhet, তার নিচে 12 March 2027।\n২. salutation: এটি সম্বোধন, মানে যাকে লিখছি তাকে ডাকা। বসে বামদিকে, তারিখের নিচে: Dear Priya, শেষে একটি comma (,) থাকে।\n৩. body: এটি চিঠির মূল অংশ। এখানে আমরা খবর আর কথাগুলো লিখি।\n৪. closing: চিঠি শেষ করার কথা, যেমন Your friend, বা With love, বা Best wishes, এর শেষেও comma থাকে।\n৫. নাম: closing-এর ঠিক নিচের লাইনে যে লিখছে তার নাম: Nila।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Arif থাকে Khulna-য়। সে বন্ধু Sumon-কে চিঠি লিখবে। তারিখ ৫ এপ্রিল ২০২৭। চিঠির উপরের অংশটি সাজিয়ে লেখো।",
+        "steps": [
+          {
+            "text": "প্রথমে ডানদিকে উপরে Arif-এর নিজের ঠিকানা লিখি। যে লিখছে, তার ঠিকানা।",
+            "math": "House 12, Kadam Road, Khulna"
+          },
+          {
+            "text": "ঠিকানার ঠিক নিচে, ডানদিকেই তারিখ লিখি।",
+            "math": "5 April 2027"
+          },
+          {
+            "text": "এবার বামদিকে salutation লিখি। Dear, তারপর বন্ধুর নাম, শেষে comma।",
+            "math": "Dear Sumon,"
+          }
+        ],
+        "answer": "উপরে ডানদিকে House 12, Kadam Road, Khulna, তার নিচে 5 April 2027, তারপর বামদিকে Dear Sumon,",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ চিঠি শুরু করল Dear Sumon লিখে, আর শেষ করল এক লাইনে Your friend Arif লিখে।",
+        "why": "salutation আর closing দুটোর শেষেই comma বসে। আর closing ও নাম আলাদা দুই লাইনে বসে। এক লাইনে লিখলে মনে হয় Arif নামের কোনো বন্ধুর কথা বলা হচ্ছে।",
+        "fix": "লেখো Dear Sumon, তারপর চিঠির শেষে এক লাইনে Your friend, আর তার নিচের লাইনে Arif।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Nila-র চিঠিতে 12 March 2027 কোথায় লেখা হয়েছে?",
+            "options": [
+              {
+                "text": "উপরে ডানদিকে, ঠিকানার নিচে",
+                "correct": true,
+                "feedback": "ঠিক! লেখকের ঠিকানা আর তারিখ দুটোই বসে উপরে ডানদিকে। তারিখ থাকে ঠিকানার নিচে।"
+              },
+              {
+                "text": "Your friend, লাইনের নিচে",
+                "correct": false,
+                "feedback": "Your friend, লাইনের নিচে থাকে লেখকের নাম, Nila। তারিখ বসে চিঠির একদম উপরে।"
+              },
+              {
+                "text": "Dear Priya, লাইনের ঠিক পরে",
+                "correct": false,
+                "feedback": "Dear Priya, লাইনের পরে শুরু হয় body। তারিখ বসে salutation-এর আগে, উপরে ডানদিকে।"
+              }
+            ],
+            "explain": "চিঠিতে লেখকের ঠিকানা আর তারিখ বসে একদম উপরে ডানদিকে। তারিখ লেখা হয় ঠিকানার নিচে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila-র চিঠিতে salutation (সম্বোধন) কোন লাইনটি?",
+            "options": [
+              {
+                "text": "Your friend,",
+                "correct": false,
+                "feedback": "Your friend, দিয়ে Nila চিঠি শেষ করেছে। এটি closing। salutation থাকে চিঠির শুরুতে।"
+              },
+              {
+                "text": "Please write back soon.",
+                "correct": false,
+                "feedback": "এটি body-র শেষ বাক্য। salutation হলো যাকে লিখছি, তাকে ডাকার লাইন।"
+              },
+              {
+                "text": "Dear Priya,",
+                "correct": true,
+                "feedback": "ঠিক! Dear Priya, দিয়ে Nila বন্ধুকে ডেকেছে। এটিই salutation।"
+              }
+            ],
+            "explain": "salutation হলো চিঠির শুরুতে Dear দিয়ে কাউকে ডাকা, যেমন Dear Priya, শেষে comma বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila-র চিঠির body থেকে উত্তর খোঁজো: Where does Tuni sleep at night?",
+            "options": [
+              {
+                "text": "She sleeps in a small blue bowl.",
+                "correct": false,
+                "feedback": "ছোট নীল বাটিতে Tuni দুধ খায়, ঘুমায় না। চিঠিতে At night লেখা বাক্যটি খোঁজো।"
+              },
+              {
+                "text": "She sleeps in a box under Nila's bed.",
+                "correct": true,
+                "feedback": "ঠিক! চিঠিতে আছে: At night, she sleeps in a box under my bed."
+              },
+              {
+                "text": "She sleeps in Priya's house.",
+                "correct": false,
+                "feedback": "Priya থাকে অন্য শহরে, আর Tuni তো Nila-দের বিড়ালছানা। চিঠিতে At night লেখা বাক্যটি দেখো।"
+              }
+            ],
+            "explain": "চিঠির body-তে আছে: At night, she sleeps in a box under my bed. my মানে এখানে Nila-র।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "চিঠির একদম শেষ লাইনে কী লেখা হয়? Nila-র চিঠি দেখে বলো।",
+            "options": [
+              {
+                "text": "যে চিঠি পাবে, তার নাম",
+                "correct": false,
+                "feedback": "যে চিঠি পাবে, তার নাম থাকে শুরুতে, salutation-এ: Dear Priya, শেষ লাইনে থাকে লেখকের নাম।"
+              },
+              {
+                "text": "তারিখ",
+                "correct": false,
+                "feedback": "তারিখ বসে একদম উপরে ডানদিকে, ঠিকানার নিচে। শেষ লাইনে নয়।"
+              },
+              {
+                "text": "যে চিঠি লিখছে, তার নাম",
+                "correct": true,
+                "feedback": "ঠিক! closing Your friend, এর নিচে শেষ লাইনে Nila নিজের নাম লিখেছে।"
+              }
+            ],
+            "explain": "চিঠির শেষে প্রথমে closing, যেমন Your friend, তার নিচের শেষ লাইনে লেখকের নিজের নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma চিঠি লিখবে। চিঠির অংশগুলোর কোন ক্রমটি উপর থেকে নিচে ঠিক?",
+            "options": [
+              {
+                "text": "ঠিকানা ও তারিখ, salutation, body, closing, নাম",
+                "correct": true,
+                "feedback": "ঠিক! উপরে ঠিকানা ও তারিখ, তারপর Dear ..., তারপর মূল কথা, শেষে closing আর নাম।"
+              },
+              {
+                "text": "salutation, ঠিকানা ও তারিখ, body, নাম, closing",
+                "correct": false,
+                "feedback": "ঠিকানা ও তারিখ বসে Dear ...-এর আগে, একদম উপরে। আর নাম বসে closing-এর নিচে।"
+              },
+              {
+                "text": "নাম, salutation, body, closing, ঠিকানা ও তারিখ",
+                "correct": false,
+                "feedback": "লেখকের নাম বসে একদম শেষে, আর ঠিকানা ও তারিখ বসে একদম উপরে। এখানে দুটো উল্টে গেছে।"
+              }
+            ],
+            "explain": "চিঠির ক্রম: ঠিকানা ও তারিখ (উপরে ডানদিকে), salutation, body, closing, লেখকের নাম।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "লেখকের ঠিকানা আর তারিখ বসে উপরে ডানদিকে।",
+          "salutation দিয়ে বন্ধুকে ডাকি: Dear Priya,",
+          "body-তে থাকে চিঠির মূল খবর আর কথা।",
+          "closing দিয়ে শেষ করি: Your friend, বা With love, বা Best wishes,",
+          "closing-এর নিচের লাইনে লিখি নিজের নাম।"
+        ]
+      }
+    }
+  ]
+}

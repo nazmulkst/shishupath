@@ -1,0 +1,176 @@
+{
+  "title": "Addressing an Envelope",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "খামের (envelope) কোথায় কার ঠিকানা বসে, বলতে পারব।",
+          "ঠিকানার লাইনগুলো ঠিক ক্রমে সাজিয়ে লিখতে পারব।",
+          "খামের কোথায় stamp লাগাতে হয়, জানব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Bithi: Ma, my letter to Toma is ready. What do I do now?\nMa: Fold it and put it in an envelope. Then write Toma's address in the middle.\nBithi: Do I write my address too?\nMa: Yes. Write it at the top left, after the word From.\nBithi: Where does the stamp go?\nMa: At the top right corner. We can buy a stamp at the post office.\nBithi: Then the postman takes it to Toma's house!\nMa: That's right. So write the address clearly."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "চিঠি লেখা শেষ হলে সেটি খামে (envelope) ভরে পাঠাই। খামের উপর তিনটি জিনিস থাকে।\n১. মাঝখানে: যে চিঠি পাবে (receiver), তার নাম আর ঠিকানা। এর আগে লিখি To।\n২. উপরে বামদিকে, বা খামের পেছনে: যে চিঠি পাঠাচ্ছে (sender), তার ঠিকানা। এর আগে লিখি From। চিঠি কোনো কারণে না পৌঁছালে এই ঠিকানায় ফেরত আসে।\n৩. উপরে ডানদিকের কোণে: stamp (ডাকটিকিট)। এটি post office থেকে কিনতে হয়।\nনতুন শব্দ: fold মানে ভাঁজ করা। postman মানে ডাকপিয়ন। clearly মানে পরিষ্কার করে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "ঠিকানার লাইনগুলো ছোট থেকে বড় ক্রমে লিখি। প্রতিটি নিজের লাইনে।\nপ্রথম লাইন: মানুষটির নাম।\nদ্বিতীয় লাইন: বাড়ি আর রাস্তা, অথবা গ্রামের নাম।\nতৃতীয় লাইন: post office বা এলাকার নাম।\nচতুর্থ লাইন: জেলা (district)। postcode জানা থাকলে জেলার পরে লিখি।\nগ্রামের একটি বানানো ঠিকানা দেখো: Toma Sarker, Village: Shimultoli, Post Office: Shimultoli Bazar, District: Sylhet।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Hasan বন্ধু Anik-কে চিঠি পাঠাবে। Anik-এর ঠিকানার টুকরোগুলো এলোমেলো: Khulna, Anik Das, Notun Para, House 9, Road 2। খামের মাঝখানের ঠিকানাটি ক্রমে সাজাও।",
+        "steps": [
+          {
+            "text": "To লিখে প্রথম লাইনে যে চিঠি পাবে, তার নাম।",
+            "math": "Anik Das"
+          },
+          {
+            "text": "দ্বিতীয় লাইনে বাড়ি আর রাস্তা।",
+            "math": "House 9, Road 2"
+          },
+          {
+            "text": "তৃতীয় লাইনে এলাকার নাম।",
+            "math": "Notun Para"
+          },
+          {
+            "text": "শেষ লাইনে জেলা। postcode জানলে পাশে লিখি।",
+            "math": "Khulna 9100"
+          }
+        ],
+        "answer": "Anik Das, House 9, Road 2, Notun Para, Khulna 9100",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Joy খামের মাঝখানে To-এর পরে নিজের ঠিকানা লিখল, আর উপরে বামদিকে From-এর পরে বন্ধুর ঠিকানা লিখল।",
+        "why": "ডাকপিয়ন খামের মাঝখানের ঠিকানাতেই চিঠি নিয়ে যান। দুটো ঠিকানা উল্টে গেলে চিঠিটা বন্ধুর কাছে না গিয়ে Joy-এর নিজের বাড়িতেই ফিরে আসবে।",
+        "fix": "মাঝখানে To-এর পরে লেখো যে চিঠি পাবে, সেই বন্ধুর ঠিকানা। উপরে বামদিকে From-এর পরে লেখো নিজের ঠিকানা।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Bithi খামে stamp (ডাকটিকিট) লাগাবে। খামের কোথায় লাগাবে?",
+            "options": [
+              {
+                "text": "খামের মাঝখানে",
+                "correct": false,
+                "feedback": "খামের মাঝখানে থাকে Toma-র নাম আর ঠিকানা। stamp সেখানে লাগালে ঠিকানা ঢেকে যাবে।"
+              },
+              {
+                "text": "উপরে ডানদিকের কোণে",
+                "correct": true,
+                "feedback": "ঠিক! Ma যেমন বলেছেন, stamp বসে উপরে ডানদিকের কোণে।"
+              },
+              {
+                "text": "নিচে বামদিকের কোণে",
+                "correct": false,
+                "feedback": "Ma বলেছেন: At the top right corner. মানে উপরে ডানদিকে, নিচে বামদিকে নয়।"
+              }
+            ],
+            "explain": "খামে stamp লাগাই উপরে ডানদিকের কোণে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon খামে Moni-র ঠিকানা লিখছে। কোন লাইনটি সবার আগে আসবে? (Moni Roy, Sylhet, Road 5, Kashful Para)",
+            "options": [
+              {
+                "text": "Sylhet",
+                "correct": false,
+                "feedback": "Sylhet জেলার নাম। জেলা বসে ঠিকানার শেষ লাইনে।"
+              },
+              {
+                "text": "Road 5, Kashful Para",
+                "correct": false,
+                "feedback": "রাস্তা আর এলাকা বসে নামের পরে। সবার আগে কী লিখতে হয়, ভাবো।"
+              },
+              {
+                "text": "Moni Roy",
+                "correct": true,
+                "feedback": "ঠিক! ঠিকানার প্রথম লাইনে থাকে যে চিঠি পাবে, তার নাম: Moni Roy।"
+              }
+            ],
+            "explain": "ঠিকানার ক্রম: নাম, বাড়ি ও রাস্তা বা গ্রাম, post office বা এলাকা, জেলা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik বন্ধু Dipu-কে চিঠি পাঠাচ্ছে। খামে From-এর পরে কার ঠিকানা লিখবে?",
+            "options": [
+              {
+                "text": "Anik-এর নিজের ঠিকানা",
+                "correct": true,
+                "feedback": "ঠিক! From মানে কার কাছ থেকে। চিঠি পাঠাচ্ছে Anik, তাই From-এর পরে Anik-এর ঠিকানা।"
+              },
+              {
+                "text": "Dipu-র ঠিকানা",
+                "correct": false,
+                "feedback": "Dipu চিঠি পাবে। তার ঠিকানা বসে মাঝখানে, To-এর পরে।"
+              },
+              {
+                "text": "post office-এর ঠিকানা",
+                "correct": false,
+                "feedback": "post office চিঠি পৌঁছে দেয় মাত্র। From-এর পরে লিখি যে পাঠাচ্ছে, তার ঠিকানা।"
+              }
+            ],
+            "explain": "From-এর পরে প্রেরকের (sender) ঠিকানা, To-এর পরে প্রাপকের (receiver) ঠিকানা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গ্রামের ঠিকানায় Priya Paul-এর জন্য কোন ক্রমটি ঠিক? (Village: Bokultoli, Post Office: Haripur, District: Khulna)",
+            "options": [
+              {
+                "text": "District: Khulna, Post Office: Haripur, Village: Bokultoli, Priya Paul",
+                "correct": false,
+                "feedback": "এখানে পুরো ক্রমটি উল্টো। নাম থাকে সবার আগে, জেলা থাকে সবার শেষে।"
+              },
+              {
+                "text": "Priya Paul, Post Office: Haripur, Village: Bokultoli, District: Khulna",
+                "correct": false,
+                "feedback": "নাম আর জেলা ঠিক জায়গায় আছে। কিন্তু গ্রাম ছোট জায়গা, তাই সেটি post office-এর আগে বসে।"
+              },
+              {
+                "text": "Priya Paul, Village: Bokultoli, Post Office: Haripur, District: Khulna",
+                "correct": true,
+                "feedback": "ঠিক! নাম, তারপর গ্রাম, তারপর post office, শেষে জেলা।"
+              }
+            ],
+            "explain": "ঠিকানা লিখি ছোট থেকে বড় ক্রমে: নাম, গ্রাম, post office, জেলা।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "খামের মাঝখানে To-এর পরে যে চিঠি পাবে, তার নাম আর ঠিকানা।",
+          "উপরে বামদিকে বা পেছনে From-এর পরে নিজের ঠিকানা।",
+          "উপরে ডানদিকের কোণে stamp।",
+          "ঠিকানার ক্রম: নাম, বাড়ি ও রাস্তা বা গ্রাম, post office বা এলাকা, জেলা, জানা থাকলে postcode।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Unit 9 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Keya-র ছাদের বাগানের লেখাটি মনে করো। কোন বাক্যটি লেখার সাথে মেলে না?",
+            "options": [
+              {
+                "text": "Keya watered the plants every morning.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে: Every morning, I watered the plants. তাই এটি মেলে।"
+              },
+              {
+                "text": "Tiny leaves came out after a month.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি মেলে না। লেখায় আছে after a week, এক মাস পরে নয়।"
+              },
+              {
+                "text": "Grandfather dug the soil with a spade.",
+                "correct": false,
+                "feedback": "এটিও লেখায় আছে: Grandfather dug the soil with a little spade. তাই এটি মেলে।"
+              }
+            ],
+            "explain": "লেখায় আছে After a week, tiny leaves came out. Last month কথাটি বাগান বানানোর সময়ের কথা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে সব plural ঠিক আছে? (bench, leaf, butterfly)",
+            "options": [
+              {
+                "text": "I saw two benchs, many leaves and three butterflies.",
+                "correct": false,
+                "feedback": "bench শেষ হয়েছে ch দিয়ে, তাই -s নয়, -es বসবে: benches।"
+              },
+              {
+                "text": "I saw two benches, many leafs and three butterflies.",
+                "correct": false,
+                "feedback": "leaf-এর শেষে f আছে। f বাদ দিয়ে -ves বসাও: leaves।"
+              },
+              {
+                "text": "I saw two benches, many leaves and three butterflys.",
+                "correct": false,
+                "feedback": "butterfly-র y-এর আগে l আছে। তাই y বাদ দিয়ে -ies: butterflies।"
+              },
+              {
+                "text": "I saw two benches, many leaves and three butterflies.",
+                "correct": true,
+                "feedback": "ঠিক! benches (-es), leaves (-ves) আর butterflies (-ies), তিনটিই ঠিক।"
+              }
+            ],
+            "explain": "ch-এর পরে -es, f বাদ দিয়ে -ves, আর আগে a, e, i, o, u ছাড়া অন্য অক্ষর থাকলে y বাদ দিয়ে -ies।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla ছাদের বাগানের জন্য দোকান থেকে মাটি আর বীজ কিনল। কোন বাক্যটি ঠিক? (soil, seed)",
+            "options": [
+              {
+                "text": "Shapla bought some soil and two packets of seeds.",
+                "correct": true,
+                "feedback": "ঠিক! soil গোনা যায় না, তাই some soil। বীজ গোনা যায়, তাই seeds।"
+              },
+              {
+                "text": "Shapla bought two soils and two packets of seeds.",
+                "correct": false,
+                "feedback": "soil গোনা যায় না, তাই two soils বলা যায় না। Shapla-র বাক্যে some soil বা a bag of soil বলো।"
+              },
+              {
+                "text": "Shapla bought some soils and two packets of seed.",
+                "correct": false,
+                "feedback": "soil-এর plural হয় না, আর দুই প্যাকেটে অনেক বীজ থাকে, তাই seeds। Shapla-র বাক্যে দুটো জায়গাই বদলাতে হবে।"
+              }
+            ],
+            "explain": "যা গোনা যায় না, যেমন soil, তার plural হয় না: some soil। যা গোনা যায়, যেমন seed, তার plural হয়: seeds।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu লিখল: The old bucket is behind the big tub. old, behind আর big-এর বদলে উল্টো শব্দ বসালে বাক্যটি কী হবে?",
+            "options": [
+              {
+                "text": "The young bucket is in front of the small tub.",
+                "correct": false,
+                "feedback": "young বসে মানুষ বা প্রাণীর বয়সের বেলায়। বালতি একটি জিনিস, তাই old-এর উল্টো এখানে অন্য শব্দ।"
+              },
+              {
+                "text": "The new bucket is behind the small tub.",
+                "correct": false,
+                "feedback": "old আর big বদলেছে, কিন্তু behind রয়ে গেছে। behind-এর উল্টো কী, মনে করো।"
+              },
+              {
+                "text": "The new bucket is in front of the small tub.",
+                "correct": true,
+                "feedback": "ঠিক! old → new, behind → in front of, big → small।"
+              },
+              {
+                "text": "The new bucket is in front of the tall tub.",
+                "correct": false,
+                "feedback": "big-এর উল্টো tall নয়। tall-এর উল্টো short, আর big-এর উল্টো অন্য শব্দ।"
+              }
+            ],
+            "explain": "জিনিসের বেলায় old-এর উল্টো new, behind-এর উল্টো in front of, big-এর উল্টো small।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গত শুক্রবার Sumon আর তার বোন বাগানে কাজ করেছিল। কোন লেখায় সব verb ঠিক past রূপে আছে? (make, come, eat)",
+            "options": [
+              {
+                "text": "Last Friday, Sumon maked a fence. His sister came out and helped him. Then they ate guavas.",
+                "correct": false,
+                "feedback": "make বিশেষ verb, এর past রূপে -ed বসে না। Sumon-এর বাক্যে maked-এর বদলে কী বসবে, মনে করো।"
+              },
+              {
+                "text": "Last Friday, Sumon made a fence. His sister came out and helped him. Then they ate guavas.",
+                "correct": true,
+                "feedback": "ঠিক! made, came, helped আর ate, সব কটি ঠিক past রূপে আছে।"
+              },
+              {
+                "text": "Last Friday, Sumon made a fence. His sister comes out and helped him. Then they eated guavas.",
+                "correct": false,
+                "feedback": "comes এখনকার রূপ, আর eat-এর past রূপে -ed বসে না। Sumon-এর লেখায় দুটো ভুল আছে।"
+              }
+            ],
+            "explain": "make → made, come → came, eat → ate। help সাধারণ verb, তাই help → helped।"
+          }
+        ]
+      }
+    }
+  ]
+}

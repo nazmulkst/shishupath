@@ -1,0 +1,127 @@
+{
+  "title": "Unit 8 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Rumi-র পরিবারের লেখাটি মনে করো। কোন বাক্যটি লেখার সাথে মেলে না?",
+            "options": [
+              {
+                "text": "Rumi's father is a teacher.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে: My father is a teacher. তাই এটি মেলে।"
+              },
+              {
+                "text": "Rumi's cousin is in Class Five.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি মেলে না। লেখায় আছে, Arif-ও Class Four-এ পড়ে।"
+              },
+              {
+                "text": "Rumi's uncle has a shop in the market.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে: My uncle has a shop in the market. তাই এটি মেলে।"
+              }
+            ],
+            "explain": "লেখায় আছে: Their son Arif is my cousin. He is in Class Four too. তাই Class Five কথাটি ভুল।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "My mother's sister's daughter is my ___. (খালার মেয়ে)",
+            "options": [
+              {
+                "text": "aunt",
+                "correct": false,
+                "feedback": "মায়ের বোন, মানে খালা নিজে aunt। কিন্তু এখানে খালার মেয়ের কথা।"
+              },
+              {
+                "text": "sister",
+                "correct": false,
+                "feedback": "English-এ sister মানে নিজের বোন। খালার মেয়ে নিজের বোন নয়।"
+              },
+              {
+                "text": "cousin",
+                "correct": true,
+                "feedback": "ঠিক! aunt বা uncle-এর ছেলেমেয়ে আমাদের cousin।"
+              }
+            ],
+            "explain": "মায়ের বোন aunt, আর aunt-এর মেয়ে বা ছেলে আমাদের cousin।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি noun আছে? Lima reads a story to her brother and the dog in the garden.",
+            "answer": "5",
+            "hint": "মানুষ, প্রাণী, জায়গা আর জিনিসের নাম আলাদা করে খোঁজো। কাজ আর her বাদ দাও।",
+            "explain": "noun পাঁচটি: Lima (মানুষ), story (জিনিস), brother (মানুষ), dog (প্রাণী), garden (জায়গা)।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "একটি noun বাদ পড়েছে। story-ও একটি জিনিসের নাম, brother-ও একজন মানুষ। আবার গোনো।"
+              },
+              {
+                "value": "6",
+                "feedback": "তুমি সম্ভবত reads বা her-কেও গুনেছ। reads একটি কাজ, আর her নামের বদলে বসে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "একই নাম বারবার না লিখে দ্বিতীয় বাক্যটি লেখো: Moni and Sumon visit Grandfather. Moni and Sumon help Grandfather in the garden.",
+            "options": [
+              {
+                "text": "Them help him in the garden.",
+                "correct": false,
+                "feedback": "him ঠিক আছে। কিন্তু Moni আর Sumon নিজেরাই কাজ করছে, তাই শুরুতে They, Them নয়।"
+              },
+              {
+                "text": "They help he in the garden.",
+                "correct": false,
+                "feedback": "They ঠিক আছে। কিন্তু help-এর পরে he হয় him।"
+              },
+              {
+                "text": "We help him in the garden.",
+                "correct": false,
+                "feedback": "We মানে আমরা। কিন্তু Moni আর Sumon-এর কথা অন্য কেউ বলছে, তাই They।"
+              },
+              {
+                "text": "They help him in the garden.",
+                "correct": true,
+                "feedback": "ঠিক! Moni আর Sumon = They, আর help-এর পরে Grandfather = him।"
+              }
+            ],
+            "explain": "অনেকজন নিজেরা কাজ করলে they। কাজের পরে একজন ছেলে বা পুরুষের জন্য him।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই চারটি বাক্যের মধ্যে কোনটিতে সব pronoun ঠিক জায়গায় বসেছে? (cricket, home, gift)",
+            "options": [
+              {
+                "text": "Him and I play cricket.",
+                "correct": false,
+                "feedback": "দুজনেই খেলছে, তাই বাক্যের শুরুতে Him নয়, He বসবে: He and I play cricket."
+              },
+              {
+                "text": "We invite them home.",
+                "correct": true,
+                "feedback": "ঠিক! শুরুতে We, আর invite-এর পরে them।"
+              },
+              {
+                "text": "They call we every day.",
+                "correct": false,
+                "feedback": "They ঠিক আছে। কিন্তু call-এর পরে we হয় us: They call us every day."
+              },
+              {
+                "text": "She thanks he for the gift.",
+                "correct": false,
+                "feedback": "She ঠিক আছে। কিন্তু thanks-এর পরে he হয় him: She thanks him for the gift."
+              }
+            ],
+            "explain": "বাক্যের শুরুতে I, he, she, we, they; কাজের পরে me, him, her, us, them।"
+          }
+        ]
+      }
+    }
+  ]
+}
