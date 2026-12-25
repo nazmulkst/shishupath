@@ -17,5 +17,6 @@ Route::prefix('class-{level}/{subject}')
     ->group(function (): void {
         Route::get('/', 'course')->name('course');
         Route::get('/{chapter}', 'chapter')->where('chapter', '[a-z0-9-]+')->name('chapter');
-        Route::get('/{chapter}/{lesson}', 'lesson')->where(['chapter' => '[a-z0-9-]+', 'lesson' => '[a-z0-9-]+'])->name('lesson');
+        // POST: a practice answer sent without the script (see PracticeState).
+        Route::match(['get', 'head', 'post'], '/{chapter}/{lesson}', 'lesson')->where(['chapter' => '[a-z0-9-]+', 'lesson' => '[a-z0-9-]+'])->name('lesson');
     });

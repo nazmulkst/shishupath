@@ -97,6 +97,17 @@ class LessonPageTest extends TestCase
         $this->assertStringContainsString('সমান সমান দল', $html);
         $this->assertSame(3, substr_count($html, '<audio controls preload="none"'));
         $this->assertMatchesRegularExpression('#<audio controls preload="none" src="http://[^"]+/audio/[0-9a-f]{64}\.mp3"#', $html);
-        $this->assertStringNotContainsString('<script', $html);
+    }
+
+    public function test_practice_questions_can_be_answered_with_or_without_the_script(): void
+    {
+        $html = (string) $this->get(self::LESSON)->assertOk()->getContent();
+
+        $this->assertStringContainsString(__('lesson.headings.practice'), $html);
+        $this->assertSame(3, substr_count($html, '<form method="post" action="'.url(self::LESSON).'#q-'));
+        $this->assertStringContainsString('inputmode="numeric" maxlength="12"', $html);
+        $this->assertSame(6, substr_count($html, 'type="radio" name="answer"'));
+        $this->assertStringContainsString('data-mistake="8"', $html);
+        $this->assertStringNotContainsString('name="_token"', $html);
     }
 }

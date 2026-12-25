@@ -28,7 +28,7 @@ class SecurityHeadersTest extends TestCase
         Vite::useHotFile(storage_path('framework/testing/no-vite-hot-file'));
     }
 
-    public function test_public_pages_block_every_script(): void
+    public function test_public_pages_run_only_our_own_scripts(): void
     {
         $this->seed(DatabaseSeeder::class);
 
@@ -36,7 +36,10 @@ class SecurityHeadersTest extends TestCase
             $response = $this->get($url)->assertOk();
 
             $response->assertHeader('Content-Security-Policy', StrictContentSecurityPolicy::POLICY);
-            $this->assertStringContainsString("script-src 'none'", $response->headers->get('Content-Security-Policy'));
+            $csp = (string) $response->headers->get('Content-Security-Policy');
+            $this->assertStringContainsString("script-src 'self';", $csp);
+            $this->assertStringNotContainsString("'unsafe-inline'", explode(';', explode('script-src', $csp)[1])[0]);
+            $this->assertStringNotContainsString("'unsafe-eval'", $csp);
             $this->assertStringContainsString("frame-ancestors 'none'", $response->headers->get('Content-Security-Policy'));
             $this->assertBasicHeaders($response);
         }
@@ -47,7 +50,24 @@ class SecurityHeadersTest extends TestCase
         $this->seed(DatabaseSeeder::class);
 
         foreach (self::PUBLIC_PAGES as $url) {
-            $this->assertStringNotContainsString('<script', $this->get($url)->getContent());
+            $html = (string) $this->get($url)->getContent();
+            preg_match_all('/<script\b[^>]*>/i', $html, $tags);
+
+            foreach ($tags[0] as $tag) {
+                // Only our own built module, never inline code.
+                $this->assertMatchesRegularExpression('#^<script type="module" src="'.preg_quote(url('/build/assets'), '#').'/practice-[A-Za-z0-9_-]+\.js"( data-navigate-track="reload")?>$#', $tag, $url);
+            }
+
+            $this->assertDoesNotMatchRegularExpression('/<script(?![^>]*\bsrc=)[^>]*>/i', $html, $url);
+        }
+    }
+
+    public function test_pages_without_practice_load_no_script(): void
+    {
+        $this->seed(DatabaseSeeder::class);
+
+        foreach (['/', '/class-4/math', '/class-4/math/multiplication'] as $url) {
+            $this->assertStringNotContainsString('<script', (string) $this->get($url)->getContent(), $url);
         }
     }
 

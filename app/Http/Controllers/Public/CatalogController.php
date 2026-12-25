@@ -5,6 +5,9 @@ namespace App\Http\Controllers\Public;
 use App\Http\Controllers\Controller;
 use App\Support\AudioSources;
 use App\Support\Catalog;
+use App\Support\PracticeState;
+use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\View\View;
 
 class CatalogController extends Controller
@@ -33,7 +36,7 @@ class CatalogController extends Controller
         ]);
     }
 
-    public function lesson(int $level, string $subject, string $chapter, string $lesson): View
+    public function lesson(Request $request, int $level, string $subject, string $chapter, string $lesson): Response
     {
         $course = $this->catalog->course($level, $subject);
         $chapter = $this->catalog->chapter($course, $chapter);
@@ -41,14 +44,24 @@ class CatalogController extends Controller
         $current = $this->catalog->liveLesson($chapter, $lesson);
         $index = $lessons->search(fn ($item): bool => $item->is($current));
 
-        return view('public.lesson', [
+        $blocks = $current->publishedVersion->blocks;
+
+        $response = response()->view('public.lesson', [
             'course' => $course,
             'chapter' => $chapter,
             'lesson' => $current,
             'version' => $current->publishedVersion,
-            'blocks' => AudioSources::attach($current->publishedVersion->blocks, preview: false),
+            'blocks' => AudioSources::attach($blocks, preview: false),
+            'practice' => PracticeState::make($request->url(), csrf: false, blocks: $blocks, request: $request),
             'previous' => $index > 0 ? $lessons[$index - 1] : null,
             'next' => $lessons[$index + 1] ?? null,
         ]);
+
+        // A checked answer is for this child only: never cache it.
+        if ($request->isMethod('post')) {
+            $response->headers->set('Cache-Control', 'no-store, private');
+        }
+
+        return $response;
     }
 }

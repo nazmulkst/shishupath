@@ -1,0 +1,60 @@
+{
+    "normalise": [
+        ["5", "5"],
+        ["৫", "5"],
+        ["১৫", "15"],
+        [" 15 ", "15"],
+        ["০১২", "12"],
+        ["১,২০০", "1200"],
+        ["1 200", "1200"],
+        ["2.50", "2.5"],
+        ["২.০", "2"],
+        ["০.৫", "0.5"],
+        ["0", "0"],
+        ["-5", null],
+        ["5a", null],
+        ["", null],
+        ["৫.", null],
+        [".5", null],
+        ["১/২", null],
+        ["পাঁচ", null]
+    ],
+    "check": [
+        {
+            "question": {"kind": "number", "answer": "15", "mistakes": [{"value": "8"}, {"value": "53"}]},
+            "cases": [
+                ["15", {"correct": true, "show": "right"}],
+                ["১৫", {"correct": true, "show": "right"}],
+                ["০১৫", {"correct": true, "show": "right"}],
+                ["৮", {"correct": false, "show": "mistake-0"}],
+                ["53", {"correct": false, "show": "mistake-1"}],
+                ["16", {"correct": false, "show": "hint"}],
+                ["15.5", {"correct": false, "show": "hint"}],
+                ["fifteen", {"correct": false, "show": "invalid"}],
+                ["", {"correct": false, "show": "invalid"}]
+            ]
+        },
+        {
+            "question": {"kind": "number", "answer": "2.5"},
+            "cases": [
+                ["২.৫০", {"correct": true, "show": "right"}],
+                ["2", {"correct": false, "show": "hint"}]
+            ]
+        },
+        {
+            "question": {"kind": "choice", "options": [{"correct": false}, {"correct": true}, {"correct": false}]},
+            "cases": [
+                ["1", {"correct": true, "show": "right"}],
+                ["0", {"correct": false, "show": "option-0"}],
+                ["2", {"correct": false, "show": "option-2"}],
+                ["3", null],
+                ["x", null],
+                ["", null]
+            ]
+        },
+        {
+            "question": {"kind": "essay"},
+            "cases": [["1", null]]
+        }
+    ]
+}

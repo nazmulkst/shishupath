@@ -16,8 +16,8 @@ class PublicCacheHeaders
     {
         $response = $next($request);
 
-        // Audio files set their own, longer caching.
-        if ($response->isSuccessful() && ! $response instanceof BinaryFileResponse) {
+        // Audio files set their own, longer caching; posted answers none.
+        if ($request->isMethodCacheable() && $response->isSuccessful() && ! $response instanceof BinaryFileResponse) {
             $response->headers->set('Cache-Control', 'public, max-age=300');
         }
 

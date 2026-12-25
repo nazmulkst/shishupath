@@ -43,7 +43,7 @@ class AdminPanelProvider extends PanelProvider
             ->multiFactorAuthenticationRequiredMiddlewareName(EnsureMfaForPublishers::class)
             ->defaultAvatarProvider(InitialsAvatarProvider::class)
             ->authenticatedRoutes(function (): void {
-                Route::get('lessons/{lesson}/preview', LessonPreviewController::class)
+                Route::match(['get', 'post'], 'lessons/{lesson}/preview', LessonPreviewController::class)
                     ->middleware(EnsureMfaForPublishers::class)
                     ->name('lessons.preview');
                 Route::get('media/{media}/audio', MediaAudioController::class)
