@@ -16,7 +16,7 @@ use Illuminate\Database\Seeder;
 /**
  * Sample Class 4 Math chapter "গুণ" (multiplication) with two lessons and a quiz.
  * All text is original to Shishupath. Needs CurriculumSeeder first.
- * Safe to run more than once.
+ * Safe to run more than once; lessons edited by staff are left alone.
  */
 class SampleMultiplicationChapterSeeder extends Seeder
 {
@@ -51,6 +51,12 @@ class SampleMultiplicationChapterSeeder extends Seeder
             ['chapter_id' => $chapter->id, 'slug' => $slug],
             ['kind' => $kind, 'title' => $title, 'position' => $position, 'status' => LessonStatus::Draft],
         );
+
+        // Never overwrite what a person has edited in the admin panel.
+        if ($lesson->updated_by !== null) {
+            return;
+        }
+
         $lesson->update(['title' => $title, 'position' => $position]);
 
         foreach ($blocks as $index => [$type, $content]) {
@@ -198,7 +204,8 @@ class SampleMultiplicationChapterSeeder extends Seeder
                         'name' => 'সংখ্যা ভেঙে',
                         'steps' => [
                             ['text' => '২৪ কে দশক আর একক অংশে ভাঙি।', 'math' => '২৪ = ২০ + ৪'],
-                            ['text' => 'প্রতিটি অংশকে ৩ দিয়ে গুণ করি।', 'math' => '২০ × ৩ = ৬০, ৪ × ৩ = ১২'],
+                            ['text' => 'দশকের অংশকে ৩ দিয়ে গুণ করি।', 'math' => '২০ × ৩ = ৬০'],
+                            ['text' => 'এককের অংশকেও ৩ দিয়ে গুণ করি।', 'math' => '৪ × ৩ = ১২'],
                             ['text' => 'দুটি গুণফল যোগ করি।', 'math' => '৬০ + ১২ = ৭২'],
                         ],
                     ],
@@ -210,6 +217,7 @@ class SampleMultiplicationChapterSeeder extends Seeder
                             ['text' => 'হাতে থাকা ১ দশক যোগ করি। দশকের ঘরে ৭ লিখি।', 'math' => '৬ + ১ = ৭'],
                             ['text' => 'উত্তর হলো ৭ দশক আর ২ একক।', 'math' => '২৪ × ৩ = ৭২'],
                         ],
+                        'column' => ['op' => 'x', 'numbers' => ['24', '3']],
                     ],
                 ],
                 'answer' => '২৪ × ৩ = ৭২, তাই ৭২টি কলা লাগবে।',

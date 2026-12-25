@@ -123,6 +123,9 @@ class LessonResource extends Resource
                 TextColumn::make('updated_at')->label(__('admin.lessons.updated_at'))->since()->sortable(),
             ])
             ->filters([
+                SelectFilter::make('chapter_id')
+                    ->label(__('admin.lessons.chapter'))
+                    ->options(fn (): array => Chapter::query()->orderBy('position')->pluck('title', 'id')->all()),
                 SelectFilter::make('kind')->label(__('admin.lessons.kind'))->options(LessonKind::class),
                 SelectFilter::make('status')->label(__('admin.lessons.status'))->options(LessonStatus::class),
             ])

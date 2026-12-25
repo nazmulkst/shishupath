@@ -115,6 +115,8 @@ jobs:
           curl -sf -o /dev/null http://127.0.0.1:8080/admin/login
           [ "$(docker exec app id -un)" = www-data ] || fail 'the app runs as root'
           docker exec app test -e /var/www/html/.env && fail 'the image contains .env'
+          docker exec app php artisan shishupath:import-lessons
+          curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8080/class-4/math/addition-and-subtraction | grep -q 404 || fail 'an imported lesson went live without review'
           docker exec app php artisan shishupath:content-report
 
       - name: Logs on failure

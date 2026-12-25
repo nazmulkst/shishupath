@@ -17,6 +17,14 @@ class BanglaDigits
     }
 
     /**
+     * 1234567 becomes ১২,৩৪,৫৬৭, with commas as used in Bangladesh.
+     */
+    public static function grouped(string $number): string
+    {
+        return self::convert((string) preg_replace('/(?<=\d)(?=(?:\d\d)*\d{3}$)/', ',', $number));
+    }
+
+    /**
      * ২০২৭ becomes 2027. Other characters are kept.
      */
     public static function toEnglish(string $value): string

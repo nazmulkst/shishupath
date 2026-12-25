@@ -8,6 +8,8 @@ use App\Enums\LessonKind;
 use App\Models\Media;
 use App\Models\User;
 use App\Support\AudioCheck;
+use App\Support\ColumnSum;
+use App\Support\Diagram;
 use Closure;
 use Filament\Forms\Components\Builder;
 use Filament\Forms\Components\Builder\Block;
@@ -51,20 +53,12 @@ class LessonBlocksBuilder
                 BlockType::Story, BlockType::Explanation => [self::text('text'), self::character()],
                 BlockType::Visual => [
                     TextInput::make('caption')->label(__('admin.blocks.caption'))->required(),
-                    Group::make([
-                        Select::make('kind')
-                            ->label(__('admin.blocks.diagram_kinds.equal_groups'))
-                            ->options(['equal_groups' => __('admin.blocks.diagram_kinds.equal_groups')])
-                            ->default('equal_groups')
-                            ->required(),
-                        TextInput::make('groups')->label(__('admin.blocks.groups'))->integer()->minValue(1)->maxValue(12)->required(),
-                        TextInput::make('per_group')->label(__('admin.blocks.per_group'))->integer()->minValue(1)->maxValue(12)->required(),
-                        TextInput::make('item')->label(__('admin.blocks.item'))->required(),
-                    ])->statePath('diagram')->columns(4),
+                    self::diagram(),
                 ],
                 BlockType::Steps => [
                     self::text('problem'),
                     self::steps(),
+                    self::column(),
                     TextInput::make('answer')->label(__('admin.blocks.answer'))->required(),
                     self::character(),
                 ],
@@ -75,6 +69,7 @@ class LessonBlocksBuilder
                         ->schema([
                             TextInput::make('name')->label(__('admin.blocks.method_name'))->required(),
                             self::steps(),
+                            self::column(),
                         ])
                         ->minItems(2)
                         ->required(),
@@ -85,6 +80,68 @@ class LessonBlocksBuilder
                 BlockType::Practice => [self::questions(1, BlockType::MAX_PRACTICE_QUESTIONS)],
                 BlockType::Quiz => [self::questions(BlockType::MIN_QUIZ_QUESTIONS, BlockType::MAX_QUIZ_QUESTIONS)],
             });
+    }
+
+    /**
+     * The picture's kind decides which fields it needs (App\Support\Diagram).
+     */
+    private static function diagram(): Group
+    {
+        $is = fn (string $kind): Closure => fn (Get $get): bool => $get('kind') === $kind;
+        $number = fn (string $name, string $kind): TextInput => TextInput::make($name)
+            ->label(__('admin.diagram.'.$name))->integer()->required()->visible($is($kind));
+
+        return Group::make([
+            Select::make('kind')
+                ->label(__('admin.blocks.diagram_kind'))
+                ->options(collect(array_keys(Diagram::FIELDS))->mapWithKeys(fn (string $kind): array => [$kind => __('admin.blocks.diagram_kinds.'.$kind)])->all())
+                ->default('equal_groups')
+                ->live()
+                ->required(),
+            TextInput::make('groups')->label(__('admin.blocks.groups'))->integer()->minValue(1)->maxValue(12)->required()->visible($is('equal_groups')),
+            TextInput::make('per_group')->label(__('admin.blocks.per_group'))->integer()->minValue(1)->maxValue(12)->required()->visible($is('equal_groups')),
+            TextInput::make('item')->label(__('admin.blocks.item'))->required()->visible($is('equal_groups')),
+            TextInput::make('number')->label(__('admin.diagram.number'))->maxLength(20)->required()->visible($is('place_value')),
+            Select::make('system')
+                ->label(__('admin.diagram.system'))
+                ->options(['local' => __('admin.diagram.systems.local'), 'international' => __('admin.diagram.systems.international')])
+                ->default('local')
+                ->required()
+                ->visible($is('place_value')),
+            self::operator()->required()->visible($is('column')),
+            self::sumNumbers()->visible($is('column')),
+            $number('from', 'number_line'),
+            $number('step', 'number_line'),
+            $number('jumps', 'number_line'),
+            $number('mark', 'number_line')->required(false),
+        ])->statePath('diagram')->columns(4);
+    }
+
+    /**
+     * An optional sum written in columns, under the steps. The answer and
+     * the carried digits are worked out by the site.
+     */
+    private static function column(): Group
+    {
+        return Group::make([
+            self::operator()->label(__('admin.diagram.optional_column'))->live(),
+            self::sumNumbers()->visible(fn (Get $get): bool => filled($get('op'))),
+        ])->statePath('column')->columns(2);
+    }
+
+    private static function operator(): Select
+    {
+        return Select::make('op')->label(__('admin.diagram.op'))->options(ColumnSum::OPERATORS);
+    }
+
+    private static function sumNumbers(): Repeater
+    {
+        return Repeater::make('numbers')
+            ->label(__('admin.diagram.numbers'))
+            ->simple(TextInput::make('number')->maxLength(12)->required())
+            ->minItems(2)
+            ->maxItems(4)
+            ->defaultItems(2);
     }
 
     /**
