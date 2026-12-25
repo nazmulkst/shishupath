@@ -2,6 +2,7 @@
 
 namespace App\Enums;
 
+use App\Support\Diagram;
 use App\Support\PracticeAnswer;
 use Closure;
 use Illuminate\Validation\Rule;
@@ -50,6 +51,23 @@ enum BlockType: string
             return self::prepareQuestions($content);
         }
 
+        if ($this === self::Visual && is_array($content['diagram'] ?? null)) {
+            return ['diagram' => Diagram::prepare($content['diagram'])] + $content;
+        }
+
+        if ($this === self::Steps) {
+            return self::prepareColumn($content);
+        }
+
+        if ($this === self::Methods && is_array($content['methods'] ?? null)) {
+            $content['methods'] = array_map(
+                fn (mixed $method): mixed => is_array($method) ? self::prepareColumn($method) : $method,
+                $content['methods'],
+            );
+
+            return $content;
+        }
+
         if ($this !== self::Audio || ! is_array($content['lines'] ?? null)) {
             return $content;
         }
@@ -75,6 +93,23 @@ enum BlockType: string
         }, $content['lines']);
 
         return $content;
+    }
+
+    /**
+     * The column sum is optional: without an operator there is none.
+     *
+     * @param  array<mixed>  $content
+     * @return array<mixed>
+     */
+    private static function prepareColumn(array $content): array
+    {
+        if (! is_array($content['column'] ?? null) || ! isset($content['column']['op'])) {
+            unset($content['column']);
+
+            return $content;
+        }
+
+        return ['column' => Diagram::prepareColumn($content['column'])] + $content;
     }
 
     /**
@@ -160,7 +195,7 @@ enum BlockType: string
     /**
      * Validation rules for a block's content of this type.
      *
-     * @return array<string, list<string>>
+     * @return array<string, list<mixed>>
      */
     public function rules(): array
     {
@@ -183,17 +218,14 @@ enum BlockType: string
             ],
             self::Visual => [
                 'caption' => ['required', 'string'],
-                'diagram' => ['required', 'array'],
-                'diagram.kind' => ['required', 'string', 'in:equal_groups'],
-                'diagram.groups' => ['required', 'integer', 'min:1', 'max:12'],
-                'diagram.per_group' => ['required', 'integer', 'min:1', 'max:12'],
-                'diagram.item' => ['required', 'string'],
+                ...Diagram::rules(),
             ],
             self::Steps => [
                 'problem' => ['required', 'string'],
                 'steps' => ['required', 'array', 'min:1'],
                 'steps.*.text' => $step['text'],
                 'steps.*.math' => $step['math'],
+                'column' => Diagram::columnRule(),
                 'answer' => ['required', 'string'],
                 ...$character,
             ],
@@ -204,6 +236,7 @@ enum BlockType: string
                 'methods.*.steps' => ['required', 'array', 'min:1'],
                 'methods.*.steps.*.text' => $step['text'],
                 'methods.*.steps.*.math' => $step['math'],
+                'methods.*.column' => Diagram::columnRule(),
                 'answer' => ['required', 'string'],
             ],
             self::Mistake => [

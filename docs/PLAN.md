@@ -76,7 +76,7 @@ Rules:
 | 7 | English audio | Plays on tap, on slow internet |
 | 8 | Practice with instant feedback | Right and wrong answers both teach |
 | 9 | Chapter quiz | Score is calculated on the server |
-| 10 | All Math chapters | Every topic in the NCTB Class 4 Math book's contents (2027 edition when online) has a published lesson with story, explanation, examples, practice and quiz |
+| 10 | All Math chapters | Every topic in the NCTB Class 4 Math book's contents (2027 edition when online) has a published lesson with story, explanation, examples and practice, and every chapter a quiz. In four parts: 10a chapters 1–3, 10b 4–6, 10c 7–8, 10d 9–11. Lesson files are imported for review; a person publishes each one (owner decision, Phase 10) |
 | 11 | Parent accounts, consent, child profiles | Parent A cannot see Parent B's child |
 | 12 | Progress tracking | Guest progress moves to the account |
 | 13 | Mobile number and SMS sign-in | Code limits stop abuse |

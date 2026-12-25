@@ -1,6 +1,6 @@
 # NCTB Class 4 textbooks: Math (Bangla version) and English for Today
 
-Checked 2026-12-25 on nctb.gov.bd. The site's certificate fails strict TLS checks, so pages were fetched with curl `-k`.
+Checked 2026-12-25 on nctb.gov.bd. Checked again later that day, before Phase 10a: still no 2027 books. Sites offering a "2027" Class 4 Math PDF link to the 2026 file. The site's certificate fails strict TLS checks, so pages were fetched with curl `-k`.
 
 ## Edition status: 2026 is the newest edition online (no 2027 edition yet)
 
