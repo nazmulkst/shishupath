@@ -1,0 +1,211 @@
+{
+  "title": "Have You Ever Been There?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "have বা has আর past participle দিয়ে present perfect বাক্য বানাতে পারব।",
+          "Have you ever been to ...? প্রশ্ন করতে আর ছোট উত্তর দিতে পারব।",
+          "কিছু past participle মনে রাখব: visited, played, seen, been, eaten, taken, gone, written।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Joy: Have you ever been to Kuakata, Anik?\nAnik: Yes, I have. I have visited it twice.\nJoy: Have you seen the sunrise from the beach?\nAnik: Yes, I have. It is beautiful.\nJoy: I haven't seen the sea yet. But my sister has seen it.\nAnik: Has she eaten crabs there?\nJoy: No, she hasn't. She doesn't like crabs!\nAnik: My uncle has taken lots of photos of Kuakata. I will bring them tomorrow."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Kuakata হলো সাগরের ধারের একটি সুন্দর beach। Anik সেখানে গেছে, Joy এখনো যায়নি।\nকোনো কাজ জীবনে কখনো হয়েছে কি না, বা এইমাত্র হয়েছে, তা বলতে present perfect ব্যবহার করি।\nগঠন: কে + have বা has + past participle।\nI, you, we, they-এর সাথে have: I have visited Kuakata.\nhe, she, it বা একজনের নামের সাথে has: She has seen the sea.\nনা বোঝাতে haven't বা hasn't: I haven't seen the sea yet.\nপ্রশ্ন করতে Have বা Has সামনে আনি, আর ever মানে \"কখনো\": Have you ever been to Kuakata?\nছোট উত্তর: Yes, I have. বা No, I haven't. Has she ...? হলে Yes, she has. বা No, she hasn't.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "past participle হলো verb-এর একটি রূপ। কিছু verb-এর শেষে ed বসে: visit থেকে visited, play থেকে played।\nকিছু verb একদম বদলে যায়, এগুলো মুখস্থ রাখি:\nsee থেকে seen, be থেকে been, eat থেকে eaten, take থেকে taken, go থেকে gone, write থেকে written।\nমজার কথা: She has gone to Sylhet. মানে সে Sylhet গেছে, এখনো সেখানেই আছে। She has been to Sylhet. মানে সে Sylhet ঘুরে এসেছে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "শব্দগুলো দিয়ে present perfect বাক্য বানাও: Lima, see, a big ship",
+        "steps": [
+          {
+            "text": "Lima একজন, তাই has বসবে।",
+            "math": "Lima has"
+          },
+          {
+            "text": "see-এর past participle হলো seen।",
+            "math": "Lima has seen"
+          },
+          {
+            "text": "শেষে বাকি কথাটি বসাই।",
+            "math": "Lima has seen a big ship."
+          }
+        ],
+        "answer": "Lima has seen a big ship.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Ratul-কে জিজ্ঞেস করো, সে কখনো Sylhet গেছে কি না। তারপর হ্যাঁ-বাচক ছোট উত্তর লেখো।",
+        "steps": [
+          {
+            "text": "you-এর সাথে have। প্রশ্নে Have সামনে আসে।",
+            "math": "Have you"
+          },
+          {
+            "text": "\"কখনো\" বোঝাতে ever, তারপর been to আর জায়গার নাম।",
+            "math": "Have you ever been to Sylhet?"
+          },
+          {
+            "text": "উত্তরে শুধু Yes আর I have বলি, পুরো বাক্য লাগে না।",
+            "math": "Yes, I have."
+          }
+        ],
+        "answer": "Have you ever been to Sylhet? Yes, I have.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: She have seen the sea.",
+        "why": "she একজন। he, she, it আর একজনের নামের সাথে have বসে না, বসে has।",
+        "fix": "লেখো: She has seen the sea. আর মনে রাখো, have-এর পরে went নয়, past participle gone বসে: He has gone to the market.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে have না has বসবে? Rumi ___ eaten hilsa curry.",
+            "options": [
+              {
+                "text": "have",
+                "correct": false,
+                "feedback": "Rumi একজন মানুষ। একজনের নামের সাথে have নয়।"
+              },
+              {
+                "text": "has",
+                "correct": true,
+                "feedback": "ঠিক! Rumi একজন, তাই Rumi has eaten hilsa curry."
+              }
+            ],
+            "explain": "he, she, it আর একজনের নামের সাথে has। I, you, we, they-এর সাথে have।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "write শব্দটি দিয়ে কোন বাক্যটি ঠিক? (Moni, a letter to her aunt)",
+            "options": [
+              {
+                "text": "Moni has wrote a letter to her aunt.",
+                "correct": false,
+                "feedback": "has ঠিক আছে। কিন্তু wrote হলো অতীত কালের রূপ। has-এর পরে past participle লাগবে।"
+              },
+              {
+                "text": "Moni have written a letter to her aunt.",
+                "correct": false,
+                "feedback": "written ঠিক আছে। কিন্তু Moni একজন, তাই have নয়।"
+              },
+              {
+                "text": "Moni has written a letter to her aunt.",
+                "correct": true,
+                "feedback": "ঠিক! একজনের সাথে has, আর write-এর past participle written।"
+              }
+            ],
+            "explain": "write থেকে past participle written। Moni একজন, তাই has written।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-র বাবা এখন বাজারে। ফাঁকা ঘরে কী বসবে? Keya's father has ___ to the market. (go)",
+            "options": [
+              {
+                "text": "went",
+                "correct": false,
+                "feedback": "went হলো অতীত কালের রূপ। has-এর পরে went বসে না।"
+              },
+              {
+                "text": "go",
+                "correct": false,
+                "feedback": "go হলো মূল রূপ। has-এর পরে past participle লাগবে।"
+              },
+              {
+                "text": "gone",
+                "correct": true,
+                "feedback": "ঠিক! go-এর past participle gone। বাবা গেছেন, এখনো বাজারেই আছেন।"
+              }
+            ],
+            "explain": "go থেকে went (অতীত) আর gone (past participle)। have বা has-এর পরে gone।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu-কে জিজ্ঞেস করা হলো: Have you ever played kabaddi? সে কখনো খেলেনি। ঠিক ছোট উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "No, I haven't.",
+                "correct": true,
+                "feedback": "ঠিক! প্রশ্নে Have you, তাই উত্তরে No, I haven't."
+              },
+              {
+                "text": "No, I hasn't.",
+                "correct": false,
+                "feedback": "I-এর সাথে has বা hasn't বসে না। I-এর সাথে have।"
+              },
+              {
+                "text": "No, I don't.",
+                "correct": false,
+                "feedback": "প্রশ্ন Have দিয়ে শুরু, Do দিয়ে নয়। তাই উত্তরেও have-এর রূপ লাগবে।"
+              }
+            ],
+            "explain": "Have you ever ...? প্রশ্নের ছোট উত্তর: Yes, I have. বা No, I haven't."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha কখনো চিড়িয়াখানায় (zoo) গেছে কি না, জানতে চাও। কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "Has you ever been to a zoo?",
+                "correct": false,
+                "feedback": "you-এর সাথে Has বসে না, Have বসে।"
+              },
+              {
+                "text": "Have you ever be to a zoo?",
+                "correct": false,
+                "feedback": "Have-এর পরে মূল রূপ be নয়, past participle been লাগবে।"
+              },
+              {
+                "text": "Have you ever been to a zoo?",
+                "correct": true,
+                "feedback": "ঠিক! you-এর সাথে Have, তারপর ever আর been to।"
+              }
+            ],
+            "explain": "কেউ কখনো কোথাও গেছে কি না জানতে বলি: Have you ever been to ...?"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "present perfect: কে + have বা has + past participle।",
+          "I, you, we, they-এর সাথে have; he, she, it-এর সাথে has।",
+          "প্রশ্ন: Have you ever been to ...? উত্তর: Yes, I have. বা No, I haven't.",
+          "মনে রাখি: visited, played, seen, been, eaten, taken, gone, written।"
+        ]
+      }
+    }
+  ]
+}

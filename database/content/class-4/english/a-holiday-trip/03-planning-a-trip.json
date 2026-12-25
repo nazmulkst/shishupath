@@ -1,0 +1,204 @@
+{
+  "title": "Planning a Class Trip",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "ক্লাসের সবাই মিলে একটি ভ্রমণের পরিকল্পনা করতে পারব: কোথায়, কবে, কীভাবে।",
+          "We are going to ..., We will ..., Let's ... আর Don't forget to ... দিয়ে বাক্য বলতে পারব।",
+          "ভ্রমণে কী নিতে হয় আর কোন নিরাপত্তার নিয়ম মানতে হয়, জানব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Class Four, we are going to visit a tea garden next Thursday.\nJamal: How will we go there, Ms Dola?\nMs Dola: We will go by bus. We will leave at eight o'clock and come back at half past three.\nShapla: What should we take?\nMs Dola: Take a water bottle, some food and a cap. I will bring the first aid box.\nRatul: Let's make a list on the board!\nMs Dola: Good idea. And don't forget to bring a letter of permission from your parents.\nKeya: Can we walk anywhere we like?\nMs Dola: No. We will stay together in pairs and listen to the guide."
+      }
+    },
+    {
+      "type": "visual",
+      "content": {
+        "caption": "বাস ছাড়বে সকাল ৮টায়, ফিরবে বিকেল সাড়ে ৩টায়।",
+        "diagram": {
+          "kind": "clocks",
+          "times": ["8:00", "3:30"]
+        }
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একটি ভালো পরিকল্পনায় (plan) কয়েকটি প্রশ্নের উত্তর থাকে।\nকোথায় যাব? a tea garden। কবে? next Thursday। কীভাবে? by bus বা by boat।\nকী নেব? a water bottle, some food, a cap, আর শিক্ষকের কাছে a first aid box।\nঅনুমতি: যাওয়ার আগে শিক্ষক আর মা-বাবার অনুমতি (permission) নিতে হয়।\nপরিকল্পনার কথা বলার চারটি উপায়:\nWe are going to ... দিয়ে আগে থেকে ঠিক করা পরিকল্পনা বলি: We are going to visit a tea garden.\nWe will ... দিয়ে ভবিষ্যতে কী করব বলি: We will go by bus.\nLet's ... দিয়ে কিছু করার প্রস্তাব দিই: Let's make a list.\nDon't forget to ... দিয়ে কাউকে মনে করিয়ে দিই: Don't forget to bring your cap.\nএগুলোর পরে সবসময় verb-এর মূল রূপ বসে: visit, go, make, bring।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Class Four নৌকায় করে একটি নদীর চরে (river island) যাবে। পরিকল্পনার দুটি বাক্য আর একটি মনে করিয়ে দেওয়ার বাক্য লেখো।",
+        "steps": [
+          {
+            "text": "কোথায় যাব, ঠিক করা পরিকল্পনা: We are going to দিয়ে।",
+            "math": "We are going to visit a river island."
+          },
+          {
+            "text": "কীভাবে যাব: We will দিয়ে।",
+            "math": "We will go by boat."
+          },
+          {
+            "text": "নদীতে রোদ বেশি, তাই টুপির কথা মনে করিয়ে দিই।",
+            "math": "Don't forget to bring your cap."
+          }
+        ],
+        "answer": "We are going to visit a river island. We will go by boat. Don't forget to bring your cap.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "ভ্রমণে নিরাপদ থাকার নিয়ম (safety rules):\nStay with your group. দল ছেড়ে একা কোথাও যাবে না।\nListen to the teacher and the guide. শিক্ষক আর guide-এর কথা শুনবে।\nSit down in the boat. নৌকায় বসে থাকবে, দাঁড়াবে না।\nDon't go into the water without an adult. বড় কেউ ছাড়া পানিতে নামবে না।\nDrink water and wear your cap. পানি খাবে আর রোদে টুপি পরবে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল: Let's to go by bus.",
+        "why": "Let's-এর পরে to বসে না। Let's-এর পরে সরাসরি verb-এর মূল রূপ বসে।",
+        "fix": "বলো: Let's go by bus. তেমনই: Let's make a list. Let's sing a song.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Let's ___ a list of things for the tea garden trip.",
+            "options": [
+              {
+                "text": "to make",
+                "correct": false,
+                "feedback": "Let's-এর পরে to বসে না। সরাসরি মূল রূপ বসাও।"
+              },
+              {
+                "text": "make",
+                "correct": true,
+                "feedback": "ঠিক! Let's-এর পরে মূল রূপ: Let's make a list."
+              },
+              {
+                "text": "making",
+                "correct": false,
+                "feedback": "Let's-এর পরে ing রূপ বসে না। মূল রূপ বসাও।"
+              }
+            ],
+            "explain": "Let's + verb-এর মূল রূপ: Let's make, Let's go, Let's play।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu বন্ধুদের পানির বোতল আনার কথা মনে করিয়ে দেবে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Don't forget bring a water bottle.",
+                "correct": false,
+                "feedback": "forget-এর পরে to বাদ পড়েছে। বলতে হবে Don't forget to bring ..."
+              },
+              {
+                "text": "Don't forgot to bring a water bottle.",
+                "correct": false,
+                "feedback": "Don't-এর পরে মূল রূপ forget বসে, forgot নয়।"
+              },
+              {
+                "text": "Don't forget to bring a water bottle.",
+                "correct": true,
+                "feedback": "ঠিক! মনে করিয়ে দিতে বলি: Don't forget to + মূল রূপ।"
+              }
+            ],
+            "explain": "কাউকে কিছু মনে করিয়ে দিতে বলি: Don't forget to bring ..."
+          },
+          {
+            "kind": "choice",
+            "prompt": "ক্লাস নৌকায় করে চরে যাচ্ছে। নৌকায় কোন নিয়মটি মানা নিরাপদ?",
+            "options": [
+              {
+                "text": "Sit down and hold the side of the boat.",
+                "correct": true,
+                "feedback": "ঠিক! নৌকায় বসে থাকলে আর ধরে থাকলে নৌকা দোলে না, পড়ে যাওয়ার ভয় থাকে না।"
+              },
+              {
+                "text": "Stand up and lean over the water.",
+                "correct": false,
+                "feedback": "নৌকায় দাঁড়ালে বা পানির দিকে ঝুঁকলে পড়ে যেতে পারো। এটি নিরাপদ নয়।"
+              },
+              {
+                "text": "Run from one end of the boat to the other.",
+                "correct": false,
+                "feedback": "নৌকায় দৌড়ালে নৌকা দোলে। এটি নিরাপদ নয়।"
+              }
+            ],
+            "explain": "নৌকায় সবসময় বসে থাকি, ধরে থাকি, আর শিক্ষকের কথা শুনি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola ক্লাসকে বৃহস্পতিবারের পরিকল্পনা জানাচ্ছেন। কোন বাক্যটি ঠিক? (visit, a tea garden)",
+            "options": [
+              {
+                "text": "We going to visit a tea garden on Thursday.",
+                "correct": false,
+                "feedback": "We-এর পরে are বাদ পড়েছে। বলতে হবে We are going to ..."
+              },
+              {
+                "text": "We are going to visit a tea garden on Thursday.",
+                "correct": true,
+                "feedback": "ঠিক! We are going to-এর পরে মূল রূপ visit।"
+              },
+              {
+                "text": "We are going to visited a tea garden on Thursday.",
+                "correct": false,
+                "feedback": "are ঠিক আছে। কিন্তু going to-এর পরে visited নয়, মূল রূপ visit।"
+              }
+            ],
+            "explain": "আগে থেকে ঠিক করা পরিকল্পনা: We are going to + verb-এর মূল রূপ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma ক্লাসের সাথে চা-বাগানে যেতে চায়। যাওয়ার আগে তাকে কাদের অনুমতি (permission) নিতে হবে?",
+            "options": [
+              {
+                "text": "শুধু বন্ধুদের",
+                "correct": false,
+                "feedback": "বন্ধুরা তো Toma-র সাথেই যাবে। অনুমতি দেন বড়রা, যারা Toma-র দেখাশোনা করেন।"
+              },
+              {
+                "text": "শিক্ষক আর মা-বাবার",
+                "correct": true,
+                "feedback": "ঠিক! Toma-র শিক্ষক আর মা-বাবা দুজনেরই অনুমতি লাগবে।"
+              },
+              {
+                "text": "কারো অনুমতি লাগবে না",
+                "correct": false,
+                "feedback": "Ms Dola বলেছেন: bring a letter of permission from your parents. তাই Toma-র অনুমতি লাগবেই।"
+              }
+            ],
+            "explain": "ভ্রমণে যাওয়ার আগে সবসময় শিক্ষক আর মা-বাবার অনুমতি নিতে হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "পরিকল্পনায় ঠিক করি: কোথায়, কবে, কীভাবে, কী নেব।",
+          "We are going to ... আর We will ... দিয়ে পরিকল্পনা বলি।",
+          "Let's ... দিয়ে প্রস্তাব দিই, Don't forget to ... দিয়ে মনে করিয়ে দিই।",
+          "যাওয়ার আগে শিক্ষক আর মা-বাবার অনুমতি নিই, আর দলের সাথে থাকি।"
+        ]
+      }
+    }
+  ]
+}

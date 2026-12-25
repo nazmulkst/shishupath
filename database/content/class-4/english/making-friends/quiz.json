@@ -1,0 +1,137 @@
+{
+  "title": "Unit 12 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "নতুন সহপাঠী Priya তোমার একটি প্রশ্নের উত্তরে বলল, No, I don't. I'm an only child. তুমি Priya-কে কোন প্রশ্নটি করেছিলে?",
+            "options": [
+              {
+                "text": "Where are you from?",
+                "correct": false,
+                "feedback": "এর উত্তরে Priya বলত I'm from … । কিন্তু Priya বলেছে No, I don't."
+              },
+              {
+                "text": "Do you have any brothers or sisters?",
+                "correct": true,
+                "feedback": "ঠিক! Do you have প্রশ্নের উত্তরে No, I don't. আর only child মানে Priya-র কোনো ভাইবোন নেই।"
+              },
+              {
+                "text": "What's your favourite subject?",
+                "correct": false,
+                "feedback": "এর উত্তরে Priya কোনো বিষয়ের নাম বলত, যেমন My favourite subject is Science."
+              }
+            ],
+            "explain": "Do you …? প্রশ্নের উত্তর হয় Yes, I do. বা No, I don't. only child মানে বাবা-মায়ের একমাত্র সন্তান।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul বলল, Shall we make a paper boat? কিন্তু Sabbir-কে এখন বাড়ির কাজ শেষ করতে হবে। Sabbir-এর কোন উত্তরটি সবচেয়ে ভদ্র আর ঠিক?",
+            "options": [
+              {
+                "text": "No. Paper boats are silly.",
+                "correct": false,
+                "feedback": "এতে Ratul কষ্ট পাবে। Sabbir আগে Sorry বলুক আর কারণ জানাক।"
+              },
+              {
+                "text": "Yes, I'd love to. Maybe this evening?",
+                "correct": false,
+                "feedback": "Yes, I'd love to মানে Sabbir এখনই রাজি। কিন্তু সে তো এখন পারবে না, তাই কথা দুটি মেলে না।"
+              },
+              {
+                "text": "Sorry, I can't now. I have to finish my homework. Maybe this evening?",
+                "correct": true,
+                "feedback": "ঠিক! Sabbir দুঃখ প্রকাশ করল, কারণ বলল, আর অন্য সময়ের কথা বলল।"
+              }
+            ],
+            "explain": "ভদ্রভাবে না বলার তিন ধাপ: Sorry, I can't …, ছোট কারণ, আর অন্য সময়ের প্রস্তাব।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা দুটি ঘরে কোন জোড়াটি বসবে? Keya: ___ draw a map of our village? Lima: ___ That's a great idea.",
+            "options": [
+              {
+                "text": "Would you like / Yes.",
+                "correct": false,
+                "feedback": "Would you like-এর পরে to লাগে: Would you like to draw …? Keya-র বাক্যে to নেই।"
+              },
+              {
+                "text": "Shall we / Sorry, I can't.",
+                "correct": false,
+                "feedback": "Shall we ঠিক আছে। কিন্তু Lima পরে বলেছে That's a great idea, তাই সে না বলছে না, রাজি হচ্ছে।"
+              },
+              {
+                "text": "Let's to / Sure!",
+                "correct": false,
+                "feedback": "Let's-এর পরে to বসে না। আর প্রশ্নবোধক চিহ্নের সাথে Let's মেলে না।"
+              },
+              {
+                "text": "Shall we / Sure!",
+                "correct": true,
+                "feedback": "ঠিক! Keya প্রশ্নের আকারে প্রস্তাব দিল Shall we draw …? আর Lima রাজি হলো Sure!"
+              }
+            ],
+            "explain": "প্রশ্নের আকারে প্রস্তাব: Shall we …? রাজি হলে বলি Sure! That's a great idea."
+          },
+          {
+            "kind": "choice",
+            "prompt": "নিচের কোন জোড়াটি বিপরীত শব্দের (opposites) জোড়া নয়?",
+            "options": [
+              {
+                "text": "kind – unkind",
+                "correct": false,
+                "feedback": "এটি বিপরীত জোড়া। kind মানে দয়ালু, unkind মানে নির্দয়।"
+              },
+              {
+                "text": "brave – smart",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! brave মানে সাহসী, smart মানে বুদ্ধিমান। দুটোই ভালো গুণ, একে অপরের বিপরীত নয়।"
+              },
+              {
+                "text": "polite – rude",
+                "correct": false,
+                "feedback": "এটি বিপরীত জোড়া। polite মানে ভদ্র, rude মানে অভদ্র।"
+              },
+              {
+                "text": "honest – dishonest",
+                "correct": false,
+                "feedback": "এটি বিপরীত জোড়া। dis জুড়ে honest-এর উল্টো মানে হয়েছে।"
+              }
+            ],
+            "explain": "বিপরীত শব্দের মানে একে অপরের উল্টো। brave আর smart দুটো আলাদা ভালো গুণ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif ভুল করে ক্লাসের ফুলদানি ভেঙে ফেলেছিল। ভয় পেলেও সে নিজে গিয়ে Ms Dola-কে সত্যি কথা বলেছিল। Arif-কে নিয়ে কোন বাক্যগুলো অর্থে আর ব্যাকরণে ঠিক?",
+            "options": [
+              {
+                "text": "Arif is dishonest. He told the truth.",
+                "correct": false,
+                "feedback": "যে সত্যি কথা বলে, সে dishonest নয়। Arif-এর কাজের সাথে শব্দটি মেলে না।"
+              },
+              {
+                "text": "Arif is honest and brave. He told the truth.",
+                "correct": true,
+                "feedback": "ঠিক! Arif সত্যি বলেছে, তাই honest। ভয় পেয়েও বলেছে, তাই brave।"
+              },
+              {
+                "text": "Arif is honest and brave. He tell the truth.",
+                "correct": false,
+                "feedback": "শব্দগুলো ঠিক আছে। কিন্তু ঘটনাটি আগে ঘটেছে, তাই tell নয়, told।"
+              },
+              {
+                "text": "Arif is funny and rude. He told the truth.",
+                "correct": false,
+                "feedback": "Arif কাউকে হাসায়নি, অভদ্রও হয়নি। এই শব্দগুলো তার কাজের সাথে মেলে না।"
+              }
+            ],
+            "explain": "সত্যি বলা honest, আর ভয় পেয়েও ঠিক কাজ করা brave। আগের ঘটনা বলতে tell-এর অতীত রূপ told।"
+          }
+        ]
+      }
+    }
+  ]
+}

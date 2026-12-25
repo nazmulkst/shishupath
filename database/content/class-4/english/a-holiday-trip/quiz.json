@@ -1,0 +1,131 @@
+{
+  "title": "Unit 11 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Priya-র Kashban Char ভ্রমণের দিনলিপি মনে করো। কোন বাক্যটি ঘটনাগুলো ঠিক ক্রমে বলে?",
+            "options": [
+              {
+                "text": "They took a boat to the ghat. Then they went to the island by bus.",
+                "correct": false,
+                "feedback": "যানবাহন দুটো উল্টে গেছে। ঘাটে তারা গিয়েছিল বাসে, আর চরে গিয়েছিল নৌকায়।"
+              },
+              {
+                "text": "They took a bus to the ghat. Then they went to the island by boat.",
+                "correct": true,
+                "feedback": "ঠিক! আগে বাসে ঘাট, তারপর টিকিট কেটে নৌকায় চর।"
+              },
+              {
+                "text": "They went to the island by bus. Then they came home by boat at night.",
+                "correct": false,
+                "feedback": "চর তো নদীর মাঝে, বাসে সেখানে যাওয়া যায় না। আর তারা ফিরেছিল সন্ধ্যায়।"
+              }
+            ],
+            "explain": "লেখায় আছে: First, we took a bus to the river ghat. Then Baba bought four tickets for the boat."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila-কে জিজ্ঞেস করা হলো, তার ভাই কখনো সাগর দেখেছে কি না। ভাই দেখেছে। কোন প্রশ্ন আর উত্তর দুটোই ঠিক?",
+            "options": [
+              {
+                "text": "Has your brother ever seen the sea? Yes, he has.",
+                "correct": true,
+                "feedback": "ঠিক! brother একজন, তাই প্রশ্নে Has আর উত্তরে he has। see থেকে seen।"
+              },
+              {
+                "text": "Have your brother ever seen the sea? Yes, he have.",
+                "correct": false,
+                "feedback": "brother একজন। he-এর সাথে have নয়, প্রশ্নে আর উত্তরে দুই জায়গাতেই has লাগবে।"
+              },
+              {
+                "text": "Has your brother ever saw the sea? Yes, he has.",
+                "correct": false,
+                "feedback": "উত্তরটি ঠিক। কিন্তু প্রশ্নে saw হলো অতীত কালের রূপ। Has-এর পরে past participle seen লাগবে।"
+              },
+              {
+                "text": "Has your brother ever seen the sea? Yes, he is.",
+                "correct": false,
+                "feedback": "প্রশ্নটি ঠিক। কিন্তু প্রশ্ন Has দিয়ে, তাই উত্তরেও has: Yes, he has."
+              }
+            ],
+            "explain": "Has + একজন + ever + past participle ...? ছোট উত্তর: Yes, he has. বা No, he hasn't."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon বাড়িতে নেই, সে এখনো নদীর ঘাটে আছে। তার মা কোন বাক্যটি বলবেন?",
+            "options": [
+              {
+                "text": "Sumon has been to the river ghat.",
+                "correct": false,
+                "feedback": "has been to মানে ঘুরে এসেছে। কিন্তু Sumon তো এখনো ঘাটেই আছে।"
+              },
+              {
+                "text": "Sumon has went to the river ghat.",
+                "correct": false,
+                "feedback": "has-এর পরে went বসে না। go-এর past participle লাগবে।"
+              },
+              {
+                "text": "Sumon has gone to the river ghat.",
+                "correct": true,
+                "feedback": "ঠিক! has gone to মানে গেছে, এখনো সেখানেই আছে।"
+              }
+            ],
+            "explain": "has gone to: গেছে, এখনো সেখানে আছে। has been to: গিয়েছিল, ঘুরে ফিরে এসেছে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Class Four সাগরের ধারে Kuakata বেড়াতে যাবে। Arif-এর কোন পরিকল্পনার কথাগুলোতে কোনো ভুল নেই?",
+            "options": [
+              {
+                "text": "We are going to visit Kuakata. Let's to take photos. Don't forget to bring a cap.",
+                "correct": false,
+                "feedback": "Let's-এর পরে to বসে না। বলতে হবে Let's take photos."
+              },
+              {
+                "text": "We are going to visit Kuakata. Let's take photos. Don't forget to bring a cap.",
+                "correct": true,
+                "feedback": "ঠিক! তিনটি বাক্যেই পরে মূল রূপ বসেছে: visit, take, bring।"
+              },
+              {
+                "text": "We is going to visit Kuakata. Let's take photos. Don't forget to bring a cap.",
+                "correct": false,
+                "feedback": "We-এর সাথে is নয়, are বসে: We are going to ..."
+              },
+              {
+                "text": "We are going to visit Kuakata. Let's take photos. Don't forget bringing a cap.",
+                "correct": false,
+                "feedback": "মনে করিয়ে দেওয়ার কথায় বলি Don't forget to bring, bringing নয়।"
+              }
+            ],
+            "explain": "We are going to + মূল রূপ, Let's + মূল রূপ, Don't forget to + মূল রূপ।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় present perfect বাক্য কয়টি, গুনে লেখো: We have reached the island. Baba bought some tea. I have taken ten photos. Dipu has eaten a coconut cake. We will go home at five.",
+            "answer": "3",
+            "hint": "have বা has-এর পরে past participle আছে, এমন বাক্য খোঁজো।",
+            "explain": "present perfect বাক্য তিনটি: We have reached ..., I have taken ..., Dipu has eaten ... bought অতীত কাল, আর will ভবিষ্যৎ।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "Baba bought some tea. বাক্যে have বা has নেই। bought শুধু অতীত কাল, present perfect নয়।"
+              },
+              {
+                "value": "10",
+                "feedback": "ten photos হলো ছবির সংখ্যা। আমরা বাক্য গুনছি, have বা has-ওয়ালা বাক্য।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। Dipu has eaten ... বাক্যটিও present perfect, কারণ has আর eaten আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

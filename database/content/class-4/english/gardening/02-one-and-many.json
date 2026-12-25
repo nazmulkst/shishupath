@@ -1,0 +1,209 @@
+{
+  "title": "One and Many",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি থেকে অনেক (plural) বানাতে -s, -es, -ies আর -ves কখন বসে, জানব।",
+          "seed থেকে seeds, box থেকে boxes, leaf থেকে leaves লিখতে পারব।",
+          "water, soil, rice, milk-এর মতো যেসব জিনিস গোনা যায় না, সেগুলো ঠিকভাবে বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Shopkeeper: Hello! What do you need today?\nSabbir: We need two tubs and some seeds, please.\nMother: And a bag of soil too.\nShopkeeper: Here are the tubs. Do you need any boxes?\nSabbir: Yes, two small boxes for the seeds.\nMother: Look, Sabbir! Three butterflies are on the flowers.\nSabbir: And the plants have so many green leaves!\nMother: Let's go home now. Our new plants need some water."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একটি জিনিস বোঝাতে বলি one seed। একটির বেশি হলে শব্দের শেষে কিছু যোগ হয়। একে বলে plural।\nবেশিরভাগ শব্দে শুধু -s যোগ করি: seed → seeds, tub → tubs, flower → flowers।\nশব্দের শেষে s, ch, sh বা x থাকলে -es যোগ করি: bus → buses, bench → benches, brush → brushes, box → boxes।\nশেষে y, আর তার আগে a, e, i, o, u ছাড়া অন্য অক্ষর থাকলে y বাদ দিয়ে -ies: butterfly → butterflies, lily → lilies। কিন্তু day → days, কারণ y-এর আগে a।\nশেষে f বা fe থাকলে সেটি বাদ দিয়ে -ves: leaf → leaves, knife → knives, shelf → shelves।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "plural লেখো: Lima sits on a bench. Lima and Bithi sit on two ___.",
+        "steps": [
+          {
+            "text": "শব্দটির শেষ অক্ষরগুলো দেখি। bench শেষ হয়েছে ch দিয়ে।",
+            "math": "bench"
+          },
+          {
+            "text": "s, ch, sh বা x দিয়ে শেষ হলে -es যোগ করি।",
+            "math": "bench + es = benches"
+          }
+        ],
+        "answer": "Lima and Bithi sit on two benches.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "plural লেখো: I can see one leaf. Now I can see five ___.",
+        "steps": [
+          {
+            "text": "leaf শব্দের শেষে আছে f।",
+            "math": "leaf"
+          },
+          {
+            "text": "f বাদ দিয়ে -ves যোগ করি।",
+            "math": "lea + ves = leaves"
+          }
+        ],
+        "answer": "Now I can see five leaves.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু জিনিস আমরা এক, দুই করে গুনতে পারি না: water, soil, rice, milk, sand। এদের plural হয় না।\nআমরা বলি some water, কখনো two waters নয়।\nপরিমাণ বোঝাতে পাত্র বা মাপ গুনি: a glass of milk, two glasses of milk, a bag of soil, a plate of rice।\nএখানে glass বা bag-এর plural হয়, কিন্তু milk বা soil একই থাকে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: The plant has many leafs.",
+        "why": "leaf শব্দের শেষে f আছে। এমন শব্দে শুধু -s বসে না।",
+        "fix": "f বাদ দিয়ে -ves বসাও: The plant has many leaves.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "box শব্দের plural কোনটি? (Hasan has three ___ of crayons.)",
+            "options": [
+              {
+                "text": "boxs",
+                "correct": false,
+                "feedback": "box শেষ হয়েছে x দিয়ে। x-এর পরে শুধু -s বসে না, মুখেও বলা কঠিন।"
+              },
+              {
+                "text": "boxes",
+                "correct": true,
+                "feedback": "ঠিক! x দিয়ে শেষ হলে -es বসে: boxes।"
+              },
+              {
+                "text": "boxies",
+                "correct": false,
+                "feedback": "-ies বসে শুধু y দিয়ে শেষ হওয়া শব্দে। box-এর শেষে x আছে।"
+              }
+            ],
+            "explain": "s, ch, sh বা x দিয়ে শেষ হলে -es যোগ করি: box → boxes।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "butterfly শব্দের plural কোনটি? (Many ___ fly in our garden.)",
+            "options": [
+              {
+                "text": "butterflys",
+                "correct": false,
+                "feedback": "y-এর আগে আছে l, যা a, e, i, o, u নয়। তাই y রেখে শুধু -s বসবে না।"
+              },
+              {
+                "text": "butterflyes",
+                "correct": false,
+                "feedback": "y-এর পরে -es বসে না। y বাদ দিয়ে কী বসে, মনে করো।"
+              },
+              {
+                "text": "butterflies",
+                "correct": true,
+                "feedback": "ঠিক! y বাদ দিয়ে -ies: butterflies।"
+              }
+            ],
+            "explain": "শেষে y আর তার আগে a, e, i, o, u নেই, তাই y বাদ দিয়ে -ies বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "knife শব্দের plural কোনটি? (Mother has two sharp ___ in the kitchen.)",
+            "options": [
+              {
+                "text": "knives",
+                "correct": true,
+                "feedback": "ঠিক! fe বাদ দিয়ে -ves: knives।"
+              },
+              {
+                "text": "knifes",
+                "correct": false,
+                "feedback": "knife-এর শেষে fe আছে। এমন শব্দে শুধু -s বসে না।"
+              },
+              {
+                "text": "knifeves",
+                "correct": false,
+                "feedback": "-ves যোগ করার আগে fe বাদ দিতে হয়। knife থেকে fe সরিয়ে দেখো।"
+              }
+            ],
+            "explain": "শেষে f বা fe থাকলে সেটি বাদ দিয়ে -ves বসাই: knife → knives, leaf → leaves।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni টবের গাছে পানি দেবে। কোন বাক্যটি ঠিক? (water)",
+            "options": [
+              {
+                "text": "Moni gives the plant two waters.",
+                "correct": false,
+                "feedback": "water গোনা যায় না, তাই two waters বলা যায় না। Moni-র বাক্যে some ব্যবহার করে দেখো।"
+              },
+              {
+                "text": "Moni gives the plant some water.",
+                "correct": true,
+                "feedback": "ঠিক! water গোনা যায় না, তাই Moni-র বাক্যে some water।"
+              },
+              {
+                "text": "Moni gives the plant a waters.",
+                "correct": false,
+                "feedback": "a মানে একটি, আর waters মানে অনেক। দুটো একসাথে বসে না। তা ছাড়া water-এর plural হয়ই না।"
+              }
+            ],
+            "explain": "water, soil, rice, milk গোনা যায় না, এদের plural হয় না। বলি some water।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই শব্দগুলোর মধ্যে কোনটির plural হয় না? (seed, soil, flower)",
+            "options": [
+              {
+                "text": "seed",
+                "correct": false,
+                "feedback": "বীজ এক, দুই করে গোনা যায়: one seed, ten seeds।"
+              },
+              {
+                "text": "flower",
+                "correct": false,
+                "feedback": "ফুল গোনা যায়: one flower, five flowers।"
+              },
+              {
+                "text": "soil",
+                "correct": true,
+                "feedback": "ঠিক! মাটি গোনা যায় না। বলি some soil বা a bag of soil।"
+              }
+            ],
+            "explain": "যা এক, দুই করে গোনা যায় না, যেমন soil, তার plural হয় না।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "বেশিরভাগ শব্দে -s: seed → seeds, tub → tubs।",
+          "s, ch, sh, x-এর পরে -es: box → boxes, bench → benches।",
+          "আগে a, e, i, o, u ছাড়া অন্য অক্ষর থাকলে y বাদ দিয়ে -ies: butterfly → butterflies।",
+          "f বা fe বাদ দিয়ে -ves: leaf → leaves, knife → knives।",
+          "water, soil, rice, milk গোনা যায় না: some water, a bag of soil।"
+        ]
+      }
+    }
+  ]
+}

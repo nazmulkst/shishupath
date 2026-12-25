@@ -1,0 +1,207 @@
+{
+  "title": "Things That Happened Before",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "আগে ঘটে যাওয়া কাজের কথা বলতে simple past ব্যবহার করতে পারব।",
+          "verb-এর শেষে -ed বা -d যোগ করে past বানাতে পারব: planted, liked।",
+          "go → went, see → saw-এর মতো বিশেষ রূপগুলো মনে রাখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Last Friday, Arif went to his aunt's house in a village. His aunt has a big vegetable garden.\nArif helped her all morning. He dug a small hole with a spade. He planted a gourd seed in it. Then he watered the soil. He saw many bees on the pumpkin flowers.\nAt lunch, they ate fresh spinach with rice. Arif liked it very much. He came home happy in the evening.\nYesterday, his aunt phoned him. \"Your seed has a tiny green shoot now!\" she said."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে কাজ আগেই হয়ে গেছে, তার কথা বলতে verb-এর past রূপ বসাই। একে বলে simple past।\nএমন বাক্যে প্রায়ই সময়ের শব্দ থাকে: yesterday (গতকাল), last week (গত সপ্তাহে), last Friday (গত শুক্রবার)।\nবেশিরভাগ verb-এর শেষে -ed যোগ করি: plant → planted, water → watered, help → helped।\nverb-এর শেষে আগে থেকেই e থাকলে শুধু -d যোগ করি: like → liked, smile → smiled।\npast-এ verb সবার জন্য একই থাকে: I planted, she planted, they planted।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "yesterday দিয়ে বাক্যটি আবার লেখো: I water the plants.",
+        "steps": [
+          {
+            "text": "yesterday মানে কাজটি আগেই হয়ে গেছে। তাই past রূপ লাগবে।",
+            "math": "water → ?"
+          },
+          {
+            "text": "water-এর শেষে -ed যোগ করি।",
+            "math": "water + ed = watered"
+          },
+          {
+            "text": "পুরো বাক্যটি লিখি।",
+            "math": "Yesterday I watered the plants."
+          }
+        ],
+        "answer": "Yesterday I watered the plants.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু verb-এর past রূপে -ed বসে না। এরা নিজের মতো বদলে যায়। এগুলো মুখস্থ রাখতে হয়:\ngo → went, see → saw, make → made\ngrow → grew, dig → dug, eat → ate, come → came\nগল্পে Arif went, dug, saw, ate আর came, সবই এই দলের।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "last week দিয়ে বাক্যটি আবার লেখো: We go to the plant shop.",
+        "steps": [
+          {
+            "text": "last week মানে গত সপ্তাহে, কাজটি আগে হয়ে গেছে।",
+            "math": "go → ?"
+          },
+          {
+            "text": "go একটি বিশেষ verb। এর past রূপ went, goed নয়।",
+            "math": "go → went"
+          }
+        ],
+        "answer": "Last week we went to the plant shop.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Yesterday I goed to the market. আরেকজন লিখল: Yesterday I water the plants.",
+        "why": "প্রথম বাক্যে go-এর শেষে -ed বসানো হয়েছে, কিন্তু go বিশেষ verb। দ্বিতীয় বাক্যে yesterday আছে, কিন্তু verb-এর past রূপ নেই।",
+        "fix": "Yesterday I went to the market. আর Yesterday I watered the plants.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "dig শব্দের past রূপ দিয়ে বাক্যটি শেষ করো: Last Sunday, Jamal ___ the soil for the chilli plants.",
+            "options": [
+              {
+                "text": "digged",
+                "correct": false,
+                "feedback": "dig একটি বিশেষ verb, এর শেষে -ed বসে না। Arif-এর গল্পে He ___ a small hole দেখো।"
+              },
+              {
+                "text": "dug",
+                "correct": true,
+                "feedback": "ঠিক! dig → dug: Jamal dug the soil।"
+              },
+              {
+                "text": "digs",
+                "correct": false,
+                "feedback": "digs হলো এখনকার রূপ। Last Sunday মানে কাজটি আগেই হয়ে গেছে।"
+              }
+            ],
+            "explain": "dig-এর past রূপ dug। এটি -ed নেয় না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "like শব্দের past রূপ কোনটি? (Toma ___ the yellow marigolds.)",
+            "options": [
+              {
+                "text": "likeed",
+                "correct": false,
+                "feedback": "like-এর শেষে আগে থেকেই e আছে। তাই আরেকটি e বসবে না।"
+              },
+              {
+                "text": "liked",
+                "correct": true,
+                "feedback": "ঠিক! শেষে e থাকলে শুধু -d: Toma liked the marigolds।"
+              },
+              {
+                "text": "likked",
+                "correct": false,
+                "feedback": "like-এর শেষে e আছে, শুধু -d যোগ করো। k দুবার লিখতে হয় না।"
+              }
+            ],
+            "explain": "verb-এর শেষে e থাকলে শুধু -d যোগ করি: like → liked।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গত সপ্তাহে Priya একটি পাখি দেখেছিল। কোন বাক্যটি ঠিক? (see, last week)",
+            "options": [
+              {
+                "text": "Last week Priya saw a bird in the mango tree.",
+                "correct": true,
+                "feedback": "ঠিক! see-এর past রূপ saw: Priya saw a bird।"
+              },
+              {
+                "text": "Last week Priya seed a bird in the mango tree.",
+                "correct": false,
+                "feedback": "see বিশেষ verb, এর past রূপে -d বসে না। তা ছাড়া seed মানে বীজ!"
+              },
+              {
+                "text": "Last week Priya sees a bird in the mango tree.",
+                "correct": false,
+                "feedback": "sees এখনকার রূপ। Last week থাকায় Priya-র বাক্যে past রূপ লাগবে।"
+              }
+            ],
+            "explain": "see-এর past রূপ saw। সময়ের শব্দ last week দেখে past রূপ বসাই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "grow-এর past রূপ দিয়ে কোন বাক্যটি ঠিক? (Nila's bean plant, last month)",
+            "options": [
+              {
+                "text": "Last month Nila's bean plant growed tall.",
+                "correct": false,
+                "feedback": "grow বিশেষ verb, এর শেষে -ed বসে না। make → made-এর মতো এটিও বদলে যায়।"
+              },
+              {
+                "text": "Last month Nila's bean plant grows tall.",
+                "correct": false,
+                "feedback": "grows এখনকার রূপ। Last month থাকায় Nila-র গাছের কথায় past রূপ লাগবে।"
+              },
+              {
+                "text": "Last month Nila's bean plant grew tall.",
+                "correct": true,
+                "feedback": "ঠিক! grow → grew: Nila's bean plant grew tall।"
+              }
+            ],
+            "explain": "grow-এর past রূপ grew।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় past রূপের verb কয়টি, গুনে লেখো: Last Sunday, Ratul went to the market with his uncle. He saw fresh spinach there. They came home at noon. Ratul likes spinach very much.",
+            "answer": "3",
+            "hint": "প্রতিটি বাক্যের verb খুঁজে দেখো, সেটি এখনকার না আগের।",
+            "explain": "went, saw আর came হলো past, মোট ৩টি। likes এখনকার রূপ, কারণ Ratul এখনো শাক পছন্দ করে।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "likes এখনকার রূপ, past নয়। Ratul শাক পছন্দ করে সবসময়, তাই এখানে likes।"
+              },
+              {
+                "value": "2",
+                "feedback": "went আর saw-এর সাথে আরও একটি আছে। They ___ home at noon বাক্যটি দেখো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "আগে ঘটে যাওয়া কাজের কথা বলতে simple past বসাই।",
+          "সময়ের শব্দ: yesterday, last week, last Friday।",
+          "বেশিরভাগ verb-এ -ed: planted, watered। শেষে e থাকলে শুধু -d: liked।",
+          "বিশেষ verb: go → went, see → saw, make → made, grow → grew, dig → dug, eat → ate, come → came।"
+        ]
+      }
+    }
+  ]
+}

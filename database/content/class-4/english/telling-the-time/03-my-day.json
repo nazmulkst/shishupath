@@ -1,0 +1,222 @@
+{
+  "title": "My Day",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "সারাদিনের কাজের কথা সময়সহ বলতে পারব: I get up at six o'clock.",
+          "get up, have breakfast, go to bed-এর মতো শব্দগুলো চিনব।",
+          "What time do you ...? দিয়ে প্রশ্ন করে উত্তর দিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "My name is Sumon. I study in Class Four. I live in a village near the river.\nI get up at six o'clock. I wash my face and help my mother feed the hens. I have breakfast at half past seven. I go to school at eight o'clock. School ends at one o'clock, and I come back home. After lunch, I play football with my friends. I do my homework at six in the evening. We have dinner at eight o'clock. I go to bed at 9 p.m.\nOn the weekend, I do not go to school. I go fishing with my grandfather."
+      }
+    },
+    {
+      "type": "visual",
+      "content": {
+        "caption": "Sumon ঘুম থেকে ওঠে six o'clock-এ (6:00), আর নাশতা খায় half past seven-এ (7:30)।",
+        "diagram": {
+          "kind": "clocks",
+          "times": ["6:00", "7:30"]
+        }
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "প্রতিদিন যে কাজগুলো করি, সেগুলো বলি present simple দিয়ে: I get up. I go to school.\nকাজের পরে সময় বলতে at বসাই: at six o'clock, at half past seven, at 9 p.m.।\nকয়েকটি দরকারি শব্দ:\nget up = ঘুম থেকে ওঠা; have breakfast, have lunch, have dinner = সকালের, দুপুরের, রাতের খাবার খাওয়া।\ngo to school = স্কুলে যাওয়া; come back home = বাড়ি ফেরা; play = খেলা।\ndo homework = বাড়ির কাজ করা; go to bed = ঘুমাতে যাওয়া; weekend = সপ্তাহের ছুটির দিন।\nঅন্য কারো কথা বললে (he, she বা একজনের নাম) verb-এর শেষে s বা es বসে: Sumon gets up at six. He goes to school. আর have হয়ে যায় has: He has breakfast at half past seven.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "প্রশ্নের উত্তর লেখো: What time do you have lunch? (তুমি দুপুরের খাবার খাও দেড়টায়।)",
+        "steps": [
+          {
+            "text": "প্রশ্নে you আছে, তাই উত্তর শুরু করি I দিয়ে।",
+            "math": "I"
+          },
+          {
+            "text": "প্রশ্ন থেকে কাজটি নিই: have lunch।",
+            "math": "I have lunch"
+          },
+          {
+            "text": "দেড়টা মানে একটার পরে ৩০ মিনিট, তাই half past one। সময়ের আগে at বসাই।",
+            "math": "I have lunch at half past one."
+          }
+        ],
+        "answer": "I have lunch at half past one.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Sumon বলেছে: I go to bed at 9 p.m. এবার তুমি অন্যদের Sumon-এর কথা বলো।",
+        "steps": [
+          {
+            "text": "I-এর জায়গায় বসাই Sumon।",
+            "math": "Sumon ___ to bed at 9 p.m."
+          },
+          {
+            "text": "একজনের কথা বলছি, তাই go-এর শেষে es বসে: goes।",
+            "math": "Sumon goes to bed at 9 p.m."
+          }
+        ],
+        "answer": "Sumon goes to bed at 9 p.m.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কেউ কখন কোনো কাজ করে, তা জানতে প্রশ্ন করি What time দিয়ে:\nWhat time do you go to school? — I go to school at eight o'clock.\nWhat time does Sumon get up? — He gets up at six o'clock.\nখেয়াল করো, প্রশ্নে does থাকলে verb-এ আর s বসে না: does Sumon get up, gets up নয়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Nila লিখল: I go to school 8 o'clock.",
+        "why": "কাজের কথা বলার পরে সময় জুড়তে মাঝখানে at লাগে। at না থাকলে বাক্যটি ভাঙা শোনায়।",
+        "fix": "সময়ের আগে at বসাও: I go to school at 8 o'clock.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর লেখা মনে করো। Sumon কখন নাশতা (breakfast) খায়?",
+            "options": [
+              {
+                "text": "at six o'clock",
+                "correct": false,
+                "feedback": "six o'clock-এ Sumon ঘুম থেকে ওঠে। তারপর মুরগিকে খাবার দেয়, তার পরে নাশতা।"
+              },
+              {
+                "text": "at eight o'clock",
+                "correct": false,
+                "feedback": "eight o'clock-এ Sumon স্কুলে যায়। নাশতা তার আগে।"
+              },
+              {
+                "text": "at half past seven",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: I have breakfast at half past seven."
+              }
+            ],
+            "explain": "লেখায় Sumon বলেছে I have breakfast at half past seven. মানে সাড়ে সাতটায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Bithi ___ her homework at five o'clock.",
+            "options": [
+              {
+                "text": "do",
+                "correct": false,
+                "feedback": "I বা you হলে do বসে। Bithi একজন, তাই verb-এ es লাগবে।"
+              },
+              {
+                "text": "does",
+                "correct": true,
+                "feedback": "ঠিক! Bithi একজন মেয়ে, she-এর মতো, তাই do হয় does।"
+              },
+              {
+                "text": "doing",
+                "correct": false,
+                "feedback": "doing বসাতে হলে আগে is লাগত। Bithi প্রতিদিনের কাজ করে, তাই present simple।"
+              }
+            ],
+            "explain": "he, she বা একজনের নাম থাকলে do হয় does: Bithi does her homework."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan জানতে চায় Shapla স্কুল থেকে কখন বাড়ি ফেরে। Hasan কোন প্রশ্নটি করবে?",
+            "options": [
+              {
+                "text": "What time do you come back home?",
+                "correct": true,
+                "feedback": "ঠিক! What time, তারপর do you, তারপর verb-এর মূল রূপ come।"
+              },
+              {
+                "text": "What time you come back home?",
+                "correct": false,
+                "feedback": "Hasan-এর প্রশ্নে do বাদ পড়েছে। you-এর আগে do বসাতে হবে।"
+              },
+              {
+                "text": "What time do you comes back home?",
+                "correct": false,
+                "feedback": "do থাকলে verb-এ s বসে না। Hasan বলবে come, comes নয়।"
+              }
+            ],
+            "explain": "প্রশ্নের গঠন: What time + do you + verb-এর মূল রূপ ...?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন শব্দ বসবে? Keya goes to bed ___ half past nine.",
+            "options": [
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "in বসে in the morning, in the evening-এর সাথে। Keya-র বাক্যে আছে ঘড়ির সময়।"
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "on বসে দিনের নামের সাথে, যেমন on Friday। Keya-র বাক্যে ঘড়ির সময়।"
+              },
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "ঠিক! ঘড়ির সময়ের আগে at বসে: at half past nine।"
+              }
+            ],
+            "explain": "ঘড়ির সময়ের আগে at বসাই: at six o'clock, at half past nine, at 9 p.m.।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu-র সকালের কাজগুলো সাধারণত কোন ক্রমে হয়?",
+            "options": [
+              {
+                "text": "have breakfast, get up, go to school",
+                "correct": false,
+                "feedback": "ঘুম থেকে ওঠার আগে Dipu নাশতা খাবে কীভাবে? আগে get up।"
+              },
+              {
+                "text": "get up, have breakfast, go to school",
+                "correct": true,
+                "feedback": "ঠিক! Dipu আগে ঘুম থেকে ওঠে, তারপর নাশতা খায়, তারপর স্কুলে যায়।"
+              },
+              {
+                "text": "get up, go to bed, have breakfast",
+                "correct": false,
+                "feedback": "go to bed মানে ঘুমাতে যাওয়া। এটি Dipu রাতে করে, সকালে নয়।"
+              }
+            ],
+            "explain": "get up = ঘুম থেকে ওঠা, have breakfast = নাশতা খাওয়া, go to school = স্কুলে যাওয়া। সকালে এই ক্রমেই হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "প্রতিদিনের কাজ বলি present simple দিয়ে: I get up at six o'clock.",
+          "ঘড়ির সময়ের আগে at বসে: at half past seven, at 9 p.m.।",
+          "he, she বা একজনের নাম হলে verb-এ s বা es: He gets up. She goes to school. He has lunch.",
+          "প্রশ্ন করি: What time do you go to bed? What time does she get up?"
+        ]
+      }
+    }
+  ]
+}

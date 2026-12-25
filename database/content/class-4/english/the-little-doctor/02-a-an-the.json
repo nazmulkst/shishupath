@@ -105,7 +105,7 @@
           },
           {
             "kind": "choice",
-            "prompt": "ফাঁকা ঘরে a না an বসবে? Mitu has ___ red umbrella.",
+            "prompt": "ফাঁকা ঘরে a না an বসবে? Bithi has ___ red umbrella.",
             "options": [
               {
                 "text": "a",

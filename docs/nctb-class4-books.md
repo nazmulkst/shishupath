@@ -121,7 +121,7 @@ Our lessons use the same terms and layouts, with our own words, stories and numb
 | 17 | The Land of Mountains | 77 | 5 |
 | 18 | Caring for Others | 82 | 10 (to p91) |
 
-Sub-topics: the Contents page lists unit titles only. Unit 18's grammar topic is "3.1 Language Focus: Past Continuous Tense". Units 1–6 were read for Phase 16a (below); units 7–17 are read in Phases 16b and 16c.
+Sub-topics: the Contents page lists unit titles only. Unit 18's grammar topic is "3.1 Language Focus: Past Continuous Tense". Units 1–12 were read for Phases 16a and 16b (below); units 13–17 are read in Phase 16c.
 
 Page numbers: book page N = PDF page N+6 (book page 1 is PDF page 7).
 
@@ -137,6 +137,16 @@ Headings are quoted; everything else is our summary. Our lessons follow these to
 - **6 Sounds and Numbers:** two-syllable words stressed on the first part; no Language Focus heading. Numbers: banknotes, a reading with prices in taka, 101–1000, telling near pairs apart (e.g. 113 and 130), number words 31–100 with a hyphen, ordinals 11th–30th.
 - Level: sentences of 6–14 words, mostly present simple; present continuous in units 3–5, "going to" in unit 4, a little simple past in units 5–6.
 - The book's names and places are listed in tests/Feature/Content/EnglishLessonFilesTest.php, which checks that our lessons do not use them.
+
+### Units 7–12 (read for Phase 16b)
+
+- **7 Telling the Time:** a dialogue about class times and a weekend plan. **Language Focus: Uses of a.m. and p.m.** Telling the time from clocks (o'clock and half past, in words and digits). Writing: a daily routine table.
+- **8 My Family:** a family tree and a reading about a three-generation village family. **Language Focus: Noun** (names of people, animals, places, things). **Language Focus: Personal Pronoun** (subject and object forms). Writing: about your family. A short rhyme.
+- **9 Gardening:** garden words and a story about making a flower and vegetable garden (about 200 words, simple past). **Language Focus: Countable and Uncountable Nouns** (plural spelling rules; no plural for uncountables). **Language Focus: Opposite Words.** **Language Focus: Simple Past Tense** (-ed and common irregular verbs). Writing: last weekend.
+- **10 A Letter to a Friend:** a labelled model personal letter. **Language Focus: Writing a Personal Letter** (address and date top right, Dear …, three paragraphs, closings: Love for family or close friends, Best wishes, Yours sincerely). Writing: a reply letter and an envelope.
+- **11 A Holiday Trip:** pictures of famous places, a letter about a family trip (about 190 words). **Language Focus: Present Perfect Tense** (have/has + past participle). Writing: planning a group visit.
+- **12 Making Friends:** a dialogue in which children befriend a new classmate, and a word web of a friend's qualities. **Language Focus: Forms of Request** (expressions to greet, get to know someone, make plans, agree, say no politely and close).
+- Our lessons use other stories and settings: the book's garden is tomatoes and beans, its letter is about a vegetable garden, its trip is to a safari park, and its new-friend scene is a football invitation.
 
 ---
 

@@ -1,0 +1,183 @@
+{
+  "title": "Opposite Words",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "উল্টো অর্থের শব্দ (opposite words) চিনতে পারব।",
+          "big ও small, wet ও dry, in front of ও behind-এর মতো জোড়া মনে রাখতে পারব।",
+          "বাক্যে একটি শব্দের বদলে তার উল্টো শব্দ বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Look at our school garden. What can you see?\nLima: The sunflower is tall, but the chilli plant is short.\nJoy: This tub is new, and that tub is old.\nMs Dola: Now touch the soil. Is it wet or dry?\nLima: It is dry. The plants look sad.\nJoy: Let's water them early in the morning, not late in the day.\nMs Dola: Good idea! Then the plants will look happy again.\nLima: The marigolds are in front of the bench. The gourd plant is behind it."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু শব্দের অর্থ একেবারে উল্টো। এদের বলে opposite words।\nbig বড়, small ছোট। tall লম্বা, short খাটো।\nnew নতুন, old পুরোনো। wet ভেজা, dry শুকনো।\nhot গরম, cold ঠান্ডা। happy খুশি, sad মন খারাপ।\nearly আগে বা সকাল সকাল, late দেরিতে।\nopen খোলা, close বন্ধ করা।\nin front of মানে সামনে, behind মানে পেছনে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "উল্টো শব্দ বসাও: In the morning, the soil is wet. At noon, the soil is ___.",
+        "steps": [
+          {
+            "text": "দুটো বাক্যের মধ্যে তুলনা হচ্ছে। প্রথম বাক্যের মূল শব্দটি খুঁজি।",
+            "math": "wet"
+          },
+          {
+            "text": "wet মানে ভেজা। এর উল্টো শুকনো, ইংরেজিতে dry।",
+            "math": "wet ↔ dry"
+          },
+          {
+            "text": "ফাঁকা ঘরে dry বসাই।",
+            "math": "At noon, the soil is dry."
+          }
+        ],
+        "answer": "At noon, the soil is dry.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "উল্টো কথা বসাও: The tall tree is behind the house. The small tub is ___ the house.",
+        "steps": [
+          {
+            "text": "এখানে জায়গার কথা হচ্ছে। প্রথম বাক্যে আছে behind, মানে পেছনে।",
+            "math": "behind"
+          },
+          {
+            "text": "পেছনের উল্টো সামনে, ইংরেজিতে in front of। এটি তিন শব্দ মিলে একটি কথা।",
+            "math": "behind ↔ in front of"
+          }
+        ],
+        "answer": "The small tub is in front of the house.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: My grandmother is old, but my little brother is new.",
+        "why": "old শব্দের দুটো উল্টো আছে। জিনিসের বেলায় old-এর উল্টো new: an old tub, a new tub। কিন্তু মানুষের বয়সের বেলায় new বলা যায় না।",
+        "fix": "মানুষের বয়সে old-এর উল্টো young: My grandmother is old, but my little brother is young.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "hot শব্দের উল্টো কোনটি? (In summer, the day is hot. In winter, the morning is ___.)",
+            "options": [
+              {
+                "text": "cold",
+                "correct": true,
+                "feedback": "ঠিক! hot মানে গরম, cold মানে ঠান্ডা।"
+              },
+              {
+                "text": "wet",
+                "correct": false,
+                "feedback": "wet মানে ভেজা। এর উল্টো dry। গরমের উল্টো কী, ভাবো।"
+              },
+              {
+                "text": "warm",
+                "correct": false,
+                "feedback": "warm মানে হালকা গরম। এটি hot-এর কাছাকাছি অর্থ, উল্টো নয়।"
+              }
+            ],
+            "explain": "hot আর cold একটি উল্টো জোড়া: গরম আর ঠান্ডা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "early শব্দের উল্টো দিয়ে বাক্যটি শেষ করো: Rumi gets up early, but her brother Ratul gets up ___.",
+            "options": [
+              {
+                "text": "happy",
+                "correct": false,
+                "feedback": "happy মানে খুশি, সময়ের কথা নয়। Ratul কখন ঘুম থেকে ওঠে, তা বোঝাতে হবে।"
+              },
+              {
+                "text": "late",
+                "correct": true,
+                "feedback": "ঠিক! Rumi আগে ওঠে, আর Ratul দেরিতে ওঠে: late।"
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "short মানে খাটো, এর উল্টো tall। Ratul-এর ঘুম থেকে ওঠার সময়ের কথা ভাবো।"
+              }
+            ],
+            "explain": "early মানে আগে বা সকাল সকাল, তার উল্টো late মানে দেরিতে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik ঘরে ঢুকে দরজা খোলা রেখে দিয়েছে। মা তাকে কী বলবেন? (The door is open.)",
+            "options": [
+              {
+                "text": "Anik, please open the door.",
+                "correct": false,
+                "feedback": "দরজা তো আগেই খোলা। মা চান দরজাটি বন্ধ হোক, তাই open-এর উল্টো শব্দ লাগবে।"
+              },
+              {
+                "text": "Anik, please dry the door.",
+                "correct": false,
+                "feedback": "dry মানে শুকানো, এর উল্টো wet। দরজা বন্ধ করার কথা বোঝাতে অন্য শব্দ লাগবে।"
+              },
+              {
+                "text": "Anik, please close the door.",
+                "correct": true,
+                "feedback": "ঠিক! open-এর উল্টো close, তাই মা Anik-কে বলবেন close the door।"
+              }
+            ],
+            "explain": "open মানে খোলা বা খোলা রাখা, close মানে বন্ধ করা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন জোড়াটি উল্টো অর্থের জোড়া নয়? (big, small, tall, happy, sad)",
+            "options": [
+              {
+                "text": "big and small",
+                "correct": false,
+                "feedback": "big বড়, small ছোট। এরা উল্টো জোড়া।"
+              },
+              {
+                "text": "happy and sad",
+                "correct": false,
+                "feedback": "happy খুশি, sad মন খারাপ। এরা উল্টো জোড়া।"
+              },
+              {
+                "text": "big and tall",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! big বড়, tall লম্বা। দুটোর অর্থ প্রায় কাছাকাছি, উল্টো নয়।"
+              }
+            ],
+            "explain": "big-এর উল্টো small, tall-এর উল্টো short। big and tall উল্টো জোড়া নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "যে দুটো শব্দের অর্থ একেবারে উল্টো, তাদের বলি opposite words।",
+          "big ও small, tall ও short, new ও old, wet ও dry, hot ও cold।",
+          "early ও late, open ও close, happy ও sad, in front of ও behind।",
+          "জিনিসের বেলায় old-এর উল্টো new, মানুষের বয়সে old-এর উল্টো young।"
+        ]
+      }
+    }
+  ]
+}

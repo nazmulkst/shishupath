@@ -1,0 +1,199 @@
+{
+  "title": "What Time Is It?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "What time is it? আর What's the time? দিয়ে সময় জিজ্ঞেস করতে পারব।",
+          "ঘড়ি দেখে It's seven o'clock বা It's half past nine বলতে পারব।",
+          "সময়টি digit-এ লিখতে পারব, যেমন 7:00 আর 9:30।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Keya: Anik, what time is it?\nAnik: Let me look at the clock. It's seven o'clock.\nKeya: Oh no! Our school starts at half past seven.\nAnik: Don't worry. The school is near our house.\nKeya: Are you sure? What's the time now?\nAnik: It's still seven o'clock, Keya!\nKeya: Good. Then we have time for breakfast.\nAnik: Yes. Let's eat quickly and leave."
+      }
+    },
+    {
+      "type": "visual",
+      "content": {
+        "caption": "বাঁ দিকের ঘড়িতে seven o'clock (7:00)। ডান দিকের ঘড়িতে half past seven (7:30)।",
+        "diagram": {
+          "kind": "clocks",
+          "times": ["7:00", "7:30"]
+        }
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "সময় জানতে চাইলে বলি What time is it? অথবা What's the time? দুটোর মানে একই: \"কয়টা বাজে?\" উত্তর শুরু করি It's দিয়ে।\nঘড়িতে দুটি কাঁটা আছে। ছোট কাঁটা (short hand) দেখায় ঘণ্টা, বড় কাঁটা (long hand) দেখায় মিনিট।\nবড় কাঁটা যখন ১২-তে থাকে, তখন ঘণ্টা পুরো হয়। তখন বলি o'clock: It's seven o'clock. digit-এ লিখি 7:00।\nবড় কাঁটা যখন ৬-এ থাকে, তখন ঘণ্টার অর্ধেক, মানে ৩০ মিনিট পার হয়েছে। তখন বলি half past: It's half past seven. digit-এ লিখি 7:30।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঘড়িতে ছোট কাঁটা ৯ আর ১০-এর মাঝে, বড় কাঁটা ৬-এ। What time is it? কথায় আর digit-এ বলো।",
+        "steps": [
+          {
+            "text": "আগে বড় কাঁটা দেখি। এটি ৬-এ, তাই ৩০ মিনিট পার হয়েছে। বলব half past।",
+            "math": "half past"
+          },
+          {
+            "text": "এবার ছোট কাঁটা দেখি। এটি ৯ পার হয়েছে, কিন্তু ১০-এ পৌঁছায়নি। তাই ঘণ্টা হলো nine।",
+            "math": "half past nine"
+          },
+          {
+            "text": "It's দিয়ে পুরো বাক্য বলি, আর digit-এ লিখি।",
+            "math": "It's half past nine. (9:30)"
+          }
+        ],
+        "answer": "It's half past nine. (9:30)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "মনে রাখো, o'clock বসে শুধু পুরো ঘণ্টার সাথে: It's four o'clock. সাড়ে চারটার সময় o'clock বলি না, বলি It's half past four.\nবাড়তি একটু জেনে রাখো: বড় কাঁটা ৩-এ থাকলে বলা হয় quarter past, আর ৯-এ থাকলে quarter to। এগুলো পরে আরও শিখব। এখন o'clock আর half past ভালো করে শিখি।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "ঘড়িতে ছোট কাঁটা ৪ আর ৫-এর মাঝে, বড় কাঁটা ৬-এ। কেউ বলল: It's half past five.",
+        "why": "ছোট কাঁটা ৪ পার হয়েছে, কিন্তু এখনো ৫-এ পৌঁছায়নি। তাই ঘণ্টা এখনো four। ছোট কাঁটা যে সংখ্যার দিকে যাচ্ছে, সেটি নয়, যে সংখ্যা পার হয়েছে, সেটিই বলি।",
+        "fix": "বলো: It's half past four. digit-এ লেখো 4:30।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Jamal-এর ঘড়িতে বড় কাঁটা ১২-তে আর ছোট কাঁটা ৩-এ। Jamal-কে জিজ্ঞেস করা হলো What time is it? ঠিক উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "It's twelve o'clock.",
+                "correct": false,
+                "feedback": "বড় কাঁটা ১২-তে আছে, কিন্তু বড় কাঁটা দেখায় মিনিট। Jamal-এর ঘড়িতে ঘণ্টা দেখো ছোট কাঁটায়।"
+              },
+              {
+                "text": "It's three o'clock.",
+                "correct": true,
+                "feedback": "ঠিক! ছোট কাঁটা ৩-এ, বড় কাঁটা ১২-তে। তাই Jamal বলবে It's three o'clock."
+              },
+              {
+                "text": "It's half past three.",
+                "correct": false,
+                "feedback": "half past হয় যখন বড় কাঁটা ৬-এ থাকে। Jamal-এর ঘড়িতে বড় কাঁটা ১২-তে।"
+              }
+            ],
+            "explain": "বড় কাঁটা ১২-তে থাকলে পুরো ঘণ্টা। ছোট কাঁটা যে সংখ্যায়, সেই সংখ্যার পরে o'clock বলি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র ঘড়িতে সময় 10:30। Lima এই সময়টি English-এ কীভাবে বলবে?",
+            "options": [
+              {
+                "text": "It's half past ten.",
+                "correct": true,
+                "feedback": "ঠিক! 10:30 মানে ১০টার পরে ৩০ মিনিট, তাই half past ten।"
+              },
+              {
+                "text": "It's half past eleven.",
+                "correct": false,
+                "feedback": "Lima-র ঘড়িতে ঘণ্টা ১০, ১১ নয়। half past-এর পরে যে ঘণ্টা পার হয়েছে, সেটিই বলি।"
+              },
+              {
+                "text": "It's ten o'clock.",
+                "correct": false,
+                "feedback": "ten o'clock হলো 10:00। Lima-র ঘড়িতে আরও ৩০ মিনিট পার হয়েছে।"
+              }
+            ],
+            "explain": "কোনো ঘণ্টার পরে ৩০ মিনিট হলে বলি half past: 10:30 = half past ten।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Sabbir ঘড়ি দেখে বলল: It's half past six. Sabbir-এর ঘড়িতে বড় কাঁটা কোন সংখ্যায় আছে? সংখ্যাটি লেখো।",
+            "answer": "6",
+            "hint": "half past মানে ৩০ মিনিট। ঘড়ির অর্ধেক ঘুরে বড় কাঁটা কোথায় থামে, ভাবো।",
+            "explain": "half past হলে বড় কাঁটা থাকে ৬-এ। ছোট কাঁটা থাকে ৬ আর ৭-এর মাঝে।",
+            "mistakes": [
+              {
+                "value": "12",
+                "feedback": "বড় কাঁটা ১২-তে থাকলে হয় o'clock। Sabbir বলেছে half past।"
+              },
+              {
+                "value": "30",
+                "feedback": "৩০ মিনিট ঠিকই, কিন্তু ঘড়িতে ৩০ লেখা নেই। ৩০ মিনিটে বড় কাঁটা কোন সংখ্যায় পৌঁছায়, দেখো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul-এর হাতে ঘড়ি নেই। বাস স্টপে একজন আঙ্কেলকে সে সময় জিজ্ঞেস করবে। কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "What time it is, please?",
+                "correct": false,
+                "feedback": "প্রশ্নে is আগে বসে: what time is it। Ratul-এর বাক্যে it আর is-এর জায়গা উল্টে গেছে।"
+              },
+              {
+                "text": "How much time is it, please?",
+                "correct": false,
+                "feedback": "ঘড়ির সময় জানতে How much বলি না। Ratul বলবে What time।"
+              },
+              {
+                "text": "What time is it, please?",
+                "correct": true,
+                "feedback": "ঠিক! Ratul ভদ্রভাবে সময় জানতে চাইছে, শেষে please দিয়ে।"
+              }
+            ],
+            "explain": "সময় জিজ্ঞেস করি What time is it? বা What's the time? দিয়ে। please যোগ করলে আরও ভদ্র শোনায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni-র দাদু বললেন: The train comes at eight o'clock. ট্রেন আসার সময়টি digit-এ কোনটি?",
+            "options": [
+              {
+                "text": "8:30",
+                "correct": false,
+                "feedback": "8:30 হলো half past eight। Moni-র দাদু বলেছেন o'clock, মানে পুরো ঘণ্টা।"
+              },
+              {
+                "text": "12:00",
+                "correct": false,
+                "feedback": "o'clock-এ বড় কাঁটা ১২-তে থাকে, কিন্তু ঘণ্টা ঠিক হয় ছোট কাঁটায়। দাদু বলেছেন eight।"
+              },
+              {
+                "text": "8:00",
+                "correct": true,
+                "feedback": "ঠিক! eight o'clock মানে ৮টা বেজে ০ মিনিট, তাই 8:00।"
+              }
+            ],
+            "explain": "o'clock মানে পুরো ঘণ্টা। digit-এ ঘণ্টার পরে :00 লিখি: eight o'clock = 8:00।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "সময় জিজ্ঞেস করি: What time is it? বা What's the time?",
+          "ছোট কাঁটা ঘণ্টা দেখায়, বড় কাঁটা মিনিট দেখায়।",
+          "বড় কাঁটা ১২-তে: It's seven o'clock (7:00)।",
+          "বড় কাঁটা ৬-এ: It's half past seven (7:30)। ঘণ্টা বলি যেটি পার হয়েছে, সেটি।"
+        ]
+      }
+    }
+  ]
+}

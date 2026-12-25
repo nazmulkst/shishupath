@@ -1,0 +1,221 @@
+{
+  "title": "Using a.m. and p.m.",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "a.m. আর p.m. কখন বসে, তা বলতে পারব।",
+          "সকালের সময় আর সন্ধ্যার সময় আলাদা করে লিখতে পারব, যেমন 7:00 a.m. আর 7:00 p.m.।",
+          "a.m. আর p.m.-কে in the morning, in the afternoon, in the evening আর at night-এর সাথে মেলাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Hasan's uncle lives in Khulna. On Friday, Hasan and his parents are going to visit him.\nHasan gets up at 5:00 a.m. It is still dark outside. The bus leaves at 6:30 a.m. Hasan looks out of the window all morning.\nThe bus reaches Khulna at 1:00 p.m. They have lunch with Uncle and Aunt at 2:00 p.m. In the evening, Hasan plays with his cousin. At 9:00 p.m., everyone is tired. Hasan goes to bed and sleeps well."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একদিনে ঘড়ির ছোট কাঁটা দুবার পুরো ঘোরে। তাই 7:00 দিনে দুবার আসে: একবার সকালে, একবার সন্ধ্যায়। কোনটির কথা বলছি, তা বোঝাতে সময়ের পরে লিখি a.m. বা p.m.।\na.m. মানে রাত ১২টা (midnight) থেকে দুপুর ১২টা (noon) পর্যন্ত। ভোর, সকাল সবই a.m.: 5:00 a.m., 9:30 a.m.।\np.m. মানে দুপুর ১২টা (noon) থেকে রাত ১২টা (midnight) পর্যন্ত। দুপুর, বিকেল, সন্ধ্যা, রাত সবই p.m.: 2:00 p.m., 9:00 p.m.।\nদুপুর ঠিক ১২টাকে সহজে বলি 12 noon, আর রাত ঠিক ১২টাকে বলি 12 midnight।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "visual",
+      "content": {
+        "caption": "দুটি ঘড়িতেই 7:00। একটি হতে পারে সকাল (7:00 a.m.), অন্যটি সন্ধ্যা (7:00 p.m.)। ঘড়ি দেখে তা বোঝা যায় না, তাই লিখি a.m. বা p.m.।",
+        "diagram": {
+          "kind": "clocks",
+          "times": ["7:00", "7:00"]
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Babu প্রতিদিন বিকেল ৪টায় মাঠে খেলে। English-এ সময়সহ বাক্যটি লেখো।",
+        "steps": [
+          {
+            "text": "বিকেল আসে দুপুর ১২টার পরে। তাই এখানে p.m. বসবে।",
+            "math": "p.m."
+          },
+          {
+            "text": "৪টা পুরো ঘণ্টা, তাই digit-এ 4:00। পরে p.m. যোগ করি।",
+            "math": "4:00 p.m."
+          },
+          {
+            "text": "এবার পুরো বাক্য লিখি। সময়ের আগে at বসে।",
+            "math": "Babu plays in the field at 4:00 p.m."
+          }
+        ],
+        "answer": "Babu plays in the field at 4:00 p.m.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Nila সকাল সাড়ে ছয়টায় পড়তে বসে। English-এ সময়সহ বাক্যটি লেখো।",
+        "steps": [
+          {
+            "text": "সকাল আসে রাত ১২টার পরে আর দুপুর ১২টার আগে। তাই a.m.।",
+            "math": "a.m."
+          },
+          {
+            "text": "সাড়ে ছয়টা মানে half past six, digit-এ 6:30।",
+            "math": "6:30 a.m."
+          },
+          {
+            "text": "at দিয়ে পুরো বাক্য লিখি।",
+            "math": "Nila starts studying at 6:30 a.m."
+          }
+        ],
+        "answer": "Nila starts studying at 6:30 a.m.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "a.m. আর p.m. দিনের ভাগের সাথে এভাবে মেলে:\nin the morning (সকালে): a.m., যেমন 8:00 a.m.\nin the afternoon (দুপুর ও বিকেলে): p.m., যেমন 3:00 p.m.\nin the evening (সন্ধ্যায়): p.m., যেমন 7:00 p.m.\nat night (রাতে): ঘুমানোর সময়, যেমন 10:00 p.m.। মাঝরাতের পরের সময়, যেমন 2:00 a.m., আবার a.m.।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Rumi লিখল: We have dinner at 8:00 a.m.",
+        "why": "a.m. মানে সকালের দিকের সময়। সকাল ৮টায় আমরা নাশতা খাই, রাতের খাবার (dinner) নয়। রাত ৮টা দুপুর ১২টার পরে, তাই সেটি p.m.।",
+        "fix": "লেখো: We have dinner at 8:00 p.m.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Tisha সকাল সাড়ে সাতটায় স্কুলে যায়। English-এ Tisha-র স্কুলে যাওয়ার সময় কোনটি?",
+            "options": [
+              {
+                "text": "7:30 p.m.",
+                "correct": false,
+                "feedback": "p.m. হলো দুপুর ১২টার পরের সময়। Tisha স্কুলে যায় সকালে।"
+              },
+              {
+                "text": "7:30 a.m.",
+                "correct": true,
+                "feedback": "ঠিক! সাড়ে সাতটা = 7:30, আর সকাল বলে a.m.।"
+              },
+              {
+                "text": "6:30 a.m.",
+                "correct": false,
+                "feedback": "a.m. ঠিক আছে, কিন্তু Tisha যায় সাড়ে সাতটায়, সাড়ে ছয়টায় নয়।"
+              }
+            ],
+            "explain": "সকালের সময়ে a.m. বসে। সাড়ে সাতটা digit-এ 7:30, তাই 7:30 a.m.।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif রাত ৯টায় ঘুমাতে যায়। Arif-এর ঘুমানোর সময় নিয়ে কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Arif goes to bed at 9:00 a.m.",
+                "correct": false,
+                "feedback": "9:00 a.m. হলো সকাল ৯টা। Arif তো রাতে ঘুমাতে যায়।"
+              },
+              {
+                "text": "Arif goes to bed at 9:30 p.m.",
+                "correct": false,
+                "feedback": "p.m. ঠিক আছে, কিন্তু 9:30 হলো সাড়ে নয়টা। Arif যায় ঠিক ৯টায়।"
+              },
+              {
+                "text": "Arif goes to bed at 9:00 p.m.",
+                "correct": true,
+                "feedback": "ঠিক! রাত ৯টা দুপুর ১২টার পরে, তাই 9:00 p.m.।"
+              }
+            ],
+            "explain": "দুপুর ১২টা থেকে রাত ১২টা পর্যন্ত সময়ে p.m. বসে। রাত ৯টা = 9:00 p.m.।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "3:00 p.m. সময়টি দিনের কোন ভাগে পড়ে?",
+            "options": [
+              {
+                "text": "in the afternoon",
+                "correct": true,
+                "feedback": "ঠিক! দুপুর ১২টার পরে, সন্ধ্যার আগে, তাই in the afternoon।"
+              },
+              {
+                "text": "in the morning",
+                "correct": false,
+                "feedback": "সকালের সময়ে a.m. বসে। 3:00 p.m.-এ আছে p.m.।"
+              },
+              {
+                "text": "at night",
+                "correct": false,
+                "feedback": "রাত ৩টা হলে লিখতাম 3:00 a.m.। এখানে p.m., মানে দুপুরের পরের সময়।"
+              }
+            ],
+            "explain": "3:00 p.m. হলো বিকেল ৩টা। এটি in the afternoon।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বাজারের এক দোকানে লেখা: The shop opens at 8:00 a.m. দোকানটি কখন খোলে?",
+            "options": [
+              {
+                "text": "রাত ৮টায়",
+                "correct": false,
+                "feedback": "রাত ৮টা হলে লেখা থাকত 8:00 p.m.। এখানে লেখা a.m.।"
+              },
+              {
+                "text": "সকাল ৮টায়",
+                "correct": true,
+                "feedback": "ঠিক! a.m. মানে সকালের দিক, তাই সকাল ৮টা।"
+              },
+              {
+                "text": "দুপুর ১২টায়",
+                "correct": false,
+                "feedback": "দুপুর ১২টাকে বলি 12 noon। দোকানের লেখায় আছে 8:00।"
+              }
+            ],
+            "explain": "a.m. মানে রাত ১২টা থেকে দুপুর ১২টার মধ্যের সময়। 8:00 a.m. = সকাল ৮টা।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Priya 10:00 a.m.-এ নানুর বাড়ি পৌঁছাল আর 1:00 p.m.-এ দুপুরের খাবার খেল। মাঝে কত ঘণ্টা গেল?",
+            "answer": "3",
+            "hint": "10:00 a.m. থেকে এক এক ঘণ্টা করে গোনো: 11:00, 12 noon, তারপর 1:00 p.m.।",
+            "explain": "10:00 a.m. থেকে 11:00 a.m. এক ঘণ্টা, তারপর 12 noon আরেক ঘণ্টা, তারপর 1:00 p.m. আরেক ঘণ্টা। মোট ৩ ঘণ্টা।",
+            "mistakes": [
+              {
+                "value": "9",
+                "feedback": "তুমি ১০ থেকে ১ বিয়োগ করেছ। কিন্তু 1:00 p.m. আসে 12 noon পার হয়ে। ঘণ্টা ধরে ধরে গোনো।"
+              },
+              {
+                "value": "2",
+                "feedback": "12 noon থেকে 1:00 p.m. পর্যন্ত ঘণ্টাটিও গুনতে হবে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "a.m.: রাত ১২টা (midnight) থেকে দুপুর ১২টা (noon) পর্যন্ত, যেমন 7:00 a.m.।",
+          "p.m.: দুপুর ১২টা (noon) থেকে রাত ১২টা (midnight) পর্যন্ত, যেমন 7:00 p.m.।",
+          "in the morning = a.m.; in the afternoon আর in the evening = p.m.।",
+          "সময়ের আগে at বসাই: at 4:00 p.m.।"
+        ]
+      }
+    }
+  ]
+}

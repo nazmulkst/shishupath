@@ -1,0 +1,189 @@
+{
+  "title": "Our Trip to the River Island",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি ভ্রমণের দিনলিপি (diary) পড়ে বুঝতে পারব।",
+          "ভ্রমণের নতুন শব্দ শিখব: trip, journey, ticket, bus, boat, tourist, beach, guide, photo।",
+          "লেখা থেকে খুঁজে প্রশ্নের উত্তর পুরো বাক্যে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Saturday, 10 April 2027\nToday my family went on a day trip to Kashban Char, an island in the river. Our journey started early in the morning. First, we took a bus to the river ghat. Then Baba bought four tickets for the boat. The boat ride took one hour.\nThe island has a long sandy beach. There were many tourists there. A local guide showed us the white kash flowers and the fishing boats. I took photos of the river with Ma's phone. We had rice and fish for lunch. We came home in the evening, tired but happy.\nI have never seen such a big river before. It has been my best day this year!\nPriya"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Priya তার দিনলিপিতে (diary) একটি ভ্রমণের কথা লিখেছে। দিনলিপির উপরে থাকে দিন আর তারিখ। তারপর সেদিন কী কী হলো, তা লেখা হয়। ঘটনাগুলো আগেই ঘটে গেছে, তাই বেশিরভাগ বাক্য অতীত কালে: went, took, bought, showed, had, came।\nনতুন শব্দগুলো শিখি:\ntrip মানে বেড়াতে যাওয়া, ভ্রমণ। day trip মানে এক দিনের ভ্রমণ, রাতেই বাড়ি ফেরা।\njourney মানে এক জায়গা থেকে আরেক জায়গায় যাওয়ার পথ, যাত্রা।\nticket মানে টিকিট। bus আর boat মানে বাস আর নৌকা।\ntourist মানে পর্যটক, যারা বেড়াতে আসে। beach মানে নদী বা সাগরের ধারের বালুর তীর।\nguide মানে যিনি জায়গাটি ঘুরিয়ে দেখান আর চিনিয়ে দেন। photo মানে ছবি।\nchar মানে নদীর মাঝে জেগে ওঠা চর, আর ghat মানে নৌকা ধরার ঘাট।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "লেখা থেকে উত্তর খুঁজে বের করো: How did Priya's family go to the river ghat?",
+        "steps": [
+          {
+            "text": "প্রশ্নের মূল কথা খুঁজি। How মানে কীভাবে, আর জায়গাটি the river ghat।",
+            "math": "How … the river ghat?"
+          },
+          {
+            "text": "লেখায় river ghat কোথায় আছে, খুঁজি।",
+            "math": "First, we took a bus to the river ghat."
+          },
+          {
+            "text": "পুরো বাক্যে উত্তর লিখি। we-র বদলে They লিখি, কারণ আমরা Priya-র পরিবারের কথা বলছি।",
+            "math": "They went to the river ghat by bus."
+          }
+        ],
+        "answer": "They went to the river ghat by bus.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Priya-র লেখার শেষ দুটি বাক্য একটু আলাদা: I have never seen such a big river before. It has been my best day this year!\nএখানে have বা has-এর পরে seen আর been বসেছে। এভাবে বলি, যখন কোনো কাজ জীবনে কখনো হয়েছে কি না, বা এইমাত্র হয়েছে, তা বোঝাতে চাই। পরের পাঠে এটি ভালো করে শিখব।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "প্রশ্ন ছিল How did they go to the river ghat? কেউ উত্তর লিখল: They went to the river ghat by boat.",
+        "why": "Priya-রা boat-এ চড়েছিল ঠিকই, কিন্তু ঘাট থেকে চরে যেতে। ঘাট পর্যন্ত তারা গিয়েছিল বাসে। দুটো যাত্রা গুলিয়ে ফেললে এমন ভুল হয়।",
+        "fix": "লেখায় river ghat শব্দটি খুঁজে বাক্যটি পড়ো: First, we took a bus to the river ghat. তাই উত্তর: They went to the river ghat by bus.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "number",
+            "prompt": "Priya-র দিনলিপি পড়ে বলো: How many boat tickets did Baba buy?",
+            "answer": "4",
+            "hint": "লেখায় tickets শব্দটি খোঁজো। তার ঠিক আগে একটি সংখ্যা শব্দ আছে।",
+            "explain": "লেখায় আছে: Baba bought four tickets for the boat. four মানে ৪।",
+            "mistakes": [
+              {
+                "value": "1",
+                "feedback": "The boat ride took one hour. এখানে one হলো সময়, টিকিট নয়। tickets শব্দের আগের সংখ্যাটি দেখো।"
+              },
+              {
+                "value": "10",
+                "feedback": "10 হলো তারিখ, 10 April। tickets শব্দের আগের সংখ্যাটি দেখো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র দিনলিপি থেকে বলো: Who showed them the kash flowers?",
+            "options": [
+              {
+                "text": "Baba showed them.",
+                "correct": false,
+                "feedback": "Baba টিকিট কিনেছিলেন। kash ফুল দেখিয়েছিলেন অন্য একজন। showed শব্দটি খোঁজো।"
+              },
+              {
+                "text": "A tourist showed them.",
+                "correct": false,
+                "feedback": "চরে অনেক tourist ছিল, কিন্তু তাঁরা কিছু দেখাননি। showed শব্দের আগে কে আছে, দেখো।"
+              },
+              {
+                "text": "A local guide showed them.",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: A local guide showed us the white kash flowers."
+              }
+            ],
+            "explain": "guide-এর কাজই হলো জায়গাটি ঘুরিয়ে দেখানো। লেখায় আছে: A local guide showed us the white kash flowers and the fishing boats."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র দিনলিপির কোন বাক্যটি লেখার সাথে মেলে না?",
+            "options": [
+              {
+                "text": "Priya took photos of the river.",
+                "correct": false,
+                "feedback": "এটি লেখায় আছে: I took photos of the river with Ma's phone. তাই এটি মেলে।"
+              },
+              {
+                "text": "The family stayed on the island for the night.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি মেলে না। এটি day trip ছিল, তারা সন্ধ্যায় বাড়ি ফিরেছিল।"
+              },
+              {
+                "text": "The boat ride took one hour.",
+                "correct": false,
+                "feedback": "এটি লেখায় হুবহু আছে। তাই এটি মেলে।"
+              }
+            ],
+            "explain": "লেখায় আছে: We came home in the evening. তাই তারা চরে রাত কাটায়নি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "নিচের বাক্যে কোন শব্দটি বসবে? Many ___ come to Kashban Char to see its long sandy beach.",
+            "options": [
+              {
+                "text": "tickets",
+                "correct": false,
+                "feedback": "ticket হলো টিকিট, একটি কাগজ। টিকিট তো বেড়াতে আসে না! যারা বেড়াতে আসে, তাদের কী বলে?"
+              },
+              {
+                "text": "tourists",
+                "correct": true,
+                "feedback": "ঠিক! যারা বেড়াতে আসে, তারা tourists, পর্যটক।"
+              },
+              {
+                "text": "journeys",
+                "correct": false,
+                "feedback": "journey মানে যাত্রা, পথ চলা। এখানে দরকার মানুষ, যারা দেখতে আসে।"
+              }
+            ],
+            "explain": "tourist মানে পর্যটক, যারা কোনো জায়গা দেখতে বেড়াতে আসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র লেখা থেকে উত্তর দাও: What did the family have for lunch?",
+            "options": [
+              {
+                "text": "They had rice and fish.",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে: We had rice and fish for lunch."
+              },
+              {
+                "text": "They had kash flowers.",
+                "correct": false,
+                "feedback": "kash ফুল তারা দেখেছিল, খায়নি! lunch শব্দটি লেখায় খোঁজো।"
+              },
+              {
+                "text": "They had fishing boats.",
+                "correct": false,
+                "feedback": "মাছ ধরার নৌকাগুলো guide দেখিয়েছিলেন। lunch শব্দের বাক্যটি পড়ো।"
+              }
+            ],
+            "explain": "লেখায় lunch শব্দটি খুঁজলেই উত্তর মেলে: We had rice and fish for lunch."
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দিনলিপির উপরে দিন আর তারিখ লিখি, তারপর সেদিনের ঘটনা।",
+          "ঘটে যাওয়া ঘটনা লিখি অতীত কালে: went, took, bought, came।",
+          "trip, journey, ticket, bus, boat, tourist, beach, guide, photo: ভ্রমণের শব্দ।",
+          "উত্তর দেওয়ার আগে লেখায় প্রশ্নের মূল শব্দটি খুঁজে নিই।"
+        ]
+      }
+    }
+  ]
+}

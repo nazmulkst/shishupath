@@ -1,0 +1,132 @@
+{
+  "title": "Unit 10 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Nila বন্ধু Priya-কে বিড়ালছানা Tuni-র কথা লিখেছিল। কোন বাক্যটি সেই চিঠির সাথে মেলে না?",
+            "options": [
+              {
+                "text": "Tuni is white with a black tail.",
+                "correct": false,
+                "feedback": "এটি চিঠিতে আছে: She is white with a black tail. তাই এটি মেলে।"
+              },
+              {
+                "text": "Nila lives in Khulna.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এটি মেলে না। Nila-র ঠিকানায় লেখা Sylhet, আর সে Priya-কে Sylhet-এ আসতে বলেছে।"
+              },
+              {
+                "text": "Nila's little brother loves Tuni.",
+                "correct": false,
+                "feedback": "এটিও চিঠিতে আছে: My little brother loves her too. তাই এটি মেলে।"
+              },
+              {
+                "text": "Nila asks Priya to write back.",
+                "correct": false,
+                "feedback": "চিঠির শেষে Nila লিখেছে: Please write back soon. তাই এটি মেলে।"
+              }
+            ],
+            "explain": "চিঠির উপরে ডানদিকে লেখকের ঠিকানা থাকে। Nila-র ঠিকানা থেকে বোঝা যায়, সে থাকে Sylhet-এ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla অন্য স্কুলের প্রধান শিক্ষককে (headteacher) চিঠি লিখছে, যাঁকে সে চেনে না। চিঠির শেষ দুই লাইন কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Lots of love, Shapla",
+                "correct": false,
+                "feedback": "Lots of love, লিখি পরিবারের মানুষ বা কাছের বন্ধুকে। Shapla তো প্রধান শিক্ষককে চেনেই না।"
+              },
+              {
+                "text": "Yours sincerely, Shapla",
+                "correct": true,
+                "feedback": "ঠিক! অচেনা কাউকে লিখলে Yours sincerely, তার নিচে নিজের নাম।"
+              },
+              {
+                "text": "Dear Headteacher, Shapla",
+                "correct": false,
+                "feedback": "Dear Headteacher, হলো salutation। এটি বসে চিঠির শুরুতে, শেষে নয়।"
+              }
+            ],
+            "explain": "চিঠির শেষে closing, তার নিচে লেখকের নাম। অচেনা কাউকে লিখলে closing হয় Yours sincerely,"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu বন্ধু Sabbir-কে লেখা চিঠির শুরুটা লিখেছে। কোনটিতে সব ঠিক আছে? (Dipu-র ঠিকানা Road 4, Sylhet, তারিখ ৯ নভেম্বর ২০২৭)",
+            "options": [
+              {
+                "text": "Road 4, Sylhet, 9 November 2027, Dear Sabbir,",
+                "correct": true,
+                "feedback": "ঠিক! প্রথমে Dipu-র নিজের ঠিকানা, তারপর দিন-মাস-বছর ক্রমে তারিখ, তারপর comma সহ Dear Sabbir,"
+              },
+              {
+                "text": "Dear Sabbir, Road 4, Sylhet, 9 November 2027",
+                "correct": false,
+                "feedback": "ঠিকানা আর তারিখ বসে Dear Sabbir,-এর আগে, চিঠির একদম উপরে ডানদিকে।"
+              },
+              {
+                "text": "Road 4, Sylhet, November 2027 9, Dear Sabbir,",
+                "correct": false,
+                "feedback": "তারিখের ক্রম ভুল। আগে দিন 9, তারপর মাস, শেষে বছর।"
+              },
+              {
+                "text": "Road 4, Sylhet, 9 November 2027, Dear Sabbir",
+                "correct": false,
+                "feedback": "প্রায় ঠিক! কিন্তু Dear Sabbir-এর পরে একটি comma লাগবে।"
+              }
+            ],
+            "explain": "চিঠির শুরু: উপরে ডানদিকে লেখকের ঠিকানা, তার নিচে তারিখ (দিন, মাস, বছর)। তারপর বামদিকে salutation, শেষে comma।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha বন্ধু Arif Hossain-কে চিঠি পাঠাবে। খামের মাঝখানের কোন ঠিকানাটি ঠিক ক্রমে আছে?",
+            "options": [
+              {
+                "text": "Arif Hossain, Khulna, House 15, Road 6, Kanchan Nagar",
+                "correct": false,
+                "feedback": "জেলা Khulna এখানে খুব আগে চলে এসেছে। জেলা বসে ঠিকানার শেষ লাইনে।"
+              },
+              {
+                "text": "House 15, Road 6, Arif Hossain, Kanchan Nagar, Khulna",
+                "correct": false,
+                "feedback": "ঠিকানা শুরু হয় নাম দিয়ে। এখানে বাড়ি আর রাস্তা নামের আগে চলে এসেছে।"
+              },
+              {
+                "text": "Arif Hossain, House 15, Road 6, Kanchan Nagar, Khulna",
+                "correct": true,
+                "feedback": "ঠিক! নাম, বাড়ি ও রাস্তা, এলাকা, শেষে জেলা।"
+              }
+            ],
+            "explain": "খামের ঠিকানা লিখি ছোট থেকে বড় ক্রমে: নাম, বাড়ি ও রাস্তা, এলাকা, জেলা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul চিঠির শেষ অনুচ্ছেদ লিখছে, যেখানে সে বন্ধুর খবর জানতে চায় আর উত্তর চায়। কোনটি সবচেয়ে মানানসই?",
+            "options": [
+              {
+                "text": "I hope you are well. I am writing to tell you about my new bicycle.",
+                "correct": false,
+                "feedback": "এই বাক্যগুলো দিয়ে চিঠি শুরু হয়, প্রথম অনুচ্ছেদে। শেষ অনুচ্ছেদে Ratul উত্তর চাইবে।"
+              },
+              {
+                "text": "How is your family? Please write back soon.",
+                "correct": true,
+                "feedback": "ঠিক! বন্ধুর পরিবারের খবর জানতে চাওয়া আর উত্তর চাওয়া, এটিই শেষ অনুচ্ছেদের কাজ।"
+              },
+              {
+                "text": "Yesterday, I rode my new bicycle to school.",
+                "correct": false,
+                "feedback": "এটি একটি খবর। খবর বসে মাঝের অনুচ্ছেদে। শেষ অনুচ্ছেদে Ratul উত্তর চাইবে।"
+              }
+            ],
+            "explain": "body-র শেষ অনুচ্ছেদে বন্ধুর খবর জানতে চাই আর লিখি: Please write back soon."
+          }
+        ]
+      }
+    }
+  ]
+}

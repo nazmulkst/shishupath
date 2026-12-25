@@ -1,0 +1,222 @@
+{
+  "title": "Using Pronouns",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "pronoun কী, আর কেন বসে, তা বলতে পারব।",
+          "I, you, he, she, it, we, they আর me, you, him, her, it, us, them ঠিক জায়গায় বসাতে পারব।",
+          "বাক্যে একই noun বারবার না লিখে pronoun দিয়ে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Jamal has a little sister. Her name is Shapla, and she is five years old. Every afternoon, Jamal and Shapla play in the yard. They have a red ball. It is old, but they love it.\nOne day, Grandmother calls from the veranda, \"Come here, children! I have some guavas for you.\"\nJamal runs to her. He gives a guava to Shapla.\n\"Thank you,\" she says to him.\nGrandmother smiles at them. \"We are a happy family,\" she says."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "noun-এর জায়গায় যে শব্দ বসে, তাকে বলে pronoun। একই নাম বারবার বললে শুনতে ভালো লাগে না: Shapla is five. Shapla likes guavas. তাই দ্বিতীয়বার বলি: She likes guavas.\nকাজ যে করে, তার জন্য বাক্যের শুরুতে বসে: I, you, he (ছেলে বা পুরুষ), she (মেয়ে বা নারী), it (জিনিস বা প্রাণী), we (আমরা), they (তারা)।\nকাজের পরে, বা to, with, for-এর মতো শব্দের পরে রূপ বদলে যায়:\nI → me, you → you, he → him, she → her, it → it, we → us, they → them।\nযেমন: She says to him. Grandmother smiles at them.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "একই noun দুবার না লিখে pronoun দিয়ে লেখো: Jamal has a ball. Jamal plays with the ball every day.",
+        "steps": [
+          {
+            "text": "দ্বিতীয় বাক্যের শুরুতে আবার Jamal। Jamal একজন ছেলে, আর কাজটি সে করছে। তাই বসে He।",
+            "math": "He plays with the ball every day."
+          },
+          {
+            "text": "the ball একটি জিনিস। with-এর পরে জিনিসের জন্য বসে it।",
+            "math": "He plays with it every day."
+          }
+        ],
+        "answer": "Jamal has a ball. He plays with it every day.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে ঠিক pronoun বসাও: Shapla is my sister. I help ___ with her homework.",
+        "steps": [
+          {
+            "text": "ফাঁকা ঘরে Shapla-র কথা বলা হচ্ছে। Shapla একজন মেয়ে, তাই she-এর কোনো রূপ বসবে।"
+          },
+          {
+            "text": "ফাঁকা ঘরটি কাজ help-এর পরে। কাজের পরে she হয়ে যায় her।",
+            "math": "I help her with her homework."
+          }
+        ],
+        "answer": "Shapla is my sister. I help her with her homework.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Me and my sister go to school.",
+        "why": "এখানে কাজটি (go to school) তুমি নিজে করছ, তাই বাক্যের শুরুতে me নয়, I বসবে। আর ভদ্রতা হলো, অন্যজনের নাম আগে বলে নিজের কথা পরে বলা।",
+        "fix": "লেখো: My sister and I go to school.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Nila is my classmate. I sit with ___ in class.",
+            "options": [
+              {
+                "text": "she",
+                "correct": false,
+                "feedback": "she বসে বাক্যের শুরুতে, যখন Nila নিজে কাজ করে। with-এর পরে রূপ বদলায়।"
+              },
+              {
+                "text": "her",
+                "correct": true,
+                "feedback": "ঠিক! with-এর পরে she হয়ে যায় her: I sit with her."
+              },
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "they অনেকজনের জন্য। Nila একজন মেয়ে।"
+              }
+            ],
+            "explain": "with, to, for-এর মতো শব্দের পরে she হয় her।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Ratul and Dipu are brothers. ___ live in Sylhet.",
+            "options": [
+              {
+                "text": "Them",
+                "correct": false,
+                "feedback": "them বসে কাজের পরে। এখানে Ratul আর Dipu নিজেরাই কাজটি (live) করছে।"
+              },
+              {
+                "text": "We",
+                "correct": false,
+                "feedback": "we মানে আমরা, এতে নিজেও থাকি। কিন্তু Ratul আর Dipu-র কথা অন্য কেউ বলছে।"
+              },
+              {
+                "text": "They",
+                "correct": true,
+                "feedback": "ঠিক! Ratul আর Dipu দুজন, তাই They। বাক্যের শুরুতে তারা নিজেরাই কাজ করছে।"
+              }
+            ],
+            "explain": "অনেকজনের কথা বলতে বাক্যের শুরুতে they বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Look at the kite in the sky. ___ is blue.",
+            "options": [
+              {
+                "text": "It",
+                "correct": true,
+                "feedback": "ঠিক! ঘুড়ি একটি জিনিস, তাই It।"
+              },
+              {
+                "text": "He",
+                "correct": false,
+                "feedback": "he বসে একজন ছেলে বা পুরুষের জন্য। ঘুড়ি একটি জিনিস।"
+              },
+              {
+                "text": "They",
+                "correct": false,
+                "feedback": "they অনেকগুলোর জন্য। আকাশে এখানে একটি ঘুড়ির কথা।"
+              }
+            ],
+            "explain": "একটি জিনিস বা প্রাণীর জন্য বসে it।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya আর তুমি মিলে বাগানে গাছে পানি দাও। তুমি নিজে কোন বাক্যটি বলবে?",
+            "options": [
+              {
+                "text": "Me and Keya water the plants.",
+                "correct": false,
+                "feedback": "কাজটি তুমি নিজেও করছ, তাই me নয়, I বসবে। আর Keya-র নাম আগে বলো।"
+              },
+              {
+                "text": "Keya and I water the plants.",
+                "correct": true,
+                "feedback": "ঠিক! কাজ যে করে, তার জন্য I। আর Keya-র নাম আগে, নিজের কথা পরে।"
+              },
+              {
+                "text": "Keya and me water the plants.",
+                "correct": false,
+                "feedback": "Keya-র নাম আগে বলেছ, ভালো। কিন্তু কাজটি তুমিও করছ, তাই me নয়, I।"
+              }
+            ],
+            "explain": "কাজ যে করে, তার জন্য I বসে। অন্যজনের নাম আগে বলি: Keya and I।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Our grandparents live with us. We love ___ very much.",
+            "options": [
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "they বসে বাক্যের শুরুতে। এখানে love কাজটির পরে ফাঁকা ঘর।"
+              },
+              {
+                "text": "us",
+                "correct": false,
+                "feedback": "us মানে আমাদের। কিন্তু এখানে আমরা ভালোবাসি দাদা-দাদিকে, মানে অন্যদের।"
+              },
+              {
+                "text": "them",
+                "correct": true,
+                "feedback": "ঠিক! grandparents দুজন, আর love-এর পরে they হয় them।"
+              }
+            ],
+            "explain": "কাজের পরে they হয় them: We love them."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif নিজের কথা বলছে। ফাঁকা ঘরে কোনটি বসবে? Please wait for ___.",
+            "options": [
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "I বসে বাক্যের শুরুতে, যখন Arif নিজে কাজ করে। for-এর পরে রূপ বদলায়।"
+              },
+              {
+                "text": "me",
+                "correct": true,
+                "feedback": "ঠিক! for-এর পরে I হয়ে যায় me: Please wait for me."
+              },
+              {
+                "text": "my",
+                "correct": false,
+                "feedback": "my বসে কোনো জিনিসের আগে, যেমন my bag। Arif-এর বাক্যে for-এর পরে আর কিছু নেই।"
+              }
+            ],
+            "explain": "for, with, to-এর পরে বা কাজের পরে I হয় me।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "pronoun বসে noun-এর জায়গায়, যাতে একই নাম বারবার বলতে না হয়।",
+          "বাক্যের শুরুতে: I, you, he, she, it, we, they।",
+          "কাজের পরে বা with, to, for-এর পরে: me, you, him, her, it, us, them।",
+          "বলি My sister and I, Me and my sister নয়; বলি I help her, I help she নয়।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "title": "Unit 7 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "দেয়ালঘড়িতে ছোট কাঁটা ১১ আর ১২-এর মাঝে, বড় কাঁটা ৬-এ। এখন কয়টা বাজে?",
+            "options": [
+              {
+                "text": "It's half past twelve.",
+                "correct": false,
+                "feedback": "ছোট কাঁটা এখনো ১২-তে পৌঁছায়নি। যে সংখ্যা পার হয়েছে, সেটি ১১।"
+              },
+              {
+                "text": "It's eleven o'clock.",
+                "correct": false,
+                "feedback": "eleven o'clock হলে বড় কাঁটা থাকত ১২-তে। এখানে বড় কাঁটা ৬-এ।"
+              },
+              {
+                "text": "It's half past eleven.",
+                "correct": true,
+                "feedback": "ঠিক! বড় কাঁটা ৬-এ, তাই half past। ছোট কাঁটা ১১ পার হয়েছে, তাই eleven। digit-এ 11:30।"
+              }
+            ],
+            "explain": "বড় কাঁটা ৬-এ থাকলে half past। ঘণ্টা বলি ছোট কাঁটা যে সংখ্যা পার হয়েছে, সেটি দিয়ে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola-র নোটিশ: Our picnic bus leaves at 7:00 a.m. and comes back at 4:00 p.m. নোটিশ পড়ে কোন কথাটি ঠিক?",
+            "options": [
+              {
+                "text": "The bus leaves in the morning and comes back in the afternoon.",
+                "correct": true,
+                "feedback": "ঠিক! 7:00 a.m. হলো সকাল, আর 4:00 p.m. হলো বিকেল।"
+              },
+              {
+                "text": "The bus leaves in the evening and comes back in the morning.",
+                "correct": false,
+                "feedback": "a.m. মানে সকালের দিক, সন্ধ্যা নয়। নোটিশে বাস ছাড়বে 7:00 a.m.-এ।"
+              },
+              {
+                "text": "The bus leaves in the morning and comes back at night.",
+                "correct": false,
+                "feedback": "বাস ছাড়ার কথা ঠিক আছে। কিন্তু 4:00 p.m. হলো বিকেল ৪টা, রাত নয়।"
+              }
+            ],
+            "explain": "a.m. = রাত ১২টা থেকে দুপুর ১২টা, p.m. = দুপুর ১২টা থেকে রাত ১২টা। বিকেল ৪টা in the afternoon।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik তার ভাইয়ের রুটিন লিখেছে: He get up at six o'clock. He have breakfast at seven. কোনটি ঠিক করে লেখা?",
+            "options": [
+              {
+                "text": "He gets up at six o'clock. He haves breakfast at seven.",
+                "correct": false,
+                "feedback": "gets up ঠিক হয়েছে। কিন্তু he-এর সাথে have হয় has, haves নয়।"
+              },
+              {
+                "text": "He get ups at six o'clock. He has breakfast at seven.",
+                "correct": false,
+                "feedback": "has ঠিক হয়েছে। কিন্তু s বসে verb get-এর সাথে: gets up, get ups নয়।"
+              },
+              {
+                "text": "He gets up at six o'clock. He has breakfast at seven.",
+                "correct": true,
+                "feedback": "ঠিক! he-এর সাথে get হয় gets, আর have হয় has।"
+              }
+            ],
+            "explain": "he, she বা একজনের নাম হলে verb-এ s বসে: gets up। have-এর বেলায় বলি has।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Lima গতকাল 9:00 p.m.-এ ঘুমাতে গেল আর আজ 6:00 a.m.-এ ঘুম থেকে উঠল। Lima কত ঘণ্টা ঘুমাল?",
+            "answer": "9",
+            "hint": "9:00 p.m. থেকে 12 midnight পর্যন্ত কত ঘণ্টা? তারপর 12 midnight থেকে 6:00 a.m. পর্যন্ত কত ঘণ্টা? দুটি যোগ করো।",
+            "explain": "9:00 p.m. থেকে 12 midnight হলো ৩ ঘণ্টা। 12 midnight থেকে 6:00 a.m. হলো ৬ ঘণ্টা। ৩ আর ৬ মিলে ৯ ঘণ্টা।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "তুমি ৯ থেকে ৬ বিয়োগ করেছ। কিন্তু Lima রাত পেরিয়ে সকালে উঠেছে। আগে midnight পর্যন্ত গোনো, তারপর সকাল পর্যন্ত।"
+              },
+              {
+                "value": "15",
+                "feedback": "৯ আর ৬ সরাসরি যোগ করেছ। 9:00 p.m. থেকে midnight পর্যন্ত মাত্র ৩ ঘণ্টা।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Joy-কে জিজ্ঞেস করা হলো: What time does your school start? Joy-এর স্কুল শুরু হয় সকাল সাড়ে নয়টায়। Joy-এর ঠিক উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "It start at half past nine.",
+                "correct": false,
+                "feedback": "সময় ঠিক আছে, কিন্তু it-এর সাথে verb-এ s লাগে: starts।"
+              },
+              {
+                "text": "It starts at 9:30 p.m.",
+                "correct": false,
+                "feedback": "9:30 p.m. হলো রাত সাড়ে নয়টা। Joy-এর স্কুল শুরু হয় সকালে, তাই a.m.।"
+              },
+              {
+                "text": "It starts in half past nine.",
+                "correct": false,
+                "feedback": "ঘড়ির সময়ের আগে in নয়, at বসে।"
+              },
+              {
+                "text": "It starts at half past nine.",
+                "correct": true,
+                "feedback": "ঠিক! it-এর সাথে starts, সময়ের আগে at, আর সাড়ে নয়টা = half past nine।"
+              }
+            ],
+            "explain": "উত্তরে it + starts + at + সময়। সকালের সময় digit-এ লিখলে a.m. বসে: 9:30 a.m.।"
+          }
+        ]
+      }
+    }
+  ]
+}

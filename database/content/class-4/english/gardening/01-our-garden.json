@@ -1,0 +1,189 @@
+{
+  "title": "Our Rooftop Garden",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "বাগান করা নিয়ে ছোট একটি লেখা পড়ে বুঝতে পারব।",
+          "seed, soil, spade, watering can-এর মতো বাগানের নতুন শব্দের মানে জানব।",
+          "লেখা থেকে উত্তর খুঁজে পুরো বাক্যে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "My name is Keya. I live in Khulna with my family.\nLast month, Grandfather and I made a small garden on our roof. First, we filled six old tubs with soil. Grandfather dug the soil with a little spade. Then I planted seeds of chillies, spinach and gourds in four tubs. In two tubs, we planted marigolds.\nEvery morning, I watered the plants with a green watering can. After a week, tiny leaves came out.\nNow the spinach is growing fast. The marigold flowers are bright yellow. Soon we will eat our own vegetables!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "লেখাটির নতুন শব্দগুলো আগে শিখে নিই।\nseed মানে বীজ। soil মানে মাটি। plant মানে গাছ বা চারা।\nleaf মানে পাতা। একটির বেশি হলে বলি leaves।\nspade মানে মাটি খোঁড়ার ছোট কোদাল। tub মানে গাছ লাগানোর টব।\nwatering can হলো গাছে পানি দেওয়ার ঝাঁঝরি, যার মুখে অনেক ছোট ছিদ্র থাকে।\nflower মানে ফুল। vegetable মানে সবজি। grow মানে বেড়ে ওঠা বা জন্মানো।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একটি মজার কথা: water শব্দটি দুইভাবে বসে।\nwater মানে পানি: The plants need water.\nআবার water মানে পানি দেওয়া, অর্থাৎ একটি কাজ: I water the plants every morning.\nলেখাটি আগের মাসের ঘটনা, তাই Keya লিখেছে I watered the plants।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "লেখা থেকে উত্তর খুঁজে বের করো: What did Grandfather dig the soil with?",
+        "steps": [
+          {
+            "text": "প্রশ্নের মূল কথাটি খুঁজি। এখানে মূল কথা dig the soil। লেখায় dig-এর অতীত রূপ dug থাকবে।",
+            "math": "dig the soil"
+          },
+          {
+            "text": "লেখায় dug the soil কোথায় আছে, চোখ বুলিয়ে খুঁজি।",
+            "math": "Grandfather dug the soil with a little spade."
+          },
+          {
+            "text": "পুরো বাক্যে উত্তর লিখি। Grandfather-এর বদলে He লিখতে পারি।",
+            "math": "He dug the soil with a little spade."
+          }
+        ],
+        "answer": "He dug the soil with a little spade.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "প্রশ্ন ছিল Who planted the seeds? কেউ উত্তর লিখল Grandfather planted the seeds.",
+        "why": "লেখায় আছে Then I planted seeds. এখানে I মানে যে লিখছে, অর্থাৎ Keya নিজে। Grandfather মাটি খুঁড়েছিলেন, বীজ বোনেননি।",
+        "fix": "I কে, তা লেখার শুরু থেকে বুঝে নাও: My name is Keya. তাই ঠিক উত্তর Keya planted the seeds.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Keya-র লেখাটি মনে করো। Keya আর Grandfather বাগানটি কোথায় বানিয়েছিল? (Where did they make the garden?)",
+            "options": [
+              {
+                "text": "In the school field",
+                "correct": false,
+                "feedback": "লেখায় স্কুলের কথা নেই। Keya আর Grandfather বাগানটি বাড়িতেই বানিয়েছিল। our roof কথাটি খোঁজো।"
+              },
+              {
+                "text": "On their roof",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে we made a small garden on our roof।"
+              },
+              {
+                "text": "Near the river",
+                "correct": false,
+                "feedback": "লেখায় নদীর কথা নেই। Keya লিখেছে on our roof, মানে বাড়ির ছাদে।"
+              }
+            ],
+            "explain": "লেখার দ্বিতীয় অংশে আছে: Last month, Grandfather and I made a small garden on our roof."
+          },
+          {
+            "kind": "number",
+            "prompt": "Keya-র লেখা অনুযায়ী Keya আর Grandfather মোট কয়টি পুরোনো tub-এ মাটি (soil) ভরেছিল? অঙ্কে লেখো।",
+            "answer": "6",
+            "hint": "filled ... tubs with soil বাক্যটি খোঁজো।",
+            "explain": "লেখায় আছে: we filled six old tubs with soil. six মানে ৬।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "চারটি tub-এ Keya সবজির বীজ বুনেছিল। কিন্তু মোট tub আরও বেশি, কারণ দুটিতে marigold-ও ছিল।"
+              },
+              {
+                "value": "2",
+                "feedback": "দুটি tub-এ ছিল শুধু marigold। প্রশ্নে মোট tub-এর সংখ্যা চাওয়া হয়েছে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya প্রতিদিন সকালে গাছে পানি দিত কোন জিনিস দিয়ে? (Keya watered the plants with a ___.)",
+            "options": [
+              {
+                "text": "spade",
+                "correct": false,
+                "feedback": "spade দিয়ে মাটি খোঁড়া হয়, পানি দেওয়া যায় না। Keya-র জিনিসটি ছিল সবুজ রঙের।"
+              },
+              {
+                "text": "tub",
+                "correct": false,
+                "feedback": "tub-এ মাটি ভরে গাছ লাগানো হয়। Keya পানি দিত অন্য একটি জিনিস দিয়ে।"
+              },
+              {
+                "text": "green watering can",
+                "correct": true,
+                "feedback": "ঠিক! Keya লিখেছে I watered the plants with a green watering can।"
+              }
+            ],
+            "explain": "watering can মানে ঝাঁঝরি, গাছে পানি দেওয়ার পাত্র। Keya-র ঝাঁঝরিটি ছিল সবুজ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-র ছাদের বাগানের গাছগুলোর মধ্যে কোনটি vegetable নয়, flower? (chillies, marigolds, spinach)",
+            "options": [
+              {
+                "text": "spinach",
+                "correct": false,
+                "feedback": "spinach মানে পালং শাক। এটি আমরা রান্না করে খাই, তাই এটি vegetable।"
+              },
+              {
+                "text": "chillies",
+                "correct": false,
+                "feedback": "chillies মানে মরিচ। রান্নায় দিই, তাই এটিও vegetable-এর দলে।"
+              },
+              {
+                "text": "marigolds",
+                "correct": true,
+                "feedback": "ঠিক! marigold মানে গাঁদা ফুল। লেখায় আছে The marigold flowers are bright yellow।"
+              }
+            ],
+            "explain": "Keya-র বাগানে chillies, spinach আর gourds হলো vegetable, আর marigolds হলো flower।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya বীজ বোনার এক সপ্তাহ পরে কী দেখা গেল? (What came out after a week?)",
+            "options": [
+              {
+                "text": "Tiny leaves came out.",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে After a week, tiny leaves came out।"
+              },
+              {
+                "text": "Big gourds came out.",
+                "correct": false,
+                "feedback": "এক সপ্তাহে বড় লাউ হয় না। লেখায় after a week কথাটির পরের অংশ দেখো।"
+              },
+              {
+                "text": "Yellow flowers came out.",
+                "correct": false,
+                "feedback": "হলুদ ফুলের কথা আছে Now দিয়ে শুরু অংশে, এক সপ্তাহ পরে নয়। after a week-এর পরে কী আছে দেখো।"
+              }
+            ],
+            "explain": "লেখায় আছে: After a week, tiny leaves came out. tiny মানে খুব ছোট।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "seed বীজ, soil মাটি, leaf পাতা, flower ফুল, vegetable সবজি।",
+          "spade দিয়ে মাটি খুঁড়ি, watering can দিয়ে গাছে পানি দিই, tub-এ গাছ লাগাই।",
+          "water মানে পানি, আবার পানি দেওয়াও: I water the plants.",
+          "উত্তর খোঁজার আগে প্রশ্নের মূল কথাটি লেখায় খুঁজি, তারপর পুরো বাক্যে উত্তর লিখি।"
+        ]
+      }
+    }
+  ]
+}
