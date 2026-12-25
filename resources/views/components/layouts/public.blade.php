@@ -7,9 +7,12 @@
         <title>{{ $title ? $title.' · ' : '' }}{{ config('app.name') }}</title>
         <meta name="description" content="{{ $description ?? __('public.description') }}">
         @if ($noindex)<meta name="robots" content="noindex, nofollow">@endif
+        <meta name="theme-color" content="#047857">
+        <link rel="manifest" href="{{ route('offline.manifest', absolute: false) }}">
+        <link rel="apple-touch-icon" href="/icons/baghu-180.png">
         @vite('resources/css/app.css')
     </head>
-    <body class="min-h-screen bg-amber-50 font-sans text-lg leading-relaxed text-slate-800 antialiased">
+    <body data-worker="{{ route('offline.worker', absolute: false) }}" class="min-h-screen bg-amber-50 font-sans text-lg leading-relaxed text-slate-800 antialiased">
         @isset($banner){{ $banner }}@endisset
         <header class="bg-emerald-700">
             <div class="mx-auto flex max-w-2xl items-center px-4">

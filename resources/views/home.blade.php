@@ -20,4 +20,7 @@
             </li>
         </ul>
     </section>
+
+    <x-saved-chapters />
+    @vite('resources/js/offline.js')
 </x-layouts.public>
