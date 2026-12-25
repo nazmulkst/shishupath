@@ -1,0 +1,189 @@
+{
+  "title": "Three Parts of an Essay",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "essay (রচনা) কী, তা বলতে পারব।",
+          "একটি রচনার তিনটি অংশ চিনতে পারব: introduction, body আর conclusion।",
+          "কোন বাক্য রচনার কোন অংশে বসবে, তা বেছে নিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Our School Library\nOur school has a small but lovely library. It is on the first floor, next to the Class Four room. It is my favourite place in the school.\nThe library has about five hundred books. There are storybooks, picture books and books about animals and stars. Some books are in Bangla, and some are in English.\nOur teacher, Ms Dola, looks after the library. She helps us find good books. Each of us can borrow one book for a week.\nWe follow some rules in the library. We keep it quiet and clean. We never fold or tear the pages, and we put every book back in its place.\nI love our school library. For me, it is a window to a big, wide world. I hope it will have even more books next year."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোনো একটি বিষয় নিয়ে কয়েকটি অনুচ্ছেদে (paragraph) গুছিয়ে লেখাকে বলে essay (রচনা)। সবার ওপরে থাকে একটি ছোট শিরোনাম (title), যেমন Our School Library।\nএকটি রচনার তিনটি অংশ:\nintroduction (ভূমিকা): প্রথম অনুচ্ছেদ। রচনাটি কী নিয়ে, তা সোজাসুজি বলে। Our school has a small but lovely library.\nbody (মূল অংশ): মাঝের অনুচ্ছেদগুলো, সাধারণত তিনটি। প্রতিটি অনুচ্ছেদে একটিই ভাবনা থাকে। ওপরের রচনায়: বইগুলো, Ms Dola-র সাহায্য, আর পাঠাগারের নিয়ম।\nconclusion (উপসংহার): শেষ অনুচ্ছেদ। নিজের অনুভূতি বা মতামত দিয়ে রচনাটি সুন্দর করে শেষ করে। I love our school library.\nরচনা কখনো হঠাৎ থেমে যায় না। conclusion না থাকলে পাঠকের মনে হয়, লেখাটা অর্ধেক রয়ে গেল।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "My Favourite Season রচনার জন্য তিনটি বাক্য আছে। কোনটি কোন অংশে বসবে, সাজাও: In winter, we eat warm pitha in the morning. / I wish winter stayed a little longer. / Winter is my favourite season.",
+        "steps": [
+          {
+            "text": "কোন বাক্যটি সোজাসুজি বলে রচনাটি কী নিয়ে? এটি দিয়ে রচনা শুরু হবে, মানে introduction।",
+            "math": "Introduction: Winter is my favourite season."
+          },
+          {
+            "text": "কোন বাক্যটি শীতের একটি মজার দিক নিয়ে খুঁটিনাটি বলে? এটি body-তে যাবে।",
+            "math": "Body: In winter, we eat warm pitha in the morning."
+          },
+          {
+            "text": "কোন বাক্যে লেখকের ইচ্ছা আর অনুভূতি আছে? এটি দিয়ে রচনা শেষ হবে, মানে conclusion।",
+            "math": "Conclusion: I wish winter stayed a little longer."
+          }
+        ],
+        "answer": "Winter is my favourite season. / In winter, we eat warm pitha in the morning. / I wish winter stayed a little longer.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কোন বাক্য কোন অংশের, চেনার সহজ উপায়:\nবাক্যটি কি বিষয়ের নাম বলে রচনা শুরু করছে? তাহলে introduction।\nবাক্যটি কি কোনো খুঁটিনাটি তথ্য, উদাহরণ বা ঘটনা বলছে? তাহলে body।\nবাক্যটি কি I love, I hope, I wish বা I think দিয়ে মনের কথা বলে শেষ করছে? তাহলে সাধারণত conclusion।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ Our School Library রচনা লিখে শেষ বাক্য লিখল: We put every book back in its place. এরপর আর কিছু লিখল না।",
+        "why": "এটি body-র একটি নিয়মের কথা। এখানে থামলে রচনাটি হঠাৎ শেষ হয়ে যায়, কোনো conclusion থাকে না। পাঠক বুঝতে পারে না, লেখকের পাঠাগারটি কেমন লাগে।",
+        "fix": "শেষে একটি ছোট conclusion যোগ করো, যেমন: I love our school library. I hope it will have even more books next year.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Our School Library রচনার কোন অংশে এই বাক্যটি আছে? Each of us can borrow one book for a week.",
+            "options": [
+              {
+                "text": "introduction",
+                "correct": false,
+                "feedback": "introduction শুধু বলে রচনাটি কী নিয়ে। বই ধার নেওয়ার নিয়ম একটি খুঁটিনাটি তথ্য।"
+              },
+              {
+                "text": "body",
+                "correct": true,
+                "feedback": "ঠিক! বই ধার নেওয়ার কথা একটি খুঁটিনাটি তথ্য। এটি Ms Dola-র অনুচ্ছেদে, মানে body-তে আছে।"
+              },
+              {
+                "text": "conclusion",
+                "correct": false,
+                "feedback": "conclusion-এ লেখক নিজের অনুভূতি বলে শেষ করে। এই বাক্যে কোনো অনুভূতি নেই, শুধু একটি তথ্য।"
+              }
+            ],
+            "explain": "খুঁটিনাটি তথ্য, উদাহরণ আর ঘটনা থাকে body-তে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "My Favourite Game নামের রচনা শুরু করার জন্য কোন বাক্যটি সবচেয়ে ভালো introduction?",
+            "options": [
+              {
+                "text": "Many people like many different things.",
+                "correct": false,
+                "feedback": "এই বাক্যে কোনো খেলার নামই নেই। introduction সোজাসুজি বিষয়ে আসে।"
+              },
+              {
+                "text": "So that is why I will always love it.",
+                "correct": false,
+                "feedback": "So that is why দিয়ে লেখা শেষ করা হয়। এটি conclusion-এর মতো, শুরুর মতো নয়।"
+              },
+              {
+                "text": "My favourite game is football, and I play it every afternoon.",
+                "correct": true,
+                "feedback": "ঠিক! প্রথম বাক্যেই বলা হলো প্রিয় খেলা কোনটি। introduction ঠিক এমন সোজাসুজি হয়।"
+              }
+            ],
+            "explain": "introduction প্রথম বাক্যেই বলে দেয় রচনাটি কী নিয়ে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Village Market নামের রচনার শেষে কোন বাক্যটি conclusion হিসেবে মানাবে?",
+            "options": [
+              {
+                "text": "I love our busy village market, and I always enjoy a visit there.",
+                "correct": true,
+                "feedback": "ঠিক! এতে লেখকের ভালোবাসা আর অনুভূতি আছে, তাই রচনাটি সুন্দরভাবে শেষ হয়।"
+              },
+              {
+                "text": "The market is held every Tuesday beside the river.",
+                "correct": false,
+                "feedback": "এটি বাজারের একটি তথ্য, body-তে মানায়। এটি দিয়ে শেষ করলে রচনা হঠাৎ থেমে যায়।"
+              },
+              {
+                "text": "People sell fish, vegetables and clay pots there.",
+                "correct": false,
+                "feedback": "এটি বাজারে কী পাওয়া যায় তার তথ্য, তাই body-র বাক্য। এতে কোনো অনুভূতি নেই।"
+              }
+            ],
+            "explain": "conclusion নিজের অনুভূতি বা মতামত দিয়ে রচনা শেষ করে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Our School Library রচনাটিতে body-র অনুচ্ছেদ কয়টি?",
+            "answer": "3",
+            "hint": "প্রথম অনুচ্ছেদ introduction আর শেষ অনুচ্ছেদ conclusion। মাঝখানে কয়টি আছে গোনো।",
+            "explain": "রচনায় মোট পাঁচটি অনুচ্ছেদ। প্রথমটি introduction, শেষটি conclusion। মাঝের তিনটি (বই, Ms Dola, নিয়ম) হলো body।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "পাঁচটি হলো পুরো রচনার অনুচ্ছেদ। এর মধ্যে প্রথম আর শেষটি body নয়।"
+              },
+              {
+                "value": "1",
+                "feedback": "body-তে একটিই অনুচ্ছেদ নয়। বই, Ms Dola আর নিয়ম, এই তিন ভাবনার জন্য আলাদা অনুচ্ছেদ আছে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Our Garden রচনার body-র জন্য কোন অনুচ্ছেদটি একটি ভাবনাতেই থাকে?",
+            "options": [
+              {
+                "text": "Our garden has many flowers. My uncle has a new bicycle. We ate fish for lunch.",
+                "correct": false,
+                "feedback": "সাইকেল আর দুপুরের খাবার বাগানের কথা নয়। একটি অনুচ্ছেদে তিনটি আলাদা ভাবনা চলে এসেছে।"
+              },
+              {
+                "text": "Our garden has many flowers. Roses are red, and marigolds are yellow. Butterflies visit them every morning.",
+                "correct": true,
+                "feedback": "ঠিক! সবগুলো বাক্য বাগানের ফুল নিয়ে। একটি অনুচ্ছেদ, একটিই ভাবনা।"
+              },
+              {
+                "text": "Our garden has many flowers. Our school starts at nine. Roses are red.",
+                "correct": false,
+                "feedback": "স্কুল কখন শুরু হয়, সেটা বাগানের ফুলের কথা নয়। তাই অনুচ্ছেদটি একটি ভাবনায় থাকেনি।"
+              }
+            ],
+            "explain": "body-র প্রতিটি অনুচ্ছেদ একটিমাত্র ভাবনা নিয়ে লেখা হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "essay (রচনা) হলো একটি বিষয় নিয়ে কয়েকটি অনুচ্ছেদে গুছিয়ে লেখা, ওপরে একটি ছোট title।",
+          "introduction সোজাসুজি বলে রচনাটি কী নিয়ে।",
+          "body-তে সাধারণত তিনটি অনুচ্ছেদ, প্রতিটিতে একটি ভাবনা।",
+          "conclusion অনুভূতি বা মতামত দিয়ে শেষ করে; রচনা হঠাৎ থামে না।"
+        ]
+      }
+    }
+  ]
+}

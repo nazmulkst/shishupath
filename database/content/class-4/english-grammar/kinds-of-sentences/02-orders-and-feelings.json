@@ -1,0 +1,236 @@
+{
+  "title": "Orders, Requests and Feelings",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "imperative sentence (আদেশ বা অনুরোধসূচক বাক্য) চিনতে পারব: আদেশ, অনুরোধ, উপদেশ আর সাবধানবাণী।",
+          "please দিয়ে অনুরোধকে ভদ্র করতে পারব।",
+          "What আর How দিয়ে exclamatory sentence (বিস্ময়সূচক বাক্য) ঠিকভাবে বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is sports day at our school. Mr Karim blows his whistle.\nMr Karim: Stand in a line, everyone. Please tie your shoelaces.\nRatul: Sir, can I run in the first race?\nMr Karim: Yes. Wait for my whistle. Stay behind the white line.\nThe children run very fast.\nKeya: What a close race!\nPriya: How fast Ratul runs!\nMr Karim: Well done! Now drink some water and rest in the shade.\nRatul gets a small blue cup.\nRatul: What a happy day this is!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "imperative sentence (আদেশ বা অনুরোধসূচক বাক্য) দিয়ে আমরা কাউকে কিছু করতে বলি। এটি চার রকম হতে পারে:\nআদেশ: Stand in a line.\nঅনুরোধ: Please tie your shoelaces.\nউপদেশ: Drink some water and rest in the shade.\nসাবধানবাণী: Be careful on the stairs.\nএসব বাক্যের subject you চোখে দেখা যায় না, লুকিয়ে থাকে: (You) wait for my whistle. তাই বাক্য শুরু হয় সরাসরি verb-এর মূল রূপ দিয়ে।\nplease যোগ করলে কথা ভদ্র শোনায়। please বসে শুরুতে, বা শেষে comma দিয়ে: Please sit down. / Sit down, please.\nশেষে সাধারণত full stop বসে। কিন্তু খুব জোরালো বা হঠাৎ আদেশে বসে exclamation mark: Stop! Run!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটিকে ভদ্র অনুরোধ বানাও: You close the window.",
+        "steps": [
+          {
+            "text": "imperative sentence-এ subject you লুকিয়ে থাকে, তাই You বাদ দিই। verb Close দিয়ে বাক্য শুরু হয়।",
+            "math": "Close the window."
+          },
+          {
+            "text": "অনুরোধকে ভদ্র করতে শুরুতে Please বসাই। Close এখন আর প্রথম শব্দ নয়, তাই ছোট c।",
+            "math": "Please close the window."
+          }
+        ],
+        "answer": "Please close the window.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "exclamatory sentence (বিস্ময়সূচক বাক্য) দেখায় জোরালো অনুভূতি: আনন্দ, অবাক হওয়া, দুঃখ বা প্রশংসা। শেষে বসে exclamation mark (!)।\nএগুলো প্রায়ই শুরু হয় What বা How দিয়ে:\nWhat a / an + adjective + noun: What a close race! What an old tree!\nnoun যদি plural বা uncountable হয়, তবে a বা an বসে না: What tall trees! What lovely weather!\nHow + adjective বা adverb + subject + verb: How tall you are! How fast Ratul runs!\nসহজ উপায়: adjective-এর পরে noun থাকলে What, noun না থাকলে How।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "The kite is very big. বাক্যটি দিয়ে What আর How, দুইভাবেই exclamatory sentence বানাও।",
+        "steps": [
+          {
+            "text": "What দিয়ে: What a + adjective + noun, তারপর subject আর verb। very বাদ যায়, কারণ What নিজেই জোর দেয়।",
+            "math": "What a big kite it is!"
+          },
+          {
+            "text": "How দিয়ে: How + adjective, তারপর subject আর verb।",
+            "math": "How big the kite is!"
+          }
+        ],
+        "answer": "What a big kite it is! / How big the kite is!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ সুন্দর একটি বাগান দেখে লিখল: How a beautiful garden!",
+        "why": "How-এর পরে সরাসরি adjective বসে, a বা noun নয়। adjective-এর পরে noun garden থাকলে What a ব্যবহার করতে হয়।",
+        "fix": "লেখো: What a beautiful garden! অথবা How beautiful the garden is!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Please lend me your ruler, Anik. এটি কোন ধরনের sentence?",
+            "options": [
+              {
+                "text": "assertive (বর্ণনামূলক)",
+                "correct": false,
+                "feedback": "বাক্যটি কিছু জানাচ্ছে না, Anik-কে একটি কাজ করতে বলছে।"
+              },
+              {
+                "text": "interrogative (প্রশ্নবোধক)",
+                "correct": false,
+                "feedback": "বাক্যটি কিছু জানতে চাইছে না, আর শেষে ? নেই। এটি Anik-কে কিছু করতে বলছে।"
+              },
+              {
+                "text": "imperative (আদেশ বা অনুরোধসূচক)",
+                "correct": true,
+                "feedback": "ঠিক! বাক্যটি Anik-কে ruler ধার দিতে অনুরোধ করছে, আর please একে ভদ্র করেছে।"
+              },
+              {
+                "text": "exclamatory (বিস্ময়সূচক)",
+                "correct": false,
+                "feedback": "এখানে কোনো জোরালো অনুভূতি নেই, শেষে ! নেই। এটি Anik-এর কাছে একটি অনুরোধ।"
+              }
+            ],
+            "explain": "কাউকে কিছু করতে বলা বাক্য, অনুরোধ হলেও, imperative sentence।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni দেখল বারান্দার মেঝে ভেজা, আর ছোট ভাই দৌড়ে আসছে। Moni-র কোন বাক্যটি তাকে সাবধান করে দেয়?",
+            "options": [
+              {
+                "text": "The floor was dry yesterday.",
+                "correct": false,
+                "feedback": "এটি শুধু গতকালের একটি খবর জানায়। Moni ভাইকে কী করতে বলছে, তা এতে নেই।"
+              },
+              {
+                "text": "Be careful! The floor is wet.",
+                "correct": true,
+                "feedback": "ঠিক! Be careful দিয়ে Moni ভাইকে সাবধান হতে বলছে। এটি imperative, একটি সাবধানবাণী।"
+              },
+              {
+                "text": "Is the floor wet?",
+                "correct": false,
+                "feedback": "এটি একটি প্রশ্ন। Moni তো নিজেই দেখেছে মেঝে ভেজা, তাকে ভাইকে সাবধান করতে হবে।"
+              }
+            ],
+            "explain": "সাবধানবাণী একটি imperative sentence: Be careful! Watch out!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? ___ lovely picture Rumi has painted!",
+            "options": [
+              {
+                "text": "How",
+                "correct": false,
+                "feedback": "How-এর পরে সরাসরি adjective বসে, আর noun থাকে না। এখানে lovely-র পরে noun picture আছে।"
+              },
+              {
+                "text": "What",
+                "correct": false,
+                "feedback": "What ঠিক পথে আছে, কিন্তু picture একটি, তাই সাথে a লাগবে।"
+              },
+              {
+                "text": "What a",
+                "correct": true,
+                "feedback": "ঠিক! একটি picture, তাই What a + lovely + picture।"
+              }
+            ],
+            "explain": "একটি countable noun থাকলে: What a / an + adjective + noun!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Bithi নানার বাগানের আম খেয়ে খুব খুশি। ফাঁকা ঘরে কোনটি বসবে? ___ sweet these mangoes are!",
+            "options": [
+              {
+                "text": "How",
+                "correct": true,
+                "feedback": "ঠিক! sweet-এর পরে noun নেই, সরাসরি subject these mangoes আর verb are। তাই How।"
+              },
+              {
+                "text": "What a",
+                "correct": false,
+                "feedback": "What a-র পরে adjective আর একটি noun লাগে। এখানে sweet-এর পরে noun নেই, আর mangoes তো অনেকগুলো।"
+              },
+              {
+                "text": "What",
+                "correct": false,
+                "feedback": "What-এর পরে adjective আর noun একসাথে বসে, যেমন What sweet mangoes! এখানে sweet-এর পরেই subject আর verb।"
+              }
+            ],
+            "explain": "How + adjective + subject + verb: How sweet these mangoes are!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বিশাল একটি তালগাছ দেখে Sumon অবাক হলো। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "What an tall tree!",
+                "correct": false,
+                "feedback": "tall শুরু হয় t ধ্বনি দিয়ে, স্বরধ্বনি দিয়ে নয়। তাই an নয়, a বসবে।"
+              },
+              {
+                "text": "How a tall tree!",
+                "correct": false,
+                "feedback": "How-এর পরে a বা noun বসে না। noun tree থাকলে What a লাগবে।"
+              },
+              {
+                "text": "What tall tree!",
+                "correct": false,
+                "feedback": "tree একটি, তাই What-এর পরে a লাগবে।"
+              },
+              {
+                "text": "What a tall tree!",
+                "correct": true,
+                "feedback": "ঠিক! What a + adjective tall + noun tree, শেষে exclamation mark।"
+              }
+            ],
+            "explain": "একটি জিনিসের জন্য What a বা What an, তারপর adjective আর noun, শেষে !।"
+          },
+          {
+            "kind": "number",
+            "prompt": "মায়ের এই কথাগুলোতে কয়টি imperative sentence আছে? Wake up, Babu. The sun is up. Wash your face quickly. How bright the sky is! Please bring the basket. We will go to the market.",
+            "answer": "3",
+            "hint": "যে বাক্যগুলো Babu-কে কিছু করতে বলছে, শুধু সেগুলো গোনো।",
+            "explain": "imperative তিনটি: Wake up, Babu. / Wash your face quickly. / Please bring the basket. How bright the sky is! হলো exclamatory, আর বাকি দুটি assertive।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "How bright the sky is! কাউকে কিছু করতে বলছে না, এটি অনুভূতি দেখায়। এটি exclamatory।"
+              },
+              {
+                "value": "2",
+                "feedback": "Please bring the basket.-ও খেয়াল করো। please থাকলেও এটি অনুরোধ, মানে imperative।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "imperative sentence আদেশ, অনুরোধ, উপদেশ বা সাবধানবাণী দেয়; subject you লুকিয়ে থাকে।",
+          "please দিলে অনুরোধ ভদ্র হয়: Please sit down. / Sit down, please.",
+          "imperative-এর শেষে সাধারণত full stop, জোরালো আদেশে !: Stop!",
+          "exclamatory sentence জোরালো অনুভূতি দেখায়, শেষে !।",
+          "What a / an + adjective + noun: What a close race! How + adjective: How tall you are!"
+        ]
+      }
+    }
+  ]
+}

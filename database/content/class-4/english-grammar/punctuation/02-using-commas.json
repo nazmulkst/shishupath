@@ -1,0 +1,212 @@
+{
+  "title": "Where Commas Go",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "comma (,) কেন বসে, তা বলতে পারব।",
+          "তালিকায়, Yes, No, Well-এর পরে, আর যাকে ডাকছি তার নামের সাথে comma বসাতে পারব।",
+          "শুরুর সময়ের কথার পরে, বার ও তারিখের মাঝে আর শহর ও দেশের মাঝে comma দিতে পারব; comma দিয়ে দুটি পুরো বাক্য জোড়া যায় না, তা জানব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Sunday, 9 May, Rumi and her cousin Dipu went to the river market with Ma.\nMa: Rumi, hold the bag, please.\nRumi: Yes, Ma. What will we buy?\nMa: We need fish, onions, chillies and a pumpkin.\nDipu: Well, can we buy a paper boat too?\nMa: No, not today. After lunch, we can make one at home.\nRumi: Come and see the ducks, Dipu!\nAn old boatman asked them about their home.\nDipu: We live in Sylhet, Bangladesh."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "comma (,) মানে লেখার ভেতরে একটু থামা। বাক্য শেষ হয় না, শুধু পাঠক এক মুহূর্ত দম নেয়।\n১. তালিকায়: জিনিসগুলোর মাঝে comma, শেষ জিনিসের আগে and: fish, onions, chillies and a pumpkin। আমাদের স্কুলের নিয়মে and-এর আগে comma দিই না। কিছু লেখক and-এর আগেও comma দেন, সেটিও তুমি বইয়ে দেখতে পারো।\n২. বাক্যের শুরুতে Yes, No বা Well থাকলে তার পরে comma: Yes, Ma. No, not today. Well, can we buy a paper boat?\n৩. যাকে ডেকে কথা বলছি, তার নামের পাশে comma। নাম শুরুতে: Rumi, hold the bag. নাম শেষে: Come and see the ducks, Dipu!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক জায়গায় comma বসাও: After school Nila bought pens pencils and an eraser.",
+        "steps": [
+          {
+            "text": "After school বলছে কখন। বাক্যের শুরুতে সময়ের কথা থাকলে তার পরে comma।",
+            "math": "After school,"
+          },
+          {
+            "text": "তালিকার জিনিস খুঁজি: pens, pencils, an eraser। প্রথম দুটির মাঝে comma, শেষটির আগে and আছে।",
+            "math": "pens, pencils and an eraser"
+          },
+          {
+            "text": "পুরো বাক্যটি লিখি।",
+            "math": "After school, Nila bought pens, pencils and an eraser."
+          }
+        ],
+        "answer": "After school, Nila bought pens, pencils and an eraser.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক জায়গায় comma বসাও: Yes Keya I will come on Saturday 8 May.",
+        "steps": [
+          {
+            "text": "শুরুতে Yes, তার পরে comma।",
+            "math": "Yes,"
+          },
+          {
+            "text": "Keya-কে ডেকে কথা বলা হচ্ছে। নামটি মাঝখানে, তাই নামের দুই পাশে comma।",
+            "math": "Yes, Keya, I will come"
+          },
+          {
+            "text": "বার আর তারিখের মাঝে comma: Saturday, 8 May।",
+            "math": "Yes, Keya, I will come on Saturday, 8 May."
+          }
+        ],
+        "answer": "Yes, Keya, I will come on Saturday, 8 May.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আরও তিন জায়গায় comma বসে:\n৪. বাক্যের শুরুতে সময়ের কথার পরে: After lunch, we can make one at home.\n৫. বার আর তারিখের মাঝে: Sunday, 9 May। (কিছু লেখক এখানে comma বাদ দেন, আমরা দিই।)\n৬. শহর আর দেশের মাঝে: Sylhet, Bangladesh।\nসাবধান! দুটি পুরো বাক্য শুধু comma দিয়ে জোড়া যায় না। তখন full stop দিয়ে আলাদা করো, অথবা comma-র পরে and, but বা so বসাও।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: We played football, it was fun.",
+        "why": "We played football একটি পুরো বাক্য, it was fun-ও একটি পুরো বাক্য। শুধু comma দিয়ে দুটি পুরো বাক্য জোড়া যায় না।",
+        "fix": "দুটি বাক্য আলাদা করো: We played football. It was fun. অথবা জোড়ার শব্দ দাও: We played football, and it was fun.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Anik-এর স্কুলব্যাগে কী কী আছে, তা লেখা হয়েছে। কোন বাক্যে comma ঠিক?",
+            "options": [
+              {
+                "text": "Anik has, a ruler, a pencil and a sharpener in his bag.",
+                "correct": false,
+                "feedback": "has-এর পরে comma লাগে না। Anik-এর তালিকা শুরু হয়েছে a ruler থেকে, comma বসবে জিনিসগুলোর মাঝে।"
+              },
+              {
+                "text": "Anik has a ruler a pencil, and, a sharpener in his bag.",
+                "correct": false,
+                "feedback": "ruler-এর পরে comma বাদ পড়েছে, আর and-এর পরে comma লাগে না। Anik-এর জিনিসগুলোর মাঝে comma দাও।"
+              },
+              {
+                "text": "Anik has a ruler, a pencil and a sharpener in his bag.",
+                "correct": true,
+                "feedback": "ঠিক! Anik-এর তালিকায় ruler আর pencil-এর মাঝে comma, শেষ জিনিসের আগে and।"
+              }
+            ],
+            "explain": "তালিকায় জিনিসগুলোর মাঝে comma বসে, শেষ জিনিসের আগে and।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma ছোট ভাই Babu-কে গেট বন্ধ করতে বলছে। কোন বাক্যে comma ঠিক জায়গায়?",
+            "options": [
+              {
+                "text": "Babu, please shut the gate.",
+                "correct": true,
+                "feedback": "ঠিক! Toma যাকে ডাকছে, সেই Babu-র নামের পরে comma।"
+              },
+              {
+                "text": "Babu please, shut the gate.",
+                "correct": false,
+                "feedback": "comma বসবে ডাকা নামটির ঠিক পরে। Toma ডাকছে Babu-কে, তাই Babu-র পরে comma।"
+              },
+              {
+                "text": "Babu please shut, the gate.",
+                "correct": false,
+                "feedback": "shut আর the gate একসাথে থাকবে, মাঝে থামা নেই। comma বসবে Babu নামের পরে।"
+              }
+            ],
+            "explain": "যাকে ডেকে কথা বলছি, তার নামের পাশে comma বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya সন্ধ্যার খেলার কথা লিখল: In the evening we flew kites on the roof. comma কোথায় বসবে?",
+            "options": [
+              {
+                "text": "In-এর পরে",
+                "correct": false,
+                "feedback": "In the evening একসাথে একটি সময়ের কথা। In-এর পরে থামলে Keya-র কথাটি ভেঙে যায়।"
+              },
+              {
+                "text": "flew-এর পরে",
+                "correct": false,
+                "feedback": "flew kites একসাথে থাকবে। Keya-র বাক্যে comma বসবে সময়ের কথা শেষ হলে।"
+              },
+              {
+                "text": "evening-এর পরে",
+                "correct": true,
+                "feedback": "ঠিক! In the evening হলো শুরুর সময়ের কথা। Keya লিখবে: In the evening, we flew kites on the roof."
+              }
+            ],
+            "explain": "বাক্যের শুরুতে সময়ের কথা থাকলে তার পরে comma বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বৃষ্টির দিনে ঘরে খেলা নিয়ে Sabbir-এর কোন লেখাটি ঠিক?",
+            "options": [
+              {
+                "text": "It rained all day, we played ludo inside.",
+                "correct": false,
+                "feedback": "Sabbir দুটি পুরো বাক্য শুধু comma দিয়ে জুড়েছে। comma-র পরে so দরকার, অথবা full stop।"
+              },
+              {
+                "text": "It rained, all day so we played ludo inside.",
+                "correct": false,
+                "feedback": "comma ভুল জায়গায়। all day বৃষ্টির সাথে যায়। Sabbir-এর comma বসবে day-এর পরে, so-এর আগে।"
+              },
+              {
+                "text": "It rained all day, so we played ludo inside.",
+                "correct": true,
+                "feedback": "ঠিক! Sabbir দুটি পুরো বাক্যকে comma আর so দিয়ে জুড়েছে।"
+              }
+            ],
+            "explain": "দুটি পুরো বাক্য শুধু comma দিয়ে জোড়া যায় না। comma-র পরে and, but বা so লাগে, নয়তো full stop।"
+          },
+          {
+            "kind": "number",
+            "prompt": "ঠিক করে লিখলে এই বাক্যে কয়টি comma লাগবে, গুনে লেখো: No Hasan we will play in Khulna Bangladesh.",
+            "answer": "3",
+            "hint": "শুরুর No, ডাকা নাম আর শহর ও দেশ, তিনটি জায়গা দেখো।",
+            "explain": "No, Hasan, we will play in Khulna, Bangladesh. No-এর পরে একটি, Hasan নামটি মাঝখানে তাই তার পরে আরেকটি, আর Khulna-র পরে একটি, মোট ৩টি comma।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। Hasan নামটি বাক্যের মাঝে, তাই নামের দুই পাশেই comma: No, Hasan, we will play ..."
+              },
+              {
+                "value": "1",
+                "feedback": "শুধু No-এর পরে দিলে হবে না। Hasan-এর পরে আর শহর Khulna-র পরেও comma লাগবে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "তালিকায় comma, শেষ জিনিসের আগে and: fish, onions, chillies and a pumpkin।",
+          "শুরুর Yes, No, Well-এর পরে comma; ডাকা নামের পাশে comma: Rumi, hold the bag.",
+          "শুরুর সময়ের কথার পরে comma: After lunch, we played.",
+          "বার ও তারিখের মাঝে আর শহর ও দেশের মাঝে comma: Sunday, 9 May; Sylhet, Bangladesh।",
+          "শুধু comma দিয়ে দুটি পুরো বাক্য জোড়া যায় না।"
+        ]
+      }
+    }
+  ]
+}

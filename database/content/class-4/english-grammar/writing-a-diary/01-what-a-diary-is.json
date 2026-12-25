@@ -1,0 +1,213 @@
+{
+  "title": "What Is a Diary?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "diary কী আর কেন লিখি, তা বলতে পারব।",
+          "একটি entry-র শুরুতে বার আর তারিখ ঠিকভাবে লিখতে পারব।",
+          "diary-তে first person আর past tense কেন লাগে, তা বুঝব।",
+          "নিজের মনের অনুভূতি বোঝাতে feeling word ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Friday, 12 March 2027\nDear Diary,\nToday our school had its Spring Fair. Ms Dola asked me to help at the book stall. At first I was nervous because so many people came. Then I sold eleven storybooks, and I felt proud.\nIn the afternoon, Babu dropped a big box of pencils. We picked them up together and laughed a lot.\nNow I am tired but happy. Tomorrow I am going to read the new book Ms Dola gave me."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "character": "guide",
+        "text": "diary (দিনলিপি) হলো একটি খাতা, যেখানে আমরা প্রতিদিন নিজের দিনের কথা লিখি: কী ঘটল আর আমার কেমন লাগল। প্রতিদিনের এক একটি লেখাকে বলে entry (দিনের লেখা)।\nentry-র একদম ওপরে থাকে বার আর তারিখ: Friday, 12 March 2027। বারের পরে একটি comma বসে, তারপর তারিখ, মাস আর বছর। বার আর মাসের নাম capital letter দিয়ে শুরু হয়।\nএর নিচে চাইলে লিখতে পারো Dear Diary, যেন খাতাটিই তোমার বন্ধু। এর পরেও comma বসে।\ndiary-তে তুমি নিজের কথা নিজে লেখো। তাই লেখা হয় first person (উত্তম পুরুষ) দিয়ে: I, we, my, our। নিজের diary-তে Tisha লিখবে I helped, Tisha helped নয়।\nআজ যা ঘটে গেছে, তা লিখি past tense (অতীত কাল) দিয়ে: went, played, sold, was। এখনকার কথায় present tense (I am tired), আর কালকের কথায় will বা am going to।"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "character": "guide",
+        "problem": "Tisha-র মা বললেন: Tisha went to the river with her cousins and saw a big boat. কথাটি Tisha-র নিজের diary-র একটি বাক্য বানাও, সাথে একটি অনুভূতিও যোগ করো।",
+        "steps": [
+          {
+            "text": "নিজের diary-তে Tisha নিজের কথা বলছে। তাই Tisha-র জায়গায় I, her-এর জায়গায় my।",
+            "math": "I went to the river with my cousins."
+          },
+          {
+            "text": "ঘটনাটি আজ ঘটে গেছে, তাই verb past tense-এই থাকবে: went, saw। শুরুতে Today যোগ করলে বোঝা যায় কবে।",
+            "math": "Today I went to the river with my cousins."
+          },
+          {
+            "text": "এবার অনুভূতি যোগ করি। নৌকা দেখে Tisha অবাক আর খুশি হয়েছিল।",
+            "math": "I saw a big boat, and I felt very excited."
+          }
+        ],
+        "answer": "Today I went to the river with my cousins. I saw a big boat, and I felt very excited."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "character": "guide",
+        "text": "diary-তে অনুভূতি লিখলে লেখাটি প্রাণ পায়। কিছু feeling word (অনুভূতির শব্দ):\nhappy: খুশি\nproud: গর্বিত\nnervous: ভয় ভয়, বুক ধুকপুক\nsorry: দুঃখিত বা অনুতপ্ত\nangry: রেগে যাওয়া\nexcited: খুব উৎসাহিত\nworried: চিন্তিত\nএগুলো বসে I was বা I felt-এর পরে: I was nervous. I felt proud.\ndiary-র লেখা ছোট, ভাষা ঘরোয়া, যেন নিজের সাথে গল্প করছ। তবু যত্ন করে লেখো: বাক্যের শুরুতে capital letter, শেষে full stop।\ndiary হলো private (গোপন, নিজের)। অন্য কারো diary তার অনুমতি ছাড়া কখনো পড়বে না। কেউ চাইলে নিজে পড়তে দিতে পারে।\nতবে মনে কোনো কষ্ট বা ভয়ের কথা থাকলে তা শুধু diary-তে লিখে রেখো না। মা-বাবা বা শিক্ষককে বলো, তাঁরা তোমাকে সাহায্য করবেন।"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "character": "guide",
+        "wrong": "কেউ আজকের ঘটনা লিখল: Today I go to the field and I play football with Dipu.",
+        "why": "খেলাটি আজ হয়ে গেছে, তারপর diary লেখা হচ্ছে। হয়ে যাওয়া কাজের জন্য present tense-এর go আর play মানায় না।",
+        "fix": "past tense ব্যবহার করো: Today I went to the field and I played football with Dipu."
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Rumi রবিবার, ১৪ মার্চ ২০২৭ তারিখে diary লিখছে। entry-র ওপরের বার আর তারিখ কোনটিতে ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "sunday 14 march 2027",
+                "correct": false,
+                "feedback": "বার আর মাসের নাম capital letter দিয়ে শুরু হয়। Rumi-কে লিখতে হবে Sunday আর March, আর বারের পরে comma দিতে হবে।"
+              },
+              {
+                "text": "Sunday 14, March, 2027",
+                "correct": false,
+                "feedback": "এখানে comma ভুল জায়গায়। Rumi শুধু বারের পরে একটি comma দেবে, তারপর তারিখ, মাস আর বছর।"
+              },
+              {
+                "text": "Sunday, 14 March 2027",
+                "correct": true,
+                "feedback": "ঠিক! Rumi প্রথমে বার, তারপর comma, তারপর তারিখ, মাস আর বছর লিখেছে।"
+              }
+            ],
+            "explain": "entry-র ওপরে লিখি: বার, comma, তারপর তারিখ মাস বছর। যেমন Sunday, 14 March 2027। বার আর মাস capital letter দিয়ে শুরু।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik আজ স্কুলের cricket খেলার কথা নিজের diary-তে লিখছে। কোন বাক্যটি Anik-এর diary-তে মানায়?",
+            "options": [
+              {
+                "text": "Anik scored ten runs in the match today.",
+                "correct": false,
+                "feedback": "নিজের diary-তে Anik নিজের কথা বলছে। নিজের নাম না লিখে I লিখবে।"
+              },
+              {
+                "text": "I scored ten runs in the match today.",
+                "correct": true,
+                "feedback": "ঠিক! Anik first person I ব্যবহার করেছে, আর আজকের খেলার কথা past tense-এ বলেছে।"
+              },
+              {
+                "text": "You scored ten runs in the match today.",
+                "correct": false,
+                "feedback": "You দিয়ে অন্য কাউকে বলা হয়। Anik তো নিজের কথা লিখছে, তাই I লাগবে।"
+              }
+            ],
+            "explain": "diary লেখা হয় first person দিয়ে: I, we, my, our।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ছবি আঁকায় Keya আজ প্রথম পুরস্কার পেয়েছে। Keya-র diary-র শূন্যস্থানে কোন feeling word মানায়? I won the first prize today. I felt very ___.",
+            "options": [
+              {
+                "text": "sorry",
+                "correct": false,
+                "feedback": "sorry বলি ভুল করে দুঃখ পেলে। পুরস্কার পেয়ে Keya দুঃখ পায়নি।"
+              },
+              {
+                "text": "nervous",
+                "correct": false,
+                "feedback": "nervous মানে ভয় ভয় লাগা, সাধারণত কিছু হওয়ার আগে। পুরস্কার পাওয়ার পরে Keya ভয় পায়নি।"
+              },
+              {
+                "text": "proud",
+                "correct": true,
+                "feedback": "ঠিক! ভালো কিছু করে Keya গর্বিত, তাই proud।"
+              }
+            ],
+            "explain": "ভালো কাজ করে বা পুরস্কার পেয়ে যে অনুভূতি হয়, তা proud।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Moni-র diary-র এই অংশে কয়টি feeling word আছে? In the morning I was nervous about the test. Then Sumon smiled at me and I felt calm. At night I was happy and proud.",
+            "answer": "4",
+            "hint": "যে শব্দগুলো মনের অবস্থা বোঝায়, সেগুলো খোঁজো। was আর felt-এর পরের শব্দগুলো দেখো।",
+            "explain": "feeling word চারটি: nervous, calm, happy আর proud।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "calm শব্দটিও একটি অনুভূতি, মানে শান্ত। Moni-র লেখায় nervous, calm, happy, proud চারটিই আছে।"
+              },
+              {
+                "value": "5",
+                "feedback": "smiled একটি কাজ, অনুভূতির শব্দ নয়। Moni-র লেখায় শুধু nervous, calm, happy আর proud গোনো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla টেবিলের ওপর ভাই Ratul-এর diary খোলা অবস্থায় দেখল। Shapla-র কী করা উচিত?",
+            "options": [
+              {
+                "text": "Shapla চুপি চুপি diary-টি পড়ে নেবে।",
+                "correct": false,
+                "feedback": "diary হলো Ratul-এর গোপন খাতা। অনুমতি ছাড়া পড়লে Ratul কষ্ট পাবে।"
+              },
+              {
+                "text": "Shapla diary-টি না পড়ে বন্ধ করে Ratul-কে দিয়ে দেবে।",
+                "correct": true,
+                "feedback": "ঠিক! Shapla Ratul-এর গোপন কথাকে সম্মান করেছে।"
+              },
+              {
+                "text": "Shapla বন্ধুদের diary-টি জোরে পড়ে শোনাবে।",
+                "correct": false,
+                "feedback": "এতে Ratul-এর গোপন কথা সবাই জেনে যাবে। অনুমতি ছাড়া কারো diary পড়া বা শোনানো ঠিক নয়।"
+              }
+            ],
+            "explain": "diary private। অন্য কারো diary তার অনুমতি ছাড়া পড়ি না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal আজ দাদির বাড়ি গিয়েছিল। এই কথা diary-তে লিখতে কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Today we visit our grandmother in the village.",
+                "correct": false,
+                "feedback": "visit present tense। Jamal-রা আজ যাওয়া শেষ করে এসেছে, তাই past tense লাগবে।"
+              },
+              {
+                "text": "Today we will visited our grandmother in the village.",
+                "correct": false,
+                "feedback": "will-এর পরে verb-এর মূল রূপ বসে, আর will কালকের কথা বোঝায়। Jamal-এর ঘটনা তো আজ হয়ে গেছে।"
+              },
+              {
+                "text": "Today we visited our grandmother in the village.",
+                "correct": true,
+                "feedback": "ঠিক! Jamal আজকের হয়ে যাওয়া ঘটনা past tense visited দিয়ে লিখেছে।"
+              }
+            ],
+            "explain": "আজ যা ঘটে গেছে, diary-তে তা past tense দিয়ে লিখি।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "diary (দিনলিপি) হলো প্রতিদিনের ঘটনা আর অনুভূতি লেখার নিজের খাতা।",
+          "entry-র ওপরে বার আর তারিখ: Friday, 12 March 2027। চাইলে তারপর Dear Diary,",
+          "লিখি first person দিয়ে (I, we), আর আজকের ঘটনা past tense দিয়ে।",
+          "feeling word দিয়ে মনের কথা বলি: happy, proud, nervous, sorry।",
+          "অন্য কারো diary অনুমতি ছাড়া কখনো পড়ি না।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "title": "Saying No",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "affirmative (হ্যাঁ-বাচক) আর negative (না-বাচক) sentence আলাদা করতে পারব।",
+          "is not, do not, does not, did not, cannot দিয়ে negative sentence বানাতে পারব।",
+          "negative question আর negative imperative চিনতে পারব, আর বাক্যের ধরন বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is raining hard, so Tisha and Dipu cannot go out.\nDipu: Isn't the rain going to stop?\nTisha: I don't think so. The sky is not clear yet.\nDipu: We didn't finish our puzzle yesterday. Let's do it now.\nTisha: Good idea. But don't sit near the window. The floor there is wet.\nMother: Don't you want some warm milk, children?\nDipu: Yes, please! Tisha doesn't like milk, but I do.\nMother: Do not touch the stove. I will bring it.\nTisha: This puzzle isn't easy. I can't find the last piece!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে বাক্য হ্যাঁ বলে, তা affirmative (হ্যাঁ-বাচক): The sky is clear. যে বাক্য না বলে, তা negative (না-বাচক): The sky is not clear.\nবাক্যে helping verb থাকলে তার ঠিক পরে not বসাই। ছোট রূপও বলা হয়:\nis not → isn't, are not → aren't\nwas not → wasn't, were not → weren't\nhas not → hasn't, will not → won't\ncan not লেখা হয় এক শব্দে: cannot → can't\nআর I am not-এর ছোট রূপ I'm not।\nhelping verb না থাকলে আনতে হয় do not (don't), does not (doesn't) বা did not (didn't), আর verb ফিরে যায় মূল রূপে:\nTisha likes milk. → Tisha does not like milk.\nWe finished the puzzle. → We did not finish the puzzle.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটিকে negative বানাও: Babu plays cricket after school.",
+        "steps": [
+          {
+            "text": "বাক্যে কোনো helping verb নেই। Babu একজন, আর কথাটি present tense-এ, তাই আনি does not।"
+          },
+          {
+            "text": "does not-এর পরে verb মূল রূপে বসে: plays নয়, play।",
+            "math": "Babu does not play cricket after school."
+          },
+          {
+            "text": "কথা বলার সময় ছোট রূপও চলে।",
+            "math": "Babu doesn't play cricket after school."
+          }
+        ],
+        "answer": "Babu does not play cricket after school.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "প্রশ্নও negative হতে পারে: Isn't it hot today? Don't you like mangoes? Can't you see the boat? এমন প্রশ্ন করি যখন আমরা ভাবি উত্তর হবে Yes, বা যখন একটু অবাক হই।\nimperative sentence-ও negative হয়। কাউকে কিছু না করতে বললে শুরুতে বসে Don't বা Do not, তারপর verb-এর মূল রূপ: Don't run in the corridor! Do not touch the stove.\nএখন যেকোনো বাক্যের দুটি জিনিস বলতে পারি: কোন ধরন, আর affirmative না negative।\nDidn't Joy come today? → interrogative, negative\nDo not touch the stove. → imperative, negative\nThe floor there is wet. → assertive, affirmative",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যটির ধরন বলো, আর এটি affirmative না negative তা বলো: Don't you want some warm milk?",
+        "steps": [
+          {
+            "text": "শেষে question mark, আর বাক্যটি কিছু জানতে চাইছে। তাই এটি interrogative।"
+          },
+          {
+            "text": "বাক্যে Don't মানে do not আছে। তাই এটি negative।"
+          }
+        ],
+        "answer": "interrogative, negative",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Tisha doesn't likes milk. আরেকজন লিখল: Dipu didn't went out.",
+        "why": "does বা did-এর মধ্যেই সময়ের চিহ্ন থাকে। তাই এদের পরে verb-এ আর -s বা অতীত রূপ বসে না, বসে মূল রূপ।",
+        "fix": "লেখো: Tisha doesn't like milk. / Dipu didn't go out.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Nila is in the garden. বাক্যটির negative রূপ কোনটি?",
+            "options": [
+              {
+                "text": "Nila does not in the garden.",
+                "correct": false,
+                "feedback": "বাক্যে আগে থেকেই helping verb is আছে, তাই does লাগবে না। is-এর পরে not বসাও।"
+              },
+              {
+                "text": "Nila is not in the garden.",
+                "correct": true,
+                "feedback": "ঠিক! helping verb is-এর ঠিক পরে not বসেছে।"
+              },
+              {
+                "text": "Nila not is in the garden.",
+                "correct": false,
+                "feedback": "not বসে helping verb-এর পরে, আগে নয়। Nila-র বাক্যে is-এর পরে not আসবে।"
+              }
+            ],
+            "explain": "helping verb থাকলে তার পরে not বসাই: is not, are not, cannot।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "The children went to the river. বাক্যটিকে negative বানালে কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "The children did not went to the river.",
+                "correct": false,
+                "feedback": "did not-এর পরে verb মূল রূপে ফেরে। went নয়, go।"
+              },
+              {
+                "text": "The children went not to the river.",
+                "correct": false,
+                "feedback": "এখনকার English-এ মূল verb-এর পরে not বসিয়ে negative বানাই না। did not আনতে হবে।"
+              },
+              {
+                "text": "The children did not go to the river.",
+                "correct": true,
+                "feedback": "ঠিক! অতীতের কথা, তাই did not, আর তারপর মূল রূপ go।"
+              }
+            ],
+            "explain": "অতীতের বাক্যে helping verb না থাকলে did not + verb-এর মূল রূপ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Don't you live near the post office, Hasan? বাক্যটি কোন ধরনের?",
+            "options": [
+              {
+                "text": "assertive, negative",
+                "correct": false,
+                "feedback": "বাক্যটি Hasan-এর কাছে কিছু জানতে চাইছে, আর শেষে ? আছে। তাই এটি assertive নয়।"
+              },
+              {
+                "text": "imperative, negative",
+                "correct": false,
+                "feedback": "Don't দিয়ে শুরু হলেও এটি Hasan-কে কিছু না করতে বলছে না। এটি প্রশ্ন, শেষে ? দেখো।"
+              },
+              {
+                "text": "interrogative, affirmative",
+                "correct": false,
+                "feedback": "প্রশ্ন ঠিকই ধরেছ। কিন্তু Don't মানে do not, তাই এটি negative।"
+              },
+              {
+                "text": "interrogative, negative",
+                "correct": true,
+                "feedback": "ঠিক! এটি Hasan-এর কাছে প্রশ্ন, আর Don't থাকায় negative।"
+              }
+            ],
+            "explain": "শেষে ? থাকলে interrogative; not, n't থাকলে negative।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola চান না কেউ গরম কেতলি ছুঁয়ে ফেলুক। তিনি কোন বাক্যটি বলবেন?",
+            "options": [
+              {
+                "text": "Do not touch the kettle. It is hot.",
+                "correct": true,
+                "feedback": "ঠিক! Do not + মূল verb touch, এটি একটি negative imperative।"
+              },
+              {
+                "text": "Not touch the kettle. It is hot.",
+                "correct": false,
+                "feedback": "negative imperative শুরু হয় Do not বা Don't দিয়ে, শুধু Not দিয়ে নয়।"
+              },
+              {
+                "text": "You touch not the kettle. It is hot.",
+                "correct": false,
+                "feedback": "এভাবে এখন বলা হয় না। Ms Dola-কে বলতে হবে Do not বা Don't দিয়ে।"
+              }
+            ],
+            "explain": "কাউকে কিছু না করতে বললে: Don't বা Do not + verb-এর মূল রূপ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Joy ___ swim yet, but he is learning in the pond.",
+            "options": [
+              {
+                "text": "isn't",
+                "correct": false,
+                "feedback": "isn't-এর পরে swim বসে না; বলতে হতো isn't swimming। Joy সাঁতার জানে কি না, সেটা বোঝাতে অন্য শব্দ লাগবে।"
+              },
+              {
+                "text": "can't",
+                "correct": true,
+                "feedback": "ঠিক! Joy এখনো সাঁতার পারে না: can't + মূল রূপ swim।"
+              },
+              {
+                "text": "not",
+                "correct": false,
+                "feedback": "not একা verb-এর আগে বসে না। Joy-এর বাক্যে একটি helping verb লাগবে, যেমন can।"
+              }
+            ],
+            "explain": "পারে না বোঝাতে cannot বা can't, তারপর verb-এর মূল রূপ।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি negative sentence আছে? Keya didn't bring her umbrella. The rain is heavy. Isn't she wet? She can't wait here long. Please give her a towel.",
+            "answer": "3",
+            "hint": "যে বাক্যে not বা n't আছে, শুধু সেগুলো গোনো। প্রশ্নও বাদ দিও না।",
+            "explain": "negative তিনটি: didn't bring, Isn't she wet?, can't wait। বাকি দুটি affirmative।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "Isn't she wet? প্রশ্ন হলেও এতে n't আছে, তাই এটিও negative।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সব বাক্য গুনেছ। The rain is heavy আর Please give her a towel-এ কোনো not নেই।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "affirmative বাক্য হ্যাঁ বলে, negative বাক্য না বলে।",
+          "helping verb-এর পরে not: is not (isn't), can not লেখা হয় cannot (can't)।",
+          "helping verb না থাকলে do not, does not, did not + verb-এর মূল রূপ: Tisha doesn't like milk.",
+          "negative question: Isn't it hot today? negative imperative: Don't run!",
+          "বাক্যের ধরন আর হ্যাঁ বা না, দুটিই বলা যায়: Didn't Joy come? → interrogative, negative।"
+        ]
+      }
+    }
+  ]
+}

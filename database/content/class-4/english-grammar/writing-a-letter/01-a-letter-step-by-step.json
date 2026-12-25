@@ -1,0 +1,220 @@
+{
+  "title": "Writing a Letter Step by Step",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "বন্ধু বা আত্মীয়কে লেখা informal letter (ঘরোয়া চিঠি)-এর অংশগুলো ঠিক ক্রমে সাজাতে পারব।",
+          "ঠিকানা, তারিখ, greeting আর closing ঠিক চিহ্ন আর capital letter দিয়ে লিখতে পারব।",
+          "body-কে শুরু, মাঝ আর শেষের তিনটি ছোট অনুচ্ছেদে ভাগ করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "12 Green Road\nRupnagar\nKhulna\n12 March 2027\nDear Babu,\nHow are you? I hope you and your family are well. I miss our games of cricket in the lane.\nLast Friday, our school had a tree-planting day. Every child in Class Four planted a small tree. I planted a guava tree near the pond. Mr Karim gave us a bucket each, and we watered our trees. Now I visit my tree every morning before class.\nPlease write and tell me about your new school. I hope you like it. Give my love to your little sister.\nYour friend,\nArif"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Arif-এর বন্ধু Babu অন্য শহরে চলে গেছে। তাই Arif তাকে একটি informal letter (ঘরোয়া চিঠি) লিখেছে। চিঠির অংশগুলো উপর থেকে নিচে এই ক্রমে বসে:\n১. নিজের ঠিকানা: উপরে, প্রতিটি অংশ নিজের লাইনে: 12 Green Road, Rupnagar, Khulna।\n২. তারিখ: ঠিকানার ঠিক নিচে। আগে দিন, তারপর মাসের পুরো নাম, শেষে বছর: 12 March 2027।\n৩. greeting (সম্বোধন): বামদিকে, Dear-এর পরে নাম, শেষে comma: Dear Babu,\n৪. body (মূল অংশ): তিনটি ছোট অনুচ্ছেদ (paragraph)।\n৫. closing (শেষের কথা): Your friend, বা With love, শেষে comma। শুধু প্রথম শব্দটি বড় হাতের: Your friend, (Your Friend নয়)।\n৬. নাম: closing-এর নিচের লাইনে শুধু নিজের প্রথম নাম: Arif। বন্ধুকে পুরো নাম লিখতে হয় না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Joy মামাতো বোন Tisha-কে তাদের নতুন বাছুরের খবর দেবে। Joy-এর পরিকল্পনা: শুরু: কুশল জানতে চাওয়া; মাঝ: বাছুরের খবর; শেষ: একটি শুভেচ্ছা।",
+        "steps": [
+          {
+            "text": "greeting লিখি। Dear-এর পরে নাম, শেষে comma।",
+            "math": "Dear Tisha,"
+          },
+          {
+            "text": "প্রথম অনুচ্ছেদ: কুশল জানতে চাই।",
+            "math": "How are you? I hope you are well."
+          },
+          {
+            "text": "দ্বিতীয় অনুচ্ছেদ: মূল খবর, ছোট ছোট বাক্যে।",
+            "math": "Our cow had a calf last week. It is brown with white spots."
+          },
+          {
+            "text": "তৃতীয় অনুচ্ছেদ: একটি শুভেচ্ছা বা অনুরোধ দিয়ে শেষ করি।",
+            "math": "Please come and see it in the holidays."
+          },
+          {
+            "text": "closing, comma, তার নিচে শুধু প্রথম নাম।",
+            "math": "With love, Joy"
+          }
+        ],
+        "answer": "Dear Tisha, ... With love, Joy",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "body-র তিনটি অনুচ্ছেদ:\nশুরু: কুশল জানতে চাই: How are you? I hope you are well.\nমাঝ: মূল খবর বা কেন লিখছি। এটিই সবচেয়ে বড় অনুচ্ছেদ।\nশেষ: একটি শুভেচ্ছা, অনুরোধ বা উত্তর চাওয়া: Please write soon. Give my love to your sister.\nদুটি জরুরি নিয়ম:\n১. Yours শব্দে কখনো apostrophe (') বসে না। Yours, লিখি, Your's নয়।\n২. যাকে লিখছি তার ঠিকানা চিঠির ভেতরে লিখি না। সেটি বসে খামের (envelope) উপরে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ চিঠি শেষ করল এভাবে: Your's, Arif",
+        "why": "Yours শব্দটি নিজেই সম্পূর্ণ। এতে apostrophe (') বসে না। Your's বলে কোনো শব্দ নেই।",
+        "fix": "লেখো: Yours, তার নিচের লাইনে Arif। অথবা বন্ধুকে লিখলে: Your friend, তার নিচে Arif।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Bithi মামাতো বোন Keya-কে চিঠি লিখছে। greeting-এর কোন লাইনটি ঠিক?",
+            "options": [
+              {
+                "text": "dear Keya",
+                "correct": false,
+                "feedback": "Bithi-র greeting-এ Dear বড় হাতের D দিয়ে শুরু হবে, আর নামের পরে comma লাগবে।"
+              },
+              {
+                "text": "Dear, Keya",
+                "correct": false,
+                "feedback": "Bithi comma ভুল জায়গায় দিয়েছে। comma বসে নামের পরে, Dear-এর পরে নয়।"
+              },
+              {
+                "text": "Dear Keya,",
+                "correct": true,
+                "feedback": "ঠিক! Bithi-র greeting-এ Dear বড় হাতের, নামের পরে comma।"
+              }
+            ],
+            "explain": "greeting: Dear + নাম + comma, যেমন Dear Keya,"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon চিঠির শেষে শুধু একটি শব্দের closing লিখবে। কোনটি ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "Yours,",
+                "correct": true,
+                "feedback": "ঠিক! Sumon-এর closing-এ apostrophe নেই, বড় হাতের Y, শেষে comma।"
+              },
+              {
+                "text": "Your's,",
+                "correct": false,
+                "feedback": "Sumon-এর closing-এ apostrophe বসেছে। Yours শব্দে কখনো apostrophe বসে না।"
+              },
+              {
+                "text": "yours",
+                "correct": false,
+                "feedback": "Sumon-এর closing-এর প্রথম অক্ষর বড় হাতের হবে, আর শেষে comma লাগবে।"
+              }
+            ],
+            "explain": "closing-এর প্রথম অক্ষর বড় হাতের, শেষে comma। Yours-এ কখনো apostrophe নেই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Rumi চিঠির উপরে ৫ জানুয়ারি ২০২৮ তারিখটি লিখবে। কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "5 january 2028",
+                "correct": false,
+                "feedback": "Rumi-র তারিখে ক্রম ঠিক, কিন্তু মাসের নাম January বড় হাতের J দিয়ে লিখতে হবে।"
+              },
+              {
+                "text": "January 2028 5",
+                "correct": false,
+                "feedback": "Rumi-র তারিখে ক্রম উল্টে গেছে। আগে দিন, তারপর মাস, শেষে বছর।"
+              },
+              {
+                "text": "5 January 2028",
+                "correct": true,
+                "feedback": "ঠিক! Rumi আগে দিন, তারপর মাসের পুরো নাম, শেষে বছর লিখেছে।"
+              }
+            ],
+            "explain": "চিঠির তারিখ: দিন, মাসের পুরো নাম (বড় হাতের), বছর: 5 January 2028।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tisha বন্ধুকে চিঠির body-তে তিনটি অনুচ্ছেদ লিখবে। কোন ক্রমটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "মূল খবর → শুভেচ্ছা → কুশল জানতে চাওয়া",
+                "correct": false,
+                "feedback": "Tisha চিঠি শুরু করবে বন্ধুর খবর জেনে। কুশল জানতে চাওয়া শেষে নয়, শুরুতে আসে।"
+              },
+              {
+                "text": "কুশল জানতে চাওয়া → মূল খবর → শুভেচ্ছা",
+                "correct": true,
+                "feedback": "ঠিক! Tisha আগে কুশল জানতে চাইবে, মাঝে খবর দেবে, শেষে শুভেচ্ছা জানাবে।"
+              },
+              {
+                "text": "শুভেচ্ছা → কুশল জানতে চাওয়া → মূল খবর",
+                "correct": false,
+                "feedback": "শুভেচ্ছা দিয়ে Tisha চিঠি শেষ করবে, শুরু নয়।"
+              }
+            ],
+            "explain": "body-র শুরুতে কুশল, মাঝে মূল খবর, শেষে শুভেচ্ছা বা অনুরোধ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif চিঠির উপরে নিজের ঠিকানা লিখেছে। বন্ধু Babu-র ঠিকানা সে কোথায় লিখবে?",
+            "options": [
+              {
+                "text": "চিঠির উপরে, নিজের ঠিকানার নিচে",
+                "correct": false,
+                "feedback": "ঘরোয়া চিঠির ভেতরে Arif শুধু নিজের ঠিকানা লেখে। Babu-র ঠিকানা চিঠির ভেতরে বসে না।"
+              },
+              {
+                "text": "চিঠির একদম শেষে, নামের নিচে",
+                "correct": false,
+                "feedback": "Arif-এর নামের নিচে চিঠি শেষ। সেখানে Babu-র ঠিকানা বসে না।"
+              },
+              {
+                "text": "খামের (envelope) উপরে",
+                "correct": true,
+                "feedback": "ঠিক! Babu-র ঠিকানা Arif লিখবে খামের উপরে, যাতে ডাকপিয়ন চিঠিটি পৌঁছে দিতে পারে।"
+              }
+            ],
+            "explain": "ঘরোয়া চিঠির ভেতরে শুধু নিজের ঠিকানা; যাকে লিখছি তার ঠিকানা খামের উপরে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Arif Babu-কে যে চিঠি লিখেছে, তাতে কয়টি লাইন comma (,) দিয়ে শেষ হয়েছে?",
+            "answer": "2",
+            "hint": "চিঠির কোন দুটি অংশের শেষে comma বসে, মনে করো।",
+            "explain": "দুটি লাইন: greeting Dear Babu, আর closing Your friend, ঠিকানা, তারিখ আর নামের শেষে comma নেই।",
+            "mistakes": [
+              {
+                "value": "1",
+                "feedback": "একটি বাদ পড়েছে। greeting আর closing দুটির শেষেই comma আছে।"
+              },
+              {
+                "value": "4",
+                "feedback": "ঠিকানার লাইনগুলোর শেষে comma নেই। Arif-এর চিঠিতে শুধু greeting আর closing comma দিয়ে শেষ।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "উপর থেকে নিচে: নিজের ঠিকানা, তারিখ, greeting, body, closing, নাম।",
+          "তারিখ: দিন, মাসের পুরো নাম, বছর: 12 March 2027।",
+          "greeting আর closing-এর শেষে comma: Dear Babu, ... Your friend,",
+          "body: শুরুতে কুশল, মাঝে খবর, শেষে শুভেচ্ছা।",
+          "Yours-এ কখনো apostrophe নেই। যাকে লিখছি তার ঠিকানা খামের উপরে।"
+        ]
+      }
+    }
+  ]
+}

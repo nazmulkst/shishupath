@@ -1,0 +1,208 @@
+{
+  "title": "When to Use Capital Letters",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কোথায় কোথায় capital letter (বড় হাতের অক্ষর) বসে, তার পুরো তালিকা বলতে পারব।",
+          "নদী, উৎসব, ভাষা, জাতি আর বইয়ের নামে ঠিকভাবে capital letter দিতে পারব।",
+          "ঋতুর নাম (winter, summer) যে ছোট হাতের অক্ষরে লিখি, তা মনে রাখব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Every winter, Shapla's family visits her grandmother in Khulna. This year they went in December.\nOn the first Friday, Grandmother took them on a boat on the Rupsha River. A Japanese family sat beside them. Shapla said hello in English, and the little girl answered in Bangla!\nIn the evening, Dr Jamal, Grandmother's neighbour, read them a story called The Moon and the Lazy Cloud.\nAt night, Shapla said, \"I will come back for Pohela Boishakh in April.\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "capital letter বসে এসব জায়গায়:\n১. বাক্যের প্রথম শব্দে: Every winter, ...\n২. I শব্দে, সবসময়: I will come back.\n৩. মানুষের নামে: Shapla, Dr Jamal।\n৪. জায়গা আর নদীর নামে: Khulna, the Rupsha River। নদীর নামের সাথে River শব্দটিও বড় হাতের অক্ষরে।\n৫. বার, মাস আর উৎসবের নামে: Friday, December, April, Pohela Boishakh, Eid।\n৬. ভাষা আর জাতির নামে: Bangla, English, Bangladeshi, Japanese।\n৭. Mr, Ms, Dr-এর মতো পদবিতে: Mr Karim, Ms Dola।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "capital letter ঠিক করে লেখো: last summer arif read a book called the boy and the kite.",
+        "steps": [
+          {
+            "text": "বাক্যের প্রথম শব্দ Last, আর মানুষের নাম Arif। summer ঋতুর নাম, তাই ছোট হাতের থাকবে।",
+            "math": "Last summer, Arif read a book"
+          },
+          {
+            "text": "বইয়ের নামে প্রথম শব্দ আর গুরুত্বপূর্ণ শব্দগুলো বড় হাতের। ছোট শব্দ and আর the মাঝখানে থাকলে ছোট হাতের।",
+            "math": "The Boy and the Kite"
+          },
+          {
+            "text": "পুরো বাক্যটি লিখি।",
+            "math": "Last summer, Arif read a book called The Boy and the Kite."
+          }
+        ],
+        "answer": "Last summer, Arif read a book called The Boy and the Kite.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আরও তিনটি নিয়ম:\n৮. বই বা গল্পের নামে প্রথম শব্দ আর গুরুত্বপূর্ণ শব্দগুলো বড় হাতের। a, an, the, and, of, in, on-এর মতো ছোট শব্দ মাঝখানে থাকলে ছোট হাতের: The Moon and the Lazy Cloud।\n৯. speech marks (\" \") এর ভেতরে কারো কথার প্রথম শব্দ বড় হাতের: Shapla said, \"I will come back.\"\n১০. Grandmother বা Ma যখন নামের মতো ডাকি, তখন বড় হাতের: Grandmother took them। কিন্তু my বা her আগে থাকলে ছোট হাতের: her grandmother।\nমনে রাখো: ঋতুর নাম ছোট হাতের অক্ষরে লিখি: winter, summer, spring, autumn। মাসের নাম কিন্তু বড় হাতের: December।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক করে লেখো: nila said, \"we speak bangla at home.\"",
+        "steps": [
+          {
+            "text": "বাক্যের প্রথম শব্দ আর নাম Nila বড় হাতের।",
+            "math": "Nila said,"
+          },
+          {
+            "text": "speech marks-এর ভেতরের প্রথম শব্দ We বড় হাতের। Bangla একটি ভাষার নাম, তাই সেটিও বড় হাতের।",
+            "math": "Nila said, \"We speak Bangla at home.\""
+          }
+        ],
+        "answer": "Nila said, \"We speak Bangla at home.\"",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: My favourite season is Winter.",
+        "why": "ঋতুর নাম বার বা মাসের নামের মতো নয়। winter, summer-এর মতো ঋতুর নাম ছোট হাতের অক্ষরে লিখি।",
+        "fix": "লেখো: My favourite season is winter. It starts in December. (মাসের নাম December বড় হাতের।)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Lima তার নতুন বন্ধুর ভাষা নিয়ে লিখছে। কোন বাক্যে capital letter ঠিক?",
+            "options": [
+              {
+                "text": "My new friend is Nepali, and she speaks english.",
+                "correct": false,
+                "feedback": "Lima-র বাক্যে english একটি ভাষার নাম। ভাষার নাম বড় হাতের E দিয়ে লিখতে হয়।"
+              },
+              {
+                "text": "My new friend is nepali, and she speaks English.",
+                "correct": false,
+                "feedback": "Lima-র বাক্যে nepali একটি জাতির নাম। জাতির নামও বড় হাতের N দিয়ে লিখতে হয়।"
+              },
+              {
+                "text": "My new friend is Nepali, and she speaks English.",
+                "correct": true,
+                "feedback": "ঠিক! Lima-র বাক্যে জাতির নাম Nepali আর ভাষার নাম English দুটিই বড় হাতের।"
+              }
+            ],
+            "explain": "ভাষা আর জাতির নামের প্রথম অক্ষর বড় হাতের: English, Bangla, Nepali, Bangladeshi।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal ঋতু আর মাস নিয়ে লিখছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "The Rainy Season starts in june.",
+                "correct": false,
+                "feedback": "Jamal-এর বাক্যে উল্টো হয়েছে। ঋতুর নাম ছোট হাতের, আর মাসের নাম June বড় হাতের।"
+              },
+              {
+                "text": "The rainy season starts in June.",
+                "correct": true,
+                "feedback": "ঠিক! Jamal ঋতুর নাম ছোট হাতের আর মাসের নাম June বড় হাতের অক্ষরে লিখেছে।"
+              },
+              {
+                "text": "the rainy season starts in June.",
+                "correct": false,
+                "feedback": "June ঠিক আছে, কিন্তু Jamal-এর বাক্যের প্রথম শব্দ The বড় হাতের T দিয়ে শুরু হবে।"
+              }
+            ],
+            "explain": "মাসের নাম বড় হাতের, কিন্তু ঋতুর নাম ছোট হাতের অক্ষরে লেখা হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni-র প্রিয় গল্পের বইয়ের নাম the goat on the roof। নামটি কীভাবে লেখা ঠিক?",
+            "options": [
+              {
+                "text": "The Goat on the roof",
+                "correct": false,
+                "feedback": "Moni-র বইয়ের নামে Goat বড় হাতের হলো, কিন্তু আরেকটি গুরুত্বপূর্ণ শব্দ Roof-ও বড় হাতের হবে।"
+              },
+              {
+                "text": "the Goat on the Roof",
+                "correct": false,
+                "feedback": "Moni-র বইয়ের নামের প্রথম শব্দ The, তা ছোট শব্দ হলেও প্রথমে আছে বলে বড় হাতের T দিয়ে লিখতে হবে।"
+              },
+              {
+                "text": "The Goat on the Roof",
+                "correct": true,
+                "feedback": "ঠিক! Moni-র বইয়ের নামে প্রথম শব্দ The আর গুরুত্বপূর্ণ শব্দ Goat, Roof বড় হাতের; মাঝের on, the ছোট হাতের।"
+              }
+            ],
+            "explain": "বই বা গল্পের নামে প্রথম শব্দ আর গুরুত্বপূর্ণ শব্দ বড় হাতের। আমাদের নিয়মে মাঝের on, the-এর মতো ছোট শব্দ ছোট হাতের।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul লিখছে, রাতের খাবার তৈরি হলে মা কী বললেন। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Ma said, \"dinner is ready.\"",
+                "correct": false,
+                "feedback": "Ratul-এর বাক্যে speech marks-এর ভেতরের প্রথম শব্দ dinner, এটি বড় হাতের D দিয়ে শুরু হবে।"
+              },
+              {
+                "text": "ma said, \"Dinner Is Ready.\"",
+                "correct": false,
+                "feedback": "Ratul-এর বাক্যের প্রথম শব্দ Ma বড় হাতের হবে। আর কথার ভেতরে শুধু প্রথম শব্দ বড় হাতের, সব শব্দ নয়।"
+              },
+              {
+                "text": "Ma said, \"Dinner is ready.\"",
+                "correct": true,
+                "feedback": "ঠিক! Ratul-এর বাক্যের শুরু Ma বড় হাতের, আর speech marks-এর ভেতরের প্রথম শব্দ Dinner-ও বড় হাতের।"
+              }
+            ],
+            "explain": "speech marks-এর ভেতরে কারো কথার প্রথম শব্দ বড় হাতের অক্ষরে শুরু হয়।"
+          },
+          {
+            "kind": "number",
+            "prompt": "বাক্যটি ঠিক করে লিখতে কয়টি capital letter লাগবে, গুনে লেখো: on friday dr jamal and i went to khulna",
+            "answer": "6",
+            "hint": "বাক্যের প্রথম শব্দ, বার, পদবি, মানুষের নাম, I আর জায়গার নাম খোঁজো।",
+            "explain": "On Friday Dr Jamal and I went to Khulna. এখানে O, F, D, J, I আর K, মোট ৬টি capital letter।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "একটি বাদ পড়েছে। I শব্দটি সবসময় বড় হাতের, সেটিও গোনো।"
+              },
+              {
+                "value": "4",
+                "feedback": "দুটি বাদ পড়েছে। Dr পদবিটি বড় হাতের, আর বারের নাম Friday-ও বড় হাতের।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "বাক্যের শুরু, I, মানুষ, জায়গা, নদী, বার, মাস আর উৎসবের নামে capital letter।",
+          "ভাষা আর জাতির নামে capital letter: Bangla, English, Bangladeshi।",
+          "Mr, Ms, Dr বড় হাতের; বইয়ের নামে প্রথম ও গুরুত্বপূর্ণ শব্দ বড় হাতের।",
+          "speech marks-এর ভেতরের প্রথম শব্দ বড় হাতের।",
+          "ঋতুর নাম ছোট হাতের: winter, summer।"
+        ]
+      }
+    }
+  ]
+}

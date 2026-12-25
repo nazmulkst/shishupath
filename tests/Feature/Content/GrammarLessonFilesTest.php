@@ -20,8 +20,8 @@ class GrammarLessonFilesTest extends TestCase
     private const ENGLISH = __DIR__.'/../../../database/content/class-4/english';
 
     /**
-     * The topics of the units written so far (docs/grammar-class4.md), and
-     * the lesson for each.
+     * The topics of every unit (docs/grammar-class4.md), and the lesson for
+     * each.
      */
     private const TOPICS = [
         'kinds-of-nouns' => ['common-and-proper', 'collective-nouns', 'compound-nouns', 'concrete-and-abstract'],
@@ -39,6 +39,13 @@ class GrammarLessonFilesTest extends TestCase
         'interjections' => ['words-for-feelings', 'using-interjections'],
         'prepositions' => ['prepositions-of-place', 'time-and-movement', 'the-object-of-a-preposition'],
         'subject-and-verb' => ['subject-and-predicate', 'making-the-verb-agree', 'tricky-subjects'],
+        'kinds-of-sentences' => ['telling-and-asking', 'orders-and-feelings', 'saying-no'],
+        'verbs-and-objects' => ['verbs-with-objects', 'verbs-without-objects', 'two-objects'],
+        'punctuation' => ['end-marks', 'using-commas', 'capital-letters'],
+        'writing-a-letter' => ['a-letter-step-by-step', 'letters-for-every-reason'],
+        'writing-an-essay' => ['three-parts-of-an-essay', 'from-points-to-paragraphs'],
+        'writing-a-story' => ['from-outline-to-story', 'making-a-story-lively'],
+        'writing-a-diary' => ['what-a-diary-is', 'writing-an-entry'],
     ];
 
     /**

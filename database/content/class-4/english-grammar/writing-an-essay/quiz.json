@@ -1,0 +1,117 @@
+{
+  "title": "Unit 20 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Our Playground রচনার এই বাক্যটি কোন অংশে মানাবে? Our playground is a happy place, and I hope we always keep it clean.",
+            "options": [
+              {
+                "text": "body",
+                "correct": false,
+                "feedback": "এতে কোনো নতুন তথ্য নেই; আছে লেখকের অনুভূতি আর আশা। এমন বাক্য দিয়ে রচনা শেষ হয়।"
+              },
+              {
+                "text": "introduction",
+                "correct": false,
+                "feedback": "introduction বিষয়টি পরিচয় করায়। I hope দিয়ে মনের ইচ্ছা বলা হয় শেষে।"
+              },
+              {
+                "text": "conclusion",
+                "correct": true,
+                "feedback": "ঠিক! অনুভূতি (a happy place) আর আশা (I hope) দিয়ে রচনাটি সুন্দরভাবে শেষ হয়।"
+              }
+            ],
+            "explain": "অনুভূতি, মতামত বা আশা দিয়ে রচনা শেষ করা বাক্য conclusion-এ বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Tree Planting Day রচনার একটি body অনুচ্ছেদ গাছ লাগানোর কাজ নিয়ে। কোন বাক্যটি এই অনুচ্ছেদে মেলে না?",
+            "options": [
+              {
+                "text": "We dug small holes near the school wall.",
+                "correct": false,
+                "feedback": "গর্ত খোঁড়া গাছ লাগানোর কাজেরই অংশ, তাই এটি মেলে।"
+              },
+              {
+                "text": "My favourite colour is blue.",
+                "correct": true,
+                "feedback": "ঠিক! প্রিয় রং গাছ লাগানোর কাজের কথা নয়। এটি অনুচ্ছেদের ভাবনা ভেঙে দেয়।"
+              },
+              {
+                "text": "Mr Karim showed us how to plant a sapling.",
+                "correct": false,
+                "feedback": "চারা কীভাবে লাগাতে হয়, তা শেখানো এই কাজেরই কথা। এটি মেলে।"
+              }
+            ],
+            "explain": "একটি অনুচ্ছেদের প্রতিটি বাক্য একই ভাবনা নিয়ে থাকে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই অংশে first, also, then, because, so, finally তালিকার কয়টি joining word আছে? First, we cleaned our classroom. Then we hung paper flowers on the wall. We were thirsty, so we drank some water. Finally, we went home because it was late.",
+            "answer": "5",
+            "hint": "তালিকার ছয়টি শব্দ মাথায় রাখো, তারপর প্রতিটি বাক্যে খোঁজো।",
+            "explain": "আছে পাঁচটি: First, Then, so, Finally আর because। also এই অংশে নেই।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "শেষ বাক্যে দুটি joining word আছে: Finally আর because। দুটোই গুনেছ তো?"
+              },
+              {
+                "value": "6",
+                "feedback": "তালিকার সব শব্দ এখানে নেই। also শব্দটি কোথাও আছে কি না দেখো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Bithi তার রচনা My Grandmother শুরু করল এভাবে: I like milk. Yesterday it rained. My grandmother lives in a village. এই শুরুর সমস্যা কী?",
+            "options": [
+              {
+                "text": "প্রথম বাক্যেই বিষয়ে আসেনি; প্রথম দুটি বাক্য দাদির কথা নয়।",
+                "correct": true,
+                "feedback": "ঠিক! Bithi-র রচনা দাদিকে নিয়ে, কিন্তু দুধ আর বৃষ্টির কথা বিষয়ের বাইরে। introduction সোজাসুজি বিষয়ে আসে।"
+              },
+              {
+                "text": "বাক্যগুলোতে capital letter বেশি হয়ে গেছে।",
+                "correct": false,
+                "feedback": "Bithi-র বাক্যগুলোর শুরুতে capital letter ঠিকই আছে। সমস্যাটা বিষয় নিয়ে।"
+              },
+              {
+                "text": "বাক্যগুলো অনেক লম্বা।",
+                "correct": false,
+                "feedback": "Bithi-র বাক্যগুলো বেশ ছোট। সমস্যা হলো, প্রথম দুটি বাক্য দাদির কথাই বলে না।"
+              }
+            ],
+            "explain": "introduction প্রথম বাক্যেই বলে রচনাটি কী নিয়ে, অন্য কথায় ঘুরে বেড়ায় না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif লিখেছে: Our school has a big field and we play football there and the field is green and we run races. রচনার জন্য কোন লেখাটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "Our school has a big field. And we play football. And it is green. And we run races.",
+                "correct": false,
+                "feedback": "Arif-এর and-গুলো শুধু বাক্যের শুরুতে সরে গেছে। একই কথা এলোমেলো রয়ে গেল।"
+              },
+              {
+                "text": "Our school has a big green field. We play football there. We also run races on it.",
+                "correct": true,
+                "feedback": "ঠিক! ছোট, পরিষ্কার বাক্য। green শব্দটি field-এর সাথে বসেছে, আর also দিয়ে নতুন কথা যোগ হয়েছে।"
+              },
+              {
+                "text": "Big green field, football, races.",
+                "correct": false,
+                "feedback": "এটি শুধু point-এর তালিকা। Arif-এর রচনায় পুরো বাক্য লাগবে।"
+              }
+            ],
+            "explain": "অনেক and দিয়ে একটি লম্বা বাক্য না লিখে ছোট ছোট পুরো বাক্য লিখি, আর also-এর মতো joining word ব্যবহার করি।"
+          }
+        ]
+      }
+    }
+  ]
+}
