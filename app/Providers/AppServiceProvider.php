@@ -9,8 +9,12 @@ use App\Models\LessonVersion;
 use App\Models\User;
 use App\Observers\AuditObserver;
 use App\Support\MathText;
+use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Blade;
+use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
+use Illuminate\Support\Str;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -19,7 +23,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        // Keep function arguments (emails, passwords) out of logged errors.
+        ini_set('zend.exception_ignore_args', '1');
     }
 
     /**
@@ -33,5 +38,32 @@ class AppServiceProvider extends ServiceProvider
 
         // Lesson text with fractions drawn properly; escapes everything else.
         Blade::directive('math', fn (string $text): string => '<?php echo \\'.MathText::class."::html({$text}); ?>");
+
+        $this->limitParentForms();
+    }
+
+    /**
+     * Stops password guessing and mail floods. Whole neighbourhoods share
+     * one address on mobile internet, so the per-address limits are loose.
+     */
+    private function limitParentForms(): void
+    {
+        $tooMany = fn () => back()->withErrors(['limit' => __('parents.too_many')])->exceptInput('password', 'password_confirmation');
+
+        $email = fn (Request $request): string => hash('sha256', is_string($request->input('email'))
+            ? Str::lower(trim($request->input('email')))
+            : (string) $request->user()?->getAuthIdentifier());
+
+        RateLimiter::for('parent-login', fn (Request $request): array => [
+            Limit::perMinute(5)->by('login|'.$email($request).'|'.$request->ip())->response($tooMany),
+            Limit::perMinute(60)->by('login|'.$request->ip())->response($tooMany),
+        ]);
+        RateLimiter::for('parent-register', fn (Request $request): Limit => Limit::perMinute(20)->by($request->ip())->response($tooMany));
+        RateLimiter::for('parent-mail', fn (Request $request): array => [
+            Limit::perHour(6)->by('mail|'.$email($request))->response($tooMany),
+            Limit::perMinute(20)->by('mail|'.$request->ip())->response($tooMany),
+        ]);
+        RateLimiter::for('parent-google', fn (Request $request): Limit => Limit::perMinute(30)->by($request->ip()));
+        RateLimiter::for('parent-confirm', fn (Request $request): Limit => Limit::perMinute(5)->by($request->user()?->getAuthIdentifier())->response($tooMany));
     }
 }

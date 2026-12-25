@@ -5,6 +5,7 @@ use App\Http\Controllers\Public\CatalogController;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'home')->name('home');
+Route::view('/privacy', 'public.privacy')->name('privacy');
 
 Route::get('/audio/{sha256}.mp3', AudioController::class)
     ->where('sha256', '[0-9a-f]{64}')

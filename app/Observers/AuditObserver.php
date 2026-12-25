@@ -3,12 +3,13 @@
 namespace App\Observers;
 
 use App\Models\AuditLog;
+use App\Models\User;
 use Illuminate\Database\Eloquent\Model;
 
 /**
  * Records who created, changed or deleted content and staff accounts.
  * Only field names are stored, never values, so no personal data or
- * passwords reach the log.
+ * passwords reach the log. Parents are not staff and are never recorded.
  */
 class AuditObserver
 {
@@ -34,6 +35,10 @@ class AuditObserver
      */
     private function record(Model $model, string $action, array $fields): void
     {
+        if ($model instanceof User && $model->isParent() && $model->getOriginal('role') === null) {
+            return;
+        }
+
         $fields = array_values(array_diff($fields, self::IGNORED, [$model->getKeyName()]));
 
         if ($action === 'updated' && $fields === []) {
