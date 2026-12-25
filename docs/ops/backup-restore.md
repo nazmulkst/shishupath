@@ -3,7 +3,7 @@
 ## What is backed up
 
 Only the PostgreSQL database. The app container keeps no files of its own:
-the code comes from GitHub, and lessons, staff accounts and **audio clips**
+the code comes from GitHub, and lessons, accounts, child profiles and **audio clips**
 live in the database (audio bytes in the `media_contents` table).
 
 The container keeps a disk copy of each clip in `storage/app/audio-cache/`

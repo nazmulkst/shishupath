@@ -21,6 +21,12 @@
         <main class="mx-auto max-w-2xl px-4 py-6" @if ($contentLang) lang="{{ $contentLang }}" @endif>
             {{ $slot }}
         </main>
-        <footer class="mx-auto max-w-2xl px-4 pb-8 text-center text-sm text-slate-600">{{ __('public.footer') }}</footer>
+        <footer class="mx-auto max-w-2xl px-4 pb-8 text-center text-sm text-slate-600">
+            <p>{{ __('public.footer') }}</p>
+            <nav class="mt-2 flex flex-wrap justify-center gap-x-6">
+                <a href="{{ route('parent.home') }}" class="inline-flex min-h-12 items-center underline">{{ __('parents.area') }}</a>
+                <a href="{{ route('privacy') }}" class="inline-flex min-h-12 items-center underline">{{ __('parents.privacy') }}</a>
+            </nav>
+        </footer>
     </body>
 </html>

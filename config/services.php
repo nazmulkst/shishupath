@@ -35,4 +35,11 @@ return [
         ],
     ],
 
+    // Parents' "Sign in with Google". The button shows only when both are set.
+    // Allowed redirect address in the Google console: APP_URL/auth/google/callback
+    'google' => [
+        'client_id' => env('GOOGLE_CLIENT_ID'),
+        'client_secret' => env('GOOGLE_CLIENT_SECRET'),
+    ],
+
 ];

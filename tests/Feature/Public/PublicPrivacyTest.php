@@ -31,6 +31,7 @@ class PublicPrivacyTest extends TestCase
     {
         return [
             'home' => ['/'],
+            'privacy' => ['/privacy'],
             'course' => ['/class-4/math'],
             'chapter' => ['/class-4/math/multiplication'],
             'quiz' => ['/class-4/math/multiplication/quiz'],
