@@ -78,6 +78,17 @@ Our lessons use the same terms and layouts, with our own words, stories and numb
 - **Measures with decimals:** cm with mm, kg with grams in hundreds.
 - **Column sums:** points stand under each other; write 8 as 8.0 when needed and keep the 0 in 0.8.
 
+### Classroom conventions seen in chapters 9–11 (read for Phase 10d)
+
+- **Units:** কিমি, মি, সেমি, মিমি; কেজি, গ্রাম; লিটার, ডেসিলিটার (ডেলি), মিলিলিটার (মিলি); ঘণ্টা, মিনিট, সেকেন্ড. Sums are written with one column per unit.
+- **পরিসীমা:** the sum of all sides; no formula is printed.
+- **ক্ষেত্রফল:** first by counting squares of 1 বর্গ সেমি, then দৈর্ঘ্য × প্রস্থ. Large areas in বর্গ মিটার.
+- **Dates:** day, month, year, as 16/12/1971 or 16.12.1971. Calendars start on রবি.
+- **Angles:** measured with a চাঁদা. সূক্ষ্মকোণ, সমকোণ, স্থূলকোণ, সরলকোণ. The book also writes ∠ক and ∠খকগ. Our lessons say "কোণ", because some cheap phones have no ∠ sign.
+- **Triangles:** by sides সমবাহু, সমদ্বিবাহু, বিষমবাহু; by angles সূক্ষ্মকোণী, সমকোণী, স্থূলকোণী. That the angles add up to 180° is not taught. Drawn with a strip of card with holes, not a compass.
+- **আয়ত ও বর্গ:** a বর্গ is an আয়ত with four equal sides.
+- **Data:** ট্যালি চিহ্ন, সারণি, স্তম্ভলেখ with a title, a scale and a name on both axes.
+
 ---
 
 ## 2. English for Today, Class Four, academic year 2026

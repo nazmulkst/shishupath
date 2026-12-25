@@ -5,8 +5,11 @@ namespace Tests\Feature\Lessons;
 use App\Enums\BlockType;
 use App\Support\BanglaDigits;
 use App\Support\ColumnSum;
+use App\Support\Diagram;
 use App\Support\Factors;
 use App\Support\LongDivision;
+use App\Support\Measure;
+use App\Support\Triangle;
 use Illuminate\Support\Facades\Validator;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
@@ -108,6 +111,68 @@ class DiagramTest extends TestCase
     }
 
     /**
+     * @return array<string, array{string, string, list<string>, list<string>, list<int>}>
+     */
+    public static function measureSums(): array
+    {
+        // Operator, unit columns, amounts, the small numbers on top, answer.
+        return [
+            'grams make a kilogram' => ['+', 'kg_g', ['2 750', '1 600'], ['+1', ''], [4, 350]],
+            'a kilogram is broken up' => ['-', 'kg_g', ['5 250', '1 700'], ['4', '1250'], [3, 550]],
+            'no borrow' => ['-', 'm_cm', ['5 60', '2 25'], ['', ''], [3, 35]],
+            'sixty makes one' => ['+', 'hour_minute_second', ['1 48 35', '2 25 40'], ['+1', '+1', ''], [4, 14, 15]],
+            'borrow through zero minutes' => ['-', 'hour_minute_second', ['3 0 10', '1 20 40'], ['2', '59', '70'], [1, 39, 30]],
+            'three amounts carry two' => ['+', 'cm_mm', ['1 9', '1 9', '1 9'], ['+2', ''], [5, 7]],
+            'years and months' => ['-', 'year_month', ['10 3', '7 8'], ['9', '15'], [2, 7]],
+        ];
+    }
+
+    /**
+     * @param  list<string>  $amounts
+     * @param  list<string>  $notes
+     * @param  list<int>  $result
+     */
+    #[DataProvider('measureSums')]
+    public function test_a_sum_with_units_is_worked_out(string $op, string $columns, array $amounts, array $notes, array $result): void
+    {
+        $sum = ['op' => $op, 'columns' => $columns, 'amounts' => $amounts];
+        $this->assertNull(Measure::problem($sum));
+
+        $layout = Measure::layout($sum);
+        $this->assertSame([$notes, $result], [$layout['notes'], $layout['result']]);
+    }
+
+    public function test_time_sums_agree_with_seconds(): void
+    {
+        $seconds = fn (array $t): int => $t[0] * 3600 + $t[1] * 60 + $t[2];
+        $text = fn (int $s): string => intdiv($s, 3600).' '.intdiv($s % 3600, 60).' '.$s % 60;
+
+        for ($a = 0; $a < 40000; $a += 1777) {
+            for ($b = 0; $b <= $a; $b += 1331) {
+                foreach (['+' => $a + $b, '-' => $a - $b] as $op => $expected) {
+                    $sum = Measure::layout(['op' => $op, 'columns' => 'hour_minute_second', 'amounts' => [$text($a), $text($b)]]);
+                    $this->assertSame($expected, $seconds($sum['result']));
+                }
+            }
+        }
+    }
+
+    public function test_a_triangle_is_drawn_to_scale(): void
+    {
+        $length = fn (array $a, array $b): float => round(hypot($a[0] - $b[0], $a[1] - $b[1]), 6);
+
+        [$left, $right, $top] = Triangle::parse('8 5 6', 'sides')->corners;
+        $this->assertSame([8.0, 5.0, 6.0], [$length($left, $right), $length($left, $top), $length($right, $top)]);
+
+        // 90° on the left: the top is straight above it. 45° twice: equal sides.
+        $right45 = Triangle::parse('90 45', 'angles');
+        [$left, $right, $top] = $right45->corners;
+        $this->assertEqualsWithDelta(0, $top[0], 1e-9);
+        $this->assertSame($length($left, $right), $length($left, $top));
+        $this->assertSame(['90', '45', '45'], $right45->labels);
+    }
+
+    /**
      * @return array<string, array{array<string, mixed>, string}>
      */
     public static function pictures(): array
@@ -128,6 +193,23 @@ class DiagramTest extends TestCase
             'fraction bars' => [['kind' => 'fraction_bars', 'fractions' => ['২/৩', '4/6']], '<span>৪</span><span>৬</span>'],
             'fraction circles' => [['kind' => 'fraction_circles', 'fractions' => ['5/4']], '<span>৫</span><span>৪</span>'],
             'decimal line' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 2, 'points' => ['২.৮', '3.1']], '৩.১'],
+            'units' => [['kind' => 'units', 'measure' => 'length'], '১০০০ মি<'],
+            'sum with units' => [['kind' => 'measure_sum', 'op' => '-', 'columns' => 'kg_g', 'amounts' => ['৫  ২৫০', '1 700']], '>৫৫০</td>'],
+            'rectangle' => [['kind' => 'rectangle', 'length' => 9, 'width' => 5, 'unit' => 'cm'], '৯ সেমি'],
+            'squares' => [['kind' => 'squares', 'rows' => ['১১০', '011']], 'fill="#fbbf24"'],
+            // Half past three: the hour hand is halfway between 3 and 4.
+            'clock' => [['kind' => 'clocks', 'times' => ['৩:৩০']], 'M60 60L82.2 66"'],
+            // 1 April 2027 is a Thursday, so four empty cells come first.
+            'calendar' => [['kind' => 'calendar', 'year' => 2027, 'month' => 4, 'day' => 14], 'এপ্রিল ২০২৭'],
+            'protractor' => [['kind' => 'protractor', 'angle' => 70], '>৭০°</text>'],
+            'angles' => [['kind' => 'angles', 'angles' => [40, 90, 180]], '>১৮০°</text>'],
+            'lines' => [['kind' => 'lines', 'relation' => 'perpendicular'], 'M120'],
+            'triangles by sides' => [['kind' => 'triangles', 'by' => 'sides', 'triangles' => ['৭ ৫ ৪']], '>৭</text>'],
+            'triangles by angles' => [['kind' => 'triangles', 'by' => 'angles', 'triangles' => ['60 70']], '>৫০°</text>'],
+            'row of shapes' => [['kind' => 'shape_row', 'shapes' => ['circle', 'star', 'blank']], '>?</text>'],
+            'sticks' => [['kind' => 'sticks', 'figure' => 'joined_squares', 'figures' => 4], '১৩'],
+            'tally' => [['kind' => 'tally', 'across' => 'নাম', 'up' => 'সংখ্যা', 'data' => [['label' => 'কাক', 'value' => 7], ['label' => 'বক', 'value' => 5]]], '>১২</td>'],
+            'bar graph' => [['kind' => 'bar_chart', 'across' => 'নাম', 'up' => 'সংখ্যা', 'scale' => 2, 'data' => [['label' => 'কাক', 'value' => 7], ['label' => 'বক', 'value' => 0]]], 'কাক ৭, বক ০"'],
         ];
     }
 
@@ -179,6 +261,27 @@ class DiagramTest extends TestCase
             'no fractions' => [['kind' => 'fraction_bars', 'fractions' => []]],
             'point off the line' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 1, 'points' => ['3.1']]],
             'points too close' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 2, 'points' => ['2.8', '2.9']]],
+            'unknown measure' => [['kind' => 'units', 'measure' => 'money']],
+            'sixty minutes' => [['kind' => 'measure_sum', 'op' => '+', 'columns' => 'hour_minute', 'amounts' => ['1 60', '1 10']]],
+            'a unit missing' => [['kind' => 'measure_sum', 'op' => '+', 'columns' => 'hour_minute_second', 'amounts' => ['1 20', '1 10']]],
+            'measure below zero' => [['kind' => 'measure_sum', 'op' => '-', 'columns' => 'kg_g', 'amounts' => ['1 200', '1 300']]],
+            'measures multiplied' => [['kind' => 'measure_sum', 'op' => 'x', 'columns' => 'kg_g', 'amounts' => ['1 200', '1 300']]],
+            'wider than long' => [['kind' => 'rectangle', 'length' => 5, 'width' => 9, 'unit' => 'cm']],
+            'uneven rows' => [['kind' => 'squares', 'rows' => ['110', '11']]],
+            'empty row' => [['kind' => 'squares', 'rows' => ['000']]],
+            'no such time' => [['kind' => 'clocks', 'times' => ['13:00']]],
+            'no such date' => [['kind' => 'calendar', 'year' => 2027, 'month' => 2, 'day' => 29]],
+            'more than a straight angle' => [['kind' => 'protractor', 'angle' => 181]],
+            'too many angles' => [['kind' => 'angles', 'angles' => [10, 20, 30, 40, 50]]],
+            'unknown lines' => [['kind' => 'lines', 'relation' => 'curved']],
+            'sides that never meet' => [['kind' => 'triangles', 'by' => 'sides', 'triangles' => ['9 4 5']]],
+            'angles past 180' => [['kind' => 'triangles', 'by' => 'angles', 'triangles' => ['90 90']]],
+            'two sides only' => [['kind' => 'triangles', 'by' => 'sides', 'triangles' => ['9 4']]],
+            'unknown shape' => [['kind' => 'shape_row', 'shapes' => ['circle', 'heart', 'star']]],
+            'too many figures' => [['kind' => 'sticks', 'figure' => 'triangles', 'figures' => 9]],
+            'tally too long' => [['kind' => 'tally', 'across' => 'x', 'up' => 'x', 'data' => [['label' => 'x', 'value' => 26], ['label' => 'y', 'value' => 1]]]],
+            'bar too tall' => [['kind' => 'bar_chart', 'across' => 'x', 'up' => 'x', 'scale' => 1, 'data' => [['label' => 'x', 'value' => 13], ['label' => 'y', 'value' => 1]]]],
+            'names run together' => [['kind' => 'bar_chart', 'across' => 'x', 'up' => 'x', 'scale' => 1, 'data' => [['label' => 'বৈজ্ঞানিক কল্পকাহিনি আর ভ্রমণ', 'value' => 3], ['label' => 'z', 'value' => 2], ['label' => 'y', 'value' => 1]]]],
             'hundredths on the line' => [['kind' => 'decimal_line', 'start' => 2, 'wholes' => 1, 'points' => ['2.85']]],
         ];
     }
@@ -192,6 +295,14 @@ class DiagramTest extends TestCase
         $content = BlockType::Visual->prepare(['caption' => 'ছবি', 'diagram' => $diagram]);
 
         $this->assertTrue(Validator::make($content, BlockType::Visual->rules())->fails());
+    }
+
+    public function test_every_picture_kind_is_tested_and_named_in_the_editor(): void
+    {
+        $kinds = array_keys(Diagram::FIELDS);
+
+        $this->assertEqualsCanonicalizing($kinds, array_values(array_unique(array_column(array_column(self::pictures(), 0), 'kind'))));
+        $this->assertSame([], array_diff($kinds, array_keys(__('admin.blocks.diagram_kinds'))));
     }
 
     public function test_a_worked_example_may_show_a_column_sum(): void

@@ -10,6 +10,19 @@ use InvalidArgumentException;
  */
 final class Arithmetic
 {
+    /**
+     * How big each unit is, in the smallest unit of its kind.
+     */
+    private const UNITS = [
+        'বর্গ সেমি' => 100, 'বর্গ মি' => 1000000, 'বর্গ মিটার' => 1000000,
+        'কিমি' => 1000000, 'কিলোমিটার' => 1000000, 'মি' => 1000, 'মিটার' => 1000, 'সেমি' => 10, 'সেন্টিমিটার' => 10, 'মিমি' => 1, 'মিলিমিটার' => 1,
+        'কেজি' => 1000, 'গ্রাম' => 1,
+        'লিটার' => 1000, 'ডেলি' => 100, 'মিলি' => 1,
+        'সপ্তাহ' => 604800, 'দিন' => 86400, 'ঘণ্টা' => 3600, 'মিনিট' => 60, 'সেকেন্ড' => 1,
+        // Months differ in length, so they never equal a number of days.
+        'বছর' => 12e9, 'মাস' => 1e9,
+    ];
+
     /** @var list<string> */
     private array $tokens;
 
@@ -17,7 +30,7 @@ final class Arithmetic
 
     private function __construct(string $expression)
     {
-        preg_match_all('/\d+(?:\.\d+)?|[-+*\/()]|\S/', $expression, $matches);
+        preg_match_all('/\d+(?:\.\d+)?|[-+*\/()]|\S/', strtr($expression, '[]', '()'), $matches);
         $this->tokens = $matches[0];
     }
 
@@ -38,20 +51,36 @@ final class Arithmetic
 
     /**
      * Every statement in the text with a number sum on each side of =, <,
-     * > or their "not" forms, and whether it is true. Anything with a blank or a word on one
-     * side is left out.
+     * > or their "not" forms, and whether it is true. Sides with units
+     * ("4 কিমি = 4000 মি") are compared too. Anything with a blank or a
+     * word on one side is left out.
      *
      * @return array<string, bool>
      */
     public static function statements(string $text): array
     {
+        $text = self::normalise($text);
+
+        return [...self::compare($text, false), ...self::compare(self::withoutUnits($text), true)];
+    }
+
+    /**
+     * @param  bool  $units  Only compare two sides that both had units, now in [ ].
+     * @return array<string, bool>
+     */
+    private static function compare(string $text, bool $units): array
+    {
         $found = [];
-        preg_match_all('/[\d.+\-*\/()=<>≠≮≯\s]+/u', self::normalise($text), $matches);
+        preg_match_all('/[\d.+\-*\/()\[\]=<>≠≮≯\s]+/u', $text, $matches);
 
         foreach ($matches[0] as $run) {
             $parts = preg_split('/([=<>≠≮≯])/u', trim($run, " \n."), flags: PREG_SPLIT_DELIM_CAPTURE) ?: [];
 
             for ($i = 1; $i < count($parts); $i += 2) {
+                if ($units && (! str_contains($parts[$i - 1], '[') || ! str_contains($parts[$i + 1], '['))) {
+                    continue;
+                }
+
                 try {
                     [$left, $right] = [self::evaluate($parts[$i - 1]), self::evaluate($parts[$i + 1])];
                 } catch (InvalidArgumentException) {
@@ -72,6 +101,25 @@ final class Arithmetic
         return $found;
     }
 
+    /**
+     * "4 কিমি 800 মি" becomes "[4*1000000+800*1000]".
+     */
+    private static function withoutUnits(string $text): string
+    {
+        $names = array_keys(self::UNITS);
+        usort($names, fn (string $a, string $b): int => strlen($b) <=> strlen($a));
+        $amount = '\d+(?:\.\d+)? (?:'.implode('|', $names).')(?![\p{Bengali}])';
+
+        // "24 সেমি ☐ মিমি" is unknown as a whole.
+        $text = (string) preg_replace("/{$amount}(?: {$amount})* ☐/u", '☐', $text);
+
+        return (string) preg_replace_callback("/{$amount}(?: {$amount})*/u", function (array $match): string {
+            preg_match_all('/([\d.]+) (\D+?)(?= \d|$)/u', $match[0], $parts, PREG_SET_ORDER);
+
+            return '['.implode('+', array_map(fn (array $part): string => $part[1].'*'.number_format(self::UNITS[$part[2]], 0, '', ''), $parts)).']';
+        }, $text);
+    }
+
     private static function normalise(string $text): string
     {
         // A fraction with a blank in it is unknown as a whole.
@@ -83,7 +131,7 @@ final class Arithmetic
         $text = (string) preg_replace('~(?<![\d.,/+])(\d+)/(\d+)~', '($1/$2)', $text);
 
         // A hyphen joins words ("৩৫-এর"); the minus sign is "−".
-        $text = str_replace(['-', '×', '÷', '−', '{', '}'], ['|', '*', '/', '-', '(', ')'], $text);
+        $text = str_replace(['-', '×', '÷', '−', '{', '}', '°'], ['|', '*', '/', '-', '(', ')', ''], $text);
 
         $text = (string) preg_replace('/(?<=\d),(?=\d)/', '', $text);
 

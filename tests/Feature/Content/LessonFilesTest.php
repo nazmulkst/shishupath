@@ -19,7 +19,7 @@ class LessonFilesTest extends TestCase
 
     /**
      * The topics of the NCTB Class 4 Math book (docs/nctb-class4-books.md)
-     * and the lesson for each. A chapter is added when its part is written.
+     * and the lesson for each.
      */
     private const TOPICS = [
         'number-and-place-value' => ['place-value', 'commas-and-systems', 'comparing-numbers', 'largest-and-smallest', 'number-patterns'],
@@ -31,6 +31,9 @@ class LessonFilesTest extends TestCase
         'multiples-and-factors' => ['multiples', 'factors', 'prime-numbers', 'prime-factors', 'divisible-by-2-5-10'],
         'fractions' => ['proper-and-improper', 'mixed-numbers', 'equivalent-fractions', 'lowest-terms', 'comparing-fractions', 'add-and-subtract-fractions'],
         'decimals' => ['tenths', 'decimals-in-measuring', 'comparing-decimals', 'add-and-subtract-decimals'],
+        'measurement' => ['length', 'perimeter', 'weight', 'liquid-volume', 'counting-area', 'area-of-rectangles', 'units-of-time', 'adding-time', 'dates-and-calendar'],
+        'geometry' => ['measuring-angles', 'kinds-of-angles', 'perpendicular-lines', 'parallel-lines', 'triangles-by-sides', 'triangles-by-angles', 'drawing-triangles', 'rectangle-and-square', 'geometric-patterns'],
+        'data' => ['tally-table', 'reading-bar-graphs', 'drawing-bar-graphs'],
     ];
 
     /**
@@ -150,6 +153,13 @@ class LessonFilesTest extends TestCase
         $this->assertSame(['(1+3/4) = (7/4)' => true], Arithmetic::statements('১ ৩/৪ = ৭/৪'));
         $this->assertSame(['(2/9) + (5/9) = (7/18)' => false], Arithmetic::statements('২/৯ + ৫/৯ = ৭/১৮'));
         $this->assertSame([], Arithmetic::statements('২৩/৭ = ৩ ☐/৭, আর ৫/৭ = ২৫/☐'));
+        $this->assertSame(['60 + 30 = 90' => true], Arithmetic::statements('৬০° + ৩০° = ৯০°'));
+        $this->assertSame([true], array_values(Arithmetic::statements('৪ কিমি ৮০ মি = ৪০৮০ মি')));
+        $this->assertSame([false], array_values(Arithmetic::statements('৪ কিমি ৮০ মি = ৪৮০ মি')));
+        $this->assertSame([true], array_values(Arithmetic::statements('২ × ৬০ মিনিট = ২ ঘণ্টা')));
+        $this->assertSame([false], array_values(Arithmetic::statements('১ বর্গ মি = ১০০ বর্গ সেমি')));
+        $this->assertSame([], Arithmetic::statements('৪ কিমি = ☐ মি'));
+        $this->assertSame([], Arithmetic::statements('২৪ সেমি = ২৩ সেমি ☐ মিমি'));
         $this->assertSame([], Arithmetic::statements('☐ + ২৫ = ৭০, আর ক = ৫'));
     }
 

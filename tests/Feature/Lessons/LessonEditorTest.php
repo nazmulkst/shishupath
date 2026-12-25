@@ -99,6 +99,25 @@ class LessonEditorTest extends TestCase
         }
     }
 
+    public function test_the_editor_keeps_every_kind_of_picture_as_it_was(): void
+    {
+        $editor = User::factory()->editor()->create();
+        $this->actingAs($editor);
+
+        $lesson = $this->saveLesson($editor, blocks: array_values(array_map(
+            fn (array $picture): array => ['type' => 'visual', 'data' => ['caption' => 'ছবি', 'diagram' => $picture[0]]],
+            DiagramTest::pictures(),
+        )));
+        $before = $lesson->blocks()->pluck('content')->all();
+        $this->assertCount(count(DiagramTest::pictures()), $before);
+
+        Livewire::test(EditLesson::class, ['record' => $lesson->getRouteKey()])
+            ->call('save')
+            ->assertHasNoFormErrors();
+
+        $this->assertSame($before, $lesson->blocks()->pluck('content')->all());
+    }
+
     public function test_an_editor_does_not_see_the_publish_action(): void
     {
         $editor = User::factory()->editor()->create();
