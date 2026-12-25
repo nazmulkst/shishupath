@@ -59,3 +59,55 @@ jobs:
 
       - name: Run checks
         run: composer check
+
+  docker:
+    # Builds the server image and starts it against a throwaway database.
+    # Nothing is pushed anywhere.
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Build image
+        run: docker build -t shishupath:ci .
+
+      - name: Start the image with a database
+        run: |
+          docker network create ci
+          docker run -d --name db --network ci \
+            -e POSTGRES_USER=shishupath -e POSTGRES_PASSWORD=ci-only -e POSTGRES_DB=shishupath postgres:18
+          docker run -d --name app --network ci -p 127.0.0.1:8080:8080 --memory 512m \
+            -e APP_ENV=production -e APP_DEBUG=false -e APP_KEY="base64:$(openssl rand -base64 32)" \
+            -e APP_URL=http://127.0.0.1:8080 -e APP_LOCALE=bn \
+            -e DB_CONNECTION=pgsql -e DB_HOST=db -e DB_DATABASE=shishupath \
+            -e DB_USERNAME=shishupath -e DB_PASSWORD=ci-only \
+            -e SESSION_DRIVER=database -e CACHE_STORE=database -e SEARCH_INDEXING=false \
+            shishupath:ci
+          for i in $(seq 1 40); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' app)" = healthy ] && exit 0
+            sleep 3
+          done
+          docker logs app
+          exit 1
+
+      - name: Smoke test
+        run: |
+          set -e
+          fail() { echo "FAILED: $1"; exit 1; }
+          docker exec app php artisan db:seed --force
+          curl -sf http://127.0.0.1:8080/up > /dev/null
+          curl -sf -D headers.txt -o lesson.html http://127.0.0.1:8080/class-4/math/multiplication/equal-groups
+          grep -qi "content-security-policy: .*script-src 'none'" headers.txt
+          grep -qi 'x-robots-tag: noindex, nofollow' headers.txt
+          grep -qi 'set-cookie' headers.txt && fail 'a public page set a cookie'
+          grep -qi '<script' lesson.html && fail 'a public page has a script'
+          curl -sf -o /dev/null http://127.0.0.1:8080/admin/login
+          [ "$(docker exec app id -un)" = www-data ] || fail 'the app runs as root'
+          docker exec app test -e /var/www/html/.env && fail 'the image contains .env'
+          docker exec app php artisan shishupath:content-report
+
+      - name: Logs on failure
+        if: failure()
+        run: docker logs app
