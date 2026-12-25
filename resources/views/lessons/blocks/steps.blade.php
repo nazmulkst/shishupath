@@ -1,5 +1,5 @@
 @component('lessons.blocks._card', ['type' => 'steps', 'content' => $content])
-    <p><span class="font-semibold">{{ __('lesson.problem') }}:</span> {{ $content['problem'] }}</p>
+    <p class="rounded-xl bg-white p-3 font-semibold">{{ __('lesson.problem') }}: {{ $content['problem'] }}</p>
     @include('lessons.blocks._steps', ['steps' => $content['steps']])
-    <p><span class="font-semibold">{{ __('lesson.answer') }}:</span> {{ $content['answer'] }}</p>
+    <p class="rounded-xl bg-emerald-100 p-3 font-bold text-emerald-900">{{ __('lesson.answer') }}: {{ $content['answer'] }}</p>
 @endcomponent

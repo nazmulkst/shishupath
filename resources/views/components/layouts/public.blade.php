@@ -1,0 +1,26 @@
+@props(['title' => null, 'description' => null, 'noindex' => false, 'contentLang' => null])
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ $title ? $title.' · ' : '' }}{{ config('app.name') }}</title>
+        <meta name="description" content="{{ $description ?? __('public.description') }}">
+        @if ($noindex)<meta name="robots" content="noindex, nofollow">@endif
+        @vite('resources/css/app.css')
+    </head>
+    <body class="min-h-screen bg-amber-50 font-sans text-lg leading-relaxed text-slate-800 antialiased">
+        @isset($banner){{ $banner }}@endisset
+        <header class="bg-emerald-700">
+            <div class="mx-auto flex max-w-2xl items-center px-4">
+                <a href="{{ route('home') }}" class="flex min-h-12 items-center gap-2 text-xl font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-300">
+                    <x-baghu class="h-9 w-9" />{{ config('app.name') }}
+                </a>
+            </div>
+        </header>
+        <main class="mx-auto max-w-2xl px-4 py-6" @if ($contentLang) lang="{{ $contentLang }}" @endif>
+            {{ $slot }}
+        </main>
+        <footer class="mx-auto max-w-2xl px-4 pb-8 text-center text-sm text-slate-600">{{ __('public.footer') }}</footer>
+    </body>
+</html>

@@ -1,0 +1,50 @@
+<?php
+
+namespace Tests\Feature\Public;
+
+use Database\Seeders\DatabaseSeeder;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+class CoursePageTest extends TestCase
+{
+    use RefreshDatabase;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->seed(DatabaseSeeder::class);
+        $this->withoutVite();
+    }
+
+    public function test_it_lists_all_eleven_chapters_in_book_order(): void
+    {
+        $this->get('/class-4/math')
+            ->assertOk()
+            ->assertSeeInOrder([
+                'অধ্যায় ১', 'সংখ্যা ও স্থানীয় মান',
+                'অধ্যায় ৩', 'গুণ',
+                'অধ্যায় ১১', 'উপাত্ত সংগ্রহ ও বিন্যস্তকরণ',
+            ]);
+    }
+
+    public function test_only_chapters_with_live_lessons_are_links(): void
+    {
+        $response = $this->get('/class-4/math')->assertOk();
+
+        $response->assertSee('href="'.route('chapter', [4, 'math', 'multiplication']).'"', false);
+        $response->assertDontSee('href="'.route('chapter', [4, 'math', 'division']).'"', false);
+        $this->assertSame(10, substr_count((string) $response->getContent(), __('public.coming_soon')));
+    }
+
+    public function test_unknown_class_or_subject_is_not_found(): void
+    {
+        $this->get('/class-5/math')->assertNotFound();
+        $this->get('/class-4/science')->assertNotFound();
+    }
+
+    public function test_the_home_page_links_to_class_4_math(): void
+    {
+        $this->get('/')->assertOk()->assertSee('href="'.route('course', [4, 'math']).'"', false);
+    }
+}
