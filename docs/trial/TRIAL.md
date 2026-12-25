@@ -42,6 +42,7 @@ These follow the project rules (children have no login; we store only a nickname
 ### Two weeks before
 
 - [ ] Choose the chapters. Recommended: **Chapter 3, গুণ (multiplication)** for session 1, because it has the audio sample and most children have met it in class. **Chapter 7, সাধারণ ভগ্নাংশ (fractions)** for session 2, because it is harder and shows whether explanations hold up. Choose chapters the children have already started at school; the site supports school learning and does not replace it.
+- [ ] The multiplication chapter's placeholder English clip (espeak-ng voice, from the seeder) is replaced with checked audio.
 - [ ] Every lesson and the quiz in those chapters is **published** and has been checked with docs/content-review.md, ideally by a Class 4 teacher.
 - [ ] Find 6 to 10 children in Class 4. Aim for a mix: boys and girls, Bangla-medium schools, a few who find maths hard, and at least half using a family phone that is cheap or old.
 - [ ] Give each parent handout A and get it signed. Ask them to bring the phone the child normally uses, charged, with some mobile data.

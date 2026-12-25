@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # Builds the printable guides from their Markdown. Run on your Mac from anywhere:
-#   docs/pdf/build.sh                       both guides
+#   docs/pdf/build.sh                       every guide
 #   docs/pdf/build.sh docs/trial/TRIAL.md   one guide (the PDF lands next to it)
 # Markdown becomes HTML with league/commonmark (already installed with Laravel), and
 # headless Google Chrome prints it, because Chrome shapes Bangla text correctly.
@@ -15,7 +15,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 if [[ $# -eq 0 ]]; then
-    set -- docs/DEPLOY.md docs/trial/TRIAL.md
+    set -- docs/DEPLOY.md docs/LAUNCH.md docs/trial/TRIAL.md
 fi
 
 for source in "$@"; do

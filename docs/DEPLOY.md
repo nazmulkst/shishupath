@@ -412,7 +412,9 @@ Do this **before** the app is offered to the public: a phone's installed app bel
    curl -sI https://shishupath.com | head -1                        # 200
    ```
 
-Parents signed in on the old address sign in once more. Chapters saved on phones under the old address must be saved again: browsers keep them per address.
+Parents signed in on the old address sign in once more. Chapters saved on phones under the old address must be saved again, because browsers keep them per address. A phone's browser won't follow a redirect when it checks for a new service worker, so the old address answers `/service-worker` with a last worker (in `deploy/nginx/shishupath-redirect.conf`). That worker deletes the copies saved there, removes itself and reloads the page, which then follows the redirect. Otherwise a phone that once saved a chapter could keep showing old copies on slow internet.
+
+The launch day order, checks and rollback are in docs/LAUNCH.md.
 
 ---
 
