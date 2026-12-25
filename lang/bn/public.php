@@ -5,6 +5,8 @@ return [
     'home' => 'প্রথম পাতা',
     'breadcrumb' => 'তুমি এখানে আছ',
     'chapter_number' => 'অধ্যায় :number',
+    'unit_number' => 'ইউনিট :number',
+    'units' => 'ইউনিটগুলো',
     'coming_soon' => 'শীঘ্রই আসছে',
     'chapters' => 'অধ্যায়গুলো',
     'lessons' => 'পাঠগুলো',

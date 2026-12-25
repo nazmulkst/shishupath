@@ -17,6 +17,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             CurriculumSeeder::class,
             Class4MathChaptersSeeder::class,
+            Class4EnglishUnitsSeeder::class,
             SampleMultiplicationChapterSeeder::class,
         ]);
     }

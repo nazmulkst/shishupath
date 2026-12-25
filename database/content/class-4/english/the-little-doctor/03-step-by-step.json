@@ -1,0 +1,220 @@
+{
+  "title": "Step by Step",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কাজের শব্দ (verb) দিয়ে শুরু করে নির্দেশ (instruction) দিতে পারব।",
+          "First, Then, Next, After that, Finally দিয়ে কাজ ক্রমে সাজাতে পারব।",
+          "কারো দেওয়া নির্দেশ শুনে ঠিক ক্রমে কাজ করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ms Dola: Today we will learn to wash our hands well.\nBabu: But I wash my hands every day, Ms Dola!\nMs Dola: That's good, Babu. Now let's do it the right way. First, wet your hands with clean water. Then, put some soap on them. Next, rub your palms, fingers and nails for twenty seconds. After that, wash off the soap with clean water. Finally, dry your hands with a clean towel.\nBabu: Wow! Now my hands are really clean."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কাউকে কোনো কাজ কীভাবে করতে হয় বলতে আমরা নির্দেশ (instruction) দিই।\nনির্দেশের বাক্য শুরু হয় কাজের শব্দ (verb) দিয়ে। কে করবে, তা বলি না, কারণ যাকে বলছি সে-ই করবে: Wash your hands. Take a clean glass. Open the tap.\nverb থাকে মূল রূপে, এর সাথে s বা es বসে না।\nনরম করে বলতে please যোগ করি: Close the door, please.\nকিছু করতে মানা করলে শুরুতে Don't বসাই: Don't waste water.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কাজগুলো পরপর কোনটির পর কোনটি, তা বোঝাতে এই ক্রম শব্দগুলো ব্যবহার করি:\nFirst মানে প্রথমে।\nThen মানে তারপর।\nNext মানে এরপর।\nAfter that মানে তার পরে।\nFinally মানে সবশেষে।\nক্রম শব্দের পরে একটি comma (,) দিই: First, wet your hands.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "পানি খাওয়ার তিনটি কাজ ক্রমে সাজিয়ে নির্দেশ লেখো: fill it with safe water, drink slowly, take a clean glass.",
+        "steps": [
+          {
+            "text": "সবার আগে কী লাগবে? একটি পরিষ্কার গ্লাস।",
+            "math": "First, take a clean glass."
+          },
+          {
+            "text": "তারপর গ্লাসে নিরাপদ পানি ঢালি।",
+            "math": "Then, fill it with safe water."
+          },
+          {
+            "text": "শেষ কাজটির আগে Finally বসাই।",
+            "math": "Finally, drink slowly."
+          }
+        ],
+        "answer": "First, take a clean glass. Then, fill it with safe water. Finally, drink slowly.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "হাঁটুতে ছোট্ট একটু ছড়ে গেলে কী করতে হয়, ক্রম শব্দ দিয়ে নির্দেশ লেখো। (বেশি কাটলে বা রক্ত না থামলে সাথে সাথে বড়দের ডাকবে।)",
+        "steps": [
+          {
+            "text": "প্রথমে নিজের হাত পরিষ্কার করি।",
+            "math": "First, wash your hands with soap."
+          },
+          {
+            "text": "তারপর কাটা জায়গাটি পরিষ্কার পানি দিয়ে ধুই।",
+            "math": "Then, clean the cut with clean water."
+          },
+          {
+            "text": "এরপর পরিষ্কার তুলা দিয়ে আলতো করে মুছি।",
+            "math": "Next, dry it gently with clean cotton."
+          },
+          {
+            "text": "সবশেষে একটি plaster লাগাই।",
+            "math": "Finally, put on a plaster."
+          }
+        ],
+        "answer": "First, wash your hands with soap. Then, clean the cut with clean water. Next, dry it gently with clean cotton. Finally, put on a plaster.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ নির্দেশ লিখল: First, you washes your hands. Then, you takes the soap.",
+        "why": "নির্দেশের বাক্যে you বলার দরকার নেই। আর নির্দেশে verb মূল রূপে থাকে, এর সাথে s বা es বসে না।",
+        "fix": "verb-এর মূল রূপ দিয়ে বাক্য শুরু করো: First, wash your hands. Then, take the soap.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "হাত মোছার জন্য ঠিক নির্দেশের বাক্য কোনটি? (towel দিয়ে)",
+            "options": [
+              {
+                "text": "Dry your hands with a clean towel.",
+                "correct": true,
+                "feedback": "ঠিক! বাক্যটি শুরু হয়েছে verb-এর মূল রূপ Dry দিয়ে।"
+              },
+              {
+                "text": "You dries your hands with a clean towel.",
+                "correct": false,
+                "feedback": "নির্দেশে you লাগে না, আর dries নয়, মূল রূপ dry বসবে।"
+              },
+              {
+                "text": "Drying your hands with a clean towel.",
+                "correct": false,
+                "feedback": "Drying দিয়ে নির্দেশ হয় না। নির্দেশ শুরু হয় verb-এর মূল রূপ দিয়ে: Dry।"
+              }
+            ],
+            "explain": "নির্দেশের বাক্য verb-এর মূল রূপ দিয়ে শুরু হয়: Dry, Wash, Take।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "হাত ধোয়ার সময় কোন কাজটি সবার আগে করতে হয়? First, ___",
+            "options": [
+              {
+                "text": "dry your hands.",
+                "correct": false,
+                "feedback": "হাত মোছা তো একদম শেষের কাজ। আগে হাত ভেজাতে আর ধুতে হবে।"
+              },
+              {
+                "text": "wet your hands with clean water.",
+                "correct": true,
+                "feedback": "ঠিক! সাবান লাগানোর আগে হাত ভেজাতে হয়।"
+              },
+              {
+                "text": "rub your fingers and nails.",
+                "correct": false,
+                "feedback": "ঘষার আগে হাত ভেজাতে আর সাবান লাগাতে হয়। এটি মাঝের কাজ।"
+              }
+            ],
+            "explain": "হাত ধোয়ার ক্রম: wet, soap, rub, wash off, dry। তাই প্রথম কাজ হাত ভেজানো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কাটা জায়গা পরিষ্কারের শেষ কাজ plaster লাগানো। ফাঁকা ঘরে কোন ক্রম শব্দটি বসবে? ___, put on a plaster.",
+            "options": [
+              {
+                "text": "First",
+                "correct": false,
+                "feedback": "First বসে প্রথম কাজের আগে। plaster তো একদম শেষে লাগাই।"
+              },
+              {
+                "text": "Next",
+                "correct": false,
+                "feedback": "Next মাঝের কোনো কাজের আগে বসে। শেষ কাজের জন্য আছে আলাদা শব্দ।"
+              },
+              {
+                "text": "Finally",
+                "correct": true,
+                "feedback": "ঠিক! Finally মানে সবশেষে।"
+              }
+            ],
+            "explain": "একদম শেষের কাজের আগে Finally বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "দাঁত মাজার নির্দেশে ফাঁকা ঘরে কোনটি বসবে? First, put some toothpaste on your brush. ___, brush your teeth for two minutes. Finally, wash your mouth with clean water.",
+            "options": [
+              {
+                "text": "Then",
+                "correct": true,
+                "feedback": "ঠিক! প্রথম কাজের পরের কাজ, তাই Then।"
+              },
+              {
+                "text": "First",
+                "correct": false,
+                "feedback": "First আগেই একবার বসেছে, প্রথম কাজের আগে। এটি দ্বিতীয় কাজ।"
+              },
+              {
+                "text": "Finally",
+                "correct": false,
+                "feedback": "এটি শেষ কাজ নয়, এর পরেও মুখ ধোয়া বাকি। আর Finally শেষে একবার বসেছে।"
+              }
+            ],
+            "explain": "First প্রথম কাজের আগে, Finally শেষ কাজের আগে। মাঝের কাজের আগে Then, Next বা After that বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কল খুলে রেখে পানি নষ্ট করতে মানা করার ঠিক বাক্য কোনটি? (waste water)",
+            "options": [
+              {
+                "text": "Not waste water.",
+                "correct": false,
+                "feedback": "মানা করার নির্দেশ Not দিয়ে নয়, Don't দিয়ে শুরু হয়।"
+              },
+              {
+                "text": "Don't waste water.",
+                "correct": true,
+                "feedback": "ঠিক! কিছু করতে মানা করলে শুরুতে Don't বসে।"
+              },
+              {
+                "text": "You no waste water.",
+                "correct": false,
+                "feedback": "English-এ এভাবে বলা যায় না। শুরুতে Don't বসাও, তারপর verb।"
+              }
+            ],
+            "explain": "মানা করার নির্দেশ: Don't + verb-এর মূল রূপ। যেমন Don't waste water."
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "নির্দেশের বাক্য verb-এর মূল রূপ দিয়ে শুরু হয়: Wash your hands. Take a clean glass.",
+          "মানা করতে শুরুতে Don't বসাই: Don't waste water.",
+          "কাজ ক্রমে বলতে First, Then, Next, After that, Finally ব্যবহার করি।",
+          "ক্রম শব্দের পরে comma (,) দিই।"
+        ]
+      }
+    }
+  ]
+}

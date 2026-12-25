@@ -20,7 +20,7 @@ class ContentReportTest extends TestCase
 
         $output = $this->report();
 
-        $this->assertMatchesRegularExpression('/অধ্যায়\s*\|\s*11\s/u', $output);
+        $this->assertMatchesRegularExpression('/অধ্যায়\s*\|\s*29\s/u', $output);
         $this->assertMatchesRegularExpression('/প্রকাশিত পাঠ\s*\|\s*2\s/u', $output);
         $this->assertMatchesRegularExpression('/প্রকাশিত কুইজ\s*\|\s*1\s/u', $output);
         $this->assertMatchesRegularExpression('/প্রকাশিত সংস্করণ\s*\|\s*3\s/u', $output);
@@ -73,7 +73,7 @@ class ContentReportTest extends TestCase
         // tables but not the rows: that proves the report used it.
         config(['database.connections.restore.database' => config('database.connections.pgsql.database')]);
 
-        $this->assertMatchesRegularExpression('/অধ্যায়\s*\|\s*11\s/u', $this->report());
+        $this->assertMatchesRegularExpression('/অধ্যায়\s*\|\s*29\s/u', $this->report());
 
         $this->assertSame(0, Artisan::call('shishupath:content-report', ['--database' => 'restore']));
         $this->assertMatchesRegularExpression('/অধ্যায়\s*\|\s*0\s/u', Artisan::output());

@@ -1,0 +1,127 @@
+{
+  "title": "Unit 3 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই ছোট লেখাটি পড়ো: At Hill View School, the assembly starts at half past eight. Class Five sings the anthem this week. Next week, Class Four sings it. প্রশ্ন: Why does Class Four sing next week?",
+            "options": [
+              {
+                "text": "Because the classes sing in turns.",
+                "correct": true,
+                "feedback": "ঠিক! এক সপ্তাহ এক ক্লাস, পরের সপ্তাহ আরেক ক্লাস। মানে পালা করে, in turns।"
+              },
+              {
+                "text": "Because Class Five is sick.",
+                "correct": false,
+                "feedback": "লেখায় কেউ অসুস্থ বলা নেই। শুধু লেখায় যা আছে তা থেকে উত্তর দাও।"
+              },
+              {
+                "text": "Because the assembly starts at half past eight.",
+                "correct": false,
+                "feedback": "এটি সময়ের কথা। কেন পরের সপ্তাহে Class Four গাইবে, তার উত্তর নয়।"
+              }
+            ],
+            "explain": "এক ক্লাসের পরে আরেক ক্লাস কাজ করলে বলি in turns, মানে পালা করে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে am / is / are আর -ing বানান দুটোই ঠিক? (Lima and Dipu / sit)",
+            "options": [
+              {
+                "text": "Lima and Dipu is siting in the field.",
+                "correct": false,
+                "feedback": "দুটো ভুল। দুজনের সাথে are, আর sit-এর t দুবার লিখে sitting।"
+              },
+              {
+                "text": "Lima and Dipu are siting in the field.",
+                "correct": false,
+                "feedback": "are ঠিক আছে। কিন্তু sit ছোট শব্দ, তাই t দুবার লিখে sitting।"
+              },
+              {
+                "text": "Lima and Dipu are sitting in the field.",
+                "correct": true,
+                "feedback": "ঠিক! দুজনের সাথে are, আর sit থেকে sitting।"
+              },
+              {
+                "text": "Lima and Dipu is sitting in the field.",
+                "correct": false,
+                "feedback": "sitting ঠিক আছে। কিন্তু Lima and Dipu দুজন, তাই is নয়, are।"
+              }
+            ],
+            "explain": "দুজন বা অনেকের সাথে are। ছোট শব্দ sit-এর শেষ অক্ষর দুবার লিখে sitting।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim এখন বাঁশি বাজাচ্ছেন। এই প্রশ্নের ঠিক উত্তর কোনটি? What is Mr Karim doing?",
+            "options": [
+              {
+                "text": "He blows a whistle every day.",
+                "correct": false,
+                "feedback": "এটি রোজের অভ্যাস বলে। প্রশ্নটি জানতে চায় তিনি এখন কী করছেন।"
+              },
+              {
+                "text": "He is blowing a whistle.",
+                "correct": true,
+                "feedback": "ঠিক! এখন চলছে এমন কাজ: He is + blowing।"
+              },
+              {
+                "text": "He are blowing a whistle.",
+                "correct": false,
+                "feedback": "He একজন, তাই are নয়, is।"
+              }
+            ],
+            "explain": "What is he doing? এখনকার কাজ জানতে চায়। উত্তর: He is + verb-ing।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থান দুটিতে কোন জোড়া বসবে? The children are playing ___ the field ___ 4 o'clock.",
+            "options": [
+              {
+                "text": "in, at",
+                "correct": true,
+                "feedback": "ঠিক! মাঠের ভেতরে খেলছে তাই in the field, ঘড়ির সময় তাই at 4 o'clock।"
+              },
+              {
+                "text": "at, in",
+                "correct": false,
+                "feedback": "উল্টে গেছে। ঘড়ির সময়ের আগে in বসে না, at বসে।"
+              },
+              {
+                "text": "in, in",
+                "correct": false,
+                "feedback": "in the field ঠিক। কিন্তু 4 o'clock ঘড়ির সময়, তাই at।"
+              }
+            ],
+            "explain": "বড় এলাকা বা ভেতরে বোঝাতে in: in the field। ঘড়ির সময়ে at: at 4 o'clock।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যটিতে ভুল আছে? (prepositions with Sylhet, the gate, 8 o'clock, Bangladesh)",
+            "options": [
+              {
+                "text": "My aunt lives in Sylhet.",
+                "correct": false,
+                "feedback": "এটি ঠিক বাক্য। শহরের আগে in।"
+              },
+              {
+                "text": "We meet at the gate at 8 o'clock.",
+                "correct": false,
+                "feedback": "এটি ঠিক বাক্য। gate নির্দিষ্ট জায়গা, 8 o'clock ঘড়ির সময়, দুটোতেই at।"
+              },
+              {
+                "text": "Sylhet is at Bangladesh.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! দেশের আগে at নয়, in: Sylhet is in Bangladesh।"
+              }
+            ],
+            "explain": "দেশ ও শহরের আগে in, নির্দিষ্ট ছোট জায়গা আর ঘড়ির সময়ের আগে at।"
+          }
+        ]
+      }
+    }
+  ]
+}

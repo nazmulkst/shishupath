@@ -2,6 +2,12 @@
 
 namespace Tests\Feature\Public;
 
+use App\Actions\Lessons\ImportLesson;
+use App\Actions\Lessons\PublishLesson;
+use App\Enums\LessonKind;
+use App\Models\Chapter;
+use App\Models\Lesson;
+use App\Models\User;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -46,5 +52,33 @@ class CoursePageTest extends TestCase
     public function test_the_home_page_links_to_class_4_math(): void
     {
         $this->get('/')->assertOk()->assertSee('href="'.route('course', [4, 'math']).'"', false);
+    }
+
+    public function test_the_english_course_lists_its_eighteen_units(): void
+    {
+        $this->get('/class-4/english')
+            ->assertOk()
+            ->assertSeeInOrder(['ইউনিট ১', 'Introducing One Another', 'ইউনিট ১৮', 'Caring for Others'])
+            ->assertSee('<span class="text-xl font-semibold" lang="en">Have a Great Day</span>', false)
+            ->assertDontSee('অধ্যায়');
+    }
+
+    public function test_the_home_page_links_to_english_once_a_lesson_is_live(): void
+    {
+        $link = 'href="'.route('course', [4, 'english']).'"';
+        $this->get('/')->assertOk()->assertDontSee($link, false)->assertSee(__('home.coming_soon'));
+
+        $unit = Chapter::query()->where('slug', 'have-a-great-day')->firstOrFail();
+        $this->publishedLesson($unit);
+
+        $this->get('/')->assertOk()->assertSee($link, false)->assertDontSee(__('home.coming_soon'));
+    }
+
+    private function publishedLesson(Chapter $unit): void
+    {
+        app(ImportLesson::class)->handle($unit, LessonKind::Lesson, 'hello', 'Hello', 1, [['type' => 'story', 'content' => ['text' => 'Hello!']]]);
+        $lesson = Lesson::query()->where('chapter_id', $unit->id)->where('slug', 'hello')->firstOrFail();
+
+        app(PublishLesson::class)->handle(User::factory()->reviewer()->create(), $lesson);
     }
 }

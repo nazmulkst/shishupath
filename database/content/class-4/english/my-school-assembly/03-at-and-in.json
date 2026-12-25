@@ -1,0 +1,185 @@
+{
+  "title": "At and In",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কোথায় বা কখন বোঝাতে at আর in ঠিকভাবে বসাতে পারব।",
+          "ঘড়ির সময় আর ছোট নির্দিষ্ট জায়গার আগে at বসাতে পারব।",
+          "শহর, দেশ আর বড় এলাকার আগে in বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Hi! I am Hasan. I live in Sylhet, a city in Bangladesh.\nI get up at 6 o'clock. My school starts at 8 o'clock.\nMy friend Sumon waits for me at the bus stop. We walk to school together.\nMr Karim stands at the gate and smiles at us.\nThen we go to the assembly in the field. After the assembly, we sit in our classroom."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "at বসে একটি নির্দিষ্ট বিন্দু বা ছোট জায়গার আগে, যেখানে আমরা থামি বা দেখা করি: at the gate, at the bus stop, at school, at home।\nঘড়ির সময়ের আগেও at বসে: at 6 o'clock, at 8 o'clock, at half past nine।\nin বসে বড় এলাকা, শহর বা দেশের আগে: in Sylhet, in Khulna, in Bangladesh।\nকোনো কিছুর ভেতরে থাকলেও in: in the field, in the classroom, in my bag।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "শূন্যস্থান পূরণ করো: Sumon waits ___ the bus stop ___ 7 o'clock.",
+        "steps": [
+          {
+            "text": "the bus stop একটি ছোট নির্দিষ্ট জায়গা, যেখানে আমরা থামি। তাই at।",
+            "math": "at the bus stop"
+          },
+          {
+            "text": "7 o'clock হলো ঘড়ির সময়। ঘড়ির সময়ের আগে at।",
+            "math": "at 7 o'clock"
+          },
+          {
+            "text": "পুরো বাক্যটি লিখি।",
+            "math": "Sumon waits at the bus stop at 7 o'clock."
+          }
+        ],
+        "answer": "Sumon waits at the bus stop at 7 o'clock.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "শূন্যস্থান পূরণ করো: Moni lives ___ Khulna. Khulna is ___ Bangladesh.",
+        "steps": [
+          {
+            "text": "Khulna একটি শহর। শহরের আগে in।",
+            "math": "Moni lives in Khulna."
+          },
+          {
+            "text": "Bangladesh একটি দেশ। দেশের আগেও in।",
+            "math": "Khulna is in Bangladesh."
+          }
+        ],
+        "answer": "Moni lives in Khulna. Khulna is in Bangladesh.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল I live at Bangladesh.",
+        "why": "Bangladesh একটি পুরো দেশ, অনেক বড় জায়গা। বড় এলাকা, শহর বা দেশের আগে at বসে না।",
+        "fix": "দেশের আগে in বসাই: I live in Bangladesh.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? Our school starts ___ 9 o'clock.",
+            "options": [
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "9 o'clock ঘড়ির সময়। ঘড়ির সময়ের আগে in নয়।"
+              },
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "ঠিক! ঘড়ির সময়ের আগে at: at 9 o'clock।"
+              }
+            ],
+            "explain": "ঘড়ির সময় বলতে সবসময় at: at 9 o'clock, at half past ten।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? My grandparents live ___ Dhaka.",
+            "options": [
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "ঠিক! Dhaka একটি শহর। শহরের আগে in।"
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Dhaka একটি বড় শহর। শহরের আগে at নয়, in বসে।"
+              }
+            ],
+            "explain": "শহর আর দেশের আগে in: in Dhaka, in Bangladesh।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? Ms Dola is waiting ___ the school gate.",
+            "options": [
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "gate-এর ভেতরে কেউ দাঁড়ায় না। gate একটি নির্দিষ্ট জায়গা, যেখানে আমরা থামি।"
+              },
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "ঠিক! নির্দিষ্ট ছোট জায়গার আগে at: at the school gate।"
+              }
+            ],
+            "explain": "দেখা করার বা থামার নির্দিষ্ট জায়গার আগে at: at the gate, at the bus stop।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যটি ঠিক? (the books / the classroom)",
+            "options": [
+              {
+                "text": "The books are at the classroom.",
+                "correct": false,
+                "feedback": "বইগুলো ঘরের ভেতরে আছে। ভেতরে বোঝাতে in।"
+              },
+              {
+                "text": "The books are in the classroom.",
+                "correct": true,
+                "feedback": "ঠিক! ঘরের ভেতরে আছে, তাই in the classroom।"
+              }
+            ],
+            "explain": "কোনো কিছুর ভেতরে থাকলে in: in the classroom, in my bag।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে at আর in দুটোই ঠিক জায়গায় বসেছে? (Khulna / 6 o'clock)",
+            "options": [
+              {
+                "text": "Toma lives at Khulna. She wakes up in 6 o'clock.",
+                "correct": false,
+                "feedback": "দুটোই উল্টে গেছে। শহরের আগে in, ঘড়ির সময়ের আগে at।"
+              },
+              {
+                "text": "Toma lives in Khulna. She wakes up in 6 o'clock.",
+                "correct": false,
+                "feedback": "in Khulna ঠিক আছে। কিন্তু ঘড়ির সময়ের আগে at বসে: at 6 o'clock।"
+              },
+              {
+                "text": "Toma lives in Khulna. She wakes up at 6 o'clock.",
+                "correct": true,
+                "feedback": "ঠিক! শহরের আগে in, ঘড়ির সময়ের আগে at।"
+              }
+            ],
+            "explain": "in Khulna কারণ Khulna একটি শহর। at 6 o'clock কারণ এটি ঘড়ির সময়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "at: নির্দিষ্ট ছোট জায়গা: at the gate, at the bus stop, at school, at home।",
+          "at: ঘড়ির সময়: at 8 o'clock।",
+          "in: শহর আর দেশ: in Sylhet, in Bangladesh।",
+          "in: কোনো কিছুর ভেতরে বা বড় এলাকায়: in the field, in the classroom।"
+        ]
+      }
+    }
+  ]
+}

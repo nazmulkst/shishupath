@@ -2,11 +2,12 @@
 
 use App\Http\Controllers\Public\AudioController;
 use App\Http\Controllers\Public\CatalogController;
+use App\Http\Controllers\Public\HomeController;
 use App\Http\Controllers\Public\OfflineController;
 use App\Http\Middleware\PublicCacheHeaders;
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'home')->name('home');
+Route::get('/', HomeController::class)->name('home');
 Route::view('/privacy', 'public.privacy')->name('privacy');
 
 // Installing on a phone and saved chapters (Phase 14). No file extension on

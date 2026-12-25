@@ -1,0 +1,205 @@
+{
+  "title": "Sports Day Plans",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "স্কুলের বার্ষিক ক্রীড়া দিবস নিয়ে দুই বন্ধুর কথা পড়ে বুঝতে পারব।",
+          "সামনে কী করার পরিকল্পনা আছে, তা going to দিয়ে বলতে পারব: I am going to run.",
+          "race, long jump, skipping, sack race শব্দগুলো চিনতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Sabbir: Hi, Lima! Our annual sports day is next Sunday.\nLima: Yes! I'm going to run in the 100-metre race.\nSabbir: I'm going to try the long jump.\nLima: What is Dipu going to do?\nSabbir: He's going to join the sack race. He practises every day!\nLima: And Moni? She uses a wheelchair.\nSabbir: Moni is going to join the wheelchair race. She is very fast.\nLima: Great! My sister Keya is going to join the skipping race.\nSabbir: Mr Karim is going to give the prizes.\nLima: Let's practise after school today!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "সামনে কী করব, আগে থেকেই ঠিক করে রাখা থাকলে বলি going to।\nগঠন: কে + am / is / are + going to + কাজ।\nI am going to run. He is going to jump. They are going to cheer.\ngoing to-এর পরে কাজটি থাকে মূল রূপে: run, jump, join। এখানে -ing বা -s যোগ হয় না।\nপ্রশ্ন করতে am / is / are সামনে আনি: What are you going to do? Is Dipu going to join the sack race?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "তুমি ঠিক করেছ ক্রীড়া দিবসে long jump-এ যোগ দেবে। going to দিয়ে বলো।",
+        "steps": [
+          {
+            "text": "কাজটি তুমি নিজে করবে, তাই শুরু I দিয়ে।",
+            "math": "I"
+          },
+          {
+            "text": "I-এর সাথে am, তারপর going to।",
+            "math": "I am going to"
+          },
+          {
+            "text": "কাজটি মূল রূপে বসাই: join, তারপর কীসে যোগ দেবে।",
+            "math": "I am going to join the long jump."
+          }
+        ],
+        "answer": "I am going to join the long jump.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Tisha আর Arif দুজন মিলে সবার জন্য হাততালি দেবে (cheer for everyone)। going to দিয়ে বলো।",
+        "steps": [
+          {
+            "text": "Tisha and Arif দুজন। দুজনের সাথে are।",
+            "math": "Tisha and Arif are"
+          },
+          {
+            "text": "are-এর পরে going to আর মূল কাজ cheer।",
+            "math": "Tisha and Arif are going to cheer for everyone."
+          }
+        ],
+        "answer": "Tisha and Arif are going to cheer for everyone.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল He is going to running in the race.",
+        "why": "going to-এর পরে কাজটি মূল রূপে বসে। running লিখলে বাক্যটি ভুল হয়।",
+        "fix": "মূল রূপ run বসাই: He is going to run in the race.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sabbir আর Lima-র কথা অনুযায়ী: What is Dipu going to do on sports day?",
+            "options": [
+              {
+                "text": "He is going to join the sack race.",
+                "correct": true,
+                "feedback": "ঠিক! Sabbir বলেছে He's going to join the sack race."
+              },
+              {
+                "text": "He is going to try the long jump.",
+                "correct": false,
+                "feedback": "long jump করবে Sabbir নিজে, Dipu নয়।"
+              },
+              {
+                "text": "He is going to give the prizes.",
+                "correct": false,
+                "feedback": "পুরস্কার দেবেন Mr Karim।"
+              }
+            ],
+            "explain": "কে কী করবে, তা খুঁজতে নামটির পাশে going to খোঁজো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? We ___ going to run in the relay race.",
+            "options": [
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "We মানে আমরা, অনেকে। অনেকের সাথে is নয়।"
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "am শুধু I-এর সাথে বসে।"
+              },
+              {
+                "text": "are",
+                "correct": true,
+                "feedback": "ঠিক! We-এর সাথে are: We are going to run."
+              }
+            ],
+            "explain": "I am going to, he / she is going to, we / you / they are going to।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যটি ঠিক? (Keya / skip)",
+            "options": [
+              {
+                "text": "Keya is going to skipping.",
+                "correct": false,
+                "feedback": "going to-এর পরে -ing নয়, মূল রূপ skip।"
+              },
+              {
+                "text": "Keya is going to skip.",
+                "correct": true,
+                "feedback": "ঠিক! is going to-এর পরে মূল রূপ skip।"
+              },
+              {
+                "text": "Keya going to skip.",
+                "correct": false,
+                "feedback": "is নেই। Keya-র পরে is বসাতে হবে।"
+              }
+            ],
+            "explain": "কে + am / is / are + going to + কাজের মূল রূপ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir আর Lima-র কথা অনুযায়ী: Who is going to join the wheelchair race?",
+            "options": [
+              {
+                "text": "Keya",
+                "correct": false,
+                "feedback": "Keya যোগ দেবে skipping race-এ।"
+              },
+              {
+                "text": "Lima",
+                "correct": false,
+                "feedback": "Lima দৌড়াবে 100-metre race-এ।"
+              },
+              {
+                "text": "Moni",
+                "correct": true,
+                "feedback": "ঠিক! Moni is going to join the wheelchair race. সে খুব দ্রুত।"
+              }
+            ],
+            "explain": "Who প্রশ্ন মানুষ জানতে চায়। কথোপকথনে wheelchair race শব্দের কাছে নামটি খোঁজো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "প্রশ্নটি ঠিকভাবে লেখা কোনটি? (you / do / on sports day)",
+            "options": [
+              {
+                "text": "What you are going to do on sports day?",
+                "correct": false,
+                "feedback": "প্রশ্নে are সামনে আসে, you-এর আগে।"
+              },
+              {
+                "text": "What are you going to do on sports day?",
+                "correct": true,
+                "feedback": "ঠিক! প্রশ্নে are আগে, তারপর you going to do।"
+              },
+              {
+                "text": "What are you going to doing on sports day?",
+                "correct": false,
+                "feedback": "going to-এর পরে মূল রূপ do, doing নয়।"
+              }
+            ],
+            "explain": "going to দিয়ে প্রশ্ন: What + are + you + going to + কাজ?"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "আগে থেকে ঠিক করা পরিকল্পনা বলতে going to।",
+          "কে + am / is / are + going to + কাজের মূল রূপ: She is going to jump.",
+          "going to-এর পরে -ing বা -s যোগ হয় না।",
+          "প্রশ্ন: What are you going to do?"
+        ]
+      }
+    }
+  ]
+}

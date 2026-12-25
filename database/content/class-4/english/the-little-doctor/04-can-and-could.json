@@ -1,0 +1,216 @@
+{
+  "title": "Can and Could",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "Can আর Could দিয়ে ভদ্রভাবে অনুরোধ (request) করতে পারব।",
+          "কখন Can আর কখন Could বলা ভালো, বুঝতে পারব।",
+          "অনুরোধের উত্তরে Sure, Of course বা Sorry, I can't বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila: Rumi, can I borrow your pencil, please?\nRumi: Sure. Here you are.\nNila: Thank you. Can you help me with this sum?\nRumi: Sorry, I can't now. I'm finishing my drawing. Maybe after tiffin?\nNila: Okay. Thanks, Rumi.\nLater, Nila goes to the teachers' room.\nNila: Could I come in, Ms Dola?\nMs Dola: Of course, Nila. Come in.\nNila: Could you look at my knee, please? I fell in the playground.\nMs Dola: Sure. It's only a small scratch. Let's clean it."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কারো কাছে কিছু চাইতে বা সাহায্য চাইতে আমরা অনুরোধ (request) করি। English-এ অনুরোধ শুরু হয় Can বা Could দিয়ে, আর শেষে বসে প্রশ্নবোধক চিহ্ন (?)।\nCan I ...? দিয়ে নিজের কোনো কাজের অনুমতি চাই: Can I borrow your pencil?\nCan you ...? দিয়ে অন্যকে কিছু করে দিতে বলি: Can you help me, please?\nCan বা Could-এর পরে verb মূল রূপে থাকে: Can I go? Could you open the door?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাজারে একজন অচেনা দাদুর কাছে স্কুলের রাস্তা জানতে চাও। অনুরোধটি English-এ বলো।",
+        "steps": [
+          {
+            "text": "দাদু অচেনা আর বয়সে বড়, তাই বেশি ভদ্র Could বেছে নিই।",
+            "math": "Could"
+          },
+          {
+            "text": "রাস্তা দেখাবেন তিনি, তাই you বসাই।",
+            "math": "Could you"
+          },
+          {
+            "text": "কাজের শব্দ আর বাকি কথা জুড়ে দিই।",
+            "math": "Could you show me the way to the school"
+          },
+          {
+            "text": "শেষে please আর প্রশ্নবোধক চিহ্ন দিই।",
+            "math": "Could you show me the way to the school, please?"
+          }
+        ],
+        "answer": "Could you show me the way to the school, please?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ক্লাসে বন্ধু Anik-এর কাছে তার eraser ধার চাও।",
+        "steps": [
+          {
+            "text": "Anik আমার কাছের বন্ধু, তাই Can বলাই যথেষ্ট।",
+            "math": "Can"
+          },
+          {
+            "text": "ধার নেব আমি নিজে, তাই I বসাই।",
+            "math": "Can I"
+          },
+          {
+            "text": "borrow your eraser জুড়ি, শেষে please আর প্রশ্নবোধক চিহ্ন দিই।",
+            "math": "Can I borrow your eraser, please?"
+          }
+        ],
+        "answer": "Can I borrow your eraser, please?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "Can না Could? দুটো দিয়েই অনুরোধ করা যায়।\nবন্ধু, ভাইবোন বা পরিবারের মতো খুব চেনা মানুষকে বলি Can: Ma, can I have some water?\nআরও ভদ্রভাবে বলতে, অচেনা কাউকে বা বয়সে বড় কাউকে বলি Could: Could I come in, sir? Could you show me the way, please?\nplease যোগ করলে অনুরোধ আরও সুন্দর শোনায়।\nরাজি হলে উত্তর দিই: Sure. অথবা Of course.\nরাজি হতে না পারলে নরম করে বলি: Sorry, I can't.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Could you helps me, please?",
+        "why": "Can বা Could-এর পরে verb সবসময় মূল রূপে থাকে। এর সাথে s, es বা ed বসে না।",
+        "fix": "মূল রূপ help বসাও: Could you help me, please?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim ক্লাসে পড়াচ্ছেন। তুমি দেরিতে এসেছ। ঢোকার অনুমতি চাইতে কোনটি ঠিক ও ভদ্র?",
+            "options": [
+              {
+                "text": "I come in, sir.",
+                "correct": false,
+                "feedback": "এটি অনুরোধ নয়, নিজের কথা বলে দেওয়া। অনুমতি চাইতে Could I দিয়ে শুরু করো।"
+              },
+              {
+                "text": "Come in, sir!",
+                "correct": false,
+                "feedback": "এভাবে বললে মনে হয় তুমিই স্যারকে ঢুকতে বলছ। তুমি নিজে ঢোকার অনুমতি চাও।"
+              },
+              {
+                "text": "Could I come in, sir?",
+                "correct": true,
+                "feedback": "ঠিক! শিক্ষক বয়সে বড়, তাই Could দিয়ে ভদ্রভাবে অনুমতি চাই।"
+              }
+            ],
+            "explain": "নিজের কোনো কাজের অনুমতি চাইতে Could I ...? বা Can I ...? বলি। বড়দের সাথে Could বেশি ভদ্র।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ছোট বোন Moni-কে জানালাটা খুলে দিতে বলবে। কোন অনুরোধটি ঠিক? (open the window)",
+            "options": [
+              {
+                "text": "Can you open the window, please?",
+                "correct": true,
+                "feedback": "ঠিক! বোন খুব চেনা মানুষ, তাই Can। আর Can-এর পরে মূল রূপ open।"
+              },
+              {
+                "text": "Can you opens the window, please?",
+                "correct": false,
+                "feedback": "Can-এর পরে verb মূল রূপে থাকে। opens নয়, open।"
+              },
+              {
+                "text": "Can you opening the window, please?",
+                "correct": false,
+                "feedback": "Can-এর পরে ing বসে না। মূল রূপ open বসাও।"
+              }
+            ],
+            "explain": "অনুরোধ: Can you + verb-এর মূল রূপ ...? যেমন Can you open the window, please?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan রাজি আছে। ফাঁকা ঘরে Hasan-এর উত্তর কোনটি? Sabbir: Can I borrow your ruler? Hasan: ___",
+            "options": [
+              {
+                "text": "Sorry, I can.",
+                "correct": false,
+                "feedback": "Sorry বলি রাজি হতে না পারলে, তখন বলি Sorry, I can't. Hasan তো রাজি।"
+              },
+              {
+                "text": "Of course. Here you are.",
+                "correct": true,
+                "feedback": "ঠিক! রাজি হলে বলি Of course বা Sure, আর জিনিস দেওয়ার সময় Here you are."
+              },
+              {
+                "text": "Yes, I borrow.",
+                "correct": false,
+                "feedback": "ধার নিচ্ছে Sabbir, Hasan নয়। রাজি হলে বলো Sure. বা Of course."
+              }
+            ],
+            "explain": "অনুরোধে রাজি হলে উত্তর দিই Sure বা Of course। জিনিস হাতে দিতে বলি Here you are."
+          },
+          {
+            "kind": "choice",
+            "prompt": "অচেনা একজন বড় মানুষের কাছে সময় জানতে চাও। কোন শব্দটি বেশি ভদ্র? ___ you tell me the time, please?",
+            "options": [
+              {
+                "text": "Could",
+                "correct": true,
+                "feedback": "ঠিক! অচেনা ও বয়সে বড় কাউকে Could দিয়ে অনুরোধ করা বেশি ভদ্র।"
+              },
+              {
+                "text": "Can",
+                "correct": false,
+                "feedback": "Can ভুল নয়, তবে এটি চেনা মানুষের জন্য বেশি মানায়। অচেনা বড় কারো সাথে আরও ভদ্র শব্দটি বেছে নাও।"
+              }
+            ],
+            "explain": "চেনা মানুষকে Can, অচেনা বা বয়সে বড় কাউকে আরও ভদ্রভাবে Could।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima বলল: Can you lend me your colour pencils? তুমি এখন নিজেই সেগুলো দিয়ে আঁকছ। নরম করে না বলার ঠিক উত্তর কোনটি?",
+            "options": [
+              {
+                "text": "No! Go away.",
+                "correct": false,
+                "feedback": "এভাবে বললে বন্ধু কষ্ট পাবে। না বলার সময়ও নরম করে Sorry দিয়ে শুরু করো।"
+              },
+              {
+                "text": "Of course. Here you are.",
+                "correct": false,
+                "feedback": "এটি তো রাজি হওয়ার উত্তর। কিন্তু তুমি এখন পেনসিলগুলো দিতে পারছ না।"
+              },
+              {
+                "text": "Sorry, I can't. I'm using them now.",
+                "correct": true,
+                "feedback": "ঠিক! Sorry, I can't বলে কারণটাও জানিয়ে দিলে বন্ধু বুঝতে পারে।"
+              }
+            ],
+            "explain": "রাজি হতে না পারলে নরম করে Sorry, I can't বলি, সাথে ছোট করে কারণও বলি।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "নিজের জন্য অনুমতি চাইতে Can I ...? বা Could I ...?",
+          "অন্যকে কিছু করে দিতে বলতে Can you ...? বা Could you ...?",
+          "চেনা মানুষকে Can, অচেনা বা বয়সে বড় কাউকে আরও ভদ্রভাবে Could বলি।",
+          "Can বা Could-এর পরে verb মূল রূপে থাকে, আর শেষে please দিলে আরও সুন্দর শোনায়।",
+          "রাজি হলে Sure. বা Of course., না পারলে Sorry, I can't."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "title": "All About Me",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "ইংরেজিতে নিজের নাম, বয়স, কোথায় থাকি আর কোন ক্লাসে পড়ি, বলতে পারব।",
+          "I like to … আর My hobby is … দিয়ে নিজের পছন্দ আর শখের কথা বলতে পারব।",
+          "কয়েকটি ছোট বাক্য জুড়ে ক্লাসে নিজের পরিচয় দিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is Toma's first day in a new school. Ms Dola asks her to say a few words.\nToma: Hello, everyone. My name is Toma. I'm nine years old. I live in a village near Sylhet, beside a small river. I study in Class Four. I have one brother and one sister. I like to draw birds and trees. My hobby is gardening. I grow chillies and marigolds with my grandfather. My favourite colour is green. I'm very happy to be in this class. Thank you!\nThe class claps for Toma."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নিজের পরিচয় দিতে কয়েকটি সহজ বাক্যের ছাঁচ মনে রাখি। ফাঁকা জায়গায় শুধু নিজের কথা বসাও।\nনাম: My name is Toma.\nবয়স: I'm nine years old. এখানে I'm মানে I am.\nকোথায় থাকি: I live in Sylhet.\nকোন ক্লাসে পড়ি: I study in Class Four.\nকী করতে ভালো লাগে: I like to draw. to-এর পরে কাজের মূল রূপটি বসে, যেমন draw, sing, play।\nশখ: My hobby is gardening.\nশুরুতে Hello, everyone. বলো, আর শেষে Thank you. বললে পরিচয়টা সুন্দর হয়।\nমনে রাখো, আমি বোঝাতে I সবসময় বড় হাতের অক্ষরে লিখি, বাক্যের মাঝখানেও।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Sabbir ক্লাসে নিজের পরিচয় দেবে। তার তথ্য: নাম Sabbir, বয়স দশ, থাকে Khulna-তে, ফুটবল খেলতে ভালোবাসে, শখ মাছ ধরা (fishing)। বাক্যগুলো বানাও।",
+        "steps": [
+          {
+            "text": "প্রথমে নাম বলি।",
+            "math": "My name is Sabbir."
+          },
+          {
+            "text": "এবার বয়স। দশ বছর, তাই years।",
+            "math": "I'm ten years old."
+          },
+          {
+            "text": "কোথায় থাকে, live in দিয়ে বলি।",
+            "math": "I live in Khulna."
+          },
+          {
+            "text": "কী করতে ভালো লাগে, I like to দিয়ে বলি।",
+            "math": "I like to play football."
+          },
+          {
+            "text": "শেষে শখের কথা।",
+            "math": "My hobby is fishing."
+          }
+        ],
+        "answer": "My name is Sabbir. I'm ten years old. I live in Khulna. I like to play football. My hobby is fishing.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "নিজের বয়স বলতে কেউ লিখল, I am ten year old.",
+        "why": "এক বছর হলে year, কিন্তু একের বেশি বছর হলে years লিখতে হয়। দশ তো একের বেশি।",
+        "fix": "ঠিক বাক্য: I am ten years old. ছোট করে বলা যায়: I'm ten years old.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন শব্দ বসবে? My ___ is Rumi.",
+            "options": [
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "বাক্যে আগেই is আছে। My am is Rumi কোনো অর্থ দেয় না।"
+              },
+              {
+                "text": "live",
+                "correct": false,
+                "feedback": "live মানে থাকা। এখানে নামের কথা বলা হচ্ছে।"
+              },
+              {
+                "text": "name",
+                "correct": true,
+                "feedback": "ঠিক! My name is Rumi মানে আমার নাম রুমি।"
+              }
+            ],
+            "explain": "নিজের নাম বলতে লিখি My name is, তারপর নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "নয় বছর বয়স বোঝাতে কোন বাক্যটি ঠিক: I'm nine years old না I'm nine year old?",
+            "options": [
+              {
+                "text": "I'm nine years old.",
+                "correct": true,
+                "feedback": "ঠিক! নয় বছর, তাই years।"
+              },
+              {
+                "text": "I'm nine year old.",
+                "correct": false,
+                "feedback": "একের বেশি বছর হলে year-এর শেষে s লাগে।"
+              },
+              {
+                "text": "I have nine years old.",
+                "correct": false,
+                "feedback": "বয়স বলতে have নয়, I am বা I'm ব্যবহার করি।"
+              }
+            ],
+            "explain": "বয়স বলার ছাঁচ: I'm + সংখ্যা + years old."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik থাকে Dhaka-য়। নিজের থাকার জায়গার কথা সে কোন বাক্যে বলবে?",
+            "options": [
+              {
+                "text": "I lives in Dhaka.",
+                "correct": false,
+                "feedback": "I-এর সাথে live বসে, lives নয়।"
+              },
+              {
+                "text": "I living in Dhaka.",
+                "correct": false,
+                "feedback": "living একা বসে না। এখানে সহজ রূপ live লাগবে।"
+              },
+              {
+                "text": "I live in Dhaka.",
+                "correct": true,
+                "feedback": "ঠিক! I live in, তারপর জায়গার নাম।"
+              }
+            ],
+            "explain": "নিজের থাকার জায়গা বলতে লিখি I live in, তারপর গ্রাম বা শহরের নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ঠিক শব্দটি বেছে নাও: I like to ___ pictures.",
+            "options": [
+              {
+                "text": "drawing",
+                "correct": false,
+                "feedback": "to-এর পরে -ing রূপ বসে না।"
+              },
+              {
+                "text": "draw",
+                "correct": true,
+                "feedback": "ঠিক! to-এর পরে কাজের মূল রূপ draw বসে।"
+              },
+              {
+                "text": "draws",
+                "correct": false,
+                "feedback": "to-এর পরে s লাগানো রূপ বসে না।"
+              }
+            ],
+            "explain": "I like to-এর পরে কাজের মূল রূপ বসে: I like to draw, I like to sing."
+          },
+          {
+            "kind": "number",
+            "prompt": "গল্পে Toma বলেছে I'm nine years old. Toma-র বয়স কত? অঙ্কে লেখো।",
+            "answer": "9",
+            "hint": "I'm-এর পরের সংখ্যার শব্দটি দেখো।",
+            "explain": "nine মানে ৯। তাই Toma-র বয়স ৯ বছর।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "৪ হলো Toma-র ক্লাস, Class Four। বয়স আলাদা বাক্যে আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "নাম: My name is …",
+          "বয়স: I'm … years old.",
+          "থাকার জায়গা: I live in …",
+          "ক্লাস: I study in Class Four.",
+          "পছন্দ আর শখ: I like to … আর My hobby is …",
+          "আমি বোঝাতে I সবসময় বড় হাতের অক্ষরে লিখি।"
+        ]
+      }
+    }
+  ]
+}

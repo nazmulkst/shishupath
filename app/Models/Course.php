@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\BanglaDigits;
 use Database\Factories\CourseFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -48,5 +49,21 @@ class Course extends Model
     public function chapters(): HasMany
     {
         return $this->hasMany(Chapter::class)->orderBy('position');
+    }
+
+    /**
+     * The English book is in units, not chapters.
+     */
+    public function inUnits(): bool
+    {
+        return $this->subject->slug === 'english';
+    }
+
+    /**
+     * "অধ্যায় ৩", or "ইউনিট ৩" for a book in units.
+     */
+    public function chapterNumber(int $position): string
+    {
+        return __($this->inUnits() ? 'public.unit_number' : 'public.chapter_number', ['number' => BanglaDigits::convert($position)]);
     }
 }

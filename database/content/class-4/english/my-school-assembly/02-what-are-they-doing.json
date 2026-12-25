@@ -1,0 +1,199 @@
+{
+  "title": "What Are They Doing?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "এই মুহূর্তে কেউ কী করছে, তা English-এ বলতে পারব।",
+          "am, is, are-এর পরে verb-ing বসিয়ে বাক্য বানাতে পারব: They are singing.",
+          "-ing যোগ করার সময় বানান ঠিক রাখতে পারব: run থেকে running, salute থেকে saluting।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Ratul is new at school. He and Keya are standing at the gate.\nRatul: What are the children doing?\nKeya: They are standing in lines.\nRatul: Who is that girl in front?\nKeya: That is Priya. She is leading the assembly today.\nRatul: What is that boy doing with the rope?\nKeya: He is raising the flag. Look, everyone is saluting it.\nRatul: Listen! They are singing.\nKeya: Yes, they are singing the national anthem. Let's stand still too."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "এখন, এই মুহূর্তে যা ঘটছে তা বলতে লাগে তিনটি অংশ: কে + am / is / are + কাজের সাথে -ing।\nI-এর সাথে am: I am reading.\nhe, she, it বা একজনের নামের সাথে is: She is standing. Priya is leading.\nwe, you, they বা অনেকের সাথে are: They are singing.\nপ্রশ্ন করতে am / is / are সামনে আনি: What are they doing? What is he doing?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "সমাবেশে Joy এখন পতাকাকে salute করছে। English-এ বলো সে এখন কী করছে।",
+        "steps": [
+          {
+            "text": "কে কাজটি করছে? Joy একজন ছেলে, তাই He।",
+            "math": "He"
+          },
+          {
+            "text": "He-এর সাথে বসে is।",
+            "math": "He is"
+          },
+          {
+            "text": "salute শেষ হয়েছে e দিয়ে। e বাদ দিয়ে -ing যোগ করি।",
+            "math": "salute → saluting"
+          },
+          {
+            "text": "সব জুড়ে বাক্য বানাই।",
+            "math": "He is saluting the flag."
+          }
+        ],
+        "answer": "He is saluting the flag.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "-ing যোগ করার তিনটি সহজ নিয়ম।\n১. বেশির ভাগ কাজে শুধু -ing যোগ করি: sing → singing, stand → standing, jump → jumping।\n২. শেষে e থাকলে e বাদ দিই: salute → saluting, write → writing, make → making।\n৩. ছোট শব্দের শেষে একটি স্বরবর্ণ আর একটি ব্যঞ্জনবর্ণ থাকলে শেষ অক্ষরটি দুবার লিখি: run → running, sit → sitting, swim → swimming।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল She standing in the line.",
+        "why": "এখানে is নেই। শুধু standing দিয়ে বাক্য পুরো হয় না। কে-এর পরে am, is বা are লাগবেই।",
+        "fix": "She-এর সাথে is বসাই: She is standing in the line.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোনটি বসবে? The students ___ singing the national anthem.",
+            "options": [
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "is বসে একজনের সাথে। The students মানে অনেকে।"
+              },
+              {
+                "text": "are",
+                "correct": true,
+                "feedback": "ঠিক! অনেকের সাথে are: The students are singing."
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "am শুধু I-এর সাথে বসে।"
+              }
+            ],
+            "explain": "I-এর সাথে am, একজনের সাথে is, অনেকের সাথে are।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "run-এর সাথে -ing যোগ করলে ঠিক বানান কোনটি?",
+            "options": [
+              {
+                "text": "runing",
+                "correct": false,
+                "feedback": "run ছোট শব্দ, শেষে u আর n। তাই n দুবার লিখতে হয়।"
+              },
+              {
+                "text": "runeing",
+                "correct": false,
+                "feedback": "run-এর শেষে e নেই, তাই e যোগ করব না।"
+              },
+              {
+                "text": "running",
+                "correct": true,
+                "feedback": "ঠিক! শেষের n দুবার লিখে running।"
+              }
+            ],
+            "explain": "ছোট শব্দের শেষে একটি স্বরবর্ণ আর একটি ব্যঞ্জনবর্ণ থাকলে শেষ অক্ষর দুবার লিখি: run → running, sit → sitting।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "write-এর সাথে -ing যোগ করলে ঠিক বানান কোনটি?",
+            "options": [
+              {
+                "text": "writing",
+                "correct": true,
+                "feedback": "ঠিক! শেষের e বাদ দিয়ে writing।"
+              },
+              {
+                "text": "writeing",
+                "correct": false,
+                "feedback": "শেষে e থাকলে -ing যোগের আগে e বাদ দিতে হয়।"
+              },
+              {
+                "text": "writting",
+                "correct": false,
+                "feedback": "write-এর শেষে e আছে, তাই t দুবার লিখব না। শুধু e বাদ দিই।"
+              }
+            ],
+            "explain": "শেষে e থাকলে e বাদ দিয়ে -ing: write → writing, salute → saluting।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila এখন বই পড়ছে। কোন বাক্যটি ঠিক? (Nila / read a book)",
+            "options": [
+              {
+                "text": "Nila reading a book.",
+                "correct": false,
+                "feedback": "is নেই। Nila-র পরে is বসাতে হবে।"
+              },
+              {
+                "text": "Nila are reading a book.",
+                "correct": false,
+                "feedback": "Nila একজন, তাই are নয়, is।"
+              },
+              {
+                "text": "Nila is reading a book.",
+                "correct": true,
+                "feedback": "ঠিক! একজনের সাথে is, তারপর reading।"
+              }
+            ],
+            "explain": "এখন চলছে এমন কাজ: কে + am / is / are + verb-ing।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "প্রশ্নটির ঠিক উত্তর কোনটি? What are you doing now? (তুমি এখন মাঠে লাফাচ্ছ)",
+            "options": [
+              {
+                "text": "I am jumping in the field.",
+                "correct": true,
+                "feedback": "ঠিক! I-এর সাথে am, তারপর jumping।"
+              },
+              {
+                "text": "I is jumping in the field.",
+                "correct": false,
+                "feedback": "I-এর সাথে সবসময় am, কখনো is নয়।"
+              },
+              {
+                "text": "I am jump in the field.",
+                "correct": false,
+                "feedback": "am-এর পরে কাজটিতে -ing লাগবে: jumping।"
+              }
+            ],
+            "explain": "What are you doing? প্রশ্নের উত্তর শুরু হয় I am দিয়ে, তারপর কাজ + ing।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "এখন যা ঘটছে: কে + am / is / are + verb-ing।",
+          "I am, he / she / it is, we / you / they are।",
+          "সাধারণত শুধু -ing: sing → singing।",
+          "শেষে e থাকলে e বাদ: salute → saluting।",
+          "ছোট শব্দে শেষ অক্ষর দুবার: run → running, sit → sitting।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "title": "Our Morning Assembly",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "স্কুলের সকালের সমাবেশ নিয়ে একটি ছোট English লেখা পড়ে বুঝতে পারব।",
+          "assembly, anthem, flag, line, field, exercise আর in turns শব্দগুলোর মানে জানব।",
+          "লেখাটি থেকে প্রশ্নের উত্তর খুঁজে পুরো English বাক্যে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "My name is Toma. I study in Class Four at Green Field Primary School in Khulna.\nEvery morning at nine, we have our assembly in the school field. We stand in straight lines, class by class. A student leader stands in front of us. Today the leader is Anik.\nFirst, we sing the national anthem. Then we look at the flag and salute it. After that, we do a short exercise. We stretch our arms and jump.\nNext, we say our promise together. We promise to be honest and kind.\nEvery class leads the assembly in turns. Next week, it is my class's turn!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "নতুন শব্দগুলো চিনে নিই।\nassembly মানে সমাবেশ। সকালে সবাই এক জায়গায় জড়ো হই।\nnational anthem মানে জাতীয় সংগীত। flag মানে পতাকা।\nline মানে সারি। field মানে মাঠ। exercise মানে ব্যায়াম।\nin turns মানে পালা করে। আজ এক ক্লাস, কাল আরেক ক্লাস।\nলেখাটিতে রোজ যা ঘটে তা বলা হয়েছে, তাই বাক্যগুলো সহজ present-এ: We stand in lines. We sing the national anthem.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "লেখাটি পড়ে উত্তর দাও: Where do the children have their assembly?",
+        "steps": [
+          {
+            "text": "প্রশ্নের প্রথম শব্দ Where। এটি জায়গা জানতে চায়।",
+            "math": "Where = place"
+          },
+          {
+            "text": "লেখায় assembly শব্দটি খুঁজি। পাই: we have our assembly in the school field.",
+            "math": "in the school field"
+          },
+          {
+            "text": "লেখার we-এর বদলে They বলি, our-এর বদলে their। তারপর পুরো বাক্যে উত্তর লিখি।",
+            "math": "They have their assembly in the school field."
+          }
+        ],
+        "answer": "They have their assembly in the school field.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "লেখাটি পড়ে উত্তর দাও: What do they do after the national anthem?",
+        "steps": [
+          {
+            "text": "after মানে পরে। তাই national anthem-এর ঠিক পরের কাজটি খুঁজি।",
+            "math": "First, we sing the national anthem. Then ..."
+          },
+          {
+            "text": "Then-এর পরে লেখা আছে: we look at the flag and salute it.",
+            "math": "look at the flag and salute it"
+          },
+          {
+            "text": "পুরো বাক্যে উত্তর লিখি।",
+            "math": "They look at the flag and salute it."
+          }
+        ],
+        "answer": "They look at the flag and salute it.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "প্রশ্ন Where do they have the assembly? এর উত্তরে কেউ লিখল At nine.",
+        "why": "Where জায়গা জানতে চায়। at nine হলো সময়, যা When প্রশ্নের উত্তর।",
+        "fix": "জায়গা লিখতে হবে: They have the assembly in the school field. আর When do they have the assembly? এর উত্তর হবে At nine in the morning.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Toma-র লেখা অনুযায়ী: Who is the student leader today?",
+            "options": [
+              {
+                "text": "Toma",
+                "correct": false,
+                "feedback": "Toma লেখাটি বলছে। লেখায় দেখো Today the leader is ... কে?"
+              },
+              {
+                "text": "Anik",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে Today the leader is Anik."
+              },
+              {
+                "text": "Mr Karim",
+                "correct": false,
+                "feedback": "Mr Karim-এর নাম লেখায় নেই। leader একজন ছাত্র।"
+              }
+            ],
+            "explain": "Who প্রশ্ন মানুষ জানতে চায়। লেখায় leader শব্দের পাশে নামটি খুঁজলেই উত্তর মেলে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma-র লেখা অনুযায়ী সমাবেশে সবার প্রথমে কী হয়? What do they do first?",
+            "options": [
+              {
+                "text": "They do a short exercise.",
+                "correct": false,
+                "feedback": "ব্যায়াম হয় পরে, After that শব্দের পরে।"
+              },
+              {
+                "text": "They say their promise.",
+                "correct": false,
+                "feedback": "শপথ হয় Next শব্দের পরে, শেষের দিকে।"
+              },
+              {
+                "text": "They sing the national anthem.",
+                "correct": true,
+                "feedback": "ঠিক! লেখায় আছে First, we sing the national anthem."
+              }
+            ],
+            "explain": "First, Then, After that, Next শব্দগুলো কাজের ক্রম বলে দেয়। First মানে সবার আগে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Every class leads the assembly in turns. এখানে in turns মানে কী?",
+            "options": [
+              {
+                "text": "পালা করে, একেক দিন একেক ক্লাস",
+                "correct": true,
+                "feedback": "ঠিক! in turns মানে পালা করে।"
+              },
+              {
+                "text": "সব ক্লাস একসাথে",
+                "correct": false,
+                "feedback": "একসাথে হলে বলতাম together। in turns মানে একজনের পরে আরেকজন।"
+              },
+              {
+                "text": "ঘুরে ঘুরে দৌড়ানো",
+                "correct": false,
+                "feedback": "turn শুনে ঘোরা মনে হতে পারে, কিন্তু in turns মানে পালা করে।"
+              }
+            ],
+            "explain": "in turns মানে পালা করে। Toma-র ক্লাসের পালা আসবে পরের সপ্তাহে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "শূন্যস্থানে কোন শব্দ বসবে? We salute the ___ in the assembly.",
+            "options": [
+              {
+                "text": "field",
+                "correct": false,
+                "feedback": "field মানে মাঠ। আমরা মাঠে দাঁড়াই, মাঠকে salute করি না।"
+              },
+              {
+                "text": "line",
+                "correct": false,
+                "feedback": "line মানে সারি। সারিতে দাঁড়াই, সারিকে salute করি না।"
+              },
+              {
+                "text": "flag",
+                "correct": true,
+                "feedback": "ঠিক! আমরা পতাকা, মানে flag-কে salute করি।"
+              }
+            ],
+            "explain": "salute মানে সম্মান জানানো। সমাবেশে আমরা জাতীয় পতাকা, মানে flag-কে salute করি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma-র লেখা অনুযায়ী: When do they have the assembly?",
+            "options": [
+              {
+                "text": "Every morning at nine.",
+                "correct": true,
+                "feedback": "ঠিক! When সময় জানতে চায়, আর লেখায় আছে Every morning at nine."
+              },
+              {
+                "text": "In the school field.",
+                "correct": false,
+                "feedback": "এটি জায়গা, Where প্রশ্নের উত্তর। When চায় সময়।"
+              },
+              {
+                "text": "Every afternoon at three.",
+                "correct": false,
+                "feedback": "লেখায় afternoon নেই। আবার পড়ো: Every morning at ..."
+              }
+            ],
+            "explain": "When প্রশ্নের উত্তরে সময় বলি, Where প্রশ্নের উত্তরে জায়গা।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "assembly = সমাবেশ, national anthem = জাতীয় সংগীত, flag = পতাকা।",
+          "line = সারি, field = মাঠ, exercise = ব্যায়াম, in turns = পালা করে।",
+          "রোজের কাজ বলতে সহজ present: We stand in lines.",
+          "Where জায়গা চায়, When সময় চায়, Who মানুষ চায়। উত্তর লেখার আগে লেখায় শব্দটি খুঁজে নাও।"
+        ]
+      }
+    }
+  ]
+}

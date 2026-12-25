@@ -1,0 +1,205 @@
+{
+  "title": "Writing Numbers in Words",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "২১ থেকে ১০০ পর্যন্ত সংখ্যা English শব্দে লিখতে পারব।",
+          "twenty-one, forty-five-এর মতো শব্দে hyphen (-) কোথায় বসে, জানব।",
+          "forty, fifty, eighty, ninety-র বানান ঠিকভাবে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Toma and Sabbir are making a chart for the class library.\nToma: We have forty-two story books.\nSabbir: Is there a u in forty, like in four?\nToma: No. Four has a u, but forty does not.\nSabbir: OK. We also have ninety-five picture cards.\nToma: Put a short line between ninety and five. It is called a hyphen.\nSabbir: And the old comics? There are one hundred!\nToma: Then write one hundred. Mr Karim will love our chart."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "প্রথমে দশকের শব্দগুলো শিখি:\n20 twenty, 30 thirty, 40 forty, 50 fifty, 60 sixty, 70 seventy, 80 eighty, 90 ninety\nদশকের মাঝের সংখ্যা লিখতে দশকের শব্দ, তারপর একটি hyphen (-), তারপর এককের শব্দ লিখি:\n21 = twenty-one, 45 = forty-five, 99 = ninety-nine\nআর 100 = one hundred। এখানে hyphen নেই, দুটি আলাদা শব্দ।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Jamal-এর দাদুর বয়স 78 বছর। 78 সংখ্যাটি English শব্দে লেখো।",
+        "steps": [
+          {
+            "text": "দশকের অংশ ৭০, এর শব্দ seventy।",
+            "math": "seventy"
+          },
+          {
+            "text": "এককের অংশ ৮, এর শব্দ eight।",
+            "math": "eight"
+          },
+          {
+            "text": "দুটি শব্দের মাঝে একটি hyphen বসিয়ে জোড়া দিই।",
+            "math": "seventy-eight"
+          }
+        ],
+        "answer": "seventy-eight",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "চারটি বানানে সাবধান থাকো:\nforty: four-এ u আছে, কিন্তু forty-তে u নেই।\nfifty: five থেকে fivety নয়, লিখি fifty।\neighty: eight-এর সাথে শুধু y বসে, তাই t একটিই।\nninety: nine-এর e থেকে যায়, তারপর ty: ninety।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "অনেকে 44 লেখে fourty-four।",
+        "why": "four শব্দে u আছে বলে মনে হয় forty-তেও u থাকবে। কিন্তু forty-র বানানে u নেই।",
+        "fix": "44 = forty-four। প্রথম শব্দে u নেই, দ্বিতীয় শব্দে u আছে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "number",
+            "prompt": "Digit-এ লেখো: sixty-three",
+            "answer": "63",
+            "hint": "sixty দশকের ঘরে, three এককের ঘরে।",
+            "explain": "sixty = 60, three = 3। একসাথে 63।",
+            "mistakes": [
+              {
+                "value": "36",
+                "feedback": "অঙ্ক দুটি উল্টে গেছে। sixty আগে আসে, তাই 6 দশকের ঘরে।"
+              },
+              {
+                "value": "603",
+                "feedback": "60 আর 3 পাশাপাশি বসিয়েছ। 60-এর শূন্যের জায়গায় 3 বসে: 63।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "40 সংখ্যাটির ঠিক বানান কোনটি: fourty, forty, না fortey?",
+            "options": [
+              {
+                "text": "fourty",
+                "correct": false,
+                "feedback": "four-এ u থাকে, কিন্তু forty-তে u থাকে না।"
+              },
+              {
+                "text": "fortey",
+                "correct": false,
+                "feedback": "শেষে শুধু ty বসে, মাঝে e নেই।"
+              },
+              {
+                "text": "forty",
+                "correct": true,
+                "feedback": "ঠিক! f-o-r-t-y, কোনো u নেই।"
+              }
+            ],
+            "explain": "40 = forty। four থেকে এলেও বানানে u বাদ যায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "85 সংখ্যাটি English শব্দে ঠিকভাবে লেখা কোনটি?",
+            "options": [
+              {
+                "text": "eighty-five",
+                "correct": true,
+                "feedback": "ঠিক! eight + y = eighty, তারপর hyphen আর five।"
+              },
+              {
+                "text": "eightty-five",
+                "correct": false,
+                "feedback": "এখানে t দুটি হয়ে গেছে। eight-এর পরে শুধু y বসে: eighty।"
+              },
+              {
+                "text": "eigthy-five",
+                "correct": false,
+                "feedback": "g আর h-এর জায়গা উল্টে গেছে। eight-এ আগে g, তারপর h।"
+              }
+            ],
+            "explain": "85 = eighty-five। eighty-তে t একটি, আর মাঝে hyphen।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Digit-এ লেখো: ninety-nine",
+            "answer": "99",
+            "hint": "ninety মানে 90।",
+            "explain": "ninety = 90, nine = 9। একসাথে 99।",
+            "mistakes": [
+              {
+                "value": "19",
+                "feedback": "19 হলো nineteen। ninety শেষ হয় ty দিয়ে, তাই এটি 90।"
+              },
+              {
+                "value": "909",
+                "feedback": "90 আর 9 পাশাপাশি বসিয়েছ। 90-এর শূন্যের জায়গায় 9 বসে: 99।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "59 সংখ্যাটির ঠিক বানান কোনটি: fivety-nine, fifty-nine, না fiftey-nine?",
+            "options": [
+              {
+                "text": "fivety-nine",
+                "correct": false,
+                "feedback": "five থেকে এলেও শব্দটি fifty, v নয়, f।"
+              },
+              {
+                "text": "fifty-nine",
+                "correct": true,
+                "feedback": "ঠিক! fifty, hyphen, তারপর nine।"
+              },
+              {
+                "text": "fiftey-nine",
+                "correct": false,
+                "feedback": "fifty-র শেষে শুধু ty, মাঝে e নেই।"
+              }
+            ],
+            "explain": "59 = fifty-nine। fifty বানানে দুটি f, কোনো v নেই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "100 সংখ্যাটি English শব্দে কীভাবে লিখি?",
+            "options": [
+              {
+                "text": "one hundreds",
+                "correct": false,
+                "feedback": "hundred-এর সাথে s বসে না।"
+              },
+              {
+                "text": "tenty",
+                "correct": false,
+                "feedback": "এমন কোনো শব্দ নেই। ninety-nine-এর পরের সংখ্যার নিজস্ব নাম আছে।"
+              },
+              {
+                "text": "one hundred",
+                "correct": true,
+                "feedback": "ঠিক! one hundred, দুটি আলাদা শব্দ, মাঝে hyphen নেই।"
+              }
+            ],
+            "explain": "100 = one hundred। ninety-nine-এর ঠিক পরেই one hundred আসে।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "দশকের শব্দ + hyphen + এককের শব্দ: twenty-one, forty-five, ninety-nine।",
+          "forty-তে u নেই। fifty, eighty, ninety বানান মনে রাখো।",
+          "100 = one hundred, এখানে hyphen নেই।"
+        ]
+      }
+    }
+  ]
+}

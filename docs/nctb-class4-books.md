@@ -121,7 +121,22 @@ Our lessons use the same terms and layouts, with our own words, stories and numb
 | 17 | The Land of Mountains | 77 | 5 |
 | 18 | Caring for Others | 82 | 10 (to p91) |
 
-Sub-topics: the Contents page lists unit titles only. I verified only one unit's grammar topic: Unit 18's is "3.1 Language Focus: Past Continuous Tense". I did not read the Language Focus topics of the other units (English is planned for later). The same PDF can be read for them when needed.
+Sub-topics: the Contents page lists unit titles only. Unit 18's grammar topic is "3.1 Language Focus: Past Continuous Tense". Units 1–6 were read for Phase 16a (below); units 7–17 are read in Phases 16b and 16c.
+
+Page numbers: book page N = PDF page N+6 (book page 1 is PDF page 7).
+
+### Units 1–6 (read for Phase 16a)
+
+Headings are quoted; everything else is our summary. Our lessons follow these topics with our own stories, names and questions.
+
+- **1 Introducing One Another:** a classroom greeting; children introduce themselves (name, age, home, hobby) and then a friend (he/she likes, lives). **Language Focus: Expressions for Greetings** (good morning, good afternoon, good evening, with a name).
+- **2 Have a Great Day:** a short song; asking how someone is. **Language Focus: Using Expressions** (good wishes when ending a talk). No reading passage.
+- **3 My School Assembly:** pictures of an assembly ("They are …ing"), a first-person reading about a morning assembly (about 110 words). **Language Focus: Preposition (at, in)** (at for an exact place or clock time, in for a town or area). Writing: what we do at our assembly.
+- **4 Enjoying Annual Sports:** pictures of a sports day, a dialogue between friends about the events they will join ("going to"). **Language Focus: Short Form of Verbs** (I'm, he's, they're, I'll, we've …). Informal expressions (hi, good luck, all the best).
+- **5 The Little Doctor:** a reading about a child health helper (about 140 words). **Language Focus: Use of Articles** (a, an, the). Instructions in order (first, then, next). **Language Focus: Use of Can/Could for Request** (the book: can with someone known, could with someone not known).
+- **6 Sounds and Numbers:** two-syllable words stressed on the first part; no Language Focus heading. Numbers: banknotes, a reading with prices in taka, 101–1000, telling near pairs apart (e.g. 113 and 130), number words 31–100 with a hyphen, ordinals 11th–30th.
+- Level: sentences of 6–14 words, mostly present simple; present continuous in units 3–5, "going to" in unit 4, a little simple past in units 5–6.
+- The book's names and places are listed in tests/Feature/Content/EnglishLessonFilesTest.php, which checks that our lessons do not use them.
 
 ---
 
