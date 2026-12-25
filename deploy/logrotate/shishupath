@@ -1,0 +1,25 @@
+# Log rotation for Shishupath. Installed by deploy/install.sh as /etc/logrotate.d/shishupath.
+# Laravel's own logs rotate daily by themselves (LOG_STACK=daily), and Nginx's logrotate
+# covers /var/log/nginx/*.log.
+
+/var/log/shishupath-backup.log {
+    monthly
+    rotate 12
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0640 root root
+}
+
+/var/log/php8.4-fpm-shishupath.error.log /var/log/php8.4-fpm-shishupath.slow.log {
+    weekly
+    rotate 8
+    compress
+    delaycompress
+    missingok
+    notifempty
+    postrotate
+        /usr/lib/php/php8.4-fpm-reopenlogs
+    endscript
+}

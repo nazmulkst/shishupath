@@ -1,0 +1,13 @@
+# Scheduled work for Shishupath. deploy/install.sh fills in {{…}} and writes
+# /etc/cron.d/shishupath; the other sites' cron files are never touched.
+#
+# The app has no scheduled tasks (no Laravel scheduler), only this backup.
+# The server clock is UTC. Cron ignores a last line without a newline.
+
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Nightly encrypted off-server backup. 21:00 UTC = 03:00 Asia/Dhaka, away from the shop's
+# (20:30 UTC) and the ERP's (02:30 UTC). Root: pg_dump runs as postgres and rclone uses
+# root's B2 remote.
+0 21 * * * root {{APP_DIR}}/current/deploy/backup.sh >> /var/log/shishupath-backup.log 2>&1

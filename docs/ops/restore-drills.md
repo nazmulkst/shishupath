@@ -1,7 +1,7 @@
 # Restore drill log
 
 One row per drill, newest first. How to run a drill:
-[backup-restore.md](backup-restore.md).
+[DEPLOY.md](../DEPLOY.md) → 5. Restore.
 
 | Date | Backup file | Restored from | Reports match | Notes |
 |------|-------------|---------------|---------------|-------|

@@ -9,7 +9,7 @@ Approved on 25 December 2026. Change this file only when the owner agrees.
 - Bangla interface. English lessons with English audio.
 - Users: children, parents, content editors, reviewers, admin.
 - Devices: low-cost Android phones on slow internet.
-- Final domain: shishupath.com. Test site: a subdomain of lendenerp.com.
+- Final domain: shishupath.com. Test site: shishupath.lendenerp.com.
 
 ## MVP scope
 
@@ -58,9 +58,9 @@ Rules:
 
 ## Hosting
 
-- Coolify on the existing Contabo server, which also runs live sites behind Nginx.
-- Nginx stays in front on ports 80 and 443. The Coolify proxy is set to Custom (None).
-- Server snapshot before any change. Memory limits on builds and containers. Coolify dashboard ports are not public.
+- On the existing Contabo server next to LendenERP and Safe International, set up the same way as Safe International (owner decision, Phase 15b; replaces Coolify): its own Linux user, folder, PostgreSQL database, PHP-FPM pool, Nginx site and certificate. No Docker. Steps and scripts: docs/DEPLOY.md and deploy/.
+- Never change another site's files. Server snapshot before any change.
+- Nightly encrypted (age) backups to the ERP's B2 bucket, kept about 30 days.
 - Move to shishupath.com before the PWA is offered to the public, because an installed PWA belongs to one domain.
 
 ## Phases
@@ -72,7 +72,7 @@ Rules:
 | 3 | Staff login, roles and admin panel | An editor cannot publish |
 | 4 | Lesson entry, preview, review, publish | A lesson goes from draft to live |
 | 5 | Public lesson pages in Bangla | Reads well on a cheap phone |
-| 6 | Test site on Coolify, with backups | A backup is restored successfully |
+| 6 | Test site, with backups (first planned on Coolify; done in Phase 15b the Safe International way) | A backup is restored successfully |
 | 7 | English audio | Plays on tap, on slow internet |
 | 8 | Practice with instant feedback | Right and wrong answers both teach |
 | 9 | Chapter quiz | Score is calculated on the server |

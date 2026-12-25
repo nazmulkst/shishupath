@@ -1,0 +1,7 @@
+# Lets the deploy script reload PHP-FPM (clears OPcache), without a password and without
+# any other root access.
+#
+# Installed by deploy/install.sh as /etc/sudoers.d/shishupath, after visudo checks the
+# syntax (a broken sudoers file can lock you out).
+
+shishupath ALL=(root) NOPASSWD: /usr/bin/systemctl reload php8.4-fpm
