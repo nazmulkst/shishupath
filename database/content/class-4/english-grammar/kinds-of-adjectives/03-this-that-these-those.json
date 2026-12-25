@@ -1,0 +1,237 @@
+{
+  "title": "This, That, These and Those",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "demonstrative adjective কোন জিনিসটি তা দেখিয়ে দেয়, বলতে পারব।",
+          "কাছের জন্য this আর these, দূরের জন্য that আর those বসাতে পারব।",
+          "this আর that-এর পরে singular noun, these আর those-এর পরে plural noun বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila: Ms Dola, is this pencil box yours?\nMs Dola: No, Nila. That pencil box on the shelf is mine.\nNila: And these books on my desk?\nMs Dola: Those books belong to the library. Please take them back.\nNila: Oh, this pile is very heavy!\nMs Dola: Then ask Babu to help you. He is such a kind boy.\nBabu: Of course! I will carry these books, and you can carry that small box.\nNila: Thank you, Babu."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু adjective আঙুল দিয়ে দেখানোর মতো বলে দেয় কোন জিনিসটির কথা হচ্ছে। এদের বলে demonstrative adjective (নির্দেশক বিশেষণ)।\nthis (এই): কাছের একটি জিনিস: this pencil box\nthat (ওই): দূরের একটি জিনিস: that pencil box on the shelf\nthese (এইগুলো): কাছের অনেক জিনিস: these books on my desk\nthose (ওইগুলো): দূরের অনেক জিনিস: those books\nতাই this আর that-এর পরে singular noun, these আর those-এর পরে plural noun বসে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Joy নিজের পায়ের নতুন জুতা দেখাচ্ছে। ফাঁকা ঘরে কোনটি বসবে? ___ shoes are new.",
+        "steps": [
+          {
+            "text": "noun-টি দেখি: shoes। এটি plural, মানে অনেক।",
+            "math": "shoes"
+          },
+          {
+            "text": "জুতাগুলো Joy-এর পায়ে, মানে কাছে।"
+          },
+          {
+            "text": "কাছের অনেক জিনিসের জন্য these।",
+            "math": "These shoes are new."
+          }
+        ],
+        "answer": "These shoes are new.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Bithi আকাশের দিকে আঙুল তুলেছে। ফাঁকা ঘরে কোনটি বসবে? Look at ___ kite up in the sky!",
+        "steps": [
+          {
+            "text": "noun kite, এটি singular, মানে একটি।",
+            "math": "kite"
+          },
+          {
+            "text": "ঘুড়িটি আকাশে, মানে দূরে।"
+          },
+          {
+            "text": "দূরের একটি জিনিসের জন্য that।",
+            "math": "Look at that kite up in the sky!"
+          }
+        ],
+        "answer": "Look at that kite up in the sky!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "this, that, these, those-এর পরে noun থাকলে তবেই এরা adjective। noun না থাকলে এরা নিজেরাই noun-এর জায়গায় বসে, তখন এরা pronoun।\nThis bag is mine. এখানে This-এর পরে bag আছে, তাই This একটি adjective।\nThis is my bag. এখানে This-এর পরে কোনো noun নেই, তাই This একটি pronoun।\nআরেকটি শব্দ such, মানে এমন বা এই রকম: He is such a kind boy. We had such sweet mangoes.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: This mangoes are ripe.",
+        "why": "mangoes plural, মানে অনেকগুলো আম। this বসে শুধু একটি জিনিসের আগে।",
+        "fix": "কাছের অনেক জিনিসের জন্য these বসাও: These mangoes are ripe.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Jamal নদীর ওপারের দূরের পাহাড়গুলো দেখাচ্ছে। ফাঁকা ঘরে কোনটি বসবে? Look at ___ hills!",
+            "options": [
+              {
+                "text": "this",
+                "correct": false,
+                "feedback": "this কাছের একটি জিনিসের জন্য। Jamal-এর পাহাড়গুলো দূরে, আর অনেকগুলো।"
+              },
+              {
+                "text": "these",
+                "correct": false,
+                "feedback": "these অনেক জিনিসের জন্য ঠিক, কিন্তু কাছের। Jamal-এর পাহাড়গুলো দূরে।"
+              },
+              {
+                "text": "that",
+                "correct": false,
+                "feedback": "that দূরের জন্য ঠিক, কিন্তু একটি জিনিসের জন্য। hills plural।"
+              },
+              {
+                "text": "those",
+                "correct": true,
+                "feedback": "ঠিক! পাহাড়গুলো দূরে আর অনেকগুলো, তাই those hills।"
+              }
+            ],
+            "explain": "দূরের অনেক জিনিসের জন্য those, তারপর plural noun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya হাতে একটি ফুল ধরে আছে। ফাঁকা ঘরে কোনটি বসবে? ___ flower smells lovely.",
+            "options": [
+              {
+                "text": "This",
+                "correct": true,
+                "feedback": "ঠিক! ফুলটি Keya-র হাতে, মানে কাছে, আর একটি। তাই This flower।"
+              },
+              {
+                "text": "These",
+                "correct": false,
+                "feedback": "These অনেক জিনিসের জন্য। Keya-র হাতে একটিই ফুল, আর flower singular।"
+              },
+              {
+                "text": "Those",
+                "correct": false,
+                "feedback": "Those দূরের অনেক জিনিসের জন্য। Keya-র ফুলটি কাছে, আর একটি।"
+              }
+            ],
+            "explain": "কাছের একটি জিনিসের জন্য this, তারপর singular noun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan-এর ব্যাগ নিয়ে তিনটি বাক্য। কোন বাক্যে this একটি adjective?",
+            "options": [
+              {
+                "text": "This is Hasan's bag.",
+                "correct": false,
+                "feedback": "এখানে This-এর ঠিক পরে কোনো noun নেই, এটি নিজেই noun-এর জায়গায় বসেছে। তাই এখানে This একটি pronoun।"
+              },
+              {
+                "text": "Hasan likes this.",
+                "correct": false,
+                "feedback": "this-এর পরে কোনো noun নেই। তাই এখানে this একটি pronoun।"
+              },
+              {
+                "text": "This bag is Hasan's.",
+                "correct": true,
+                "feedback": "ঠিক! This-এর পরে noun bag আছে, আর This দেখাচ্ছে কোন ব্যাগটি। তাই এটি adjective।"
+              }
+            ],
+            "explain": "this-এর পরে noun থাকলে এটি adjective, noun না থাকলে pronoun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni-র কাদামাখা জুতা জোড়া দরজার কাছে পড়ে আছে, আর Moni ঘরের অন্য প্রান্তে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "That shoes are dirty.",
+                "correct": false,
+                "feedback": "that দূরের জন্য ঠিক, কিন্তু শুধু একটি জিনিসের জন্য। shoes plural।"
+              },
+              {
+                "text": "Those shoes are dirty.",
+                "correct": true,
+                "feedback": "ঠিক! জুতাগুলো Moni-র থেকে দূরে আর plural, তাই Those shoes।"
+              },
+              {
+                "text": "This shoes are dirty.",
+                "correct": false,
+                "feedback": "this কাছের একটি জিনিসের জন্য। কিন্তু জুতাগুলো দূরে, আর shoes plural।"
+              }
+            ],
+            "explain": "that আর this-এর পরে singular noun, those আর these-এর পরে plural noun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu খুব সুন্দর গান গায়। ফাঁকা ঘরে কোনটি বসবে? Dipu is ___ a good singer!",
+            "options": [
+              {
+                "text": "these",
+                "correct": false,
+                "feedback": "these অনেক জিনিস দেখায়, আর এর পরে plural noun বসে। এখানে a good singer একজন।"
+              },
+              {
+                "text": "such",
+                "correct": true,
+                "feedback": "ঠিক! such মানে এমন: Dipu is such a good singer!"
+              },
+              {
+                "text": "those",
+                "correct": false,
+                "feedback": "those দূরের অনেক জিনিস দেখায়। Dipu একজন, আর আমরা বলছি সে কেমন গায়ক।"
+              }
+            ],
+            "explain": "such মানে এমন বা এই রকম। একটি জিনিস হলে such a: such a good singer।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি demonstrative adjective আছে? These mangoes are sweet, but that banana is too soft, and this guava is hard.",
+            "answer": "3",
+            "hint": "this, that, these, those খোঁজো, আর দেখো প্রতিটির পরে কোনো noun আছে কি না।",
+            "explain": "তিনটি: These (mangoes), that (banana) আর this (guava)। প্রতিটির পরে noun আছে।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। বাক্যের শুরুর These-ও গোনো, এর পরে mangoes আছে।"
+              },
+              {
+                "value": "4",
+                "feedback": "চারটি নয়। this, that, these, those-এর মতো শব্দ বাক্যে মাত্র তিনবার এসেছে। আবার দেখো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "demonstrative adjective (নির্দেশক বিশেষণ) দেখায় কোন জিনিসটি।",
+          "কাছে: this (একটি), these (অনেক); দূরে: that (একটি), those (অনেক)।",
+          "this আর that-এর পরে singular noun, these আর those-এর পরে plural noun।",
+          "পরে noun থাকলে adjective (This bag is mine), না থাকলে pronoun (This is my bag)।",
+          "such মানে এমন: such a kind boy।"
+        ]
+      }
+    }
+  ]
+}

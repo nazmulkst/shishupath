@@ -1,0 +1,226 @@
+{
+  "title": "Words for Sudden Feelings",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "interjection কী, তা বলতে পারব।",
+          "কোন interjection কোন অনুভূতি বোঝায়, যেমন আনন্দ, দুঃখ, অবাক হওয়া বা ব্যথা, তা চিনতে পারব।",
+          "বাক্যের মধ্যে interjection খুঁজে বের করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It was sports day at school. Tisha ran in the girls' race.\nBabu: Hurray! Tisha is first!\nTisha: Phew! That was a long race.\nMs Dola: Well done, Tisha! Bravo!\nThen Babu slipped on the wet grass.\nBabu: Ouch! My knee!\nTisha: Oh no! Are you hurt?\nBabu: Just a little. Ugh! My shirt is muddy now.\nTisha: Hey, look at the sky!\nBabu: Wow! A rainbow!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "হঠাৎ মনে কোনো অনুভূতি জাগলে আমরা ছোট একটি শব্দ বা কয়েকটি শব্দ বলে ফেলি। একে বলে interjection (আবেগসূচক অব্যয়)। এর পরে সাধারণত একটি exclamation mark (!) বসে।\nকোন অনুভূতিতে কোন শব্দ:\nআনন্দ: Hurray! Yippee!\nদুঃখ: Oh no! Alas!\nঅবাক হওয়া: Wow! Oh!\nব্যথা: Ouch!\nপ্রশংসা: Well done! Bravo!\nকাউকে ডাকা বা মনোযোগ চাওয়া: Hey! Hello!\nঘৃণা বা বিরক্তি: Ugh!\nস্বস্তি, মানে মনের ভার নেমে যাওয়া: Phew!\nWell done বা Oh no দুটি শব্দ, কিন্তু মিলে একটিই interjection।\nAlas এখন মুখে খুব কম বলা হয়, বেশি দেখা যায় বই আর কবিতায়। মুখে দুঃখের কথায় সাধারণত বলি Oh no!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যে interjection খুঁজে বের করো, আর বলো কোন অনুভূতি বোঝায়: Wow! What a big fish!",
+        "steps": [
+          {
+            "text": "যে শব্দটি হঠাৎ অনুভূতি বোঝায় আর যার পরে ! বসেছে, সেটি খুঁজি।",
+            "math": "Wow!"
+          },
+          {
+            "text": "বড় মাছ দেখে কেউ অবাক হয়েছে। তাই Wow এখানে অবাক হওয়া বোঝায়।"
+          }
+        ],
+        "answer": "Wow (অবাক হওয়া)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Rumi গরম পাতিলে হাত লাগিয়ে ফেলল। ঠিক interjection দিয়ে Rumi-র কথাটি লেখো: ___ The pot is hot.",
+        "steps": [
+          {
+            "text": "অনুভূতিটি কী? হাতে ছ্যাঁকা লেগেছে, মানে ব্যথা।"
+          },
+          {
+            "text": "ব্যথার interjection হলো Ouch। এর পরে ! দিই।",
+            "math": "Ouch! The pot is hot."
+          }
+        ],
+        "answer": "Ouch! The pot is hot.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Hurray! I lost my pencil.",
+        "why": "Hurray আনন্দের শব্দ। পেনসিল হারানো দুঃখের কথা, তাই আনন্দের শব্দ এখানে মানায় না।",
+        "fix": "দুঃখের interjection বসাও: Oh no! I lost my pencil.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Jamal-এর হাতে একটি মৌমাছি হুল ফোটাল। Jamal কোন শব্দটি বলে চিৎকার করবে?",
+            "options": [
+              {
+                "text": "Hurray!",
+                "correct": false,
+                "feedback": "Hurray আনন্দের শব্দ। হুল ফোটালে Jamal আনন্দ পায় না, ব্যথা পায়।"
+              },
+              {
+                "text": "Ouch!",
+                "correct": true,
+                "feedback": "ঠিক! হঠাৎ ব্যথা পেলে Jamal বলবে Ouch!"
+              },
+              {
+                "text": "Bravo!",
+                "correct": false,
+                "feedback": "Bravo দিয়ে কারো প্রশংসা করি। Jamal এখানে ব্যথা পেয়েছে।"
+              }
+            ],
+            "explain": "হঠাৎ ব্যথা পেলে বলি Ouch!"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে interjection কোনটি? Phew! The exam is over at last.",
+            "options": [
+              {
+                "text": "Phew",
+                "correct": true,
+                "feedback": "ঠিক! পরীক্ষা শেষ, মনের ভার নেমে গেছে। স্বস্তির শব্দ Phew।"
+              },
+              {
+                "text": "exam",
+                "correct": false,
+                "feedback": "exam একটি noun, একটি জিনিসের নাম। এটি অনুভূতি বোঝায় না।"
+              },
+              {
+                "text": "over",
+                "correct": false,
+                "feedback": "over বলে পরীক্ষা শেষ হয়েছে। হঠাৎ অনুভূতির শব্দটি বাক্যের শুরুতে ! দিয়ে আছে।"
+              },
+              {
+                "text": "last",
+                "correct": false,
+                "feedback": "at last মানে অবশেষে। হঠাৎ অনুভূতির শব্দটি খোঁজো, যার পরে ! বসেছে।"
+              }
+            ],
+            "explain": "যে শব্দ হঠাৎ অনুভূতি বোঝায় আর পরে ! নেয়, সেটি interjection। Phew বোঝায় স্বস্তি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র দল ফুটবল ম্যাচ জিতেছে। কোন শব্দটি Lima-র আনন্দ বোঝায়?",
+            "options": [
+              {
+                "text": "Alas!",
+                "correct": false,
+                "feedback": "Alas দুঃখের শব্দ। Lima-র দল জিতেছে, তাই সে খুশি।"
+              },
+              {
+                "text": "Ugh!",
+                "correct": false,
+                "feedback": "Ugh বিরক্তি বা ঘৃণা বোঝায়। জিতে Lima বিরক্ত হয়নি।"
+              },
+              {
+                "text": "Hurray!",
+                "correct": true,
+                "feedback": "ঠিক! জেতার আনন্দে Lima বলবে Hurray!"
+              }
+            ],
+            "explain": "আনন্দের interjection: Hurray!"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই কথাগুলোতে কয়টি interjection আছে? Oh! Look at the moon. Wow! It is so bright. Hey, come and see it.",
+            "answer": "3",
+            "hint": "যে শব্দ হঠাৎ অনুভূতি বোঝায় বা কাউকে ডাকে, সেগুলো গোনো। comma-র আগের শব্দটিও দেখো।",
+            "explain": "Oh (অবাক), Wow (অবাক) আর Hey (ডাকা), মোট ৩টি interjection। Hey-এর পরে comma, তবু এটি interjection।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "Hey-এর পরে ! নেই, comma আছে। তবু Hey দিয়ে কাউকে ডাকা হচ্ছে, তাই এটিও interjection।"
+              },
+              {
+                "value": "4",
+                "feedback": "Look বা see কাজ বোঝায়, এগুলো verb। শুধু Oh, Wow আর Hey গোনো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই দলের কোন শব্দটি interjection নয়: Wow, Ouch, basket, Hurray?",
+            "options": [
+              {
+                "text": "Wow",
+                "correct": false,
+                "feedback": "Wow অবাক হওয়া বোঝায়, এটি interjection।"
+              },
+              {
+                "text": "Ouch",
+                "correct": false,
+                "feedback": "Ouch ব্যথা বোঝায়, এটি interjection।"
+              },
+              {
+                "text": "basket",
+                "correct": true,
+                "feedback": "ঠিক! basket একটি জিনিসের নাম, মানে noun। এটি কোনো অনুভূতি বোঝায় না।"
+              },
+              {
+                "text": "Hurray",
+                "correct": false,
+                "feedback": "Hurray আনন্দ বোঝায়, এটি interjection।"
+              }
+            ],
+            "explain": "interjection হঠাৎ অনুভূতি বোঝায়। basket একটি noun।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni-র ছোট ভাই ছবি আঁকায় প্রথম হয়েছে। ভাইয়ের প্রশংসা করতে Moni কী বলবে?",
+            "options": [
+              {
+                "text": "Well done!",
+                "correct": true,
+                "feedback": "ঠিক! প্রশংসা করতে Moni বলবে Well done!"
+              },
+              {
+                "text": "Ugh!",
+                "correct": false,
+                "feedback": "Ugh বিরক্তি বোঝায়। ভাই প্রথম হলে Moni খুশি হয়ে প্রশংসা করবে।"
+              },
+              {
+                "text": "Alas!",
+                "correct": false,
+                "feedback": "Alas দুঃখ বোঝায়। Moni-র ভাই প্রথম হয়েছে, এটি তো সুখবর।"
+              }
+            ],
+            "explain": "প্রশংসার interjection: Well done! বা Bravo!"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "interjection (আবেগসূচক অব্যয়) হঠাৎ অনুভূতি বোঝায়, পরে সাধারণত ! বসে।",
+          "আনন্দ Hurray, দুঃখ Oh no বা Alas, অবাক Wow বা Oh, ব্যথা Ouch।",
+          "প্রশংসা Well done বা Bravo, ডাকা Hey বা Hello, বিরক্তি Ugh, স্বস্তি Phew।",
+          "Well done বা Oh no দুটি শব্দ মিলে একটি interjection।"
+        ]
+      }
+    }
+  ]
+}

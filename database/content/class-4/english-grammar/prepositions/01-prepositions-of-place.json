@@ -1,0 +1,221 @@
+{
+  "title": "Where Is It?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "preposition কী কাজ করে, তা বলতে পারব।",
+          "in, on, under, above, below, behind, in front of, beside, near আর at দিয়ে কোনো কিছু কোথায় আছে, তা বলতে পারব।",
+          "between আর among-এর পার্থক্য বুঝে ঠিকটি বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Toma could not find her pencil box. She looked in her school bag. It was not there. She looked under the bed and behind the door. She looked on the shelf, between the clock and the radio. No pencil box!\nHer brother Ratul was sitting near the window, beside a pile of books. A fan was turning above him.\n\"Is it among those books?\" asked Toma.\nRatul lifted the top book. The pencil box was just below it.\n\"Here it is!\" he said. \"Now hurry! The van is waiting in front of our house, at the gate.\""
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যে শব্দ একটি noun বা pronoun-এর সাথে বাক্যের অন্য শব্দের সম্পর্ক দেখায়, তাকে বলে preposition (পদান্বয়ী অব্যয়)। অনেক preposition বলে, কোনো কিছু কোথায় আছে।\nin: ভেতরে (in her school bag)\non: ওপরে, ছুঁয়ে আছে (on the shelf)\nunder: ঠিক নিচে (under the bed)\nabove: ওপরে, কিন্তু ছুঁয়ে নেই (A fan was turning above him.)\nbelow: নিচে, নিচু জায়গায় (below the top book)\nbehind: পেছনে (behind the door)\nin front of: সামনে (in front of our house)\nbeside: পাশে (beside a pile of books)\nnear: কাছে (near the window)\nbetween: দুটির মাঝে (between the clock and the radio)\namong: অনেকগুলোর মাঝে, দুইয়ের বেশি (among those books)\nat: একটি নির্দিষ্ট জায়গা বা বিন্দুতে (at the gate, at the bus stop)\nin front of তিনটি শব্দ, কিন্তু মিলে একটিই preposition।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে ঠিক preposition বসাও। দুটি চেয়ারের মাঝখানে একটি বিড়াল ঘুমাচ্ছে: The cat is sleeping ___ the two chairs.",
+        "steps": [
+          {
+            "text": "বিড়ালটি কোথায়? চেয়ারগুলোর মাঝখানে।"
+          },
+          {
+            "text": "চেয়ার মাত্র দুটি। দুটির মাঝে বোঝাতে বসে between।",
+            "math": "The cat is sleeping between the two chairs."
+          }
+        ],
+        "answer": "The cat is sleeping between the two chairs.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "on না above? একটি পাখি বাড়ির অনেক ওপর দিয়ে উড়ছে: A bird is flying ___ the house.",
+        "steps": [
+          {
+            "text": "পাখিটি কি বাড়ির চাল ছুঁয়ে আছে? না, অনেক ওপরে উড়ছে।"
+          },
+          {
+            "text": "ছুঁয়ে থাকলে on, ছুঁয়ে না থেকে ওপরে থাকলে above।",
+            "math": "A bird is flying above the house."
+          }
+        ],
+        "answer": "A bird is flying above the house.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Rumi sat between her classmates.",
+        "why": "between বসে দুটির মাঝে। Rumi-র classmates অনেকজন, মানে দুইয়ের বেশি।",
+        "fix": "দুইয়ের বেশি হলে among বসাও: Rumi sat among her classmates.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Bithi keeps her books ___ the table. (বইগুলো টেবিলের ওপরে, টেবিল ছুঁয়ে আছে)",
+            "options": [
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "in মানে ভেতরে। Bithi-র বই টেবিলের ভেতরে নয়, ওপরে।"
+              },
+              {
+                "text": "on",
+                "correct": true,
+                "feedback": "ঠিক! টেবিল ছুঁয়ে ওপরে থাকলে on: on the table."
+              },
+              {
+                "text": "under",
+                "correct": false,
+                "feedback": "under মানে নিচে। Bithi-র বই টেবিলের ওপরে রাখা।"
+              }
+            ],
+            "explain": "কোনো কিছুর ওপরে, তাকে ছুঁয়ে থাকলে on বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Anik walked happily ___ the crowd at the village fair.",
+            "options": [
+              {
+                "text": "between",
+                "correct": false,
+                "feedback": "between বসে দুটি আলাদা জিনিস বা মানুষের মাঝে। Anik-এর চারপাশে একটি ভিড়, মানে অনেক মানুষ।"
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "at বসে একটি নির্দিষ্ট জায়গায়, যেমন at the gate। অনেক মানুষের মাঝে থাকা বোঝাতে এটি বসে না।"
+              },
+              {
+                "text": "among",
+                "correct": true,
+                "feedback": "ঠিক! ভিড় মানে অনেক মানুষ, দুইয়ের বেশি। তাই Anik হাঁটল among the crowd।"
+              }
+            ],
+            "explain": "দুইয়ের মাঝে between, দুইয়ের বেশির মাঝে among।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যে preposition কোনটি? The goat is standing behind the cowshed.",
+            "options": [
+              {
+                "text": "goat",
+                "correct": false,
+                "feedback": "goat একটি প্রাণীর নাম, মানে noun।"
+              },
+              {
+                "text": "standing",
+                "correct": false,
+                "feedback": "standing কাজ বোঝায়, এটি verb-এর অংশ।"
+              },
+              {
+                "text": "behind",
+                "correct": true,
+                "feedback": "ঠিক! behind বলে ছাগলটি গোয়ালঘরের কোথায়, মানে পেছনে।"
+              },
+              {
+                "text": "cowshed",
+                "correct": false,
+                "feedback": "cowshed একটি জায়গার নাম, মানে noun। preposition বসেছে এর ঠিক আগে।"
+              }
+            ],
+            "explain": "preposition বলে noun-এর সাথে অন্য শব্দের সম্পর্ক, এখানে কোথায়: behind।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই অংশে কয়টি preposition আছে? The ball is under the bench. The bag is near the door, and the cap is on the bag.",
+            "answer": "3",
+            "hint": "যে শব্দগুলো বলে কোন জিনিস কোথায়, সেগুলো গোনো।",
+            "explain": "under, near আর on, মোট ৩টি preposition। and দুটি কথা জোড়ে, এটি conjunction।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "and কোনো জিনিস কোথায় আছে তা বলে না, দুটি কথা জোড়ে। এটি conjunction, preposition নয়।"
+              },
+              {
+                "value": "2",
+                "feedback": "আবার দেখো: under the bench, near the door আর on the bag, তিন জায়গায় preposition আছে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-র বাবা স্কুলের ফটকে দাঁড়িয়ে Keya-র জন্য অপেক্ষা করছেন। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Father is waiting at the gate.",
+                "correct": true,
+                "feedback": "ঠিক! ফটক একটি নির্দিষ্ট জায়গা, তাই at the gate।"
+              },
+              {
+                "text": "Father is waiting among the gate.",
+                "correct": false,
+                "feedback": "among বসে অনেকগুলো জিনিস বা মানুষের মাঝে। Keya-র বাবার সামনে একটিই ফটক।"
+              },
+              {
+                "text": "Father is waiting between the gate.",
+                "correct": false,
+                "feedback": "between-এর জন্য দুটি জিনিস লাগে। এখানে ফটক একটি।"
+              }
+            ],
+            "explain": "একটি নির্দিষ্ট জায়গা বা বিন্দু বোঝাতে at বসে: at the gate।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "একটি ঘুড়ি গাছের অনেক ওপরে উড়ছে, গাছ ছুঁয়ে নেই। Sabbir কোন বাক্যটি বলবে?",
+            "options": [
+              {
+                "text": "The kite is on the tree.",
+                "correct": false,
+                "feedback": "on মানে ছুঁয়ে আছে। Sabbir-এর দেখা ঘুড়িটি গাছ ছুঁয়ে নেই।"
+              },
+              {
+                "text": "The kite is under the tree.",
+                "correct": false,
+                "feedback": "under মানে নিচে। ঘুড়িটি তো গাছের ওপরে উড়ছে।"
+              },
+              {
+                "text": "The kite is above the tree.",
+                "correct": true,
+                "feedback": "ঠিক! ছুঁয়ে না থেকে ওপরে থাকলে above।"
+              }
+            ],
+            "explain": "ছুঁয়ে ওপরে থাকলে on, না ছুঁয়ে ওপরে থাকলে above।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "preposition (পদান্বয়ী অব্যয়) একটি noun বা pronoun-এর সাথে অন্য শব্দের সম্পর্ক দেখায়, প্রায়ই কোথায়।",
+          "in ভেতরে, on ছুঁয়ে ওপরে, above না ছুঁয়ে ওপরে, under আর below নিচে।",
+          "behind পেছনে, in front of সামনে, beside পাশে, near কাছে, at একটি নির্দিষ্ট জায়গায়।",
+          "between দুটির মাঝে, among দুইয়ের বেশির মাঝে।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "title": "Unit 15 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যের simple subject কোনটি? The bright lights of the town shine across the river at night.",
+            "options": [
+              {
+                "text": "town",
+                "correct": false,
+                "feedback": "town বলছে কোন শহরের বাতি। নদীর ওপারে আলো ছড়ায় কী? শহর নয়, বাতিগুলো।"
+              },
+              {
+                "text": "bright",
+                "correct": false,
+                "feedback": "bright শুধু বলছে বাতিগুলো কেমন। এটি মূল শব্দ নয়।"
+              },
+              {
+                "text": "lights",
+                "correct": true,
+                "feedback": "ঠিক! নদীর ওপারে আলো ছড়ায় কী? The bright lights of the town। মূল শব্দ lights, তাই verb-ও plural shine।"
+              },
+              {
+                "text": "river",
+                "correct": false,
+                "feedback": "river আছে predicate-এর ভেতরে, across-এর পরে। এটি subject নয়।"
+              }
+            ],
+            "explain": "complete subject-এর মূল শব্দটি simple subject। verb সেই মূল শব্দের সাথেই মেলে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola-র ছুটির দিনের কথা। ফাঁকা দুটি ঘরে কোনটি? On Fridays, Ms Dola ___ her garden and ___ letters to her parents.",
+            "options": [
+              {
+                "text": "water, write",
+                "correct": false,
+                "feedback": "দুটি verb-এরই subject Ms Dola, একজন। তাই দুটিতেই s লাগবে।"
+              },
+              {
+                "text": "waters, write",
+                "correct": false,
+                "feedback": "প্রথমটি ঠিক, কিন্তু দ্বিতীয় verb-এর subject-ও Ms Dola। তাই writes।"
+              },
+              {
+                "text": "waters, writes",
+                "correct": true,
+                "feedback": "ঠিক! একই subject Ms Dola দুটি কাজ করছেন, তাই দুটি verb-এই s: waters, writes।"
+              }
+            ],
+            "explain": "and দিয়ে একই subject-এর দুটি verb জোড়া লাগলে দুটিই subject-এর সাথে মেলে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Neither the twins nor their father ___ the bus number.",
+            "options": [
+              {
+                "text": "knows",
+                "correct": true,
+                "feedback": "ঠিক! neither ... nor-এ verb মেলে কাছের subject-এর সাথে। verb-এর ঠিক আগে their father, একজন, তাই knows।"
+              },
+              {
+                "text": "know",
+                "correct": false,
+                "feedback": "the twins দুজন ঠিকই, কিন্তু তারা verb থেকে দূরে। verb-এর কাছের subject their father, একজন।"
+              }
+            ],
+            "explain": "either ... or আর neither ... nor-এ verb কাছের subject-এর সাথে মেলে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Joy মামার বাড়ির গোয়ালঘরের কথা লিখছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "There is two cows in the shed.",
+                "correct": false,
+                "feedback": "There-এর পরে two cows, দুটি। একটি হলে is, কিন্তু এখানে অনেক।"
+              },
+              {
+                "text": "There are a cow in the shed.",
+                "correct": false,
+                "feedback": "There-এর পরে a cow, একটি। একটির জন্য is বসে।"
+              },
+              {
+                "text": "There are two cows in the shed.",
+                "correct": true,
+                "feedback": "ঠিক! There-এর পরে two cows, অনেক, তাই are।"
+              }
+            ],
+            "explain": "There-এর পরের noun দেখে is বা are বাছাই করো।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি verb ভুল, যা বদলাতে হবে? Every child in our class love sports. Shapla and Keya plays badminton. Mathematics is hard for Ratul, but he do his homework. You was a good captain, Arif.",
+            "answer": "4",
+            "hint": "প্রতিটি verb-এর subject খোঁজো: Every child, Shapla and Keya, Mathematics, he, You।",
+            "explain": "চারটি ভুল: love হবে loves (Every child singular), plays হবে play (দুজন), do হবে does (he), was হবে were (you)। Mathematics is ঠিক আছে।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি Mathematics is-কেও ভুল ধরেছ। mathematics singular, তাই is ঠিক।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি ভুল চোখ এড়িয়ে গেছে। মনে রাখো, Every child singular, আর you-এর সাথে were।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

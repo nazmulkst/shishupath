@@ -1,0 +1,131 @@
+{
+  "title": "Unit 9 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Rumi picked four sour lemons. এই বাক্যে sour কোন ধরনের adjective?",
+            "options": [
+              {
+                "text": "quantitative adjective",
+                "correct": false,
+                "feedback": "quantitative adjective বলে কতগুলো বা কতটা। Rumi-র বাক্যে সেই কাজ করছে four, sour নয়।"
+              },
+              {
+                "text": "qualitative adjective",
+                "correct": true,
+                "feedback": "ঠিক! sour বলছে Rumi-র লেবুগুলো কেমন, টক। what kind? প্রশ্নের উত্তর, তাই qualitative।"
+              },
+              {
+                "text": "demonstrative adjective",
+                "correct": false,
+                "feedback": "demonstrative adjective দেখায় কোনটি, যেমন this বা those। sour কোনো কিছু দেখায় না, স্বাদ বলে।"
+              }
+            ],
+            "explain": "স্বাদ, রং, আকার বোঝায় এমন adjective qualitative (গুণবাচক)। four সংখ্যা বলে, তাই সেটি quantitative।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে কয়টি adjective আছে? Those two boys have a big red kite.",
+            "answer": "4",
+            "hint": "তিন রকম adjective-ই খোঁজো: কোনটি, কতগুলো আর কেমন।",
+            "explain": "চারটি: Those (কোন ছেলেরা), two (কতজন), big আর red (ঘুড়িটি কেমন)।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "শুরুর Those বাদ পড়েছে। এর পরে noun boys আছে, তাই এটি একটি demonstrative adjective।"
+              },
+              {
+                "value": "2",
+                "feedback": "তুমি শুধু ঘুড়িটি কেমন, তা গুনেছ। Those আর two-ও boys সম্পর্কে বলছে, এরাও adjective।"
+              },
+              {
+                "value": "5",
+                "feedback": "তুমি সম্ভবত a-ও গুনেছ। a একটি article, আমরা একে adjective হিসেবে গুনছি না।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon নিজের শহরের বন্ধুদের নিয়ে লিখছে। কোন বাক্যে কোনো ভুল নেই?",
+            "options": [
+              {
+                "text": "Sumon has much friends in this town.",
+                "correct": false,
+                "feedback": "friends গোনা যায়, তাই much বসবে না। গোনা যায় এমন plural noun-এর আগে many।"
+              },
+              {
+                "text": "Sumon has many friend in these town.",
+                "correct": false,
+                "feedback": "many-র পরে plural noun লাগে: friends। আর town একটি, তাই these নয়, this।"
+              },
+              {
+                "text": "Sumon has manys friends in this town.",
+                "correct": false,
+                "feedback": "many একটি adjective, এর plural হয় না। manys বলে কোনো শব্দ নেই।"
+              },
+              {
+                "text": "Sumon has many friends in this town.",
+                "correct": true,
+                "feedback": "ঠিক! many friends (গোনা যায়), আর this town (একটি শহর, কাছে)।"
+              }
+            ],
+            "explain": "many-র পরে countable plural noun, this-এর পরে singular noun, আর adjective-এ কখনো s বসে না।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya লিখেছে: The flowers are lovely. adjective-টি noun-এর আগে এনে They are দিয়ে শুরু করলে কোন বাক্যটি ঠিক হবে?",
+            "options": [
+              {
+                "text": "They are lovelies flowers.",
+                "correct": false,
+                "feedback": "ফুল অনেক, কিন্তু adjective-এর plural হয় না। s শুধু flowers-এ বসবে।"
+              },
+              {
+                "text": "They are flowers lovely.",
+                "correct": false,
+                "feedback": "English-এ adjective সাধারণত noun-এর আগে বসে, পরে নয়।"
+              },
+              {
+                "text": "They are lovely flowers.",
+                "correct": true,
+                "feedback": "ঠিক! adjective lovely noun-এর আগে, আর s শুধু flowers-এ।"
+              },
+              {
+                "text": "They are a lovely flowers.",
+                "correct": false,
+                "feedback": "a মানে একটি। কিন্তু Priya-র ফুল অনেকগুলো, তাই a বসবে না।"
+              }
+            ],
+            "explain": "adjective বসে noun-এর আগে, আর adjective-এ s বসে না: lovely flowers।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola টেবিলে একটি কমলা রেখে বললেন: This is a sweet orange. এই বাক্যে This কী কাজ করছে?",
+            "options": [
+              {
+                "text": "adjective, কারণ এটি কমলাটি দেখাচ্ছে",
+                "correct": false,
+                "feedback": "Ms Dola-র বাক্যে This-এর ঠিক পরে কোনো noun নেই, পরে আছে is। তাই এটি adjective নয়।"
+              },
+              {
+                "text": "pronoun, কারণ This-এর ঠিক পরে কোনো noun নেই",
+                "correct": true,
+                "feedback": "ঠিক! Ms Dola-র বাক্যে This নিজেই noun-এর জায়গায় বসেছে, তাই এটি pronoun। This orange বললে তখন adjective হতো।"
+              },
+              {
+                "text": "quantitative adjective, কারণ এটি একটি জিনিস বোঝায়",
+                "correct": false,
+                "feedback": "quantitative adjective সংখ্যা বা পরিমাণ বলে, যেমন one বা some। This তা করে না, আর এর পরে noun-ও নেই।"
+              }
+            ],
+            "explain": "this, that, these, those-এর পরে noun থাকলে adjective, না থাকলে pronoun।"
+          }
+        ]
+      }
+    }
+  ]
+}

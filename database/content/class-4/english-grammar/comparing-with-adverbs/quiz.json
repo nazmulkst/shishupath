@@ -1,0 +1,117 @@
+{
+  "title": "Unit 12 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Rumi, Moni আর Bithi দৌড়েছে, Moni প্রথম হয়েছে। ফাঁকা ঘরে কোনটি বসবে? Of the three girls, Moni ran ___.",
+            "options": [
+              {
+                "text": "faster",
+                "correct": false,
+                "feedback": "faster দুজনের তুলনায় বসে। এখানে তিনজনের মধ্যে Moni সবচেয়ে এগিয়ে।"
+              },
+              {
+                "text": "the most fast",
+                "correct": false,
+                "feedback": "fast একটি ছোট adverb, এতে most বসে না। -est যোগ করো।"
+              },
+              {
+                "text": "the fastest",
+                "correct": true,
+                "feedback": "ঠিক! তিনজনের মধ্যে সবচেয়ে দ্রুত, তাই superlative the fastest।"
+              }
+            ],
+            "explain": "দুজনের বেশি হলে superlative degree: the fastest।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর হাতের লেখা পড়া যায় না। ফাঁকা ঘরে কোনটি বসবে? Sumon writes ___ than his brother.",
+            "options": [
+              {
+                "text": "worser",
+                "correct": false,
+                "feedback": "worser বলে কোনো শব্দ নেই। worse নিজেই comparative।"
+              },
+              {
+                "text": "badlier",
+                "correct": false,
+                "feedback": "badly নিয়ম মানে না। এর comparative হলো worse।"
+              },
+              {
+                "text": "worse",
+                "correct": true,
+                "feedback": "ঠিক! badly → worse → worst। Sumon-এর লেখা ভাইয়ের চেয়ে খারাপ।"
+              }
+            ],
+            "explain": "badly-র comparative হলো worse, superlative হলো worst।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan কাগজের তারা বানাচ্ছে। ফাঁকা ঘরে কোনটি বসবে? Hasan cut the paper ___ than Joy, so his star looks neat.",
+            "options": [
+              {
+                "text": "more carefully",
+                "correct": true,
+                "feedback": "ঠিক! carefully-র শেষে -ly আছে, তাই আগে more, আর সাথে than।"
+              },
+              {
+                "text": "carefuller",
+                "correct": false,
+                "feedback": "carefully একটি -ly adverb, তাই এতে -er যোগ হয় না।"
+              },
+              {
+                "text": "most carefully",
+                "correct": false,
+                "feedback": "most অনেকের মধ্যে সবচেয়ে বোঝায়। এখানে Hasan-এর শুধু Joy-এর সাথে তুলনা, আর than আছে।"
+              }
+            ],
+            "explain": "-ly adverb দিয়ে দুজনের তুলনা: more + adverb + than।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya-র রান্না নিয়ে কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Priya cooks good.",
+                "correct": false,
+                "feedback": "good একটি adjective। Priya কীভাবে রান্না করে, মানে verb cooks সম্পর্কে adverb লাগে।"
+              },
+              {
+                "text": "Priya is a well cook.",
+                "correct": false,
+                "feedback": "এখানে শব্দটি noun cook সম্পর্কে বলছে, তাই adjective good লাগে, well নয়।"
+              },
+              {
+                "text": "Priya cooks well.",
+                "correct": true,
+                "feedback": "ঠিক! cooks কীভাবে? well। কাজ সম্পর্কে adverb।"
+              }
+            ],
+            "explain": "noun-এর আগে good (a good cook), verb-এর পরে well (cooks well)।"
+          },
+          {
+            "kind": "number",
+            "prompt": "ঘুড়ি বানানোর এই লেখায় কয়টি adverb comparative বা superlative degree-তে আছে? Ratul came earlier than Dipu. Dipu worked harder than Ratul. Keya worked the hardest of all, and she made the best kite.",
+            "answer": "3",
+            "hint": "শুধু সেই শব্দগুলো গোনো যেগুলো কাজ সম্পর্কে বলে। যে শব্দ কোনো noun-এর ঠিক আগে বসে noun সম্পর্কে বলে, সেটি adjective।",
+            "explain": "adverb তিনটি: earlier, harder, the hardest। best এখানে noun kite সম্পর্কে বলছে, তাই এটি adjective।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত best-কেও গুনেছ। the best kite-এ best বলছে ঘুড়িটি কেমন, তাই এটি adjective।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। earlier আর harder ছাড়াও the hardest of all একটি superlative adverb।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

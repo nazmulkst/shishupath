@@ -1,0 +1,216 @@
+{
+  "title": "Two Parts of a Sentence",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি sentence (বাক্য)-এর দুটি অংশ, subject (উদ্দেশ্য) আর predicate (বিধেয়), আলাদা করতে পারব।",
+          "Who বা What দিয়ে প্রশ্ন করে subject খুঁজে বের করতে পারব।",
+          "অনেক শব্দের subject-এর মধ্যে মূল শব্দটি, মানে simple subject, চিনতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Saturday morning is busy in our village.\nGrandfather feeds the hens near the gate. The hens cluck happily.\nMy little brother wakes up late and rubs his eyes.\nLima and her mother carry water from the pond.\nA small boat moves slowly down the river. The old boatman sings a song.\nI sit on the front steps with my storybook.\nEveryone looks happy today."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "প্রতিটি sentence (বাক্য)-এর দুটি অংশ থাকে।\n১. subject (উদ্দেশ্য): বাক্যটি কার বা কীসের কথা বলছে। যেমন Grandfather feeds the hens. বাক্যটি Grandfather-এর কথা বলছে।\n২. predicate (বিধেয়): subject সম্পর্কে কী বলা হলো। predicate শুরু হয় verb (ক্রিয়া) দিয়ে: feeds the hens near the gate।\nsubject খোঁজার সহজ উপায়: আগে verb খোঁজো, তারপর প্রশ্ন করো Who বা What + verb? Who feeds the hens? উত্তর Grandfather, এটিই subject। What moves slowly? উত্তর A small boat।\nমানুষ হলে Who, জিনিস বা প্রাণী হলে What দিয়ে প্রশ্ন করো।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "এই বাক্যটিকে subject আর predicate-এ ভাগ করো: The old boatman sings a song.",
+        "steps": [
+          {
+            "text": "আগে verb খুঁজি। কাজটি হলো sings।"
+          },
+          {
+            "text": "এবার প্রশ্ন করি: Who sings? উত্তর The old boatman। এটিই subject।",
+            "math": "The old boatman"
+          },
+          {
+            "text": "verb থেকে বাকি অংশটুকু predicate, মানে boatman সম্পর্কে যা বলা হলো।",
+            "math": "sings a song"
+          }
+        ],
+        "answer": "Subject: The old boatman | Predicate: sings a song",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "subject কখনো একটি শব্দ (Grandfather, I, Everyone), কখনো কয়েকটি শব্দের দল (My little brother, The old boatman)।\nপুরো দলটিকে বলে complete subject। দলের মধ্যে যে মূল শব্দটির কথা আসলে বলা হচ্ছে, তাকে বলে simple subject।\nMy little brother → simple subject: brother (my আর little শুধু brother-কে বর্ণনা করছে)।\nA small boat → simple subject: boat।\nLima and her mother → এখানে দুজন একসাথে কাজ করছে, তাই Lima আর mother দুটিই subject-এর মূল শব্দ।\nমনে রাখো, আদেশ বা অনুরোধের বাক্যে subject You চোখে দেখা যায় না: Sit down, please. এর মানে (You) sit down, please. কাকে বসতে বলা হচ্ছে? যার সাথে কথা বলছি তাকে, মানে you-কে। তাই এখানে subject হলো লুকানো You।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল, My little brother wakes up late বাক্যের subject শুধু My।",
+        "why": "My একা কারো কথা বলে না, শুধু বোঝায় 'আমার'। প্রশ্ন করো: Who wakes up late? উত্তর পুরো দলটি, My little brother।",
+        "fix": "বলো: complete subject হলো My little brother, আর simple subject হলো brother। predicate হলো wakes up late।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যের subject কোনটি? The tall boy from Khulna won the swimming race.",
+            "options": [
+              {
+                "text": "won the swimming race",
+                "correct": false,
+                "feedback": "এটি predicate, কারণ এটি শুরু হয়েছে verb won দিয়ে। এটি বলছে ছেলেটি কী করল।"
+              },
+              {
+                "text": "The tall boy from Khulna",
+                "correct": true,
+                "feedback": "ঠিক! Who won the swimming race? উত্তর The tall boy from Khulna। পুরো দলটিই subject।"
+              },
+              {
+                "text": "Khulna",
+                "correct": false,
+                "feedback": "Khulna একটি জায়গার নাম, এটি subject-এর ভেতরের একটি অংশ। প্রতিযোগিতায় জিতল ছেলেটি, Khulna নয়।"
+              }
+            ],
+            "explain": "verb খুঁজে Who + verb প্রশ্ন করলে যে উত্তর আসে, সেটিই subject।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যের predicate কোনটি? Ms Dola writes the date on the board.",
+            "options": [
+              {
+                "text": "Ms Dola",
+                "correct": false,
+                "feedback": "Ms Dola হলো subject, বাক্যটি তাঁর কথা বলছে। predicate হলো তাঁর সম্পর্কে যা বলা হলো।"
+              },
+              {
+                "text": "the board",
+                "correct": false,
+                "feedback": "the board বাক্যের শেষের একটি অংশ মাত্র। predicate শুরু হয় verb দিয়ে।"
+              },
+              {
+                "text": "writes the date on the board",
+                "correct": true,
+                "feedback": "ঠিক! verb writes থেকে শেষ পর্যন্ত পুরোটা Ms Dola সম্পর্কে বলা কথা, তাই এটি predicate।"
+              }
+            ],
+            "explain": "predicate বলে subject সম্পর্কে কী বলা হলো, আর এটি সাধারণত verb দিয়ে শুরু হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যের simple subject (মূল শব্দ) কোনটি? The red kite in the sky belongs to Ratul.",
+            "options": [
+              {
+                "text": "red",
+                "correct": false,
+                "feedback": "red শুধু বলছে ঘুড়িটি কেমন। মূল শব্দটি সেই জিনিস, যা Ratul-এর।"
+              },
+              {
+                "text": "sky",
+                "correct": false,
+                "feedback": "sky বলছে ঘুড়িটি কোথায় আছে। What belongs to Ratul? আকাশ নয়।"
+              },
+              {
+                "text": "kite",
+                "correct": true,
+                "feedback": "ঠিক! What belongs to Ratul? The red kite in the sky। এই দলের মূল শব্দ kite।"
+              },
+              {
+                "text": "Ratul",
+                "correct": false,
+                "feedback": "Ratul আছে predicate-এর ভেতরে, belongs to-এর পরে। subject হলো যে জিনিসটি Ratul-এর।"
+              }
+            ],
+            "explain": "complete subject-এর বাকি শব্দগুলো মূল শব্দকে বর্ণনা করে। মূল শব্দটিই simple subject।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যের complete subject-এ কয়টি শব্দ আছে? My two cousins from Sylhet are coming tomorrow.",
+            "answer": "5",
+            "hint": "প্রশ্ন করো: Who are coming tomorrow? verb are-এর আগ পর্যন্ত সব শব্দ গোনো।",
+            "explain": "complete subject হলো My two cousins from Sylhet, এতে পাঁচটি শব্দ: My, two, cousins, from, Sylhet।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "তুমি শুধু My two cousins গুনেছ। from Sylhet-ও বলছে কোন cousins, তাই এটিও subject-এর অংশ।"
+              },
+              {
+                "value": "1",
+                "feedback": "১ হলো simple subject cousins। কিন্তু প্রশ্নে complete subject-এর সব শব্দ গুনতে বলা হয়েছে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "নিচের কোন বাক্যের subject একটি শব্দ নয়, কয়েকটি শব্দের দল?",
+            "options": [
+              {
+                "text": "Babu laughed loudly.",
+                "correct": false,
+                "feedback": "Who laughed? শুধু Babu, একটি শব্দ।"
+              },
+              {
+                "text": "The new library opened today.",
+                "correct": true,
+                "feedback": "ঠিক! What opened today? The new library, তিনটি শব্দের দল। মূল শব্দ library।"
+              },
+              {
+                "text": "Rain fell all night.",
+                "correct": false,
+                "feedback": "What fell all night? শুধু Rain, একটি শব্দ।"
+              }
+            ],
+            "explain": "subject একটি শব্দও হতে পারে, কয়েকটি শব্দের দলও হতে পারে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim ক্লাসে বললেন: Open your books, please. এই বাক্যের subject কী?",
+            "options": [
+              {
+                "text": "Open",
+                "correct": false,
+                "feedback": "Open হলো verb, কাজটির নাম। কাজটি কে করবে, সেটি subject।"
+              },
+              {
+                "text": "your books",
+                "correct": false,
+                "feedback": "your books খোলা হবে, এগুলো নিজে কিছু করছে না। কাজটি করবে ছাত্রছাত্রীরা।"
+              },
+              {
+                "text": "You (চোখে দেখা যায় না)",
+                "correct": true,
+                "feedback": "ঠিক! আদেশ বা অনুরোধে subject You লুকিয়ে থাকে: (You) open your books, please."
+              }
+            ],
+            "explain": "আদেশ বা অনুরোধের বাক্যে subject হলো লুকানো You।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "প্রতিটি বাক্যের দুটি অংশ: subject (কার কথা) আর predicate (তার সম্পর্কে কী বলা হলো)।",
+          "subject খুঁজতে আগে verb খোঁজো, তারপর প্রশ্ন করো Who বা What + verb?",
+          "predicate সাধারণত verb দিয়ে শুরু হয়: The hens | cluck happily.",
+          "কয়েক শব্দের subject-এ মূল শব্দটি simple subject: My little brother → brother।",
+          "আদেশের বাক্যে subject You লুকিয়ে থাকে: (You) sit down."
+        ]
+      }
+    }
+  ]
+}

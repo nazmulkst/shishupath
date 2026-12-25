@@ -1,0 +1,117 @@
+{
+  "title": "Unit 11 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর বাক্যে neatly শব্দটি কোন verb সম্পর্কে বলছে? Sumon wrote the letter neatly and posted it.",
+            "options": [
+              {
+                "text": "posted",
+                "correct": false,
+                "feedback": "neatly বসেছে the letter-এর পরে, posted-এর আগে। এটি posted কাজ সম্পর্কে বলছে না।"
+              },
+              {
+                "text": "wrote",
+                "correct": true,
+                "feedback": "ঠিক! Sumon wrote the letter how? neatly। adverb-টি object-এর পরে বসে wrote সম্পর্কে বলছে।"
+              },
+              {
+                "text": "letter",
+                "correct": false,
+                "feedback": "letter একটি noun, verb নয়। Sumon কোন কাজটি পরিষ্কার করে করল, তা দেখো।"
+              }
+            ],
+            "explain": "adverb of manner সাধারণত verb-এর পরে বা object-এর পরে বসে, আর সেই verb সম্পর্কে বলে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal-এর কোন বাক্যে late শব্দটি adverb, মানে কাজটি সম্পর্কে বলছে?",
+            "options": [
+              {
+                "text": "Jamal took the late bus.",
+                "correct": false,
+                "feedback": "এখানে late বলছে বাসটি কেমন, মানে noun bus সম্পর্কে। তাই এটি adjective।"
+              },
+              {
+                "text": "Jamal was late for school.",
+                "correct": false,
+                "feedback": "এখানে late এসেছে was-এর পরে, আর বলছে Jamal কেমন ছিল। তাই এটি adjective।"
+              },
+              {
+                "text": "Jamal came home late.",
+                "correct": true,
+                "feedback": "ঠিক! came when? late। এখানে late কাজ came সম্পর্কে বলছে, তাই এটি adverb।"
+              }
+            ],
+            "explain": "একই শব্দ কখনো adjective, কখনো adverb। noun সম্পর্কে বললে adjective, verb সম্পর্কে বললে adverb।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Nila-র সকালের এই লেখায় মোট কয়টি adverb আছে? Nila came to school early. She ate quickly and ran outside. Her friends were already there.",
+            "answer": "5",
+            "hint": "manner, place আর time, তিন রকম adverb-ই খোঁজো: How? Where? When?",
+            "explain": "adverb পাঁচটি: early (time), quickly (manner), outside (place), already (time), there (place)।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "একটি বাদ পড়েছে। শেষ বাক্যে already আর there, দুটিই adverb।"
+              },
+              {
+                "value": "3",
+                "feedback": "দুটি বাদ পড়েছে। How?, Where?, When? তিনটি প্রশ্নই করো: early, already (কখন), quickly (কীভাবে), outside, there (কোথায়)।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni English-এ কেমন কথা বলে? কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Moni well speaks English.",
+                "correct": false,
+                "feedback": "well verb speaks-এর আগে বসেছে। adverb of manner verb-এর আগে এভাবে বসে না।"
+              },
+              {
+                "text": "Moni speaks well English.",
+                "correct": false,
+                "feedback": "well verb আর object-এর মাঝে বসেছে। object English-এর পরে বসাও।"
+              },
+              {
+                "text": "Moni speaks English well.",
+                "correct": true,
+                "feedback": "ঠিক! verb speaks, object English, তারপর adverb well।"
+              }
+            ],
+            "explain": "verb-এর পরে object থাকলে adverb of manner বসে object-এর পরে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola-কে নিয়ে কোন বাক্যে -ly শব্দটি adverb নয়, adjective?",
+            "options": [
+              {
+                "text": "Ms Dola smiled warmly.",
+                "correct": false,
+                "feedback": "warmly বলছে Ms Dola কীভাবে হাসলেন। এটি verb smiled সম্পর্কে, তাই adverb।"
+              },
+              {
+                "text": "Ms Dola spoke softly.",
+                "correct": false,
+                "feedback": "softly বলছে Ms Dola কীভাবে কথা বললেন। তাই এটি adverb।"
+              },
+              {
+                "text": "Ms Dola is a friendly teacher.",
+                "correct": true,
+                "feedback": "ঠিক! friendly বলছে teacher কেমন, মানে একটি noun সম্পর্কে। তাই এটি adjective।"
+              }
+            ],
+            "explain": "friendly, lovely-র শেষে -ly থাকলেও এরা adjective, কারণ এরা noun সম্পর্কে বলে।"
+          }
+        ]
+      }
+    }
+  ]
+}

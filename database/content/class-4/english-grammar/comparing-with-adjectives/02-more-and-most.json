@@ -1,0 +1,218 @@
+{
+  "title": "More Beautiful, Most Beautiful",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "লম্বা adjective-এর তুলনায় more আর most বসাতে পারব।",
+          "কখনো more আর -er, বা most আর -est একসাথে বসাব না।",
+          "কম বোঝাতে less আর least ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Our school has an art show today. Priya's painting of the river is beautiful. Hasan's painting of a boat is more colourful than Priya's. But everyone says Toma's painting is the most beautiful in the hall.\nDipu is careful with his paints, but Keya is more careful. She is the most careful painter in Class Four.\nSumon thinks maths is less interesting than art.\nMs Dola smiles. \"Enjoying art is more important than winning a prize,\" she says."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আগের পাঠে ছোট adjective-এ -er আর -est যোগ করেছি। কিন্তু লম্বা adjective-এ -er বা -est বসালে শব্দটি বলতে কঠিন আর শুনতে অদ্ভুত লাগে। তাই লম্বা adjective-এর আগে বসাই more আর most। লম্বা adjective মানে তিন বা বেশি ভাগের শব্দ (beau-ti-ful), আর -ful বা -ous-এ শেষ হওয়া দুই ভাগের শব্দও (care-ful, fa-mous)।\ncomparative: more + adjective + than: Hasan's painting is more colourful than Priya's.\nsuperlative: the most + adjective: Toma's painting is the most beautiful in the hall.\nএমন কয়েকটি adjective:\nbeautiful, more beautiful, the most beautiful\ncareful, more careful, the most careful\ninteresting, more interesting, the most interesting\nimportant, more important, the most important\ndangerous, more dangerous, the most dangerous\ncolourful, famous, useful-ও এভাবে চলে।\nমনে রাখো: happy, easy, busy-র মতো y-তে শেষ হওয়া দুই ভাগের শব্দ সাধারণত -er আর -est নেয়: happier, the easiest।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বন্ধনীর শব্দ দিয়ে বাক্যটি পূর্ণ করো: This story is ___ than that one. (interesting)",
+        "steps": [
+          {
+            "text": "দুটি গল্পের তুলনা, আর than আছে। তাই comparative লাগবে।"
+          },
+          {
+            "text": "interesting লম্বা শব্দ: in-ter-est-ing। তাই -er নয়, আগে more বসাই।",
+            "math": "more interesting"
+          },
+          {
+            "text": "বাক্যে বসাই।",
+            "math": "This story is more interesting than that one."
+          }
+        ],
+        "answer": "This story is more interesting than that one.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বন্ধনীর শব্দ দিয়ে বাক্যটি পূর্ণ করো: For a plant, water is the ___ thing of all. (important)",
+        "steps": [
+          {
+            "text": "সব কিছুর মধ্যে সবচেয়ে, তাই superlative।"
+          },
+          {
+            "text": "important লম্বা শব্দ, তাই আগে most বসাই। the আগেই আছে।",
+            "math": "the most important"
+          },
+          {
+            "text": "বাক্যে বসাই।",
+            "math": "For a plant, water is the most important thing of all."
+          }
+        ],
+        "answer": "For a plant, water is the most important thing of all.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "একটি বড় নিয়ম: more আর -er কখনো একসাথে নয়, most আর -est-ও কখনো একসাথে নয়। একটিই যথেষ্ট।\nভুল: more taller, most biggest\nঠিক: taller, the biggest\nকম বোঝাতে more-এর উল্টো less, আর most-এর উল্টো least: Maths is less interesting than art for Sumon. This is the least useful box.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Ratul is more taller than Anik.",
+        "why": "taller-এর -er নিজেই তুলনা বোঝায়। তার আগে আবার more বসালে তুলনা দুবার হয়ে যায়।",
+        "fix": "একটিই রাখো: Ratul is taller than Anik.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "বাঘ আর বিড়ালের তুলনা। ফাঁকা ঘরে কোনটি বসবে? A tiger is ___ than a cat. (dangerous)",
+            "options": [
+              {
+                "text": "dangerouser",
+                "correct": false,
+                "feedback": "dangerous লম্বা শব্দ: dan-ger-ous। এমন শব্দে -er বসে না।"
+              },
+              {
+                "text": "most dangerous",
+                "correct": false,
+                "feedback": "most বসে অনেকের মধ্যে সবচেয়ে বোঝাতে। এখানে শুধু বাঘ আর বিড়াল, দুটির তুলনা, আর than আছে।"
+              },
+              {
+                "text": "more dangerous",
+                "correct": true,
+                "feedback": "ঠিক! দুটির তুলনা আর লম্বা শব্দ, তাই more dangerous than।"
+              }
+            ],
+            "explain": "লম্বা adjective-এ দুটির তুলনায় more + adjective + than।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "দলের মধ্যে Nila সবচেয়ে মনোযোগী। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Nila is the most careful girl in the team.",
+                "correct": true,
+                "feedback": "ঠিক! দলের সবার মধ্যে সবচেয়ে, আর careful লম্বা শব্দ, তাই the most careful।"
+              },
+              {
+                "text": "Nila is the carefulest girl in the team.",
+                "correct": false,
+                "feedback": "careful লম্বা শব্দ, এতে -est বসে না। Nila-র জন্য most বসাতে হবে।"
+              },
+              {
+                "text": "Nila is the more careful girl in the team.",
+                "correct": false,
+                "feedback": "more দুটির তুলনায় বসে। দলে অনেকে আছে, আর Nila সবার মধ্যে সবচেয়ে মনোযোগী।"
+              }
+            ],
+            "explain": "দুইয়ের বেশির মধ্যে সবচেয়ে বোঝাতে লম্বা adjective-এর আগে the most।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif-এর ঘুড়ি নিয়ে তিনটি বাক্য। কোন বাক্যে ভুল আছে?",
+            "options": [
+              {
+                "text": "Arif's kite is bigger than mine.",
+                "correct": false,
+                "feedback": "এই বাক্যটি ঠিক। big ছোট শব্দ, তাই g দুবার লিখে -er।"
+              },
+              {
+                "text": "Arif's kite is more colourful than mine.",
+                "correct": false,
+                "feedback": "এই বাক্যটি ঠিক। colourful লম্বা শব্দ, তাই more।"
+              },
+              {
+                "text": "Arif's kite is the most biggest one.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! এখানে most আর -est একসাথে বসেছে। ঠিক হবে: Arif's kite is the biggest one."
+              }
+            ],
+            "explain": "most আর -est কখনো একসাথে নয়, more আর -er-ও নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal-এর কাছে অঙ্কের চেয়ে গল্প কম কঠিন মনে হয়। কোন বাক্যটি এই কথা ঠিকভাবে বলে?",
+            "options": [
+              {
+                "text": "For Jamal, stories are more difficult than maths.",
+                "correct": false,
+                "feedback": "more মানে বেশি। কিন্তু Jamal-এর কাছে গল্প কম কঠিন।"
+              },
+              {
+                "text": "For Jamal, stories are least difficult than maths.",
+                "correct": false,
+                "feedback": "least বসে অনেকের মধ্যে সবচেয়ে কম বোঝাতে, আগে the লাগে। দুটির তুলনায় than-এর আগে less।"
+              },
+              {
+                "text": "For Jamal, stories are less difficult than maths.",
+                "correct": true,
+                "feedback": "ঠিক! দুটির তুলনায় কম বোঝাতে less + adjective + than।"
+              }
+            ],
+            "explain": "কম বোঝাতে less (দুটির তুলনা) আর the least (সবার মধ্যে সবচেয়ে কম)।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র তালিকার চারটি adjective-এর মধ্যে কোনটির comparative বানাতে আগে more বসবে?",
+            "options": [
+              {
+                "text": "small",
+                "correct": false,
+                "feedback": "small ছোট শব্দ, এতে -er বসে: smaller।"
+              },
+              {
+                "text": "cold",
+                "correct": false,
+                "feedback": "cold ছোট শব্দ, এতে -er বসে: colder।"
+              },
+              {
+                "text": "famous",
+                "correct": true,
+                "feedback": "ঠিক! famous লম্বা শব্দ: fa-mous। তাই more famous।"
+              },
+              {
+                "text": "quick",
+                "correct": false,
+                "feedback": "quick ছোট শব্দ, এতে -er বসে: quicker।"
+              }
+            ],
+            "explain": "ছোট adjective-এ -er, লম্বা adjective-এর আগে more।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "লম্বা adjective-এর আগে more (দুটির তুলনা) আর the most (সবচেয়ে): more beautiful, the most careful।",
+          "more আর -er, বা most আর -est কখনো একসাথে নয়: more taller ভুল, taller ঠিক।",
+          "কম বোঝাতে less আর the least: less interesting, the least useful।"
+        ]
+      }
+    }
+  ]
+}

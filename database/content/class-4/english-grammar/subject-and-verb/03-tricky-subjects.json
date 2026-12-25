@@ -1,0 +1,219 @@
+{
+  "title": "Tricky Subjects",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "and দিয়ে জোড়া দুটি subject-এর পরে plural verb বসাতে পারব।",
+          "each, every, everyone, nobody, news, mathematics-এর পরে singular verb বসাতে পারব।",
+          "There is আর There are, আর লম্বা subject-এর মূল শব্দ দেখে ঠিক verb বেছে নিতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It is Sports Day at our school. There is a big crowd near the field. There are paper flags on every tree.\nRumi and Joy are in the first race. Each runner has a big number.\nMs Dola, with her helpers, is giving water to the children. The box of medals is on Mr Karim's table.\nEveryone is cheering. Neither Rumi nor Joy is tired.\nAt last, the news is good: Rumi wins the race, and Joy comes second!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু subject দেখে verb বাছাই করা একটু কঠিন। এগুলো মনে রাখো:\n১. and দিয়ে জোড়া দুটি subject = অনেকজন, তাই plural verb: Rumi and Joy are in the race.\n২. with বা along with দিয়ে কাউকে যোগ করলে verb মেলে প্রথম subject-এর সাথে: Ms Dola, with her helpers, is giving water. (মূল subject Ms Dola, একজন।)\n৩. each, every, everyone, everybody, nobody, somebody → singular verb: Everyone is cheering. Each runner has a number.\n৪. কিছু শব্দের শেষে s থাকলেও এরা singular: news, mathematics। The news is good. Mathematics is my favourite subject.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক verb বেছে নাও: The box of mangoes (is / are) heavy.",
+        "steps": [
+          {
+            "text": "subject লম্বা: The box of mangoes। এর মূল শব্দ কোনটি? What is heavy? বাক্সটি।"
+          },
+          {
+            "text": "of mangoes শুধু বলছে বাক্সে কী আছে। মূল শব্দ box, একটি জিনিস, মানে it।"
+          },
+          {
+            "text": "it-এর সাথে is বসে। mangoes দেখে are বসিয়ো না।",
+            "math": "The box of mangoes is heavy."
+          }
+        ],
+        "answer": "The box of mangoes is heavy.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "৫. There is / There are: There-এর পরের noun দেখো। একটি হলে is, অনেক হলে are।\nThere is a big crowd. There are paper flags on every tree.\nঅতীতে একইভাবে There was আর There were।\n৬. either ... or আর neither ... nor: verb মেলে কাছের subject-এর সাথে, মানে verb-এর ঠিক আগের subject-এর সাথে।\nNeither Rumi nor Joy is tired. (Joy একজন, তাই is)\nEither my brother or my sisters are coming. (sisters অনেকজন, তাই are)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে is বা are বসাও: There ___ three ducks in the pond. There ___ a little boat too.",
+        "steps": [
+          {
+            "text": "প্রথম বাক্যে There-এর পরে three ducks, অনেকগুলো। তাই are।",
+            "math": "There are three ducks in the pond."
+          },
+          {
+            "text": "দ্বিতীয় বাক্যে There-এর পরে a little boat, একটি। তাই is।",
+            "math": "There is a little boat too."
+          }
+        ],
+        "answer": "There are three ducks in the pond. There is a little boat too.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Everybody in our class have a new book.",
+        "why": "subject-এর মূল শব্দ Everybody। দেখতে অনেক মানুষের মতো লাগলেও everybody, everyone, each singular verb নেয়। in our class শুধু বলছে কারা।",
+        "fix": "লেখো: Everybody in our class has a new book.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Babu and his cousin ___ kites on the roof every Friday.",
+            "options": [
+              {
+                "text": "flies",
+                "correct": false,
+                "feedback": "flies বসে একজনের পরে। কিন্তু Babu and his cousin, and দিয়ে জোড়া দুজন।"
+              },
+              {
+                "text": "fly",
+                "correct": true,
+                "feedback": "ঠিক! and দিয়ে জোড়া দুজন, মানে they। তাই base form fly।"
+              }
+            ],
+            "explain": "and দিয়ে জোড়া দুটি subject plural verb নেয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? The basket of eggs ___ on the kitchen shelf.",
+            "options": [
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "eggs দেখে are মনে হতে পারে। কিন্তু মূল শব্দ basket, একটি ঝুড়ি।"
+              },
+              {
+                "text": "is",
+                "correct": true,
+                "feedback": "ঠিক! What is on the shelf? The basket। একটি ঝুড়ি, তাই is।"
+              },
+              {
+                "text": "be",
+                "correct": false,
+                "feedback": "be এভাবে বাক্যে একা বসে না। একটি জিনিসের জন্য is লাগবে।"
+              }
+            ],
+            "explain": "লম্বা subject-এ মূল শব্দ খুঁজে verb মেলাও; of-এর পরের শব্দ দেখে নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu অঙ্ক খুব ভালোবাসে। ফাঁকা ঘরে কোনটি? Mathematics ___ Dipu's favourite subject.",
+            "options": [
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "Mathematics-এর শেষে s থাকলেও এটি একটি বিষয়ের নাম, singular।"
+              },
+              {
+                "text": "is",
+                "correct": true,
+                "feedback": "ঠিক! Mathematics একটি বিষয়, singular, তাই is।"
+              }
+            ],
+            "explain": "news আর mathematics দেখতে plural হলেও singular verb নেয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? There ___ five white ducks in Moni's pond.",
+            "options": [
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "There-এর পরে five white ducks, অনেকগুলো। is বসে একটির জন্য।"
+              },
+              {
+                "text": "are",
+                "correct": true,
+                "feedback": "ঠিক! There-এর পরে five ducks, অনেকগুলো, তাই are।"
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "am শুধু I-এর সাথে বসে।"
+              }
+            ],
+            "explain": "There-এর পরের noun একটি হলে is, অনেক হলে are।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? The headmaster, along with the teachers, ___ the new library today.",
+            "options": [
+              {
+                "text": "are visiting",
+                "correct": false,
+                "feedback": "teachers অনেকজন ঠিকই, কিন্তু along with-এর পরের অংশ মূল subject নয়। মূল subject The headmaster।"
+              },
+              {
+                "text": "is visiting",
+                "correct": true,
+                "feedback": "ঠিক! along with দিয়ে যোগ হলে verb মেলে প্রথম subject-এর সাথে। headmaster একজন, তাই is।"
+              },
+              {
+                "text": "visiting",
+                "correct": false,
+                "feedback": "visiting-এর আগে is বা are লাগে। একা বসলে বাক্য অসম্পূর্ণ।"
+              }
+            ],
+            "explain": "with বা along with থাকলে verb মেলে প্রথম subject-এর সাথে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "নিচের চারটি বাক্যের কয়টি ঠিক? ক) Each girl has a red ribbon. খ) Nobody are absent today. গ) The news make us happy. ঘ) Toma and Lima are cousins.",
+            "answer": "2",
+            "hint": "each, nobody আর news singular verb নেয়। and দিয়ে জোড়া দুজন plural verb নেয়।",
+            "explain": "ঠিক দুটি: ক) Each girl has আর ঘ) Toma and Lima are। খ) হবে Nobody is absent, আর গ) হবে The news makes us happy।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "গ) ঠিক মনে করেছ? news singular, তাই The news makes us happy হবে, make নয়।"
+              },
+              {
+                "value": "1",
+                "feedback": "ক) বা ঘ)-এর কোনো একটি বাদ পড়েছে। Each girl has ঠিক, আর Toma and Lima are-ও ঠিক।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "and দিয়ে জোড়া দুটি subject → plural verb: Rumi and Joy are।",
+          "with বা along with → প্রথম subject-এর সাথে মেলাও: Ms Dola, with her helpers, is।",
+          "each, every, everyone, everybody, nobody, news, mathematics → singular verb।",
+          "There is + একটি, There are + অনেক।",
+          "লম্বা subject-এ মূল শব্দ খোঁজো: The box of mangoes is heavy।",
+          "either ... or, neither ... nor → কাছের subject-এর সাথে মেলাও।"
+        ]
+      }
+    }
+  ]
+}

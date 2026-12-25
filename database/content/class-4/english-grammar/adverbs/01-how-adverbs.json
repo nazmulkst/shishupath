@@ -1,0 +1,238 @@
+{
+  "title": "How Did They Do It?",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "adverb কী কাজ করে, তা বলতে পারব।",
+          "কাজটি কীভাবে হলো, তা বলে এমন adverb of manner খুঁজে বের করতে পারব।",
+          "adjective-এর শেষে -ly যোগ করে adverb বানাতে পারব, আর বাক্যে ঠিক জায়গায় বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It was sports day at Rupnagar School. Anik ran fast and won the first race.\nIn the spoon race, Lima walked slowly. She held her spoon carefully, and her egg did not fall!\nDipu tried hard in the sack race, but he fell gently onto the soft grass. He laughed happily and stood up again.\nMs Dola clapped loudly. \"You all played well,\" she said kindly."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "verb কাজের নাম বলে, যেমন ran, walked, clapped। কাজটি কীভাবে হলো, তা যে শব্দ বলে, তাকে বলে adverb (ক্রিয়া-বিশেষণ)। adverb verb সম্পর্কে আরও কিছু জানায়।\nAnik ran কীভাবে? fast। Lima walked কীভাবে? slowly। Ms Dola clapped কীভাবে? loudly।\nযে adverb বলে কাজটি কীভাবে হলো, তাকে বলে adverb of manner। খোঁজার সহজ উপায়: verb-এর পরে প্রশ্ন করো How? বা কীভাবে?\nঅনেক adverb তৈরি হয় adjective-এর শেষে -ly যোগ করে:\nslow → slowly\ncareful → carefully\nloud → loudly\nkind → kindly\nশেষে y থাকলে y বদলে i, তারপর -ly: happy → happily, easy → easily\nশেষে le থাকলে e বাদ দিয়ে y: gentle → gently, simple → simply",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Lima-র বাক্য থেকে adverb আর যে verb সম্পর্কে সেটি বলছে, তা খুঁজে বের করো: Lima walked slowly.",
+        "steps": [
+          {
+            "text": "প্রথমে কাজের শব্দটি খুঁজি। Lima কী করল? সে হাঁটল। তাই verb হলো walked।",
+            "math": "Lima walked"
+          },
+          {
+            "text": "এবার verb-এর পরে প্রশ্ন করি: Lima walked how? কীভাবে হাঁটল? ধীরে ধীরে। উত্তর slowly।",
+            "math": "walked how? slowly"
+          },
+          {
+            "text": "slowly শব্দটি walked কাজটি সম্পর্কে বলছে, তাই এটি adverb of manner।"
+          }
+        ],
+        "answer": "verb: walked, adverb: slowly",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "happy থেকে adverb বানিয়ে ফাঁকা ঘর পূরণ করো: The baby smiled ___.",
+        "steps": [
+          {
+            "text": "happy একটি adjective। এর শেষে y আছে।",
+            "math": "happy"
+          },
+          {
+            "text": "y বদলে i করি, তারপর -ly যোগ করি।",
+            "math": "happi + ly = happily"
+          },
+          {
+            "text": "adverb-টি verb smiled-এর পরে বসাই।",
+            "math": "The baby smiled happily."
+          }
+        ],
+        "answer": "The baby smiled happily.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "সব adverb-এর শেষে -ly থাকে না। কিছু adverb দেখতে adjective-এর মতোই: fast, hard, late। যেমন: Anik ran fast. Dipu tried hard. আর good-এর adverb হলো well: You all played well. fastly লেখা ভুল, fast নিজেই adverb।\nআবার -ly থাকলেই adverb নয়। friendly, lovely আসলে adjective: a friendly dog, a lovely song।\nadverb সাধারণত verb-এর পরে বসে। verb-এর পরে object থাকলে adverb বসে object-এর পরে: She held her spoon carefully. (She held carefully her spoon নয়।)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Shapla sings sweet.",
+        "why": "sweet একটি adjective, এটি কোনো noun সম্পর্কে বলে, যেমন sweet mangoes। কিন্তু এখানে আমরা বলছি Shapla কীভাবে গান গায়, মানে sings কাজটি সম্পর্কে। কাজ সম্পর্কে বলতে adverb লাগে।",
+        "fix": "sweet-এর শেষে -ly যোগ করে লেখো: Shapla sings sweetly.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Hasan-এর বাক্যে কোন শব্দটি adverb? Hasan opened the box quickly.",
+            "options": [
+              {
+                "text": "Hasan",
+                "correct": false,
+                "feedback": "Hasan একজন মানুষের নাম, তাই এটি noun। কাজটি কীভাবে হলো, তা এটি বলে না।"
+              },
+              {
+                "text": "opened",
+                "correct": false,
+                "feedback": "opened হলো কাজ, মানে verb। Hasan কীভাবে খুলল, সেটি খোঁজো।"
+              },
+              {
+                "text": "box",
+                "correct": false,
+                "feedback": "box একটি জিনিসের নাম, মানে noun।"
+              },
+              {
+                "text": "quickly",
+                "correct": true,
+                "feedback": "ঠিক! Hasan opened how? quickly। এটি কাজটি সম্পর্কে বলছে, তাই adverb।"
+              }
+            ],
+            "explain": "verb-এর পরে How? প্রশ্ন করলে যে উত্তর পাই, সেটিই adverb of manner।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "easy থেকে adverb বানিয়ে ফাঁকা ঘর পূরণ করো: Toma solved the sum ___.",
+            "options": [
+              {
+                "text": "easyly",
+                "correct": false,
+                "feedback": "শেষে y থাকলে সরাসরি -ly বসে না। আগে y বদলে i করতে হয়।"
+              },
+              {
+                "text": "easily",
+                "correct": true,
+                "feedback": "ঠিক! easy-র y বদলে i, তারপর -ly: easily।"
+              },
+              {
+                "text": "easy",
+                "correct": false,
+                "feedback": "easy একটি adjective। Toma কীভাবে অঙ্ক করল, তা বলতে adverb লাগে।"
+              }
+            ],
+            "explain": "শেষে y থাকলে y বদলে i করে -ly যোগ করি: easy → easily, happy → happily।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই দলে কোন শব্দটি adverb নয়? slowly, loudly, friendly, gently",
+            "options": [
+              {
+                "text": "slowly",
+                "correct": false,
+                "feedback": "slowly একটি adverb: He walked slowly. এটি কাজটি কীভাবে হলো তা বলে।"
+              },
+              {
+                "text": "loudly",
+                "correct": false,
+                "feedback": "loudly একটি adverb: She clapped loudly."
+              },
+              {
+                "text": "gently",
+                "correct": false,
+                "feedback": "gently একটি adverb: Hold the bird gently."
+              },
+              {
+                "text": "friendly",
+                "correct": true,
+                "feedback": "ঠিক! friendly-র শেষে -ly থাকলেও এটি adjective। এটি noun সম্পর্কে বলে: a friendly dog।"
+              }
+            ],
+            "explain": "সব -ly শব্দ adverb নয়। friendly আর lovely হলো adjective।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu-র দুপুরের খাবার নিয়ে কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Babu ate quickly his rice.",
+                "correct": false,
+                "feedback": "adverb object-এর আগে বসেছে। Babu কী খেল (his rice) আগে বলো, তারপর কীভাবে খেল।"
+              },
+              {
+                "text": "Babu quick ate his rice.",
+                "correct": false,
+                "feedback": "quick একটি adjective, আর এটি ভুল জায়গায় বসেছে। কাজের জন্য adverb quickly লাগে।"
+              },
+              {
+                "text": "Babu ate his rice quickly.",
+                "correct": true,
+                "feedback": "ঠিক! verb ate, তারপর object his rice, তারপর adverb quickly।"
+              }
+            ],
+            "explain": "verb-এর পরে object থাকলে adverb of manner সাধারণত object-এর পরে বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ট্রেনের কথা বলছি। ফাঁকা ঘরে কোনটি বসবে? The train to Khulna goes very ___.",
+            "options": [
+              {
+                "text": "fast",
+                "correct": true,
+                "feedback": "ঠিক! fast নিজেই adverb। এর শেষে -ly লাগে না।"
+              },
+              {
+                "text": "fastly",
+                "correct": false,
+                "feedback": "fastly বলে কোনো শব্দ English-এ নেই। fast নিজেই adverb।"
+              }
+            ],
+            "explain": "fast, hard, late এই adverb-গুলো adjective-এর মতোই দেখতে, এদের শেষে -ly বসে না।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি adverb of manner আছে? Keya sang softly. Jamal clapped loudly. The old man walked slowly with a stick. The cat is lazy.",
+            "answer": "3",
+            "hint": "প্রতিটি verb-এর পরে How? প্রশ্ন করো। is-এর পরের শব্দটি কাজ সম্পর্কে বলছে কি না দেখো।",
+            "explain": "adverb of manner তিনটি: softly, loudly, slowly। lazy শব্দটি cat সম্পর্কে বলছে, তাই এটি adjective।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "তুমি সম্ভবত lazy-কেও গুনেছ। lazy বলে বিড়ালটি কেমন, তাই এটি adjective, adverb নয়।"
+              },
+              {
+                "value": "2",
+                "feedback": "আরেকবার দেখো। sang, clapped আর walked, তিনটি কাজের পরেই একটি করে adverb আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "adverb (ক্রিয়া-বিশেষণ) verb সম্পর্কে আরও কিছু বলে।",
+          "adverb of manner বলে কাজটি কীভাবে হলো। verb-এর পরে How? প্রশ্ন করে খুঁজি।",
+          "adjective + ly: slow → slowly, happy → happily, gentle → gently।",
+          "fast, hard, late, well-এর শেষে -ly নেই, তবু এগুলো adverb। friendly, lovely আসলে adjective।",
+          "adverb বসে verb-এর পরে, বা object থাকলে object-এর পরে।"
+        ]
+      }
+    }
+  ]
+}

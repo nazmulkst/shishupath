@@ -1,0 +1,117 @@
+{
+  "title": "Unit 14 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘর দুটিতে কোন জোড়া বসবে? Our sports day is ___ Thursday, and it starts ___ eight o'clock.",
+            "options": [
+              {
+                "text": "in, on",
+                "correct": false,
+                "feedback": "Thursday একটি দিন, তার আগে in বসে না। আর ঘড়ির সময়ের আগে on বসে না।"
+              },
+              {
+                "text": "on, at",
+                "correct": true,
+                "feedback": "ঠিক! দিনের আগে on, ঘড়ির সময়ের আগে at।"
+              },
+              {
+                "text": "at, in",
+                "correct": false,
+                "feedback": "উল্টো হয়েছে। দিনের আগে at বসে না, আর eight o'clock-এর আগে in বসে না।"
+              }
+            ],
+            "explain": "দিন বা তারিখে on, ঘড়ির সময়ে at।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu একটি ছবি বর্ণনা করছে: তিনটি গাছের মাঝখানে একটি কুঁড়েঘর, আর ঘরের চালের ওপর দিয়ে একটি পাখি উড়ে যাচ্ছে। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "The hut is among the trees, and a bird is flying over the roof.",
+                "correct": true,
+                "feedback": "ঠিক! গাছ তিনটি, তাই among; চালের ওপর দিয়ে উড়ে যাওয়া মানে over।"
+              },
+              {
+                "text": "The hut is between the trees, and a bird is flying on the roof.",
+                "correct": false,
+                "feedback": "on মানে ছুঁয়ে আছে, কিন্তু Babu-র ছবির পাখিটি উড়ছে। আর গাছ তিনটি, তাই between নয়।"
+              },
+              {
+                "text": "The hut is among the trees, and a bird is flying under the roof.",
+                "correct": false,
+                "feedback": "among ঠিক আছে। কিন্তু under মানে নিচে; পাখিটি চালের ওপর দিয়ে উড়ছে।"
+              }
+            ],
+            "explain": "দুইয়ের বেশির মাঝে among; ওপর দিয়ে যাওয়া বোঝাতে over।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Tisha-র এই লেখায় কয়টি preposition আছে? I have lived in Dhaka since 2019. Every Friday, I go to the park with my father and sit beside the lake.",
+            "answer": "5",
+            "hint": "জায়গা, সময় আর দিক বোঝানো শব্দ, আর with-এর মতো শব্দ খোঁজো। প্রতিটির পরে একটি noun আছে।",
+            "explain": "in, since, to, with আর beside, মোট ৫টি preposition।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "since-কে ভুলে যেয়ো না। since 2019 বলে Tisha কখন থেকে Dhaka-য় আছে, এটিও preposition।"
+              },
+              {
+                "value": "6",
+                "feedback": "and কোনো preposition নয়, এটি দুটি কাজ জোড়া দেয়। Every-ও preposition নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif আর তার বোনের জন্য মা ফটকে অপেক্ষা করছিলেন। Arif নিজে কোন বাক্যটি বলবে?",
+            "options": [
+              {
+                "text": "Mother waited for my sister and I at the gate.",
+                "correct": false,
+                "feedback": "for একটি preposition, তাই I নয়, object রূপ me বসবে।"
+              },
+              {
+                "text": "Mother waited for my sister and me at the gate.",
+                "correct": true,
+                "feedback": "ঠিক! wait for জোড়া ঠিক আছে, আর for-এর পরে me।"
+              },
+              {
+                "text": "Mother waited my sister and me at the gate.",
+                "correct": false,
+                "feedback": "me ঠিক আছে, কিন্তু wait-এর পরে for বসে: waited for।"
+              }
+            ],
+            "explain": "জোড়াটি wait for; preposition-এর পরে pronoun-এর object রূপ, তাই me।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Rumi বিড়ালছানাটিকে ঝুড়ির ভেতর থেকে বের করে আনল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Rumi took the kitten into the basket.",
+                "correct": false,
+                "feedback": "into মানে বাইরে থেকে ভেতরে। Rumi ছানাটিকে বের করে এনেছে।"
+              },
+              {
+                "text": "Rumi took the kitten through the basket.",
+                "correct": false,
+                "feedback": "through মানে ভেতর দিয়ে এপার থেকে ওপার। Rumi-র কাজের সাথে এটি মেলে না।"
+              },
+              {
+                "text": "Rumi took the kitten out of the basket.",
+                "correct": true,
+                "feedback": "ঠিক! ভেতর থেকে বাইরে আনা মানে out of।"
+              }
+            ],
+            "explain": "ভেতর থেকে বাইরে out of, বাইরে থেকে ভেতরে into।"
+          }
+        ]
+      }
+    }
+  ]
+}

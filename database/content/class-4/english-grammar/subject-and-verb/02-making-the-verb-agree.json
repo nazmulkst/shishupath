@@ -1,0 +1,223 @@
+{
+  "title": "Making the Verb Agree",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "verb কীভাবে subject-এর number (বচন) আর person (পুরুষ)-এর সাথে মেলে, তা বুঝতে পারব।",
+          "he, she, it বা একজনের নামের পরে verb-এ -s বা -es বসাতে পারব।",
+          "am, is, are; was, were; has, have; does, do ঠিক subject-এর সাথে বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila: Mum, where is my blue pen?\nMother: It is on the table. No, wait. Your brother has it.\nNila: Hasan, you have my pen!\nHasan: Sorry, Nila. I need it for my drawing. Our teacher wants a picture of a boat.\nNila: But we have a test today, and I am late!\nMother: Hasan, please give it back. You were slow yesterday too.\nHasan: Here you are. Does Nila want my pencil too?\nNila: No, thanks. My friends wait for me at the gate every day. Bye!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "subject যেমন, verb-ও তেমন হয়। একে বলে subject-verb agreement (মিল)। verb subject-এর সাথে number (একবচন না বহুবচন) আর person (কোন পুরুষ)-এ মেলে।\nsimple present tense-এ নিয়মটি এমন:\nhe, she, it, একজনের নাম বা একটি জিনিস → verb + s বা es: Rumi plays. Our teacher wants a picture. Hasan watches TV.\nI, you, we, they বা অনেকজন → base form, কোনো s নয়: They play. My friends wait for me.\nমনে রাখো, সব noun third person। Nila মানে she, the hens মানে they, my pen মানে it।\n-es বসে s, sh, ch, x, o-তে শেষ হলে: wash → washes, go → goes। আর consonant + y হলে y বদলে ies: study → studies।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে watch-এর ঠিক রূপ বসাও: Tisha ___ birds every morning.",
+        "steps": [
+          {
+            "text": "subject হলো Tisha, একজন মেয়ে। মানে she, third person singular।"
+          },
+          {
+            "text": "third person singular-এর পরে simple present-এ verb-এ s বা es বসে।"
+          },
+          {
+            "text": "watch-এর শেষে ch, তাই s নয়, es বসবে।",
+            "math": "Tisha watches birds every morning."
+          }
+        ],
+        "answer": "Tisha watches birds every morning.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কয়েকটি বিশেষ verb-এর রূপ মুখস্থ রাখো:\nbe (present): I am | he, she, it is | you, we, they are\nbe (past): I, he, she, it was | you, we, they were\nhave: he, she, it has | I, you, we, they have\ndo: he, she, it does | I, you, we, they do\nyou নিয়ে খুব সাবধান! একজনের সাথে কথা বললেও you সবসময় plural verb নেয়: You are my friend. You were late. কখনো You is বা You was নয়।\ndoes বা doesn't-এর পরে মূল verb আবার base form-এ ফেরে: Does Nila want a pencil? She does not want it.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে be-এর ঠিক রূপ বসাও: Babu, you ___ my best friend. Yesterday you ___ very kind to me.",
+        "steps": [
+          {
+            "text": "subject you, Babu একজনই। কিন্তু you সবসময় plural verb নেয়। তাই present-এ are।",
+            "math": "Babu, you are my best friend."
+          },
+          {
+            "text": "দ্বিতীয় বাক্যে Yesterday, মানে অতীত। you-এর সাথে past-এ were।",
+            "math": "Yesterday you were very kind to me."
+          }
+        ],
+        "answer": "Babu, you are my best friend. Yesterday you were very kind to me.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Keya go to school by rickshaw.",
+        "why": "subject Keya একজন মেয়ে, মানে she। simple present-এ he, she, it বা একজনের নামের পরে verb-এ -s বা -es লাগে। go-এর শেষে o, তাই es বসবে।",
+        "fix": "লেখো: Keya goes to school by rickshaw. আর অনেকজন হলে: Keya and Toma go to school by rickshaw.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? My grandmother ___ the plants every evening.",
+            "options": [
+              {
+                "text": "water",
+                "correct": false,
+                "feedback": "base form water বসে I, you, we, they-এর পরে। grandmother একজন, মানে she।"
+              },
+              {
+                "text": "waters",
+                "correct": true,
+                "feedback": "ঠিক! grandmother মানে she, third person singular। তাই water + s = waters।"
+              },
+              {
+                "text": "watering",
+                "correct": false,
+                "feedback": "watering একা verb হিসেবে বসতে পারে না, তার আগে is লাগে। আর every evening বলছে এটি রোজকার অভ্যাস।"
+              }
+            ],
+            "explain": "simple present-এ একজনের পরে verb + s: She waters the plants."
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik গত বছর ছবি আঁকায় প্রথম হয়েছিল। ফাঁকা ঘরে কোনটি? Anik, you ___ the winner of the drawing contest last year!",
+            "options": [
+              {
+                "text": "was",
+                "correct": false,
+                "feedback": "Anik একজন হলেও subject এখানে you। you-এর সাথে was কখনো বসে না।"
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "is বর্তমানের, আর he, she, it-এর জন্য। এখানে subject you, আর last year মানে অতীত।"
+              },
+              {
+                "text": "were",
+                "correct": true,
+                "feedback": "ঠিক! you সবসময় plural verb নেয়, তাই অতীতে you were।"
+              }
+            ],
+            "explain": "একজনকে বললেও you-এর সাথে are আর were বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র খরগোশ নিয়ে লেখা কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Lima's rabbit eat carrots.",
+                "correct": false,
+                "feedback": "rabbit একটি প্রাণী, মানে it। it-এর পরে simple present-এ verb + s লাগে।"
+              },
+              {
+                "text": "Lima's rabbit eating carrots.",
+                "correct": false,
+                "feedback": "eating একা বসতে পারে না, আগে is লাগে: is eating।"
+              },
+              {
+                "text": "Lima's rabbit eats carrots.",
+                "correct": true,
+                "feedback": "ঠিক! rabbit মানে it, third person singular, তাই eats।"
+              }
+            ],
+            "explain": "একটি জিনিস বা প্রাণী = it, তাই verb + s।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? The farmers in our village ___ two big ponds.",
+            "options": [
+              {
+                "text": "have",
+                "correct": true,
+                "feedback": "ঠিক! The farmers অনেকজন, মানে they। they-এর সাথে have।"
+              },
+              {
+                "text": "has",
+                "correct": false,
+                "feedback": "has বসে he, she, it বা একজনের সাথে। The farmers অনেকজন।"
+              }
+            ],
+            "explain": "he, she, it-এর সাথে has; I, you, we, they বা অনেকের সাথে have।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি verb-এর শেষে -s বা -es বসেছে? Sumon lives near the river. He fishes with his uncle. They sit in a small boat. His uncle catches a big fish, and Sumon laughs.",
+            "answer": "4",
+            "hint": "প্রতিটি বাক্যে subject আর তার verb খোঁজো। কোন subject একজন, কোনটি অনেকজন?",
+            "explain": "চারটি: lives, fishes, catches আর laughs, কারণ এদের subject একজন (Sumon, He, His uncle)। They-এর সাথে sit-এ কোনো s নেই।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি sit-কেও গুনেছ। sit-এর subject They, অনেকজন, তাই এতে s নেই।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। খেয়াল করো, fishes-এর শেষেও es আছে: He fishes."
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? ___ your brother study in Class Four?",
+            "options": [
+              {
+                "text": "Do",
+                "correct": false,
+                "feedback": "do বসে I, you, we, they-এর সাথে। your brother একজন, মানে he।"
+              },
+              {
+                "text": "Does",
+                "correct": true,
+                "feedback": "ঠিক! your brother মানে he, তাই Does। আর তারপর study থাকে base form-এ।"
+              },
+              {
+                "text": "Is",
+                "correct": false,
+                "feedback": "Is দিয়ে প্রশ্ন করলে পরে studying লাগত। এখানে study আছে, তাই do-এর কোনো রূপ লাগবে।"
+              }
+            ],
+            "explain": "he, she, it-এর প্রশ্নে Does, আর তারপর verb-এর base form: Does he study?"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "verb subject-এর সাথে number আর person-এ মেলে।",
+          "simple present-এ he, she, it বা একজনের পরে verb + s/es: Rumi plays, Keya goes।",
+          "I, you, we, they বা অনেকজনের পরে base form: They play।",
+          "I am, he is, you are; I was, they were; she has, we have; he does, they do।",
+          "you একজন হলেও সবসময় you are, you were।"
+        ]
+      }
+    }
+  ]
+}
