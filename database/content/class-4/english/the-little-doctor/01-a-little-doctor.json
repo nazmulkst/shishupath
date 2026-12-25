@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "height",
+            "bn": "উচ্চতা"
+          },
+          {
+            "en": "weight",
+            "bn": "ওজন"
+          },
+          {
+            "en": "first aid box",
+            "bn": "প্রাথমিক চিকিৎসার বাক্স"
+          },
+          {
+            "en": "sick",
+            "bn": "অসুস্থ"
+          },
+          {
+            "en": "Toma reminds everyone to wash their hands with soap.",
+            "bn": "Toma সবাইকে সাবান দিয়ে হাত ধোয়ার কথা মনে করিয়ে দেয়।"
+          },
+          {
+            "en": "Drink safe water every day.",
+            "bn": "প্রতিদিন নিরাপদ পানি পান করো।"
+          },
+          {
+            "en": "Ms Dola checked his temperature.",
+            "bn": "Ms Dola তার শরীরের তাপমাত্রা দেখলেন।"
+          },
+          {
+            "en": "When someone is hurt, Toma always tells a teacher first.",
+            "bn": "কেউ ব্যথা পেলে Toma সবসময় আগে শিক্ষককে জানায়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "লেখা থেকে উত্তর খুঁজে বের করো: What does Toma do before tiffin?",

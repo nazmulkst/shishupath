@@ -35,6 +35,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "o'clock",
+            "bn": "ঠিক ঘণ্টা, যেমন সাতটা"
+          },
+          {
+            "en": "half past",
+            "bn": "সাড়ে"
+          },
+          {
+            "en": "What time is it?",
+            "bn": "কয়টা বাজে?"
+          },
+          {
+            "en": "What's the time?",
+            "bn": "এখন কয়টা বাজে?"
+          },
+          {
+            "en": "It's seven o'clock.",
+            "bn": "এখন সাতটা বাজে।"
+          },
+          {
+            "en": "Our school starts at half past seven.",
+            "bn": "আমাদের স্কুল সাড়ে সাতটায় শুরু হয়।"
+          },
+          {
+            "en": "It's half past nine.",
+            "bn": "এখন সাড়ে নয়টা বাজে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঘড়িতে ছোট কাঁটা ৯ আর ১০-এর মাঝে, বড় কাঁটা ৬-এ। What time is it? কথায় আর digit-এ বলো।",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "water pollution",
+            "bn": "পানিদূষণ"
+          },
+          {
+            "en": "air pollution",
+            "bn": "বায়ুদূষণ"
+          },
+          {
+            "en": "sound pollution",
+            "bn": "শব্দদূষণ"
+          },
+          {
+            "en": "land pollution",
+            "bn": "মাটিদূষণ"
+          },
+          {
+            "en": "Smoke makes air pollution.",
+            "bn": "ধোঁয়া থেকে বায়ুদূষণ হয়।"
+          },
+          {
+            "en": "Drivers should not honk without need.",
+            "bn": "চালকদের অকারণে হর্ন বাজানো উচিত নয়।"
+          },
+          {
+            "en": "We can use a dustbin, walk or cycle, and plant trees.",
+            "bn": "আমরা ময়লার ঝুড়ি ব্যবহার করতে পারি, হেঁটে বা সাইকেলে যেতে পারি, আর গাছ লাগাতে পারি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "কোন ধরনের দূষণ? A factory pours dirty water into the river.",

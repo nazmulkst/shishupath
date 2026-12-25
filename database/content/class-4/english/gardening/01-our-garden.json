@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "seed",
+            "bn": "বীজ"
+          },
+          {
+            "en": "soil",
+            "bn": "মাটি"
+          },
+          {
+            "en": "watering can",
+            "bn": "গাছে পানি দেওয়ার ঝাঁঝরি"
+          },
+          {
+            "en": "We filled six old tubs with soil.",
+            "bn": "আমরা ছয়টি পুরোনো টবে মাটি ভরলাম।"
+          },
+          {
+            "en": "Grandfather dug the soil with a little spade.",
+            "bn": "দাদু একটি ছোট কোদাল দিয়ে মাটি খুঁড়লেন।"
+          },
+          {
+            "en": "I water the plants every morning.",
+            "bn": "আমি প্রতিদিন সকালে গাছে পানি দিই।"
+          },
+          {
+            "en": "The marigold flowers are bright yellow.",
+            "bn": "গাঁদা ফুলগুলো উজ্জ্বল হলুদ।"
+          },
+          {
+            "en": "Soon we will eat our own vegetables!",
+            "bn": "শিগগিরই আমরা নিজেদের সবজি খাব।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "একটি মজার কথা: water শব্দটি দুইভাবে বসে।\nwater মানে পানি: The plants need water.\nআবার water মানে পানি দেওয়া, অর্থাৎ একটি কাজ: I water the plants every morning.\nলেখাটি আগের মাসের ঘটনা, তাই Keya লিখেছে I watered the plants।",

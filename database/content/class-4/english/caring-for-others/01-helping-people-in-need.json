@@ -26,6 +26,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "people in need",
+            "bn": "যাদের সাহায্য দরকার"
+          },
+          {
+            "en": "warm clothes",
+            "bn": "গরম কাপড়"
+          },
+          {
+            "en": "donate",
+            "bn": "দান করা"
+          },
+          {
+            "en": "We should help them.",
+            "bn": "আমাদের তাদের সাহায্য করা উচিত।"
+          },
+          {
+            "en": "We can collect clothes and blankets.",
+            "bn": "আমরা কাপড় আর কম্বল জোগাড় করতে পারি।"
+          },
+          {
+            "en": "Let's make a poster.",
+            "bn": "চলো, একটি পোস্টার বানাই।"
+          },
+          {
+            "en": "That's a good idea!",
+            "bn": "এটা তো ভালো বুদ্ধি!"
+          },
+          {
+            "en": "Yes, let's!",
+            "bn": "হ্যাঁ, চলো!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বন্ধুদের কাছে প্রস্তাব দাও: চলো, পরিবারগুলোর জন্য কম্বল জোগাড় করি। (collect, blankets, families in need)",

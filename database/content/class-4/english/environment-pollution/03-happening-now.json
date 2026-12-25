@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "right now",
+            "bn": "ঠিক এখন"
+          },
+          {
+            "en": "Are you picking up the plastic bottles? Yes, I am.",
+            "bn": "তুমি কি প্লাস্টিকের বোতলগুলো তুলছ? হ্যাঁ, তুলছি।"
+          },
+          {
+            "en": "Is Lima helping you? No, she isn't.",
+            "bn": "Lima কি তোমাকে সাহায্য করছে? না, করছে না।"
+          },
+          {
+            "en": "She is painting a sign.",
+            "bn": "সে একটি সাইনবোর্ড আঁকছে।"
+          },
+          {
+            "en": "What are Ratul and Sumon doing?",
+            "bn": "Ratul আর Sumon কী করছে?"
+          },
+          {
+            "en": "They are planting a jamun tree.",
+            "bn": "তারা একটি জাম গাছ লাগাচ্ছে।"
+          },
+          {
+            "en": "He isn't throwing rubbish.",
+            "bn": "সে ময়লা ফেলছে না।"
+          },
+          {
+            "en": "Dipu walks to school every day.",
+            "bn": "Dipu রোজ হেঁটে স্কুলে যায়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "এই বাক্যটিকে প্রশ্ন বানাও আর \"হ্যাঁ\" দিয়ে ছোট উত্তর দাও: Lima is painting a sign.",

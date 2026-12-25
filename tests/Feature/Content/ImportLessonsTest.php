@@ -10,7 +10,9 @@ use App\Filament\Resources\Lessons\Pages\EditLesson;
 use App\Models\AuditLog;
 use App\Models\ContentReview;
 use App\Models\Lesson;
+use App\Models\Media;
 use App\Models\User;
+use App\Support\LessonClips;
 use App\Support\LessonFile;
 use Database\Seeders\DatabaseSeeder;
 use Database\Seeders\SampleMultiplicationChapterSeeder;
@@ -133,6 +135,31 @@ class ImportLessonsTest extends TestCase
             $this->assertStringContainsString(basename($name, '.json') === '01-lesson' ? 'no-such-chapter' : $name, Artisan::output());
             $this->assertSame($before, Lesson::count(), $name);
         }
+    }
+
+    public function test_a_clip_next_to_the_file_is_stored_once_and_put_on_its_line(): void
+    {
+        $unit = $this->folder.'/class-4/english/my-family';
+        File::ensureDirectoryExists($unit.'/audio');
+        $clip = (string) file_get_contents(database_path('seeders/audio/times.mp3'));
+        File::put(LessonClips::path($unit, 'This is my mother.'), $clip);
+        File::put($unit.'/01-family-words.json', (string) json_encode(['title' => 'Family Words', 'blocks' => [
+            ['type' => 'audio', 'content' => ['lines' => [
+                ['en' => 'This is my mother.', 'bn' => 'ইনি আমার মা।'],
+                ['en' => 'This is my father.', 'bn' => 'ইনি আমার বাবা।'],
+            ]]],
+        ]]));
+
+        $lesson = $this->import('family-words');
+
+        $lines = $lesson->blocks()->sole()->content['lines'];
+        $this->assertSame(Media::query()->where('sha256', hash('sha256', $clip))->sole()->id, $lines[0]['audio']);
+        $this->assertArrayNotHasKey('audio', $lines[1]);
+        $this->assertStringContainsString(__('ops.import.no_clip', ['count' => 1]), Artisan::output());
+
+        $this->import('family-words');
+        $this->assertStringContainsString(__('ops.import.unchanged'), Artisan::output());
+        $this->assertSame(1, Media::query()->where('sha256', hash('sha256', $clip))->count());
     }
 
     public function test_the_only_admin_can_publish_an_imported_lesson_without_the_exception(): void

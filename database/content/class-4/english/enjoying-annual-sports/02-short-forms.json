@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "I'm faster now.",
+            "bn": "আমি এখন আরও জোরে দৌড়াই।"
+          },
+          {
+            "en": "We're in the same race.",
+            "bn": "আমরা একই দৌড়ে আছি।"
+          },
+          {
+            "en": "They're ready for the race.",
+            "bn": "তারা দৌড়ের জন্য তৈরি।"
+          },
+          {
+            "en": "I'll practise again tomorrow.",
+            "bn": "আমি কাল আবার অনুশীলন করব।"
+          },
+          {
+            "en": "What's the time now?",
+            "bn": "এখন কয়টা বাজে?"
+          },
+          {
+            "en": "It's five o'clock.",
+            "bn": "এখন পাঁচটা বাজে।"
+          },
+          {
+            "en": "We've worked hard today.",
+            "bn": "আজ আমরা অনেক খেটেছি।"
+          },
+          {
+            "en": "Let's go home.",
+            "bn": "চলো বাড়ি যাই।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ছোট রূপে লেখো: They are ready for the race.",

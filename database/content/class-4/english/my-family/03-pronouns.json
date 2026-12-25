@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "pronoun",
+            "bn": "নামের বদলে বসা শব্দ"
+          },
+          {
+            "en": "Her name is Shapla.",
+            "bn": "তার নাম Shapla।"
+          },
+          {
+            "en": "She is five years old.",
+            "bn": "তার বয়স পাঁচ বছর।"
+          },
+          {
+            "en": "They have a red ball.",
+            "bn": "তাদের একটি লাল বল আছে।"
+          },
+          {
+            "en": "He gives a guava to Shapla.",
+            "bn": "সে Shapla-কে একটি পেয়ারা দেয়।"
+          },
+          {
+            "en": "He plays with it every day.",
+            "bn": "সে প্রতিদিন এটা দিয়ে খেলে।"
+          },
+          {
+            "en": "Grandmother smiles at them.",
+            "bn": "দাদি তাদের দিকে তাকিয়ে হাসেন।"
+          },
+          {
+            "en": "We are a happy family.",
+            "bn": "আমরা একটি সুখী পরিবার।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "একই noun দুবার না লিখে pronoun দিয়ে লেখো: Jamal has a ball. Jamal plays with the ball every day.",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "sports day",
+            "bn": "ক্রীড়া দিবস"
+          },
+          {
+            "en": "sack race",
+            "bn": "বস্তা দৌড়"
+          },
+          {
+            "en": "I'm going to try the long jump.",
+            "bn": "আমি লং জাম্পে চেষ্টা করব।"
+          },
+          {
+            "en": "He's going to join the sack race.",
+            "bn": "সে বস্তা দৌড়ে যোগ দেবে।"
+          },
+          {
+            "en": "Moni is going to join the wheelchair race.",
+            "bn": "Moni হুইলচেয়ার দৌড়ে যোগ দেবে।"
+          },
+          {
+            "en": "What are you going to do?",
+            "bn": "তুমি কী করবে?"
+          },
+          {
+            "en": "Mr Karim is going to give the prizes.",
+            "bn": "Mr Karim পুরস্কার দেবেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "তুমি ঠিক করেছ ক্রীড়া দিবসে long jump-এ যোগ দেবে। going to দিয়ে বলো।",

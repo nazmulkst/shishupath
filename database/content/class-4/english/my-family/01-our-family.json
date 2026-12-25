@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "grandmother",
+            "bn": "দাদি বা নানি"
+          },
+          {
+            "en": "uncle",
+            "bn": "চাচা, মামা, খালু বা ফুপা"
+          },
+          {
+            "en": "cousin",
+            "bn": "চাচাতো, মামাতো, খালাতো বা ফুপাতো ভাই-বোন"
+          },
+          {
+            "en": "My father is a teacher.",
+            "bn": "আমার বাবা একজন শিক্ষক।"
+          },
+          {
+            "en": "My mother is a nurse.",
+            "bn": "আমার মা একজন নার্স।"
+          },
+          {
+            "en": "I have a little brother.",
+            "bn": "আমার একটি ছোট ভাই আছে।"
+          },
+          {
+            "en": "My mother's brother is my uncle.",
+            "bn": "আমার মায়ের ভাই আমার মামা।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Rumi-র মায়ের ভাইকে English-এ কী বলব? পুরো বাক্যে লেখো।",

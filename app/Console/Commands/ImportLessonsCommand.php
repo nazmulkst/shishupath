@@ -3,15 +3,18 @@
 namespace App\Console\Commands;
 
 use App\Actions\Lessons\ImportLesson;
+use App\Actions\Media\StoreAudio;
 use App\Models\Chapter;
+use App\Support\LessonClips;
 use App\Support\LessonFile;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
 use InvalidArgumentException;
 
 /**
- * Brings the lesson files into the admin panel as "in review". Children
- * see nothing new until a reviewer or admin publishes. Safe to run again.
+ * Brings the lesson files into the admin panel as "in review", with the
+ * English clips found next to them. Children see nothing new until a
+ * reviewer or admin publishes. Safe to run again.
  */
 class ImportLessonsCommand extends Command
 {
@@ -21,7 +24,7 @@ class ImportLessonsCommand extends Command
 
     protected $description = 'Import lesson files for review; never publishes and never overwrites staff edits';
 
-    public function handle(ImportLesson $import): int
+    public function handle(ImportLesson $import, StoreAudio $store): int
     {
         $root = rtrim((string) ($this->option('path') ?: database_path('content')), '/');
         $rows = [];
@@ -33,7 +36,7 @@ class ImportLessonsCommand extends Command
             foreach (glob($root.'/class-*/*', GLOB_ONLYDIR) ?: [] as $folder) {
                 foreach (LessonFile::paths($folder) as $path) {
                     $file = LessonFile::read($path);
-                    $files[] = [$this->chapter($folder, $file->chapter), $file];
+                    $files[] = [$this->chapter($folder, $file->chapter), $file, dirname($path)];
                 }
             }
         } catch (InvalidArgumentException $e) {
@@ -43,15 +46,23 @@ class ImportLessonsCommand extends Command
         }
 
         DB::beginTransaction();
+        $noClip = 0;
 
-        foreach ($files as [$chapter, $file]) {
-            $outcome = $import->handle($chapter, $file->kind, $file->slug, $file->title, $file->position, $file->blocks);
+        foreach ($files as [$chapter, $file, $chapterFolder]) {
+            [$blocks, $missing] = LessonClips::attach($chapterFolder, $file->blocks, $store);
+            $noClip += $missing;
+            $outcome = $import->handle($chapter, $file->kind, $file->slug, $file->title, $file->position, $blocks);
             $rows[] = [$chapter->title, $file->title, __('ops.import.'.$outcome)];
         }
 
         $this->option('dry-run') ? DB::rollBack() : DB::commit();
 
         $this->table([__('ops.import.chapter'), __('ops.import.lesson'), __('ops.import.outcome')], $rows);
+
+        if ($noClip > 0) {
+            $this->warn(__('ops.import.no_clip', ['count' => $noClip]));
+        }
+
         $this->info(__($this->option('dry-run') ? 'ops.import.dry_run' : 'ops.import.done'));
 
         return self::SUCCESS;

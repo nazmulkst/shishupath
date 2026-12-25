@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "greeting",
+            "bn": "শুভেচ্ছা, সম্ভাষণ"
+          },
+          {
+            "en": "Good morning, Ms Dola.",
+            "bn": "শুভ সকাল, Ms Dola।"
+          },
+          {
+            "en": "Good afternoon, Mr Karim.",
+            "bn": "শুভ অপরাহ্ন, Mr Karim।"
+          },
+          {
+            "en": "Good evening, Grandma.",
+            "bn": "শুভ সন্ধ্যা, দাদি।"
+          },
+          {
+            "en": "Good evening, Sir.",
+            "bn": "শুভ সন্ধ্যা, স্যার।"
+          },
+          {
+            "en": "Nice to see you!",
+            "bn": "তোমাকে দেখে ভালো লাগল!"
+          },
+          {
+            "en": "Good night, Uncle.",
+            "bn": "শুভ রাত্রি, চাচা।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বিকেল ৩টায় স্কুলের মাঠে Mr Karim-এর সাথে তোমার দেখা হলো। কীভাবে শুভেচ্ছা জানাবে?",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "date of birth",
+            "bn": "জন্মতারিখ"
+          },
+          {
+            "en": "hobby",
+            "bn": "শখ"
+          },
+          {
+            "en": "signature",
+            "bn": "সই"
+          },
+          {
+            "en": "capital letters",
+            "bn": "বড় হাতের অক্ষর"
+          },
+          {
+            "en": "Write your name in capital letters.",
+            "bn": "তোমার নাম বড় হাতের অক্ষরে লেখো।"
+          },
+          {
+            "en": "I am in Class Four.",
+            "bn": "আমি চতুর্থ শ্রেণিতে পড়ি।"
+          },
+          {
+            "en": "My hobby is reading story books.",
+            "bn": "আমার শখ গল্পের বই পড়া।"
+          },
+          {
+            "en": "Fill in a form only with a parent or teacher.",
+            "bn": "ফর্ম পূরণ করো শুধু মা-বাবা বা শিক্ষকের সামনে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Sumon জন্মেছে ২০১৬ সালের ৫ জুন। ফর্মের Date of birth ঘরে কী লিখবে?",

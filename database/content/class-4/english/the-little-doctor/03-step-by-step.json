@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "instruction",
+            "bn": "নির্দেশ"
+          },
+          {
+            "en": "First, wet your hands with clean water.",
+            "bn": "প্রথমে পরিষ্কার পানি দিয়ে হাত ভেজাও।"
+          },
+          {
+            "en": "Then, put some soap on them.",
+            "bn": "তারপর হাতে একটু সাবান লাগাও।"
+          },
+          {
+            "en": "Next, rub your palms, fingers and nails.",
+            "bn": "এরপর হাতের তালু, আঙুল আর নখ ঘষো।"
+          },
+          {
+            "en": "After that, wash off the soap with clean water.",
+            "bn": "তার পরে পরিষ্কার পানি দিয়ে সাবান ধুয়ে ফেলো।"
+          },
+          {
+            "en": "Finally, dry your hands with a clean towel.",
+            "bn": "সবশেষে পরিষ্কার তোয়ালে দিয়ে হাত মোছো।"
+          },
+          {
+            "en": "Close the door, please.",
+            "bn": "দয়া করে দরজাটা বন্ধ করো।"
+          },
+          {
+            "en": "Don't waste water.",
+            "bn": "পানি নষ্ট কোরো না।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "কাজগুলো পরপর কোনটির পর কোনটি, তা বোঝাতে এই ক্রম শব্দগুলো ব্যবহার করি:\nFirst মানে প্রথমে।\nThen মানে তারপর।\nNext মানে এরপর।\nAfter that মানে তার পরে।\nFinally মানে সবশেষে।\nক্রম শব্দের পরে একটি comma (,) দিই: First, wet your hands.",

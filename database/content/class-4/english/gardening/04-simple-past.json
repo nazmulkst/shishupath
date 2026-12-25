@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "yesterday",
+            "bn": "গতকাল"
+          },
+          {
+            "en": "last Friday",
+            "bn": "গত শুক্রবার"
+          },
+          {
+            "en": "Arif went to his aunt's house.",
+            "bn": "Arif তার খালার বাড়িতে গেল।"
+          },
+          {
+            "en": "He dug a small hole with a spade.",
+            "bn": "সে কোদাল দিয়ে একটি ছোট গর্ত খুঁড়ল।"
+          },
+          {
+            "en": "He planted a gourd seed in it.",
+            "bn": "সে তাতে একটি লাউয়ের বীজ লাগাল।"
+          },
+          {
+            "en": "He saw many bees on the pumpkin flowers.",
+            "bn": "সে কুমড়া ফুলের ওপর অনেক মৌমাছি দেখল।"
+          },
+          {
+            "en": "Yesterday I watered the plants.",
+            "bn": "গতকাল আমি গাছে পানি দিয়েছিলাম।"
+          },
+          {
+            "en": "Last week we went to the plant shop.",
+            "bn": "গত সপ্তাহে আমরা গাছের দোকানে গিয়েছিলাম।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "yesterday দিয়ে বাক্যটি আবার লেখো: I water the plants.",

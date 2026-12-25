@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Can I borrow your pencil, please?",
+            "bn": "আমি কি তোমার পেন্সিলটা ধার নিতে পারি?"
+          },
+          {
+            "en": "Sure. Here you are.",
+            "bn": "অবশ্যই। এই নাও।"
+          },
+          {
+            "en": "Can you help me with this sum?",
+            "bn": "তুমি কি এই অঙ্কটায় আমাকে সাহায্য করবে?"
+          },
+          {
+            "en": "Sorry, I can't now.",
+            "bn": "দুঃখিত, এখন পারব না।"
+          },
+          {
+            "en": "Could I come in, Ms Dola?",
+            "bn": "Ms Dola, আমি কি ভেতরে আসতে পারি?"
+          },
+          {
+            "en": "Of course. Come in.",
+            "bn": "অবশ্যই। ভেতরে এসো।"
+          },
+          {
+            "en": "Could you look at my knee, please?",
+            "bn": "দয়া করে আমার হাঁটুটা একটু দেখবেন?"
+          },
+          {
+            "en": "Could you show me the way to the school, please?",
+            "bn": "দয়া করে আমাকে স্কুলের রাস্তাটা দেখিয়ে দেবেন?"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাজারে একজন অচেনা দাদুর কাছে স্কুলের রাস্তা জানতে চাও। অনুরোধটি English-এ বলো।",

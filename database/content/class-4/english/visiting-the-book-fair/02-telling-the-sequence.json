@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "first",
+            "bn": "প্রথমে"
+          },
+          {
+            "en": "after that",
+            "bn": "এরপর"
+          },
+          {
+            "en": "finally",
+            "bn": "সবশেষে"
+          },
+          {
+            "en": "First, we met at Tisha's house at ten o'clock.",
+            "bn": "প্রথমে আমরা দশটায় Tisha-র বাসায় দেখা করলাম।"
+          },
+          {
+            "en": "Next, we walked to the stadium.",
+            "bn": "এরপর আমরা হেঁটে স্টেডিয়ামে গেলাম।"
+          },
+          {
+            "en": "Then, we visited many stalls.",
+            "bn": "তারপর আমরা অনেকগুলো stall ঘুরে দেখলাম।"
+          },
+          {
+            "en": "After that, we watched a funny puppet show.",
+            "bn": "এরপর আমরা একটি মজার পুতুলনাচ দেখলাম।"
+          },
+          {
+            "en": "Finally, I bought a comic about a clever fox.",
+            "bn": "সবশেষে আমি একটি চালাক শেয়ালের কমিক কিনলাম।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "গত শুক্রবার Rumi বাসায় মাকে সাহায্য করেছে। ঘটনাগুলো এই ক্রমে ঘটেছিল: make her bed, sweep the floor, wash the plates, water the plants। ক্রম শব্দ আর past রূপ দিয়ে লেখো।",

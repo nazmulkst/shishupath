@@ -36,6 +36,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "was reading",
+            "bn": "পড়ছিল"
+          },
+          {
+            "en": "were singing",
+            "bn": "গাইছিল"
+          },
+          {
+            "en": "Keya was reading a storybook.",
+            "bn": "Keya একটি গল্পের বই পড়ছিল।"
+          },
+          {
+            "en": "They were singing songs when the lights came back.",
+            "bn": "বাতি ফিরে আসার সময় তারা গান গাইছিল।"
+          },
+          {
+            "en": "Was Keya reading? Yes, she was.",
+            "bn": "Keya কি পড়ছিল? হ্যাঁ, পড়ছিল।"
+          },
+          {
+            "en": "What were you doing at eight o'clock?",
+            "bn": "আটটার সময় তুমি কী করছিলে?"
+          },
+          {
+            "en": "I was reading when the bell rang.",
+            "bn": "ঘণ্টা বাজার সময় আমি পড়ছিলাম।"
+          },
+          {
+            "en": "They weren't scared.",
+            "bn": "তারা ভয় পায়নি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্য বানাও: Dipu / do his homework / at eight o'clock last night",

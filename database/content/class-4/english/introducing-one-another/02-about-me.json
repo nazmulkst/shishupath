@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "hobby",
+            "bn": "শখ"
+          },
+          {
+            "en": "Hello, everyone.",
+            "bn": "সবাইকে শুভেচ্ছা।"
+          },
+          {
+            "en": "My name is Toma.",
+            "bn": "আমার নাম Toma।"
+          },
+          {
+            "en": "I'm nine years old.",
+            "bn": "আমার বয়স নয় বছর।"
+          },
+          {
+            "en": "I live in Sylhet.",
+            "bn": "আমি Sylhet-এ থাকি।"
+          },
+          {
+            "en": "I study in Class Four.",
+            "bn": "আমি চতুর্থ শ্রেণিতে পড়ি।"
+          },
+          {
+            "en": "I like to draw birds and trees.",
+            "bn": "আমি পাখি আর গাছ আঁকতে ভালোবাসি।"
+          },
+          {
+            "en": "My hobby is gardening.",
+            "bn": "আমার শখ বাগান করা।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Sabbir ক্লাসে নিজের পরিচয় দেবে। তার তথ্য: নাম Sabbir, বয়স দশ, থাকে Khulna-তে, ফুটবল খেলতে ভালোবাসে, শখ মাছ ধরা (fishing)। বাক্যগুলো বানাও।",

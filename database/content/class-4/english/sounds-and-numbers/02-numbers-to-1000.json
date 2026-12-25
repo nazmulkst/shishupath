@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "fifteen",
+            "bn": "পনেরো"
+          },
+          {
+            "en": "fifty",
+            "bn": "পঞ্চাশ"
+          },
+          {
+            "en": "one hundred",
+            "bn": "একশো"
+          },
+          {
+            "en": "How much is this school bag?",
+            "bn": "এই স্কুলব্যাগের দাম কত?"
+          },
+          {
+            "en": "It is four hundred and forty taka.",
+            "bn": "এর দাম চারশো চল্লিশ টাকা।"
+          },
+          {
+            "en": "No, fifty, not fifteen.",
+            "bn": "না, পঞ্চাশ, পনেরো নয়।"
+          },
+          {
+            "en": "We have one thousand taka.",
+            "bn": "আমাদের কাছে এক হাজার টাকা আছে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "দোকানে একটি ছাতার দাম লেখা আছে 615 taka। দামটি English-এ বলো।",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "book fair",
+            "bn": "বইমেলা"
+          },
+          {
+            "en": "stall",
+            "bn": "মেলার ছোট দোকান"
+          },
+          {
+            "en": "Would you like to come with us on Saturday?",
+            "bn": "তুমি কি শনিবার আমাদের সাথে যাবে?"
+          },
+          {
+            "en": "I'd love to!",
+            "bn": "খুব ভালো লাগবে!"
+          },
+          {
+            "en": "Come on, Moni, it will be fun!",
+            "bn": "চলো না Moni, খুব মজা হবে!"
+          },
+          {
+            "en": "All right, I'll come.",
+            "bn": "ঠিক আছে, আমি যাব।"
+          },
+          {
+            "en": "When shall we go?",
+            "bn": "আমরা কখন যাব?"
+          },
+          {
+            "en": "How much is this book?",
+            "bn": "এই বইটির দাম কত?"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Ratul বইমেলায় যেতে চায় না। তার মনে হয় সেখানে শুধু মোটা মোটা বই। Ratul ছবি আঁকতে আর কমিকস পড়তে ভালোবাসে। Keya কীভাবে তাকে রাজি করাবে?",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "How are you?",
+            "bn": "তুমি কেমন আছ?"
+          },
+          {
+            "en": "I'm fine, thank you.",
+            "bn": "আমি ভালো আছি, ধন্যবাদ।"
+          },
+          {
+            "en": "And you?",
+            "bn": "আর তুমি?"
+          },
+          {
+            "en": "I'm very well, thanks.",
+            "bn": "আমি খুব ভালো আছি, ধন্যবাদ।"
+          },
+          {
+            "en": "Not bad, thank you.",
+            "bn": "মোটামুটি ভালো, ধন্যবাদ।"
+          },
+          {
+            "en": "How are you, Sir?",
+            "bn": "আপনি কেমন আছেন, স্যার?"
+          },
+          {
+            "en": "I'm fine, thank you, Sir.",
+            "bn": "আমি ভালো আছি, ধন্যবাদ, স্যার।"
+          },
+          {
+            "en": "I'm not very well today.",
+            "bn": "আজ আমি খুব একটা ভালো নেই।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "সকালে খেলার মাঠে বন্ধু Anik বলল, Good morning! How are you? তুমি ভালো আছ। ভদ্রভাবে উত্তর দাও, আর Anik-কেও জিজ্ঞেস করো।",

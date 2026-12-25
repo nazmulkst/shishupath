@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "seeds",
+            "bn": "অনেকগুলো বীজ"
+          },
+          {
+            "en": "boxes",
+            "bn": "অনেকগুলো বাক্স"
+          },
+          {
+            "en": "leaves",
+            "bn": "অনেকগুলো পাতা"
+          },
+          {
+            "en": "a bag of soil",
+            "bn": "এক ব্যাগ মাটি"
+          },
+          {
+            "en": "We need two tubs and some seeds, please.",
+            "bn": "আমাদের দুটি টব আর কিছু বীজ লাগবে।"
+          },
+          {
+            "en": "Three butterflies are on the flowers.",
+            "bn": "তিনটি প্রজাপতি ফুলের ওপর বসে আছে।"
+          },
+          {
+            "en": "Lima and Bithi sit on two benches.",
+            "bn": "Lima আর Bithi দুটি বেঞ্চে বসে।"
+          },
+          {
+            "en": "Our new plants need some water.",
+            "bn": "আমাদের নতুন গাছগুলোর কিছু পানি দরকার।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "plural লেখো: Lima sits on a bench. Lima and Bithi sit on two ___.",

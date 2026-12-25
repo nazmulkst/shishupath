@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "capital letter",
+            "bn": "বড় হাতের অক্ষর"
+          },
+          {
+            "en": "full stop",
+            "bn": "দাঁড়ি"
+          },
+          {
+            "en": "question mark",
+            "bn": "প্রশ্নবোধক চিহ্ন"
+          },
+          {
+            "en": "comma",
+            "bn": "কমা"
+          },
+          {
+            "en": "Today my uncle came back from Nepal.",
+            "bn": "আজ আমার চাচা Nepal থেকে ফিরে এলেন।"
+          },
+          {
+            "en": "Did he see Mount Everest?",
+            "bn": "তিনি কি Mount Everest দেখেছেন?"
+          },
+          {
+            "en": "He brought a warm cap, a shawl and a small lamp.",
+            "bn": "তিনি একটি গরম টুপি, একটি শাল আর একটি ছোট প্রদীপ এনেছেন।"
+          },
+          {
+            "en": "On Sunday, I will show the lamp to Bithi and Anik.",
+            "bn": "রবিবার আমি প্রদীপটি Bithi আর Anik-কে দেখাব।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যটি ঠিক করে লেখো: nila went to sylhet on monday",

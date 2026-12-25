@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "at the bus stop",
+            "bn": "বাস স্টপে"
+          },
+          {
+            "en": "in the classroom",
+            "bn": "শ্রেণিকক্ষে"
+          },
+          {
+            "en": "I get up at six o'clock.",
+            "bn": "আমি ছয়টায় ঘুম থেকে উঠি।"
+          },
+          {
+            "en": "My school starts at eight o'clock.",
+            "bn": "আমার স্কুল আটটায় শুরু হয়।"
+          },
+          {
+            "en": "Mr Karim stands at the gate.",
+            "bn": "Mr Karim গেটে দাঁড়িয়ে থাকেন।"
+          },
+          {
+            "en": "Then we go to the assembly in the field.",
+            "bn": "তারপর আমরা মাঠে সমাবেশে যাই।"
+          },
+          {
+            "en": "I live in Sylhet.",
+            "bn": "আমি Sylhet-এ থাকি।"
+          },
+          {
+            "en": "Khulna is in Bangladesh.",
+            "bn": "Khulna বাংলাদেশে অবস্থিত।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "শূন্যস্থান পূরণ করো: Sumon waits ___ the bus stop ___ 7 o'clock.",

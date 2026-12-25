@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Would you like to join us?",
+            "bn": "তুমি কি আমাদের সাথে যোগ দেবে?"
+          },
+          {
+            "en": "Yes, I'd love to.",
+            "bn": "হ্যাঁ, খুব ভালো লাগবে।"
+          },
+          {
+            "en": "Let's play carrom.",
+            "bn": "চলো ক্যারম খেলি।"
+          },
+          {
+            "en": "Shall we play tomorrow after tiffin?",
+            "bn": "আমরা কি কাল টিফিনের পরে খেলব?"
+          },
+          {
+            "en": "That's a great idea!",
+            "bn": "দারুণ বুদ্ধি!"
+          },
+          {
+            "en": "Sorry, I can't today. Maybe tomorrow?",
+            "bn": "দুঃখিত, আজ পারব না। হয়তো কাল?"
+          },
+          {
+            "en": "It was nice talking to you.",
+            "bn": "তোমার সাথে কথা বলে ভালো লাগল।"
+          },
+          {
+            "en": "See you tomorrow!",
+            "bn": "কাল দেখা হবে!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Shall we draw together? কথাটি কোন দলের? প্রস্তাব, রাজি হওয়া, না বলা, নাকি কথা শেষ করা?",

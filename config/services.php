@@ -56,4 +56,15 @@ return [
         ],
     ],
 
+    // English lesson clips, made once on a staff computer by
+    // shishupath:make-audio (docs/ops/english-audio.md). Only lesson text
+    // is sent. The live site never calls this service.
+    // English lesson clips, made on a staff computer (docs/ops/english-audio.md).
+    'piper' => [
+        'command' => env('PIPER_COMMAND', 'piper'),
+        'voice' => env('PIPER_VOICE'),
+        'length_scale' => (float) env('PIPER_LENGTH_SCALE', 1.15),
+        'lame' => env('LAME_COMMAND', 'lame'),
+    ],
+
 ];

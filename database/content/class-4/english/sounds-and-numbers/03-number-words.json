@@ -25,6 +25,37 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "forty",
+            "bn": "চল্লিশ"
+          },
+          {
+            "en": "ninety-five",
+            "bn": "পঁচানব্বই"
+          },
+          {
+            "en": "hyphen",
+            "bn": "শব্দের মাঝের ছোট দাগ"
+          },
+          {
+            "en": "We have forty-two story books.",
+            "bn": "আমাদের বিয়াল্লিশটি গল্পের বই আছে।"
+          },
+          {
+            "en": "Put a short line between ninety and five.",
+            "bn": "ninety আর five-এর মাঝে একটি ছোট দাগ দাও।"
+          },
+          {
+            "en": "Jamal's grandfather is seventy-eight.",
+            "bn": "Jamal-এর দাদুর বয়স আটাত্তর বছর।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Jamal-এর দাদুর বয়স 78 বছর। 78 সংখ্যাটি English শব্দে লেখো।",

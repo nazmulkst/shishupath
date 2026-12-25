@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "first",
+            "bn": "প্রথম"
+          },
+          {
+            "en": "second",
+            "bn": "দ্বিতীয়"
+          },
+          {
+            "en": "third",
+            "bn": "তৃতীয়"
+          },
+          {
+            "en": "Keya comes first.",
+            "bn": "Keya প্রথম হয়।"
+          },
+          {
+            "en": "He lives on the fourth floor.",
+            "bn": "সে চতুর্থ তলায় থাকে।"
+          },
+          {
+            "en": "My birthday is on the twenty-first of May.",
+            "bn": "আমার জন্মদিন মে মাসের একুশ তারিখে।"
+          },
+          {
+            "en": "It will be my eleventh birthday!",
+            "bn": "এটি হবে আমার এগারোতম জন্মদিন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "22 সংখ্যাটির ordinal শব্দে আর ছোট রূপে লেখো।",

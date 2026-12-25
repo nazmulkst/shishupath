@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Good luck!",
+            "bn": "শুভকামনা!"
+          },
+          {
+            "en": "All the best!",
+            "bn": "সব ভালো হোক!"
+          },
+          {
+            "en": "Well done!",
+            "bn": "দারুণ করেছ!"
+          },
+          {
+            "en": "How are you doing?",
+            "bn": "কেমন আছ?"
+          },
+          {
+            "en": "How's everything at home?",
+            "bn": "বাড়িতে সব কেমন চলছে?"
+          },
+          {
+            "en": "I'm so excited!",
+            "bn": "আমার খুব আনন্দ লাগছে!"
+          },
+          {
+            "en": "What a great race, Rumi!",
+            "bn": "কী দারুণ দৌড়, Rumi!"
+          },
+          {
+            "en": "See you at the prize table.",
+            "bn": "পুরস্কারের টেবিলে দেখা হবে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "তোমার বন্ধু Priya এখনই skipping race-এ যাচ্ছে। তাকে কী বলবে?",

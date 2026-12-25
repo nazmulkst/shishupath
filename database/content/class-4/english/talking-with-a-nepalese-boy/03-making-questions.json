@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Is it cold in Nepal? Yes, it is.",
+            "bn": "Nepal-এ কি ঠান্ডা? হ্যাঁ, ঠান্ডা।"
+          },
+          {
+            "en": "Do people speak Bangla there? No, they don't.",
+            "bn": "সেখানে কি মানুষ বাংলায় কথা বলে? না, বলে না।"
+          },
+          {
+            "en": "Can you swim? Yes, I can.",
+            "bn": "তুমি কি সাঁতার কাটতে পারো? হ্যাঁ, পারি।"
+          },
+          {
+            "en": "Do you like momo?",
+            "bn": "তুমি কি momo পছন্দ করো?"
+          },
+          {
+            "en": "Does Sujan live in Dhaka?",
+            "bn": "Sujan কি ঢাকায় থাকে?"
+          },
+          {
+            "en": "Where are you from?",
+            "bn": "তুমি কোথা থেকে এসেছ?"
+          },
+          {
+            "en": "Where is Mount Everest?",
+            "bn": "Mount Everest কোথায়?"
+          },
+          {
+            "en": "Which animal lives high in the mountains?",
+            "bn": "কোন প্রাণী পর্বতের অনেক উঁচুতে থাকে?"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "উত্তরটি দেখে Wh- প্রশ্নটি লেখো। উত্তর: Sujan lives in Dhaka.",
