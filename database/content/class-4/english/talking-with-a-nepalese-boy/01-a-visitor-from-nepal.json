@@ -26,6 +26,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "country",
+            "bn": "দেশ"
+          },
+          {
+            "en": "capital",
+            "bn": "রাজধানী"
+          },
+          {
+            "en": "festival",
+            "bn": "উৎসব"
+          },
+          {
+            "en": "Welcome to our school!",
+            "bn": "আমাদের স্কুলে স্বাগতম!"
+          },
+          {
+            "en": "This is my friend Sujan.",
+            "bn": "এ আমার বন্ধু Sujan।"
+          },
+          {
+            "en": "What is your country like?",
+            "bn": "তোমার দেশটা কেমন?"
+          },
+          {
+            "en": "What is your favourite festival?",
+            "bn": "তোমার প্রিয় উৎসব কোনটি?"
+          },
+          {
+            "en": "Thank you. Enjoy your visit!",
+            "bn": "ধন্যবাদ। তোমার বেড়ানো আনন্দের হোক!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Sujan কোন ভাষায় কথা বলে, তা জানতে চাও। Sujan-কে প্রশ্ন করো আর তার উত্তরটিও লেখো। (নেপালের মানুষ Nepali ভাষায় কথা বলে।)",

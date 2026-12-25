@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "north",
+            "bn": "উত্তর দিক"
+          },
+          {
+            "en": "border",
+            "bn": "সীমানা"
+          },
+          {
+            "en": "Nepal is a land of mountains.",
+            "bn": "Nepal পর্বতের দেশ।"
+          },
+          {
+            "en": "Kathmandu is the capital of Nepal.",
+            "bn": "Kathmandu Nepal-এর রাজধানী।"
+          },
+          {
+            "en": "Mount Everest is the highest mountain in the world.",
+            "bn": "Mount Everest পৃথিবীর সবচেয়ে উঁচু পর্বত।"
+          },
+          {
+            "en": "Gautama Buddha was born in Lumbini.",
+            "bn": "Lumbini-তে Gautama Buddha-র জন্ম হয়েছিল।"
+          },
+          {
+            "en": "People in Nepal speak Nepali.",
+            "bn": "Nepal-এর মানুষ Nepali ভাষায় কথা বলে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "লেখাটি পড়ে উত্তর দাও: Who was born in Lumbini?",

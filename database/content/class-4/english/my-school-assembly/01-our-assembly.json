@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "assembly",
+            "bn": "সমাবেশ"
+          },
+          {
+            "en": "national anthem",
+            "bn": "জাতীয় সংগীত"
+          },
+          {
+            "en": "flag",
+            "bn": "পতাকা"
+          },
+          {
+            "en": "in turns",
+            "bn": "পালা করে"
+          },
+          {
+            "en": "We stand in straight lines.",
+            "bn": "আমরা সোজা সারিতে দাঁড়াই।"
+          },
+          {
+            "en": "We sing the national anthem.",
+            "bn": "আমরা জাতীয় সংগীত গাই।"
+          },
+          {
+            "en": "Then we look at the flag and salute it.",
+            "bn": "তারপর আমরা পতাকার দিকে তাকাই আর তাকে স্যালুট করি।"
+          },
+          {
+            "en": "We promise to be honest and kind.",
+            "bn": "আমরা সৎ আর দয়ালু হওয়ার প্রতিজ্ঞা করি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "লেখাটি পড়ে উত্তর দাও: Where do the children have their assembly?",

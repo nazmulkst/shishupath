@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "sea beach",
+            "bn": "সমুদ্রসৈকত"
+          },
+          {
+            "en": "tea garden",
+            "bn": "চা-বাগান"
+          },
+          {
+            "en": "swamp forest",
+            "bn": "জলাবন"
+          },
+          {
+            "en": "Kuakata is a long sea beach.",
+            "bn": "Kuakata একটি লম্বা সমুদ্রসৈকত।"
+          },
+          {
+            "en": "You can see both sunrise and sunset there.",
+            "bn": "সেখানে সূর্যোদয় আর সূর্যাস্ত দুটোই দেখা যায়।"
+          },
+          {
+            "en": "Sreemangal is in Moulvibazar. It has green tea gardens.",
+            "bn": "Sreemangal Moulvibazar-এ। সেখানে সবুজ চা-বাগান আছে।"
+          },
+          {
+            "en": "Ratargul is a swamp forest near Sylhet.",
+            "bn": "Ratargul Sylhet-এর কাছে একটি জলাবন।"
+          },
+          {
+            "en": "I want to visit Kuakata one day.",
+            "bn": "আমি একদিন Kuakata বেড়াতে যেতে চাই।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Kuakata নিয়ে তিনটি বাক্য লেখো। তথ্য: সমুদ্রসৈকত, সেখান থেকে সূর্যোদয় আর সূর্যাস্ত দুটোই দেখা যায়।",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "kind",
+            "bn": "দয়ালু"
+          },
+          {
+            "en": "helpful",
+            "bn": "যে সাহায্য করে"
+          },
+          {
+            "en": "honest",
+            "bn": "সৎ"
+          },
+          {
+            "en": "polite",
+            "bn": "ভদ্র"
+          },
+          {
+            "en": "Ratul is kind and helpful.",
+            "bn": "Ratul দয়ালু, আর সে সবাইকে সাহায্য করে।"
+          },
+          {
+            "en": "He never tells lies.",
+            "bn": "সে কখনো মিথ্যা বলে না।"
+          },
+          {
+            "en": "My friend Keya is kind. She always shares her pencils.",
+            "bn": "আমার বন্ধু Keya দয়ালু। সে সবসময় তার পেনসিল ভাগ করে নেয়।"
+          },
+          {
+            "en": "Good friends make us better people.",
+            "bn": "ভালো বন্ধুরা আমাদের আরও ভালো মানুষ করে তোলে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Hasan রোজ তোমার ভারী ব্যাগ বইতে সাহায্য করে। Hasan-কে নিয়ে দুটি বাক্য লেখো।",

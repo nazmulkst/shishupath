@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "pollution",
+            "bn": "দূষণ"
+          },
+          {
+            "en": "environment",
+            "bn": "পরিবেশ"
+          },
+          {
+            "en": "rubbish",
+            "bn": "ময়লা-আবর্জনা"
+          },
+          {
+            "en": "smoke",
+            "bn": "ধোঁয়া"
+          },
+          {
+            "en": "Now the water has a bad smell.",
+            "bn": "এখন পানিতে দুর্গন্ধ।"
+          },
+          {
+            "en": "A man is burning dry leaves.",
+            "bn": "একজন লোক শুকনো পাতা পোড়াচ্ছে।"
+          },
+          {
+            "en": "Dirty water and smoke harm our environment.",
+            "bn": "নোংরা পানি আর ধোঁয়া আমাদের পরিবেশের ক্ষতি করে।"
+          },
+          {
+            "en": "We want a clean and healthy pond.",
+            "bn": "আমরা একটি পরিষ্কার আর সুস্থ পুকুর চাই।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "লেখাটিতে দুই রকম বাক্য আছে।\nযা রোজ বা সবসময় হয়, তা বলতে present simple: Ducks swim in it. People wash clothes there.\nযা ঠিক এখন ঘটছে, তা বলতে present continuous: A man is burning dry leaves. We are putting a dustbin beside the pond.\nতাই প্রশ্নে is ... doing থাকলে উত্তরেও is + -ing দিয়ে লিখি।",

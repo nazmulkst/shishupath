@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "promise",
+            "bn": "প্রতিজ্ঞা"
+          },
+          {
+            "en": "dustbin",
+            "bn": "ময়লার ঝুড়ি"
+          },
+          {
+            "en": "cloth bag",
+            "bn": "কাপড়ের ব্যাগ"
+          },
+          {
+            "en": "I will plant a tree.",
+            "bn": "আমি একটি গাছ লাগাব।"
+          },
+          {
+            "en": "I will turn off the tap.",
+            "bn": "আমি কল বন্ধ করব।"
+          },
+          {
+            "en": "I will not throw rubbish in the river.",
+            "bn": "আমি নদীতে ময়লা ফেলব না।"
+          },
+          {
+            "en": "I will not burn plastic.",
+            "bn": "আমি প্লাস্টিক পোড়াব না।"
+          },
+          {
+            "en": "I won't cut trees.",
+            "bn": "আমি গাছ কাটব না।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Keya আগে চিপসের প্যাকেট খালে ছুড়ে ফেলত। এখন সে আর তা করবে না। তার প্রতিজ্ঞাটি English-এ লেখো।",

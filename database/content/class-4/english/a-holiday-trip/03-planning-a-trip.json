@@ -35,6 +35,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "tea garden",
+            "bn": "চা-বাগান"
+          },
+          {
+            "en": "first aid box",
+            "bn": "প্রাথমিক চিকিৎসার বাক্স"
+          },
+          {
+            "en": "permission",
+            "bn": "অনুমতি"
+          },
+          {
+            "en": "We are going to visit a tea garden next Thursday.",
+            "bn": "আগামী বৃহস্পতিবার আমরা একটি চা-বাগানে বেড়াতে যাব।"
+          },
+          {
+            "en": "We will go by bus.",
+            "bn": "আমরা বাসে করে যাব।"
+          },
+          {
+            "en": "We will leave at eight o'clock.",
+            "bn": "আমরা আটটায় রওনা দেব।"
+          },
+          {
+            "en": "Let's make a list on the board!",
+            "bn": "চলো বোর্ডে একটি তালিকা বানাই!"
+          },
+          {
+            "en": "Don't forget to bring your cap.",
+            "bn": "তোমার টুপি আনতে ভুলো না।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Class Four নৌকায় করে একটি নদীর চরে (river island) যাবে। পরিকল্পনার দুটি বাক্য আর একটি মনে করিয়ে দেওয়ার বাক্য লেখো।",

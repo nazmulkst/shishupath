@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "adjective",
+            "bn": "বিশেষণ"
+          },
+          {
+            "en": "a tall mountain",
+            "bn": "একটি উঁচু পর্বত"
+          },
+          {
+            "en": "delicious momo",
+            "bn": "খুব মজার momo"
+          },
+          {
+            "en": "a colourful festival",
+            "bn": "একটি রঙিন উৎসব"
+          },
+          {
+            "en": "The snow on top is white and cold.",
+            "bn": "চূড়ার তুষার সাদা আর ঠান্ডা।"
+          },
+          {
+            "en": "The houses are old and beautiful.",
+            "bn": "বাড়িগুলো পুরোনো আর সুন্দর।"
+          },
+          {
+            "en": "My grandmother is kind.",
+            "bn": "আমার দাদি দয়ালু।"
+          },
+          {
+            "en": "I can see two tall mountains.",
+            "bn": "আমি দুটি উঁচু পর্বত দেখতে পাচ্ছি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যটি থেকে adjective খুঁজে বের করো: My grandmother is kind.",

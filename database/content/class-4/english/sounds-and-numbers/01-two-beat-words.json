@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "tiger",
+            "bn": "বাঘ"
+          },
+          {
+            "en": "pencil",
+            "bn": "পেনসিল"
+          },
+          {
+            "en": "garden",
+            "bn": "বাগান"
+          },
+          {
+            "en": "morning",
+            "bn": "সকাল"
+          },
+          {
+            "en": "Tiger has two beats.",
+            "bn": "tiger শব্দে দুটি beat আছে।"
+          },
+          {
+            "en": "Now say garden and teacher.",
+            "bn": "এবার garden আর teacher বলো।"
+          },
+          {
+            "en": "Well done. You have good ears.",
+            "bn": "খুব ভালো। তোমার কান খুব ভালো।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "morning শব্দটি ভাগ করো, beat গোনো, আর কোন অংশ জোরে বলবে তা ঠিক করো।",

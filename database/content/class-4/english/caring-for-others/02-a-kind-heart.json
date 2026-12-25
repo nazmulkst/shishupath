@@ -26,6 +26,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "kindness",
+            "bn": "দয়া"
+          },
+          {
+            "en": "thirsty",
+            "bn": "তৃষ্ণার্ত"
+          },
+          {
+            "en": "tired",
+            "bn": "ক্লান্ত"
+          },
+          {
+            "en": "Can I help you, Grandpa?",
+            "bn": "দাদু, আমি কি আপনাকে সাহায্য করতে পারি?"
+          },
+          {
+            "en": "He looked tired and thirsty.",
+            "bn": "তাঁকে ক্লান্ত আর তৃষ্ণার্ত দেখাচ্ছিল।"
+          },
+          {
+            "en": "Thank you, my boy.",
+            "bn": "ধন্যবাদ, খোকা।"
+          },
+          {
+            "en": "Sabbir is a kind boy.",
+            "bn": "Sabbir একজন দয়ালু ছেলে।"
+          },
+          {
+            "en": "What would you do? I would help him.",
+            "bn": "তুমি হলে কী করতে? আমি তাঁকে সাহায্য করতাম।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "গল্প থেকে উত্তর লেখো: What was the old man carrying?",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "competition",
+            "bn": "প্রতিযোগিতা"
+          },
+          {
+            "en": "prize",
+            "bn": "পুরস্কার"
+          },
+          {
+            "en": "Dear Grandma,",
+            "bn": "প্রিয় দাদি,"
+          },
+          {
+            "en": "I am writing to tell you about my school prize.",
+            "bn": "তোমাকে আমার স্কুলের পুরস্কারের কথা বলতে লিখছি।"
+          },
+          {
+            "en": "I won the first prize!",
+            "bn": "আমি প্রথম পুরস্কার পেয়েছি!"
+          },
+          {
+            "en": "How are you and Grandpa?",
+            "bn": "তুমি আর দাদা কেমন আছ?"
+          },
+          {
+            "en": "Lots of love,",
+            "bn": "অনেক ভালোবাসা,"
+          },
+          {
+            "en": "Best wishes,",
+            "bn": "শুভেচ্ছা রইল,"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Toma তার বন্ধু Lima-কে চিঠি লিখবে। খবর: তার খালাতো বোনের বিয়ে (cousin's wedding)। প্রথম অনুচ্ছেদটি লেখো।",

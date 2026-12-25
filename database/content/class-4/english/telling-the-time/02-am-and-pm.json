@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "in the morning",
+            "bn": "সকালে"
+          },
+          {
+            "en": "in the afternoon",
+            "bn": "দুপুরে বা বিকেলে"
+          },
+          {
+            "en": "in the evening",
+            "bn": "সন্ধ্যায়"
+          },
+          {
+            "en": "Hasan gets up at five a.m.",
+            "bn": "Hasan ভোর পাঁচটায় ঘুম থেকে ওঠে।"
+          },
+          {
+            "en": "The bus leaves at half past six in the morning.",
+            "bn": "বাসটি সকাল সাড়ে ছয়টায় ছাড়ে।"
+          },
+          {
+            "en": "They have lunch at two p.m.",
+            "bn": "তারা দুপুর দুইটায় দুপুরের খাবার খায়।"
+          },
+          {
+            "en": "Babu plays in the field at four p.m.",
+            "bn": "Babu বিকেল চারটায় মাঠে খেলে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "visual",
       "content": {
         "caption": "দুটি ঘড়িতেই 7:00। একটি হতে পারে সকাল (7:00 a.m.), অন্যটি সন্ধ্যা (7:00 p.m.)। ঘড়ি দেখে তা বোঝা যায় না, তাই লিখি a.m. বা p.m.।",

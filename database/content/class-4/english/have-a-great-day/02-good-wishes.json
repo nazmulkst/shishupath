@@ -26,6 +26,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Have a nice day!",
+            "bn": "তোমার দিনটি ভালো কাটুক!"
+          },
+          {
+            "en": "Have a good time, Priya.",
+            "bn": "Priya, ভালো সময় কাটাও।"
+          },
+          {
+            "en": "Enjoy your day.",
+            "bn": "দিনটি উপভোগ করো।"
+          },
+          {
+            "en": "Thanks, Mum. You too!",
+            "bn": "ধন্যবাদ, মা। তোমারও!"
+          },
+          {
+            "en": "Same to you.",
+            "bn": "তোমারও তাই হোক।"
+          },
+          {
+            "en": "See you tomorrow.",
+            "bn": "কাল দেখা হবে।"
+          },
+          {
+            "en": "Have a great day, Grandpa!",
+            "bn": "দাদু, তোমার দিনটি দারুণ কাটুক!"
+          },
+          {
+            "en": "Goodbye!",
+            "bn": "বিদায়!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ছুটির পর Jamal বলল, I'm going to my cousin's birthday party now. Goodbye! কাল স্কুলে আবার দেখা হবে। তুমি কী বলবে?",

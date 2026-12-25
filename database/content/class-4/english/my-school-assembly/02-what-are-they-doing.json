@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "What are the children doing?",
+            "bn": "শিশুরা কী করছে?"
+          },
+          {
+            "en": "They are standing in lines.",
+            "bn": "তারা সারি বেঁধে দাঁড়িয়ে আছে।"
+          },
+          {
+            "en": "She is leading the assembly today.",
+            "bn": "আজ সে সমাবেশ পরিচালনা করছে।"
+          },
+          {
+            "en": "What is that boy doing?",
+            "bn": "ওই ছেলেটি কী করছে?"
+          },
+          {
+            "en": "He is raising the flag.",
+            "bn": "সে পতাকা তুলছে।"
+          },
+          {
+            "en": "He is saluting the flag.",
+            "bn": "সে পতাকাকে স্যালুট করছে।"
+          },
+          {
+            "en": "They are singing the national anthem.",
+            "bn": "তারা জাতীয় সংগীত গাইছে।"
+          },
+          {
+            "en": "I am reading.",
+            "bn": "আমি পড়ছি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "সমাবেশে Joy এখন পতাকাকে salute করছে। English-এ বলো সে এখন কী করছে।",

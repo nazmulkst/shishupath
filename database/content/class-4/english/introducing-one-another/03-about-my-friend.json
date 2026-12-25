@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "friend",
+            "bn": "বন্ধু"
+          },
+          {
+            "en": "This is my friend Hasan.",
+            "bn": "এ আমার বন্ধু Hasan।"
+          },
+          {
+            "en": "He lives in a village.",
+            "bn": "সে একটি গ্রামে থাকে।"
+          },
+          {
+            "en": "He comes to school by boat.",
+            "bn": "সে নৌকায় করে স্কুলে আসে।"
+          },
+          {
+            "en": "His hobby is reading stories.",
+            "bn": "তার শখ গল্প পড়া।"
+          },
+          {
+            "en": "She is nine.",
+            "bn": "তার বয়স নয় বছর।"
+          },
+          {
+            "en": "She sings very well.",
+            "bn": "সে খুব ভালো গান গায়।"
+          },
+          {
+            "en": "Her hobby is making paper flowers.",
+            "bn": "তার শখ কাগজের ফুল বানানো।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Priya নিজের কথা বলল: My name is Priya. I live in Sylhet. I like to sing. এবার তুমি Priya-কে ক্লাসে পরিচয় করিয়ে দাও।",

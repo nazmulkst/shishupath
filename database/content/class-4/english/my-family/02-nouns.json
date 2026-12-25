@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "noun",
+            "bn": "নাম শব্দ"
+          },
+          {
+            "en": "classroom",
+            "bn": "শ্রেণিকক্ষ"
+          },
+          {
+            "en": "Toma lives in Khulna.",
+            "bn": "Toma Khulna-তে থাকে।"
+          },
+          {
+            "en": "She has a white cat called Moti.",
+            "bn": "তার Moti নামে একটি সাদা বিড়াল আছে।"
+          },
+          {
+            "en": "Toma puts her books in her bag.",
+            "bn": "Toma তার বইগুলো ব্যাগে রাখে।"
+          },
+          {
+            "en": "There is a big map on the wall.",
+            "bn": "দেয়ালে একটি বড় মানচিত্র আছে।"
+          },
+          {
+            "en": "Joy feeds the cow in the field.",
+            "bn": "Joy মাঠে গরুকে খাওয়ায়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "এই বাক্যের noun-গুলো খুঁজে বের করো: Joy feeds the cow in the field.",

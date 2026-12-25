@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "sunrise",
+            "bn": "সূর্যোদয়"
+          },
+          {
+            "en": "ever",
+            "bn": "কখনো"
+          },
+          {
+            "en": "Have you ever been to Kuakata?",
+            "bn": "তুমি কি কখনো Kuakata গেছ?"
+          },
+          {
+            "en": "Yes, I have. I have visited it twice.",
+            "bn": "হ্যাঁ, গেছি। আমি সেখানে দুবার গেছি।"
+          },
+          {
+            "en": "I haven't seen the sea yet.",
+            "bn": "আমি এখনো সাগর দেখিনি।"
+          },
+          {
+            "en": "My sister has seen it.",
+            "bn": "আমার বোন এটি দেখেছে।"
+          },
+          {
+            "en": "Has she eaten crabs there? No, she hasn't.",
+            "bn": "সে কি সেখানে কাঁকড়া খেয়েছে? না, খায়নি।"
+          },
+          {
+            "en": "My uncle has taken lots of photos.",
+            "bn": "আমার মামা অনেক ছবি তুলেছেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "past participle হলো verb-এর একটি রূপ। কিছু verb-এর শেষে ed বসে: visit থেকে visited, play থেকে played।\nকিছু verb একদম বদলে যায়, এগুলো মুখস্থ রাখি:\nsee থেকে seen, be থেকে been, eat থেকে eaten, take থেকে taken, go থেকে gone, write থেকে written।\nমজার কথা: She has gone to Sylhet. মানে সে Sylhet গেছে, এখনো সেখানেই আছে। She has been to Sylhet. মানে সে Sylhet ঘুরে এসেছে।",

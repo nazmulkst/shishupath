@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "salutation",
+            "bn": "সম্বোধন"
+          },
+          {
+            "en": "closing",
+            "bn": "চিঠি শেষ করার কথা"
+          },
+          {
+            "en": "Dear Priya,",
+            "bn": "প্রিয় Priya,"
+          },
+          {
+            "en": "I hope you are well.",
+            "bn": "আশা করি তুমি ভালো আছ।"
+          },
+          {
+            "en": "I am writing to tell you about our new kitten.",
+            "bn": "তোমাকে আমাদের নতুন বিড়ালছানার কথা বলতে লিখছি।"
+          },
+          {
+            "en": "Please write back soon.",
+            "bn": "তাড়াতাড়ি উত্তর লিখো।"
+          },
+          {
+            "en": "Your friend,",
+            "bn": "তোমার বন্ধু,"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "১. ঠিকানা আর তারিখ: যে চিঠি লিখছে, তার নিজের ঠিকানা (address) আর তারিখ (date) বসে কাগজের একদম উপরে, ডানদিকে। Nila-র চিঠিতে: House 7, Road 3, Shapla Para, Sylhet, তার নিচে 12 March 2027।\n২. salutation: এটি সম্বোধন, মানে যাকে লিখছি তাকে ডাকা। বসে বামদিকে, তারিখের নিচে: Dear Priya, শেষে একটি comma (,) থাকে।\n৩. body: এটি চিঠির মূল অংশ। এখানে আমরা খবর আর কথাগুলো লিখি।\n৪. closing: চিঠি শেষ করার কথা, যেমন Your friend, বা With love, বা Best wishes, এর শেষেও comma থাকে।\n৫. নাম: closing-এর ঠিক নিচের লাইনে যে লিখছে তার নাম: Nila।",

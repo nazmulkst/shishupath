@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "an egg",
+            "bn": "একটি ডিম"
+          },
+          {
+            "en": "a banana",
+            "bn": "একটি কলা"
+          },
+          {
+            "en": "an umbrella",
+            "bn": "একটি ছাতা"
+          },
+          {
+            "en": "a uniform",
+            "bn": "একটি ইউনিফর্ম"
+          },
+          {
+            "en": "an hour",
+            "bn": "এক ঘণ্টা"
+          },
+          {
+            "en": "I have an egg and a banana.",
+            "bn": "আমার কাছে একটি ডিম আর একটি কলা আছে।"
+          },
+          {
+            "en": "The sun is very hot today.",
+            "bn": "আজ সূর্যের তাপ খুব বেশি।"
+          },
+          {
+            "en": "Toma has a notebook. The notebook is blue.",
+            "bn": "Toma-র একটি খাতা আছে। খাতাটি নীল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ফাঁকা ঘরে a না an বসবে? Nila has ___ orange.",

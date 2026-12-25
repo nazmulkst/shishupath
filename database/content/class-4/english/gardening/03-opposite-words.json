@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "tall and short",
+            "bn": "লম্বা আর খাটো"
+          },
+          {
+            "en": "wet and dry",
+            "bn": "ভেজা আর শুকনো"
+          },
+          {
+            "en": "in front of",
+            "bn": "সামনে"
+          },
+          {
+            "en": "The sunflower is tall, but the chilli plant is short.",
+            "bn": "সূর্যমুখী গাছটি লম্বা, কিন্তু মরিচ গাছটি খাটো।"
+          },
+          {
+            "en": "This tub is new, and that tub is old.",
+            "bn": "এই টবটি নতুন, আর ওই টবটি পুরোনো।"
+          },
+          {
+            "en": "At noon, the soil is dry.",
+            "bn": "দুপুরে মাটি শুকনো থাকে।"
+          },
+          {
+            "en": "The marigolds are in front of the bench.",
+            "bn": "গাঁদা ফুলগুলো বেঞ্চের সামনে।"
+          },
+          {
+            "en": "The gourd plant is behind it.",
+            "bn": "লাউ গাছটি এর পেছনে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "উল্টো শব্দ বসাও: In the morning, the soil is wet. At noon, the soil is ___.",

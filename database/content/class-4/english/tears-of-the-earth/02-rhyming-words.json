@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "rhyming words",
+            "bn": "মিলের শব্দ"
+          },
+          {
+            "en": "tree and free",
+            "bn": "গাছ আর মুক্ত"
+          },
+          {
+            "en": "clean and green",
+            "bn": "পরিষ্কার আর সবুজ"
+          },
+          {
+            "en": "Let's play a rhyming game.",
+            "bn": "চলো, মিলের শব্দের খেলা খেলি।"
+          },
+          {
+            "en": "Sky rhymes with high.",
+            "bn": "sky-এর সাথে high-এর মিল আছে।"
+          },
+          {
+            "en": "Blue and two rhyme.",
+            "bn": "blue আর two-এর মধ্যে মিল আছে।"
+          },
+          {
+            "en": "In a rhyme, the sound matters, not the spelling.",
+            "bn": "মিলের বেলায় ধ্বনিই আসল, বানান নয়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Our Green Home কবিতার শেষ দুই লাইন থেকে মিলের শব্দ জোড়াটি খুঁজে বের করো: We'll pick up plastic, keep it clean, And make our home so fresh and green!",

@@ -3,7 +3,10 @@
 namespace Tests\Feature\Content;
 
 use App\Enums\LessonKind;
+use App\Support\AudioCheck;
+use App\Support\LessonClips;
 use App\Support\LessonFile;
+use App\Support\MathText;
 use App\Support\PracticeAnswer;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
@@ -110,6 +113,37 @@ class EnglishLessonFilesTest extends TestCase
 
         $questions = $file->blocks[array_search('practice', $types, true)]['content']['questions'];
         $this->assertGreaterThanOrEqual(3, count($questions));
+    }
+
+    #[DataProvider('files')]
+    public function test_a_lesson_has_lines_to_listen_to_each_with_a_clip_that_suits_a_slow_phone(string $path): void
+    {
+        $file = LessonFile::read($path);
+        $audio = array_values(array_filter($file->blocks, fn (array $block): bool => $block['type'] === 'audio'));
+
+        if ($file->kind === LessonKind::Quiz) {
+            $this->assertSame([], $audio);
+
+            return;
+        }
+
+        $this->assertCount(1, $audio, 'One "listen and say" block per lesson.');
+        $lines = $audio[0]['content']['lines'];
+        $this->assertGreaterThanOrEqual(4, count($lines));
+        $en = array_column($lines, 'en');
+        $this->assertSame($en, array_unique($en), 'A line is there twice.');
+
+        foreach ($lines as $line) {
+            $this->assertSame('en', MathText::lang($line['en']), 'Only English is spoken: '.$line['en']);
+            $this->assertDoesNotMatchRegularExpression('/_|\(|:/', $line['en'], 'Say a whole sentence or word, with no blank, bracket or speaker: '.$line['en']);
+            $this->assertMatchesRegularExpression('/\p{Bengali}/u', $line['bn'] ?? '', 'Give the Bangla meaning: '.$line['en']);
+        }
+
+        foreach ($lines as $line) {
+            $clip = LessonClips::path(dirname($path), $line['en']);
+            $this->assertFileExists($clip, 'No clip yet for "'.$line['en'].'": run php artisan shishupath:make-audio');
+            $this->assertNull(AudioCheck::problem((string) file_get_contents($clip)), $line['en']);
+        }
     }
 
     #[DataProvider('files')]

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "favourite subject",
+            "bn": "প্রিয় বিষয়"
+          },
+          {
+            "en": "free time",
+            "bn": "অবসর"
+          },
+          {
+            "en": "Nice to meet you.",
+            "bn": "তোমার সাথে পরিচিত হয়ে ভালো লাগল।"
+          },
+          {
+            "en": "Nice to meet you too.",
+            "bn": "আমারও তোমার সাথে পরিচিত হয়ে ভালো লাগল।"
+          },
+          {
+            "en": "Where are you from? I'm from Khulna.",
+            "bn": "তুমি কোথা থেকে এসেছ? আমি Khulna থেকে এসেছি।"
+          },
+          {
+            "en": "Do you have any brothers or sisters?",
+            "bn": "তোমার কি ভাইবোন আছে?"
+          },
+          {
+            "en": "My favourite subject is Science.",
+            "bn": "আমার প্রিয় বিষয় বিজ্ঞান।"
+          },
+          {
+            "en": "In my free time, I draw birds.",
+            "bn": "অবসরে আমি পাখির ছবি আঁকি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "নতুন বন্ধু জানতে চাইল, Do you have any brothers or sisters? Anik-এর দুটি বোন আছে, কোনো ভাই নেই। Anik কী উত্তর দেবে?",

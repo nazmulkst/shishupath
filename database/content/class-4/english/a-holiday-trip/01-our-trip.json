@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "day trip",
+            "bn": "এক দিনের ভ্রমণ"
+          },
+          {
+            "en": "journey",
+            "bn": "যাত্রা"
+          },
+          {
+            "en": "tourist",
+            "bn": "পর্যটক"
+          },
+          {
+            "en": "First, we took a bus to the river ghat.",
+            "bn": "প্রথমে আমরা বাসে করে নদীর ঘাটে গেলাম।"
+          },
+          {
+            "en": "Baba bought four tickets for the boat.",
+            "bn": "বাবা নৌকার চারটি টিকিট কিনলেন।"
+          },
+          {
+            "en": "There were many tourists there.",
+            "bn": "সেখানে অনেক পর্যটক ছিল।"
+          },
+          {
+            "en": "I took photos of the river.",
+            "bn": "আমি নদীর ছবি তুললাম।"
+          },
+          {
+            "en": "We came home in the evening, tired but happy.",
+            "bn": "সন্ধ্যায় আমরা বাড়ি ফিরলাম, ক্লান্ত কিন্তু খুশি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "লেখা থেকে উত্তর খুঁজে বের করো: How did Priya's family go to the river ghat?",

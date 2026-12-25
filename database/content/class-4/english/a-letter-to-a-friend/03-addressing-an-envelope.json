@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "envelope",
+            "bn": "খাম"
+          },
+          {
+            "en": "stamp",
+            "bn": "ডাকটিকিট"
+          },
+          {
+            "en": "Fold it and put it in an envelope.",
+            "bn": "এটি ভাঁজ করে খামে ভরো।"
+          },
+          {
+            "en": "Write Toma's address in the middle.",
+            "bn": "মাঝখানে Toma-র ঠিকানা লেখো।"
+          },
+          {
+            "en": "Write your own address at the top left.",
+            "bn": "উপরে বামদিকে নিজের ঠিকানা লেখো।"
+          },
+          {
+            "en": "The stamp goes at the top right corner.",
+            "bn": "ডাকটিকিট বসে উপরে ডানদিকের কোণে।"
+          },
+          {
+            "en": "We can buy a stamp at the post office.",
+            "bn": "আমরা ডাকঘর থেকে ডাকটিকিট কিনতে পারি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "ঠিকানার লাইনগুলো ছোট থেকে বড় ক্রমে লিখি। প্রতিটি নিজের লাইনে।\nপ্রথম লাইন: মানুষটির নাম।\nদ্বিতীয় লাইন: বাড়ি আর রাস্তা, অথবা গ্রামের নাম।\nতৃতীয় লাইন: post office বা এলাকার নাম।\nচতুর্থ লাইন: জেলা (district)। postcode জানা থাকলে জেলার পরে লিখি।\nগ্রামের একটি বানানো ঠিকানা দেখো: Toma Sarker, Village: Shimultoli, Post Office: Shimultoli Bazar, District: Sylhet।",

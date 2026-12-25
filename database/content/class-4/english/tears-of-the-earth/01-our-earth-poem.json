@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "canal",
+            "bn": "খাল"
+          },
+          {
+            "en": "plastic bags",
+            "bn": "প্লাস্টিকের ব্যাগ"
+          },
+          {
+            "en": "lonely",
+            "bn": "একা, নিঃসঙ্গ"
+          },
+          {
+            "en": "I walk beside the canal each day, and see old bottles float away.",
+            "bn": "আমি রোজ খালের পাশ দিয়ে হাঁটি, আর দেখি পুরোনো বোতল ভেসে চলে যায়।"
+          },
+          {
+            "en": "The plastic bags float on and on, the happy little fish are gone.",
+            "bn": "প্লাস্টিকের ব্যাগ ভাসতেই থাকে, খুশি ছোট মাছগুলো আর নেই।"
+          },
+          {
+            "en": "Come, friends, let's help! We'll plant a tree, we'll save the water, wait and see.",
+            "bn": "এসো বন্ধুরা, সাহায্য করি! আমরা গাছ লাগাব, পানি বাঁচাব, দেখো কী হয়।"
+          },
+          {
+            "en": "We'll pick up plastic, keep it clean, and make our home so fresh and green!",
+            "bn": "আমরা প্লাস্টিক তুলে ফেলব, সব পরিষ্কার রাখব, আর আমাদের ঘর তাজা ও সবুজ করব।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "নতুন শব্দগুলো শিখে নিই।\ncanal মানে খাল। bottle মানে বোতল। float মানে পানিতে ভাসা। float away মানে ভেসে দূরে চলে যাওয়া।\non and on মানে চলতেই থাকে, থামে না। gone মানে নেই, চলে গেছে।\npuff out মানে ভকভক করে বের করা। clouds of grey মানে ধূসর মেঘের মতো ধোঁয়া। cough মানে কাশি দেওয়া।\nlonely মানে একা, নিঃসঙ্গ। wall মানে দেয়াল।\nplant মানে গাছ লাগানো। save মানে বাঁচানো বা নষ্ট না করা। fresh মানে তাজা, নির্মল।\nWe'll হলো We will-এর ছোট রূপ। এর মানে \"আমরা করব\"।",

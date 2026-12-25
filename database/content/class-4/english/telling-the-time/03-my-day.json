@@ -35,6 +35,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "get up",
+            "bn": "ঘুম থেকে ওঠা"
+          },
+          {
+            "en": "have breakfast",
+            "bn": "সকালের খাবার খাওয়া"
+          },
+          {
+            "en": "go to bed",
+            "bn": "ঘুমাতে যাওয়া"
+          },
+          {
+            "en": "I get up at six o'clock.",
+            "bn": "আমি ছয়টায় ঘুম থেকে উঠি।"
+          },
+          {
+            "en": "I have breakfast at half past seven.",
+            "bn": "আমি সাড়ে সাতটায় সকালের খাবার খাই।"
+          },
+          {
+            "en": "What time do you go to school?",
+            "bn": "তুমি কয়টায় স্কুলে যাও?"
+          },
+          {
+            "en": "He goes to school at eight o'clock.",
+            "bn": "সে আটটায় স্কুলে যায়।"
+          },
+          {
+            "en": "Sumon goes to bed at nine p.m.",
+            "bn": "Sumon রাত নয়টায় ঘুমাতে যায়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "প্রশ্নের উত্তর লেখো: What time do you have lunch? (তুমি দুপুরের খাবার খাও দেড়টায়।)",
