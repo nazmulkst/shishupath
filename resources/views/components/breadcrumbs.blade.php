@@ -4,7 +4,7 @@
         @foreach ($items as $label => $url)
             <li class="flex items-center gap-2">
                 @if ($url)
-                    <a href="{{ $url }}" class="inline-flex min-h-12 items-center font-semibold text-emerald-800 underline underline-offset-4 focus-visible:outline-4 focus-visible:outline-amber-400">{{ $label }}</a>
+                    <a href="{{ $url }}" class="inline-flex min-h-12 min-w-12 items-center font-semibold text-emerald-800 underline underline-offset-4 focus-visible:outline-4 focus-visible:outline-amber-400">{{ $label }}</a>
                     <span aria-hidden="true">›</span>
                 @else
                     <span aria-current="page" class="text-slate-600">{{ $label }}</span>

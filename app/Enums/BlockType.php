@@ -7,7 +7,8 @@ use Closure;
 use Illuminate\Validation\Rule;
 
 /**
- * Lesson block types, one for each step of the teaching method.
+ * Lesson block types, one for each step of the teaching method. Quiz is
+ * the only block of a chapter quiz and is never part of a lesson.
  */
 enum BlockType: string
 {
@@ -21,6 +22,7 @@ enum BlockType: string
     case Summary = 'summary';
     case Audio = 'audio';
     case Practice = 'practice';
+    case Quiz = 'quiz';
 
     /**
      * Cartoon characters that can present a block. Drawn as inline SVG in Phase 5.
@@ -31,6 +33,10 @@ enum BlockType: string
 
     public const MAX_PRACTICE_QUESTIONS = 6;
 
+    public const MIN_QUIZ_QUESTIONS = 3;
+
+    public const MAX_QUIZ_QUESTIONS = 10;
+
     /**
      * Turns editor form state into stored content. The upload field may
      * hand over a clip id as a string or as a one-item list.
@@ -40,8 +46,8 @@ enum BlockType: string
      */
     public function prepare(array $content): array
     {
-        if ($this === self::Practice) {
-            return self::preparePractice($content);
+        if ($this === self::Practice || $this === self::Quiz) {
+            return self::prepareQuestions($content);
         }
 
         if ($this !== self::Audio || ! is_array($content['lines'] ?? null)) {
@@ -79,7 +85,7 @@ enum BlockType: string
      * @param  array<mixed>  $content
      * @return array<mixed>
      */
-    private static function preparePractice(array $content): array
+    private static function prepareQuestions(array $content): array
     {
         if (! is_array($content['questions'] ?? null)) {
             return $content;
@@ -121,6 +127,19 @@ enum BlockType: string
         }, $content['questions']);
 
         return $content;
+    }
+
+    /**
+     * The block types staff may use in a lesson or in a quiz.
+     *
+     * @return list<self>
+     */
+    public static function allowedIn(LessonKind $kind): array
+    {
+        return array_values(array_filter(
+            self::cases(),
+            fn (self $type): bool => ($type === self::Quiz) === ($kind === LessonKind::Quiz),
+        ));
     }
 
     /**
@@ -200,19 +219,20 @@ enum BlockType: string
                 'lines.*.bn' => ['nullable', 'string', 'max:200'],
                 'lines.*.audio' => ['nullable', 'integer', Rule::exists('media', 'id')->where('mime_type', 'audio/mpeg')],
             ],
-            self::Practice => self::practiceRules(),
+            self::Practice => self::questionRules(1, self::MAX_PRACTICE_QUESTIONS),
+            self::Quiz => self::questionRules(self::MIN_QUIZ_QUESTIONS, self::MAX_QUIZ_QUESTIONS),
         };
     }
 
     /**
      * @return array<string, list<mixed>>
      */
-    private static function practiceRules(): array
+    private static function questionRules(int $min, int $max): array
     {
         $number = 'regex:/^\d+(\.\d+)?$/';
 
         return [
-            'questions' => ['required', 'array', 'min:1', 'max:'.self::MAX_PRACTICE_QUESTIONS],
+            'questions' => ['required', 'array', 'min:'.$min, 'max:'.$max],
             'questions.*' => ['array', function (string $attribute, mixed $question, Closure $fail): void {
                 if (! is_array($question)) {
                     return;

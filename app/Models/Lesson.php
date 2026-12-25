@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Enums\LessonKind;
 use App\Enums\LessonStatus;
 use Database\Factories\LessonFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -15,19 +16,26 @@ use Illuminate\Support\Carbon;
 
 /**
  * A lesson. Its blocks are the working copy that staff edit; children see
- * the published version (publishedVersion) only.
+ * the published version (publishedVersion) only. A chapter's quiz is a
+ * lesson of kind "quiz".
  *
+ * @property LessonKind $kind
  * @property LessonStatus $status
  * @property Carbon|null $published_at
  * @property int|null $created_by
  * @property int|null $updated_by
  * @property int|null $published_version_id
  */
-#[Fillable(['chapter_id', 'slug', 'title', 'position', 'status', 'published_at', 'created_by', 'updated_by', 'published_version_id'])]
+#[Fillable(['chapter_id', 'kind', 'slug', 'title', 'position', 'status', 'published_at', 'created_by', 'updated_by', 'published_version_id'])]
 class Lesson extends Model
 {
     /** @use HasFactory<LessonFactory> */
     use HasFactory;
+
+    /**
+     * @var array<string, mixed>
+     */
+    protected $attributes = ['kind' => 'lesson'];
 
     /**
      * @return BelongsTo<Chapter, $this>
@@ -102,11 +110,21 @@ class Lesson extends Model
     }
 
     /**
+     * @param  Builder<Lesson>  $query
+     */
+    #[Scope]
+    protected function ofKind(Builder $query, LessonKind $kind): void
+    {
+        $query->where('kind', $kind);
+    }
+
+    /**
      * @return array<string, string>
      */
     protected function casts(): array
     {
         return [
+            'kind' => LessonKind::class,
             'status' => LessonStatus::class,
             'published_at' => 'datetime',
         ];

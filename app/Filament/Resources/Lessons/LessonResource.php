@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Lessons;
 
+use App\Enums\LessonKind;
 use App\Enums\LessonStatus;
 use App\Filament\Resources\Lessons\Pages\CreateLesson;
 use App\Filament\Resources\Lessons\Pages\EditLesson;
@@ -17,6 +18,7 @@ use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Components\Utilities\Get;
+use Filament\Schemas\Components\Utilities\Set;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
@@ -54,6 +56,16 @@ class LessonResource extends Resource
     {
         return $schema
             ->components([
+                // Chosen once. SaveLesson refuses a change on the server too.
+                Select::make('kind')
+                    ->label(__('admin.lessons.kind'))
+                    ->options(LessonKind::class)
+                    ->default(LessonKind::Lesson)
+                    ->selectablePlaceholder(false)
+                    ->required()
+                    ->live()
+                    ->afterStateUpdated(fn (Set $set): mixed => $set('content_blocks', []))
+                    ->disabledOn('edit'),
                 Select::make('chapter_id')
                     ->label(__('admin.lessons.chapter'))
                     ->options(fn (): array => Chapter::query()->orderBy('position')->pluck('title', 'id')->all())
@@ -67,14 +79,27 @@ class LessonResource extends Resource
                     ->required()
                     ->maxLength(100)
                     ->alphaDash()
+                    ->notIn([LessonKind::QUIZ_SLUG])
+                    ->visible(fn (Get $get): bool => self::kind($get) === LessonKind::Lesson)
                     ->unique(ignoreRecord: true, modifyRuleUsing: fn (Unique $rule, Get $get): Unique => $rule->where('chapter_id', $get('chapter_id'))),
                 TextInput::make('position')
                     ->label(__('admin.lessons.position'))
                     ->integer()
                     ->minValue(1)
+                    ->visible(fn (Get $get): bool => self::kind($get) === LessonKind::Lesson)
                     ->required(),
                 LessonBlocksBuilder::make(),
             ]);
+    }
+
+    /**
+     * The kind chosen in the form, which may be an enum or its value.
+     */
+    public static function kind(Get $get): LessonKind
+    {
+        $kind = $get('kind');
+
+        return $kind instanceof LessonKind ? $kind : (LessonKind::tryFrom((string) $kind) ?? LessonKind::Lesson);
     }
 
     public static function table(Table $table): Table
@@ -85,6 +110,7 @@ class LessonResource extends Resource
             ->columns([
                 TextColumn::make('chapter.title')->label(__('admin.lessons.chapter')),
                 TextColumn::make('title')->label(__('admin.lessons.title'))->searchable(),
+                TextColumn::make('kind')->label(__('admin.lessons.kind'))->badge(),
                 TextColumn::make('status')->label(__('admin.lessons.status'))->badge(),
                 TextColumn::make('published_version_id')
                     ->label(__('admin.lessons.live'))
@@ -97,6 +123,7 @@ class LessonResource extends Resource
                 TextColumn::make('updated_at')->label(__('admin.lessons.updated_at'))->since()->sortable(),
             ])
             ->filters([
+                SelectFilter::make('kind')->label(__('admin.lessons.kind'))->options(LessonKind::class),
                 SelectFilter::make('status')->label(__('admin.lessons.status'))->options(LessonStatus::class),
             ])
             ->recordActions([

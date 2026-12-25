@@ -9,6 +9,7 @@ return [
         'chapters' => 'অধ্যায়',
         'lessons' => 'পাঠ',
         'live_lessons' => 'প্রকাশিত পাঠ',
+        'live_quizzes' => 'প্রকাশিত কুইজ',
         'lesson_blocks' => 'পাঠের অংশ',
         'versions' => 'প্রকাশিত সংস্করণ',
         'audio_files' => 'অডিও ফাইল',

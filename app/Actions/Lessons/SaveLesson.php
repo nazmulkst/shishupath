@@ -3,6 +3,7 @@
 namespace App\Actions\Lessons;
 
 use App\Enums\BlockType;
+use App\Enums\LessonKind;
 use App\Enums\LessonStatus;
 use App\Models\Lesson;
 use App\Models\LessonBlock;
@@ -21,7 +22,7 @@ use Illuminate\Validation\ValidationException;
 class SaveLesson
 {
     /**
-     * @param  array<string, mixed>  $attributes  chapter_id, slug, title, position
+     * @param  array<string, mixed>  $attributes  chapter_id, slug, title, position, and kind for a new lesson
      * @param  array<int|string, mixed>  $blocks  Builder state: [{type, data}, ...]
      */
     public function handle(User $user, ?Lesson $lesson, array $attributes, array $blocks): Lesson
@@ -31,9 +32,18 @@ class SaveLesson
             : Gate::forUser($user)->authorize('update', $lesson);
 
         $blocks = $this->validatedBlocks($blocks);
+        $kind = $this->kind($lesson, $attributes['kind'] ?? null);
+        $this->checkBlocksFit($kind, $blocks);
 
-        return DB::transaction(function () use ($user, $lesson, $attributes, $blocks): Lesson {
-            $lesson ??= new Lesson(['status' => LessonStatus::Draft, 'created_by' => $user->id]);
+        if ($kind === LessonKind::Quiz) {
+            $attributes = ['slug' => LessonKind::QUIZ_SLUG, 'position' => LessonKind::QUIZ_POSITION] + $attributes;
+            $this->checkOnlyQuiz($lesson, $attributes);
+        } elseif (($attributes['slug'] ?? null) === LessonKind::QUIZ_SLUG) {
+            throw ValidationException::withMessages(['slug' => __('admin.quiz.reserved_slug')]);
+        }
+
+        return DB::transaction(function () use ($user, $lesson, $attributes, $blocks, $kind): Lesson {
+            $lesson ??= new Lesson(['kind' => $kind, 'status' => LessonStatus::Draft, 'created_by' => $user->id]);
             $lesson->fill(collect($attributes)->only(['chapter_id', 'slug', 'title', 'position'])->all());
 
             $blocksChanged = ! $lesson->exists || self::canonical($this->currentBlocks($lesson)) !== self::canonical($blocks);
@@ -62,6 +72,61 @@ class SaveLesson
 
             return $lesson->refresh();
         });
+    }
+
+    /**
+     * The kind is chosen once, when the lesson or quiz is created.
+     */
+    private function kind(?Lesson $lesson, mixed $given): LessonKind
+    {
+        $kind = match (true) {
+            $given instanceof LessonKind => $given,
+            $given === null => $lesson->kind ?? LessonKind::Lesson,
+            is_string($given) => LessonKind::tryFrom($given),
+            default => null,
+        };
+
+        if ($kind === null || ($lesson !== null && $lesson->kind !== $kind)) {
+            throw ValidationException::withMessages(['kind' => __('admin.quiz.kind_fixed')]);
+        }
+
+        return $kind;
+    }
+
+    /**
+     * A quiz is exactly one quiz block; a lesson has none.
+     *
+     * @param  list<array{type: string, content: array<mixed>}>  $blocks
+     */
+    private function checkBlocksFit(LessonKind $kind, array $blocks): void
+    {
+        $types = array_column($blocks, 'type');
+
+        if ($kind === LessonKind::Quiz && $types !== [BlockType::Quiz->value]) {
+            throw ValidationException::withMessages(['blocks' => __('admin.quiz.one_block')]);
+        }
+
+        if ($kind === LessonKind::Lesson && in_array(BlockType::Quiz->value, $types, true)) {
+            throw ValidationException::withMessages(['blocks' => __('admin.quiz.not_in_lesson')]);
+        }
+    }
+
+    /**
+     * A clear message before the unique index would refuse it.
+     *
+     * @param  array<string, mixed>  $attributes
+     */
+    private function checkOnlyQuiz(?Lesson $lesson, array $attributes): void
+    {
+        $exists = Lesson::query()
+            ->where('chapter_id', $attributes['chapter_id'] ?? $lesson?->chapter_id)
+            ->where('slug', LessonKind::QUIZ_SLUG)
+            ->when($lesson !== null, fn ($query) => $query->whereKeyNot($lesson?->id))
+            ->exists();
+
+        if ($exists) {
+            throw ValidationException::withMessages(['chapter_id' => __('admin.quiz.one_per_chapter')]);
+        }
     }
 
     /**

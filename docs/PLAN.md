@@ -44,7 +44,7 @@ Not included: payment, chat, ads, leaderboards, teacher accounts, native apps, o
 |---|---|---|
 | Curriculum | curriculum_years, classes, subjects, courses | A course is one year + class + subject |
 | Content | chapters, lessons, lesson_blocks, media | Blocks: story, explanation, example, audio |
-| Questions | in lesson blocks (practice) | Practice questions live in lesson blocks, versioned with the lesson (owner decision, Phase 8). Every wrong answer has feedback text |
+| Questions | in lesson blocks (practice) | Practice questions live in lesson blocks, versioned with the lesson (owner decision, Phase 8). Every wrong answer has feedback text. A chapter's quiz is a `lessons` row of kind `quiz`, versioned the same way (owner decision, Phase 9) |
 | People | users, social_accounts, child_profiles, consents | Parents and staff log in; children do not |
 | Progress | lesson_progress, quiz_attempts, attempt_answers | Belongs to a child profile |
 | Control | content_reviews, audit_logs | Who changed, approved and published |

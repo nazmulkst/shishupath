@@ -24,6 +24,8 @@
         @endif
         @if ($next)
             <a href="{{ $route($next) }}" rel="next" class="flex min-h-12 items-center justify-end rounded-2xl bg-emerald-600 p-3 font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-400">{{ __('public.next') }} →</a>
+        @elseif ($quiz)
+            <a href="{{ route('quiz', [$course->schoolClass->level, $course->subject->slug, $chapter->slug]) }}" class="flex min-h-12 items-center justify-end rounded-2xl bg-emerald-600 p-3 text-right font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-400">{{ __('public.quiz') }} →</a>
         @else
             <a href="{{ route('chapter', [$course->schoolClass->level, $course->subject->slug, $chapter->slug]) }}" class="flex min-h-12 items-center justify-end rounded-2xl bg-emerald-600 p-3 text-right font-bold text-white focus-visible:outline-4 focus-visible:outline-amber-400">{{ __('public.back_to_chapter') }}</a>
         @endif
