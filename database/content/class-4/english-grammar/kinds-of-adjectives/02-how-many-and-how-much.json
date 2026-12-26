@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "How many?",
+            "bn": "কতগুলো?"
+          },
+          {
+            "en": "How much?",
+            "bn": "কতটা?"
+          },
+          {
+            "en": "Mr Karim brings ten small plants and some soil.",
+            "bn": "Mr Karim দশটি ছোট চারা আর কিছু মাটি আনেন।"
+          },
+          {
+            "en": "We need enough water for all the plants.",
+            "bn": "সব চারার জন্য আমাদের যথেষ্ট পানি দরকার।"
+          },
+          {
+            "en": "Several children carry soil.",
+            "bn": "কয়েকজন শিশু মাটি বয়ে আনে।"
+          },
+          {
+            "en": "There are many birds on the roof.",
+            "bn": "ছাদে অনেক পাখি আছে।"
+          },
+          {
+            "en": "Dipu does not have much time today.",
+            "bn": "আজ Dipu-র হাতে বেশি সময় নেই।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "quantitative adjective দুটি খুঁজে বলো কোনটি definite আর কোনটি indefinite: Priya has three kites and some string.",

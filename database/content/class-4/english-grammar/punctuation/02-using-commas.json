@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "comma",
+            "bn": "লেখার ভেতরে একটু থামার চিহ্ন"
+          },
+          {
+            "en": "Rumi, hold the bag, please.",
+            "bn": "Rumi, দয়া করে ব্যাগটা ধরো।"
+          },
+          {
+            "en": "Yes, Ma. What will we buy?",
+            "bn": "হ্যাঁ, মা। আমরা কী কিনব?"
+          },
+          {
+            "en": "We need fish, onions, chillies and a pumpkin.",
+            "bn": "আমাদের মাছ, পেঁয়াজ, মরিচ আর একটি কুমড়া লাগবে।"
+          },
+          {
+            "en": "No, not today.",
+            "bn": "না, আজ নয়।"
+          },
+          {
+            "en": "After lunch, we can make one at home.",
+            "bn": "দুপুরের খাবারের পরে আমরা বাড়িতে একটা বানাতে পারি।"
+          },
+          {
+            "en": "Come and see the ducks, Dipu!",
+            "bn": "Dipu, এসে হাঁসগুলো দেখো!"
+          },
+          {
+            "en": "We live in Sylhet, Bangladesh.",
+            "bn": "আমরা বাংলাদেশের Sylhet-এ থাকি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঠিক জায়গায় comma বসাও: After school Nila bought pens pencils and an eraser.",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "object",
+            "bn": "কর্ম"
+          },
+          {
+            "en": "transitive verb",
+            "bn": "সকর্মক ক্রিয়া"
+          },
+          {
+            "en": "Sabbir pulled the weeds.",
+            "bn": "Sabbir আগাছা টেনে তুলল।"
+          },
+          {
+            "en": "Toma watered the roses.",
+            "bn": "Toma গোলাপগাছে পানি দিল।"
+          },
+          {
+            "en": "She called me, and I helped her.",
+            "bn": "তিনি আমাকে ডাকলেন, আর আমি তাঁকে সাহায্য করলাম।"
+          },
+          {
+            "en": "Joy found a little frog under a pot.",
+            "bn": "Joy একটি টবের নিচে একটি ছোট ব্যাঙ পেল।"
+          },
+          {
+            "en": "Ms Dola thanked us all.",
+            "bn": "Ms Dola আমাদের সবাইকে ধন্যবাদ দিলেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যের object খুঁজে বের করো: Joy found a little frog under a pot.",

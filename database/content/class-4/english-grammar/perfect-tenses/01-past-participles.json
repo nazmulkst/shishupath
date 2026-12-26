@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "past participle",
+            "bn": "অতীত কৃদন্ত"
+          },
+          {
+            "en": "a broken flowerpot",
+            "bn": "একটি ভাঙা টব"
+          },
+          {
+            "en": "fallen leaves",
+            "bn": "ঝরে পড়া পাতা"
+          },
+          {
+            "en": "boiled eggs",
+            "bn": "সেদ্ধ ডিম"
+          },
+          {
+            "en": "The wind has gone now.",
+            "bn": "বাতাস এখন চলে গেছে।"
+          },
+          {
+            "en": "I have cleaned the whole yard.",
+            "bn": "আমি পুরো উঠোন পরিষ্কার করেছি।"
+          },
+          {
+            "en": "Rumi has written a poem for the wall magazine.",
+            "bn": "Rumi দেয়ালপত্রিকার জন্য একটি কবিতা লিখেছে।"
+          },
+          {
+            "en": "Joy has gone to the river.",
+            "bn": "Joy নদীতে গেছে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "write-এর ঠিক রূপ বসাও: Rumi has ___ a poem for the wall magazine.",

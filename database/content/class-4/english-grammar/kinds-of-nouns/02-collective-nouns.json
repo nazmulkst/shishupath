@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "collective noun",
+            "bn": "সমষ্টিবাচক বিশেষ্য"
+          },
+          {
+            "en": "a flock of sheep",
+            "bn": "ভেড়ার পাল"
+          },
+          {
+            "en": "a herd of cattle",
+            "bn": "গরুর পাল"
+          },
+          {
+            "en": "A swarm of bees was busy near a tall tree.",
+            "bn": "একঝাঁক মৌমাছি একটি উঁচু গাছের কাছে ব্যস্ত ছিল।"
+          },
+          {
+            "en": "Keya gave Ms Dola a bunch of flowers.",
+            "bn": "Keya Ms Dola-কে একটি ফুলের তোড়া দিল।"
+          },
+          {
+            "en": "A crowd of people clapped for both teams.",
+            "bn": "মানুষের ভিড় দুই দলের জন্যই হাততালি দিল।"
+          },
+          {
+            "en": "Bithi saw a flock of birds in the sky.",
+            "bn": "Bithi আকাশে একঝাঁক পাখি দেখল।"
+          },
+          {
+            "en": "The team plays every Friday.",
+            "bn": "দলটি প্রতি শুক্রবার খেলে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Bithi দেখল একঝাঁক পাখি আকাশে উড়ছে। এই কথাটি English-এ বলো।",

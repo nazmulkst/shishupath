@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Suddenly, big drops began to fall.",
+            "bn": "হঠাৎ বড় বড় ফোঁটায় বৃষ্টি পড়তে শুরু করল।"
+          },
+          {
+            "en": "Run, Babu!",
+            "bn": "Babu, দৌড়াও!"
+          },
+          {
+            "en": "Rumi was worried about her new schoolbag.",
+            "bn": "Rumi তার নতুন স্কুলব্যাগ নিয়ে চিন্তিত ছিল।"
+          },
+          {
+            "en": "Soon, they reached a wide, muddy puddle.",
+            "bn": "একটু পরেই তারা একটি চওড়া, কাদাভরা জমা পানির কাছে পৌঁছাল।"
+          },
+          {
+            "en": "Can I jump in it?",
+            "bn": "আমি কি এতে লাফ দিতে পারি?"
+          },
+          {
+            "en": "Just then, their kind neighbour came along with a big black umbrella.",
+            "bn": "ঠিক তখনই তাদের দয়ালু প্রতিবেশী একটি বড় কালো ছাতা নিয়ে এলেন।"
+          },
+          {
+            "en": "At last, they were home, wet but happy.",
+            "bn": "অবশেষে তারা বাড়ি পৌঁছাল, ভেজা কিন্তু খুশি।"
+          },
+          {
+            "en": "Thank you, Aunty!",
+            "bn": "ধন্যবাদ, আন্টি!"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "speech marks (\" \") দিয়ে চরিত্রের মুখের কথা ঘিরে দিই। নিয়মগুলো:\n১. কথার প্রথম শব্দ capital letter দিয়ে শুরু: Rumi said, \"Look at the sky!\"\n২. said আগে থাকলে, তার পরে comma, তারপর speech marks খোলে: Rumi said, \"...\"\n৩. কথার শেষের comma, ? বা ! বসে closing speech mark-এর আগে, ভেতরে: \"No, Mother will be cross,\" said Rumi. \"Can I jump in it?\" he asked.\n৪. কথার পরে said, asked, shouted এলে কথার শেষে full stop নয়, comma বসে; কিন্তু ? আর ! যেমন আছে তেমনই থাকে।",

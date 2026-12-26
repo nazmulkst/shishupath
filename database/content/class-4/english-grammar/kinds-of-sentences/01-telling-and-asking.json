@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "assertive sentence",
+            "bn": "বর্ণনামূলক বাক্য"
+          },
+          {
+            "en": "interrogative sentence",
+            "bn": "প্রশ্নবোধক বাক্য"
+          },
+          {
+            "en": "It opens every Friday.",
+            "bn": "এটা প্রতি শুক্রবার খোলে।"
+          },
+          {
+            "en": "Is the fair open today?",
+            "bn": "মেলা কি আজ খোলা?"
+          },
+          {
+            "en": "Can we buy a clay horse?",
+            "bn": "আমরা কি একটি মাটির ঘোড়া কিনতে পারি?"
+          },
+          {
+            "en": "Where do the potters sit?",
+            "bn": "কুমোরেরা কোথায় বসেন?"
+          },
+          {
+            "en": "They sit under the big banyan tree.",
+            "bn": "তাঁরা বড় বটগাছের নিচে বসেন।"
+          },
+          {
+            "en": "Does Dipu like kites?",
+            "bn": "Dipu কি ঘুড়ি পছন্দ করে?"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "assertive বাক্যটিকে Yes/No প্রশ্ন বানাও: The bus is late today.",

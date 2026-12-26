@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Is this pencil box yours?",
+            "bn": "এই পেনসিল বাক্সটি কি আপনার?"
+          },
+          {
+            "en": "That pencil box on the shelf is mine.",
+            "bn": "তাকের ওপরের ওই পেনসিল বাক্সটি আমার।"
+          },
+          {
+            "en": "Those books belong to the library.",
+            "bn": "ওই বইগুলো লাইব্রেরির।"
+          },
+          {
+            "en": "I will carry these books.",
+            "bn": "আমি এই বইগুলো বয়ে নেব।"
+          },
+          {
+            "en": "He is such a kind boy.",
+            "bn": "সে এমন একজন দয়ালু ছেলে।"
+          },
+          {
+            "en": "These shoes are new.",
+            "bn": "এই জুতাগুলো নতুন।"
+          },
+          {
+            "en": "Look at that kite up in the sky!",
+            "bn": "আকাশে ওই ঘুড়িটি দেখো!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Joy নিজের পায়ের নতুন জুতা দেখাচ্ছে। ফাঁকা ঘরে কোনটি বসবে? ___ shoes are new.",

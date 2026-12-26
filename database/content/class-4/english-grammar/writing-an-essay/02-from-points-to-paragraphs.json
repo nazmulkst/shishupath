@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "joining words",
+            "bn": "বাক্য জোড়ার শব্দ"
+          },
+          {
+            "en": "The rainy season is my favourite season.",
+            "bn": "বর্ষাকাল আমার প্রিয় ঋতু।"
+          },
+          {
+            "en": "First, the rain makes everything fresh and green.",
+            "bn": "প্রথমত, বৃষ্টি সবকিছুকে সতেজ আর সবুজ করে তোলে।"
+          },
+          {
+            "en": "Also, the rain is fun for children.",
+            "bn": "এ ছাড়াও, বৃষ্টি ছোটদের জন্য খুব মজার।"
+          },
+          {
+            "en": "We fold paper boats, and then we float them in the water.",
+            "bn": "আমরা কাগজের নৌকা বানাই, তারপর পানিতে ভাসাই।"
+          },
+          {
+            "en": "Sometimes we play football in the rain because the wet field is soft.",
+            "bn": "কখনো কখনো আমরা বৃষ্টিতে ফুটবল খেলি, কারণ ভেজা মাঠ নরম থাকে।"
+          },
+          {
+            "en": "The roads become muddy, so we walk carefully.",
+            "bn": "রাস্তা কাদাময় হয়, তাই আমরা সাবধানে হাঁটি।"
+          },
+          {
+            "en": "Finally, I think the rainy season is a gift.",
+            "bn": "শেষে বলি, আমার মনে হয় বর্ষাকাল একটি উপহার।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "The Rainy Season রচনার একটি point থেকে অনুচ্ছেদ বানাও। Point: fun for children; paper boats; football in the rain",

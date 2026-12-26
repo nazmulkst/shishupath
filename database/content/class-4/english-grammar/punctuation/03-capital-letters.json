@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "capital letter",
+            "bn": "বড় হাতের অক্ষর"
+          },
+          {
+            "en": "Every winter, Shapla's family visits her grandmother in Khulna.",
+            "bn": "প্রতি শীতে Shapla-র পরিবার Khulna-য় তার দাদির কাছে বেড়াতে যায়।"
+          },
+          {
+            "en": "Grandmother took them on a boat on the Rupsha River.",
+            "bn": "দাদি তাদের Rupsha নদীতে নৌকায় বেড়াতে নিয়ে গেলেন।"
+          },
+          {
+            "en": "A Japanese family sat beside them.",
+            "bn": "একটি জাপানি পরিবার তাদের পাশে বসল।"
+          },
+          {
+            "en": "Shapla said hello in English.",
+            "bn": "Shapla ইংরেজিতে hello বলল।"
+          },
+          {
+            "en": "Dr Jamal read them a story.",
+            "bn": "Dr Jamal তাদের একটি গল্প পড়ে শোনালেন।"
+          },
+          {
+            "en": "I will come back for Pohela Boishakh in April.",
+            "bn": "আমি এপ্রিলে পহেলা বৈশাখে আবার আসব।"
+          },
+          {
+            "en": "My favourite season is winter.",
+            "bn": "আমার প্রিয় ঋতু শীত।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "capital letter ঠিক করে লেখো: last summer arif read a book called the boy and the kite.",

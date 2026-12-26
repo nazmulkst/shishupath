@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Ratul's boat moved fast.",
+            "bn": "Ratul-এর নৌকা দ্রুত চলল।"
+          },
+          {
+            "en": "Joy's boat moved faster than Ratul's.",
+            "bn": "Joy-এর নৌকা Ratul-এর নৌকার চেয়ে দ্রুত চলল।"
+          },
+          {
+            "en": "Hasan's boat moved the fastest of all!",
+            "bn": "Hasan-এর নৌকা সবার চেয়ে দ্রুত চলল!"
+          },
+          {
+            "en": "I folded the paper more carefully than you.",
+            "bn": "আমি তোমার চেয়ে বেশি যত্ন করে কাগজ ভাঁজ করেছি।"
+          },
+          {
+            "en": "I pushed my boat more gently.",
+            "bn": "আমি আমার নৌকাটি আরও আলতো করে ঠেলেছি।"
+          },
+          {
+            "en": "Tomorrow I will come earlier.",
+            "bn": "আগামীকাল আমি আরও আগে আসব।"
+          },
+          {
+            "en": "Keya runs faster than Bithi.",
+            "bn": "Keya, Bithi-র চেয়ে দ্রুত দৌড়ায়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Bithi আর Keya-র দৌড়ের তুলনা করো: Bithi runs fast. Keya runs ___ than Bithi.",

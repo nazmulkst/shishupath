@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Rumi and Joy are in the first race.",
+            "bn": "Rumi আর Joy প্রথম দৌড়ে আছে।"
+          },
+          {
+            "en": "Each runner has a big number.",
+            "bn": "প্রত্যেক দৌড়বিদের একটি বড় নম্বর আছে।"
+          },
+          {
+            "en": "Everyone is cheering.",
+            "bn": "সবাই উল্লাস করছে।"
+          },
+          {
+            "en": "The news is good.",
+            "bn": "খবরটি ভালো।"
+          },
+          {
+            "en": "There is a big crowd near the field.",
+            "bn": "মাঠের কাছে অনেক ভিড়।"
+          },
+          {
+            "en": "There are paper flags on every tree.",
+            "bn": "প্রতিটি গাছে কাগজের পতাকা আছে।"
+          },
+          {
+            "en": "The box of mangoes is heavy.",
+            "bn": "আমের বাক্সটি ভারী।"
+          },
+          {
+            "en": "Neither Rumi nor Joy is tired.",
+            "bn": "Rumi বা Joy কেউই ক্লান্ত নয়।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঠিক verb বেছে নাও: The box of mangoes (is / are) heavy.",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "past perfect tense",
+            "bn": "পুরাঘটিত অতীত কাল"
+          },
+          {
+            "en": "When they reached the platform, the train had already arrived.",
+            "bn": "তারা যখন প্ল্যাটফর্মে পৌঁছাল, ট্রেন আগেই এসে গিয়েছিল।"
+          },
+          {
+            "en": "His aunt had got off the train.",
+            "bn": "তার খালা ট্রেন থেকে নেমে পড়েছিলেন।"
+          },
+          {
+            "en": "Nila had finished her homework before she watched cartoons.",
+            "bn": "কার্টুন দেখার আগেই Nila তার বাড়ির কাজ শেষ করেছিল।"
+          },
+          {
+            "en": "future perfect tense",
+            "bn": "পুরাঘটিত ভবিষ্যৎ কাল"
+          },
+          {
+            "en": "By tonight, I will have unpacked everything.",
+            "bn": "আজ রাতের মধ্যে আমি সব জিনিস বের করে গুছিয়ে ফেলব।"
+          },
+          {
+            "en": "Arif will have read the storybook by Friday.",
+            "bn": "শুক্রবারের মধ্যে Arif গল্পের বইটি পড়ে ফেলবে।"
+          },
+          {
+            "en": "By six o'clock, Rumi will have cleaned her room.",
+            "bn": "ছয়টার মধ্যে Rumi তার ঘর পরিষ্কার করে ফেলবে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "দুটি বাক্য before দিয়ে জোড়া লাগাও: Nila finished her homework. Then she watched cartoons.",

@@ -26,6 +26,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "diary",
+            "bn": "দিনলিপি"
+          },
+          {
+            "en": "Dear Diary,",
+            "bn": "প্রিয় দিনলিপি,"
+          },
+          {
+            "en": "Today our school had its Spring Fair.",
+            "bn": "আজ আমাদের স্কুলে বসন্ত মেলা হলো।"
+          },
+          {
+            "en": "At first I was nervous because so many people came.",
+            "bn": "প্রথমে আমার ভয় ভয় লাগছিল, কারণ অনেক মানুষ এসেছিল।"
+          },
+          {
+            "en": "Then I sold eleven storybooks, and I felt proud.",
+            "bn": "তারপর আমি এগারোটি গল্পের বই বিক্রি করলাম, আর আমার গর্ব হলো।"
+          },
+          {
+            "en": "Now I am tired but happy.",
+            "bn": "এখন আমি ক্লান্ত, কিন্তু খুশি।"
+          },
+          {
+            "en": "Today I went to the river with my cousins.",
+            "bn": "আজ আমি ভাইবোনদের সাথে নদীতে গিয়েছিলাম।"
+          },
+          {
+            "en": "I saw a big boat, and I felt very excited.",
+            "bn": "আমি একটি বড় নৌকা দেখলাম, আর খুব উৎসাহিত হলাম।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "character": "guide",

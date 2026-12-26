@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "present perfect tense",
+            "bn": "পুরাঘটিত বর্তমান কাল"
+          },
+          {
+            "en": "I have just finished mine.",
+            "bn": "আমি এইমাত্র আমারটা শেষ করেছি।"
+          },
+          {
+            "en": "I have already put my poster on the wall.",
+            "bn": "আমি আগেই আমার পোস্টার দেয়ালে লাগিয়েছি।"
+          },
+          {
+            "en": "Have you finished yet?",
+            "bn": "তোমার কি শেষ হয়েছে?"
+          },
+          {
+            "en": "I haven't finished yet.",
+            "bn": "আমার এখনো শেষ হয়নি।"
+          },
+          {
+            "en": "Have you ever seen a rainbow?",
+            "bn": "তুমি কি কখনো রংধনু দেখেছ?"
+          },
+          {
+            "en": "I have never seen snow.",
+            "bn": "আমি কখনো তুষার দেখিনি।"
+          },
+          {
+            "en": "Sumon has been to Sylhet.",
+            "bn": "Sumon Sylhet-এ গিয়ে ঘুরে এসেছে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "just দিয়ে বাক্য বানাও: Nila / finish / her lunch",

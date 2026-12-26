@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "compound noun",
+            "bn": "যৌগিক বিশেষ্য"
+          },
+          {
+            "en": "classroom",
+            "bn": "ক্লাসঘর"
+          },
+          {
+            "en": "post office",
+            "bn": "ডাকঘর"
+          },
+          {
+            "en": "Dipu waits at the bus stop with his schoolbag.",
+            "bn": "Dipu স্কুলব্যাগ নিয়ে বাসস্টপে অপেক্ষা করে।"
+          },
+          {
+            "en": "The classroom has a big blackboard.",
+            "bn": "ক্লাসঘরে একটি বড় ব্ল্যাকবোর্ড আছে।"
+          },
+          {
+            "en": "He goes to the post office with his grandfather.",
+            "bn": "সে দাদার সাথে ডাকঘরে যায়।"
+          },
+          {
+            "en": "His sister-in-law brings him a sunflower.",
+            "bn": "তার ভাবি তার জন্য একটি সূর্যমুখী ফুল আনেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Babu-র বাক্য থেকে compound noun খুঁজে বলো, কোনটি কীভাবে লেখা: Babu took his football to the bus stop.",

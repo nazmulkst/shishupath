@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "tense",
+            "bn": "কাল"
+          },
+          {
+            "en": "Nila walks to school every day.",
+            "bn": "Nila প্রতিদিন হেঁটে স্কুলে যায়।"
+          },
+          {
+            "en": "The river flows into the sea.",
+            "bn": "নদী সাগরে গিয়ে মেশে।"
+          },
+          {
+            "en": "Nila visited her grandmother yesterday.",
+            "bn": "গতকাল Nila তার দাদিকে দেখতে গিয়েছিল।"
+          },
+          {
+            "en": "They made rice cakes together.",
+            "bn": "তারা একসাথে পিঠা বানাল।"
+          },
+          {
+            "en": "Tomorrow, Nila will take some cakes to school.",
+            "bn": "আগামীকাল Nila কিছু পিঠা স্কুলে নিয়ে যাবে।"
+          },
+          {
+            "en": "I shall carry the big tin.",
+            "bn": "আমি বড় টিনটি বয়ে নেব।"
+          },
+          {
+            "en": "Arif played football yesterday.",
+            "bn": "Arif গতকাল ফুটবল খেলেছিল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Arif plays football. বাক্যটিকে yesterday দিয়ে simple past আর tomorrow দিয়ে simple future tense-এ লেখো।",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "afraid of",
+            "bn": "ভয় পাওয়া"
+          },
+          {
+            "en": "fond of",
+            "bn": "পছন্দ করা"
+          },
+          {
+            "en": "Can you come with me to the library?",
+            "bn": "তুমি কি আমার সাথে লাইব্রেরিতে যেতে পারবে?"
+          },
+          {
+            "en": "Wait for me.",
+            "bn": "আমার জন্য অপেক্ষা করো।"
+          },
+          {
+            "en": "It is under your book!",
+            "bn": "এটা তোমার বইয়ের নিচে!"
+          },
+          {
+            "en": "You are good at maths.",
+            "bn": "তুমি গণিতে ভালো।"
+          },
+          {
+            "en": "Mother made a cake for us.",
+            "bn": "মা আমাদের জন্য একটি কেক বানালেন।"
+          },
+          {
+            "en": "This is just between you and me.",
+            "bn": "এটা শুধু তোমার আর আমার মধ্যে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ফাঁকা ঘরে ঠিক pronoun বসাও। মা তোমার আর Rumi-র জন্য কেক বানালেন। তুমি নিজে কথাটি বলছ: Mother made a cake for ___.",

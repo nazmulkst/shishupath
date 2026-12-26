@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "continuous tense",
+            "bn": "চলমান কাল"
+          },
+          {
+            "en": "Sumon was doing his sums.",
+            "bn": "Sumon অঙ্ক করছিল।"
+          },
+          {
+            "en": "His sisters were watering the plants.",
+            "bn": "তার বোনেরা গাছে পানি দিচ্ছিল।"
+          },
+          {
+            "en": "Mother was frying fish in the kitchen.",
+            "bn": "মা রান্নাঘরে মাছ ভাজছিলেন।"
+          },
+          {
+            "en": "Sumon is writing in his diary.",
+            "bn": "Sumon তার ডায়েরিতে লিখছে।"
+          },
+          {
+            "en": "His little sister is laughing.",
+            "bn": "তার ছোট বোন হাসছে।"
+          },
+          {
+            "en": "They will be eating jhalmuri together.",
+            "bn": "তারা একসাথে ঝালমুড়ি খেতে থাকবে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যটি কোন tense-এ? The children were flying kites in the field.",

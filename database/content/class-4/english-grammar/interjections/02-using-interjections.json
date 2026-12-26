@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Oh, what a lovely kite!",
+            "bn": "ও, কী সুন্দর ঘুড়ি!"
+          },
+          {
+            "en": "Wow! It is above the coconut tree now.",
+            "bn": "বাহ! এটা এখন নারকেল গাছের ওপরে।"
+          },
+          {
+            "en": "Oh no! What shall we do?",
+            "bn": "হায় হায়! এখন আমরা কী করব?"
+          },
+          {
+            "en": "Hello, children! Let me help.",
+            "bn": "এই যে বাচ্চারা! আমি সাহায্য করি।"
+          },
+          {
+            "en": "Hurray! Thank you, Grandfather.",
+            "bn": "হুররে! ধন্যবাদ, দাদু।"
+          },
+          {
+            "en": "Wow! You won the race.",
+            "bn": "বাহ! তুমি দৌড়ে জিতেছ।"
+          },
+          {
+            "en": "Excuse me, Ms Dola.",
+            "bn": "মাফ করবেন, Ms Dola।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঠিক বিরামচিহ্ন আর capital letter দিয়ে লেখো: wow you won the race",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "an adverb",
+            "bn": "ক্রিয়া-বিশেষণ"
+          },
+          {
+            "en": "Anik ran fast and won the first race.",
+            "bn": "Anik দ্রুত দৌড়াল আর প্রথম দৌড়ে জিতল।"
+          },
+          {
+            "en": "Lima walked slowly.",
+            "bn": "Lima ধীরে ধীরে হাঁটল।"
+          },
+          {
+            "en": "She held her spoon carefully.",
+            "bn": "সে সাবধানে চামচটি ধরে রাখল।"
+          },
+          {
+            "en": "He laughed happily and stood up again.",
+            "bn": "সে খুশিতে হাসল আর আবার উঠে দাঁড়াল।"
+          },
+          {
+            "en": "Ms Dola clapped loudly.",
+            "bn": "Ms Dola জোরে হাততালি দিলেন।"
+          },
+          {
+            "en": "You all played well.",
+            "bn": "তোমরা সবাই ভালো খেলেছ।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Lima-র বাক্য থেকে adverb আর যে verb সম্পর্কে সেটি বলছে, তা খুঁজে বের করো: Lima walked slowly.",

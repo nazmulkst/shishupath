@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "countable noun",
+            "bn": "গণনাযোগ্য বিশেষ্য"
+          },
+          {
+            "en": "uncountable noun",
+            "bn": "অগণনাযোগ্য বিশেষ্য"
+          },
+          {
+            "en": "a glass of water",
+            "bn": "এক গ্লাস পানি"
+          },
+          {
+            "en": "Please buy a bottle of milk and three eggs.",
+            "bn": "দয়া করে এক বোতল দুধ আর তিনটি ডিম কিনে আনো।"
+          },
+          {
+            "en": "Keya drank a glass of water after the race.",
+            "bn": "দৌড়ের পরে Keya এক গ্লাস পানি খেল।"
+          },
+          {
+            "en": "The news is good.",
+            "bn": "খবরটি ভালো।"
+          },
+          {
+            "en": "Mr Karim gave me a piece of advice.",
+            "bn": "Mr Karim আমাকে একটি উপদেশ দিলেন।"
+          },
+          {
+            "en": "That is useful information.",
+            "bn": "এটা কাজের তথ্য।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Keya-র বাক্যে ঠিকটি বেছে বসাও: Keya drank ___ water after the race. (a / a glass of)",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "more beautiful",
+            "bn": "বেশি সুন্দর"
+          },
+          {
+            "en": "the most beautiful",
+            "bn": "সবচেয়ে সুন্দর"
+          },
+          {
+            "en": "Hasan's painting is more colourful than Priya's.",
+            "bn": "Hasan-এর ছবি Priya-র ছবির চেয়ে বেশি রঙিন।"
+          },
+          {
+            "en": "Toma's painting is the most beautiful in the hall.",
+            "bn": "হলের মধ্যে Toma-র ছবিটি সবচেয়ে সুন্দর।"
+          },
+          {
+            "en": "She is the most careful painter in Class Four.",
+            "bn": "চতুর্থ শ্রেণিতে সে সবচেয়ে যত্নশীল চিত্রশিল্পী।"
+          },
+          {
+            "en": "This story is more interesting than that one.",
+            "bn": "এই গল্পটি ওইটার চেয়ে বেশি মজার।"
+          },
+          {
+            "en": "Enjoying art is more important than winning a prize.",
+            "bn": "পুরস্কার জেতার চেয়ে ছবি আঁকা উপভোগ করা বেশি জরুরি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বন্ধনীর শব্দ দিয়ে বাক্যটি পূর্ণ করো: This story is ___ than that one. (interesting)",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "full stop",
+            "bn": "দাঁড়ির মতো বাক্য শেষের চিহ্ন"
+          },
+          {
+            "en": "question mark",
+            "bn": "প্রশ্নবোধক চিহ্ন"
+          },
+          {
+            "en": "exclamation mark",
+            "bn": "বিস্ময়সূচক চিহ্ন"
+          },
+          {
+            "en": "We have fifty.",
+            "bn": "আমাদের কাছে পঞ্চাশটি আছে।"
+          },
+          {
+            "en": "Put it near the gate, please.",
+            "bn": "দয়া করে এটা গেটের কাছে রাখো।"
+          },
+          {
+            "en": "How many balloons do we have?",
+            "bn": "আমাদের কাছে কয়টি বেলুন আছে?"
+          },
+          {
+            "en": "Look at all these balloons!",
+            "bn": "এই সব বেলুন দেখো!"
+          },
+          {
+            "en": "What a colourful fair this is!",
+            "bn": "কী রঙিন একটা মেলা!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঠিক end mark বসাও: how heavy this box is",

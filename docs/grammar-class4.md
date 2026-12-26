@@ -44,7 +44,8 @@ The reading units are left out because their texts are other writers' stories an
 
 - It is a separate subject: slug `english-grammar`, named "English Grammar" on the home page. Its course is in units, like English.
 - The 22 units are created by `Class4GrammarUnitsSeeder`. Lessons are imported with `php artisan shishupath:import-lessons` and wait for a reviewer, like every other lesson.
-- Explanations are in Bangla, and the English stays in English. Lessons are text only for now.
+- Explanations are in Bangla, and the English stays in English.
+- Since Phase 19, each lesson has a "শুনি ও বলি" (listen and say) block. It holds correct model sentences from the lesson, never a mistake example, with clips from the same free voice as the English lessons (docs/ops/english-audio.md).
 - Some topics go beyond the NCTB Class 4 book, such as perfect tenses, abstract nouns and objects. The lessons keep the examples short and everyday.
 
 ## Parts

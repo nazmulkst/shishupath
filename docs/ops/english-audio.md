@@ -1,6 +1,6 @@
 # English lesson audio: making the clips
 
-Each English lesson has a "শুনি ও বলি" (listen and say) block. It holds 4 to 8
+Each English and English Grammar lesson has a "শুনি ও বলি" (listen and say) block. It holds 4 to 8
 English lines, and each line has its own short MP3 clip. A free computer voice
 makes the clips **once, on a staff computer**: Piper, a voice program that runs
 on that computer, with its British English voice **cori**. Nothing is sent to
@@ -61,8 +61,8 @@ php artisan shishupath:make-audio             # make them
 - Clips are one channel at 32 kbps, a few kilobytes each. A clip that would
   be too big or too slow for a cheap phone (over 150 KB, 64 kbps or 30
   seconds) is not saved.
-- `php artisan test --filter=EnglishLessonFilesTest` fails until every line
-  has its clip.
+- `php artisan test --filter=EnglishLessonFilesTest` and
+  `--filter=GrammarLessonFilesTest` fail until every line has its clip.
 
 Commit the new MP3 files with the lesson change.
 

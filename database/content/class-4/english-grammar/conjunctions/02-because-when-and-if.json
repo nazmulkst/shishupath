@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "I am excited because I have never seen a lotus pond!",
+            "bn": "আমি খুব খুশি, কারণ আমি কখনো পদ্মপুকুর দেখিনি।"
+          },
+          {
+            "en": "Wash your hands before you eat.",
+            "bn": "খাওয়ার আগে হাত ধুয়ে নাও।"
+          },
+          {
+            "en": "Hold your partner's hand while we walk.",
+            "bn": "হাঁটার সময় সঙ্গীর হাত ধরে রাখো।"
+          },
+          {
+            "en": "If it rains, we will stay in school.",
+            "bn": "বৃষ্টি হলে আমরা স্কুলেই থাকব।"
+          },
+          {
+            "en": "Nobody can come unless a parent signs the form.",
+            "bn": "মা-বাবা ফর্মে সই না করলে কেউ আসতে পারবে না।"
+          },
+          {
+            "en": "Though the garden is big, we will stay together.",
+            "bn": "বাগানটি বড় হলেও আমরা একসাথে থাকব।"
+          },
+          {
+            "en": "Lima took an umbrella because it was cloudy.",
+            "bn": "মেঘলা ছিল বলে Lima ছাতা নিল।"
+          },
+          {
+            "en": "It was cloudy, so Lima took an umbrella.",
+            "bn": "মেঘলা ছিল, তাই Lima ছাতা নিল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "because দিয়ে জোড়া লাগাও: Lima took an umbrella. It was cloudy.",

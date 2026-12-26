@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "noun",
+            "bn": "বিশেষ্য"
+          },
+          {
+            "en": "common noun",
+            "bn": "জাতিবাচক বিশেষ্য"
+          },
+          {
+            "en": "proper noun",
+            "bn": "নামবাচক বিশেষ্য"
+          },
+          {
+            "en": "Ratul and Keya are in Sylhet.",
+            "bn": "Ratul আর Keya Sylhet-এ আছে।"
+          },
+          {
+            "en": "A boatman takes them across the Surma.",
+            "bn": "একজন মাঝি তাদের Surma নদী পার করে দেয়।"
+          },
+          {
+            "en": "Ratul buys a kite at the market.",
+            "bn": "Ratul বাজার থেকে একটি ঘুড়ি কেনে।"
+          },
+          {
+            "en": "Nila visits the zoo in Dhaka every Saturday.",
+            "bn": "Nila প্রতি শনিবার Dhaka-র চিড়িয়াখানায় যায়।"
+          },
+          {
+            "en": "We have a holiday on Friday.",
+            "bn": "শুক্রবার আমাদের ছুটি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "এই বাক্যের noun-গুলো খুঁজে common আর proper আলাদা করো: Nila visits the zoo in Dhaka every Saturday.",

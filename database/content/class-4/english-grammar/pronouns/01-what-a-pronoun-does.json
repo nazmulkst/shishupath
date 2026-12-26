@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "pronoun",
+            "bn": "সর্বনাম"
+          },
+          {
+            "en": "Tisha got a new red bag.",
+            "bn": "Tisha একটি নতুন লাল ব্যাগ পেল।"
+          },
+          {
+            "en": "She took it to school on Sunday.",
+            "bn": "সে রবিবার সেটি স্কুলে নিয়ে গেল।"
+          },
+          {
+            "en": "What a lovely bag!",
+            "bn": "কী সুন্দর ব্যাগ!"
+          },
+          {
+            "en": "Tisha smiled at them.",
+            "bn": "Tisha তাদের দিকে তাকিয়ে হাসল।"
+          },
+          {
+            "en": "Tisha gave it to him.",
+            "bn": "Tisha সেটি তাকে দিল।"
+          },
+          {
+            "en": "He felt very proud.",
+            "bn": "সে খুব গর্বিত বোধ করল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "একই কথা বারবার না লিখে pronoun দিয়ে লেখো: Nila has a small brown cat. Nila feeds the small brown cat every morning. The small brown cat loves Nila.",

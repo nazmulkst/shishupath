@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "essay",
+            "bn": "রচনা"
+          },
+          {
+            "en": "introduction",
+            "bn": "ভূমিকা"
+          },
+          {
+            "en": "conclusion",
+            "bn": "উপসংহার"
+          },
+          {
+            "en": "Our school has a small but lovely library.",
+            "bn": "আমাদের স্কুলে একটি ছোট কিন্তু সুন্দর পাঠাগার আছে।"
+          },
+          {
+            "en": "It is my favourite place in the school.",
+            "bn": "এটি স্কুলে আমার সবচেয়ে প্রিয় জায়গা।"
+          },
+          {
+            "en": "Each of us can borrow one book for a week.",
+            "bn": "আমরা প্রত্যেকে এক সপ্তাহের জন্য একটি বই ধার নিতে পারি।"
+          },
+          {
+            "en": "I love our school library.",
+            "bn": "আমি আমাদের স্কুলের পাঠাগার ভালোবাসি।"
+          },
+          {
+            "en": "Winter is my favourite season.",
+            "bn": "শীত আমার প্রিয় ঋতু।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "My Favourite Season রচনার জন্য তিনটি বাক্য আছে। কোনটি কোন অংশে বসবে, সাজাও: In winter, we eat warm pitha in the morning. / I wish winter stayed a little longer. / Winter is my favourite season.",

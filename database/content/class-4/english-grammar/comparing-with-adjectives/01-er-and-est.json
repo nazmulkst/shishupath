@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "degree of comparison",
+            "bn": "তুলনার মাত্রা"
+          },
+          {
+            "en": "Anik is tall.",
+            "bn": "Anik লম্বা।"
+          },
+          {
+            "en": "Joy is taller than Anik.",
+            "bn": "Joy, Anik-এর চেয়ে লম্বা।"
+          },
+          {
+            "en": "Ratul is the tallest of the three boys.",
+            "bn": "তিন ছেলের মধ্যে Ratul সবচেয়ে লম্বা।"
+          },
+          {
+            "en": "Ratul's mango is the biggest.",
+            "bn": "Ratul-এর আমটি সবচেয়ে বড়।"
+          },
+          {
+            "en": "The afternoon is hotter than the morning.",
+            "bn": "সকালের চেয়ে বিকেল বেশি গরম।"
+          },
+          {
+            "en": "January is often the coldest month of the year.",
+            "bn": "জানুয়ারি প্রায়ই বছরের সবচেয়ে ঠান্ডা মাস।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "-er আর -est যোগ করার সময় বানানের তিনটি নিয়ম মনে রাখো।\nশেষে e থাকলে শুধু -r আর -st: large, larger, largest; nice, nicer, nicest।\nশেষে consonant-এর পরে y থাকলে y বদলে i হয়: happy, happier, happiest; easy, easier, easiest; heavy, heavier, heaviest।\nছোট শব্দের শেষে একটি vowel আর তারপর একটি consonant থাকলে শেষ অক্ষরটি দুবার লিখি: big, bigger, biggest; hot, hotter, hottest; thin, thinner, thinnest; sad, sadder, saddest। তবে শেষে w থাকলে দুবার লিখি না: new, newer, newest; few, fewer, fewest।\nবাকিগুলোতে সোজা যোগ করি: long, longer, longest; cold, colder, coldest।",
