@@ -188,7 +188,9 @@ for host in $APP_HOST $REDIRECT_HOSTS; do
     domains+=(-d "$host")
     grep -qx "DNS:$host" <<<"$certificate_names" && continue
     needs_certificate=true
-    address="$(getent ahostsv4 "$host" | awk 'NR == 1 { print $1 }')"
+    # getent exits 2 for an unknown name; without `|| true`, set -e would end the script here
+    # silently, before the message below could explain it.
+    address="$(getent ahostsv4 "$host" | awk 'NR == 1 { print $1 }' || true)"
     [[ -n "$address" ]] || die "$host does not resolve yet. Add its DNS A record (DEPLOY.md, step 1) and wait."
     [[ "$server_addresses" == *" $address "* ]] || die "$host points to $address, not to this server ($(hostname -I | xargs)). Fix its DNS A record first (and turn off any Cloudflare proxy for it)."
 done

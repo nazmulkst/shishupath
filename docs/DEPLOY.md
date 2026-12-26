@@ -344,7 +344,7 @@ If the deploy changed a file under `deploy/` other than the scripts (Nginx, PHP 
 sudo -iu shishupath /var/www/shishupath/current/deploy/deploy.sh rollback
 ```
 
-This switches back to the previous release in seconds. **It does not undo database changes.** To keep that safe:
+This switches to the newest release **older** than the live one, in seconds. Run it again to go back further; the next deploy brings the site forward again. (A deploy whose health check failed has already switched back and deleted its release, so a rollback never lands on it.) **It does not undo database changes.** To keep that safe:
 
 - Write migrations so the previous release still works (add columns first; remove old ones in a later deploy). Never edit a migration that is already on `main`.
 - If a migration broke data, restore the snapshot taken just before that deploy:
