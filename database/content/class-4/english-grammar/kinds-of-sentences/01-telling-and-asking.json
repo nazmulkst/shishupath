@@ -1,0 +1,227 @@
+{
+  "title": "Telling and Asking",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "sentence (বাক্য) কী, মানে কোন শব্দের দল পুরো অর্থ দেয়, তা চিনতে পারব।",
+          "assertive sentence (বর্ণনামূলক বাক্য) আর interrogative sentence (প্রশ্নবোধক বাক্য) আলাদা করতে পারব, আর শেষে ঠিক চিহ্ন বসাতে পারব।",
+          "helping verb আগে এনে, বা What, Where, When, Who, Why, How দিয়ে শুরু করে ঠিক প্রশ্ন বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Nila and her grandfather walk to the village fair.\nNila: Grandfather, is the fair open today?\nGrandfather: Yes, it is. It opens every Friday.\nNila: Can we buy a clay horse?\nGrandfather: We can buy one after lunch.\nNila: Where do the potters sit?\nGrandfather: They sit under the big banyan tree.\nNila: Who made these bright pots?\nGrandfather: A family from the next village made them.\nNila: How do they paint them so well?\nGrandfather: They use thin brushes and a lot of patience."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কয়েকটি শব্দ মিলে যখন পুরো একটি অর্থ দেয়, তখন তাকে বলে sentence (বাক্য)। under the big banyan tree শুনে বোঝা যায় না কী হলো, তাই এটি sentence নয়। They sit under the big banyan tree. পুরো অর্থ দেয়, তাই এটি sentence।\nsentence শুরু হয় capital letter দিয়ে। কাজ অনুযায়ী এর কয়েকটি ধরন আছে। আজ দুটি শিখি:\n১. assertive বা declarative sentence (বর্ণনামূলক বাক্য): কিছু জানায় বা বর্ণনা করে। শেষে বসে full stop (.)। যেমন: It opens every Friday.\n২. interrogative sentence (প্রশ্নবোধক বাক্য): কিছু জানতে চায়। শেষে বসে question mark (?)। যেমন: Can we buy a clay horse?\nYes/No প্রশ্নে helping verb (is, are, am, was, can, will, has, do, does, did) চলে যায় subject-এর আগে: The fair is open. → Is the fair open?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "assertive বাক্যটিকে Yes/No প্রশ্ন বানাও: The bus is late today.",
+        "steps": [
+          {
+            "text": "আগে helping verb খুঁজি। বাক্যে আছে is।"
+          },
+          {
+            "text": "is-কে subject The bus-এর আগে নিয়ে যাই। প্রথম শব্দ বলে Is লিখি capital I দিয়ে।",
+            "math": "Is the bus late today"
+          },
+          {
+            "text": "এটি এখন কিছু জানতে চাইছে, তাই শেষে full stop নয়, question mark বসাই।",
+            "math": "Is the bus late today?"
+          }
+        ],
+        "answer": "Is the bus late today?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "helping verb নেই এমন বাক্যকে প্রশ্ন বানাও: Dipu likes kites.",
+        "steps": [
+          {
+            "text": "বাক্যে is, can-এর মতো কোনো helping verb নেই। তখন সাহায্য নিতে হয় do, does বা did-এর।"
+          },
+          {
+            "text": "Dipu একজন, আর বাক্যটি present tense-এ, তাই আনি Does। Does-এর পরে verb-এর মূল রূপ বসে: likes নয়, like।",
+            "math": "Does Dipu like kites?"
+          },
+          {
+            "text": "অতীতের কথা হলে Did আনি, আর verb আবার মূল রূপে ফেরে: Dipu flew a kite. → Did Dipu fly a kite?",
+            "math": "Did Dipu fly a kite?"
+          }
+        ],
+        "answer": "Does Dipu like kites?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু প্রশ্নের উত্তর Yes বা No দিয়ে হয় না। সেগুলো শুরু হয় wh-word দিয়ে:\nWhat = কী\nWhere = কোথায়\nWhen = কখন\nWho = কে\nWhy = কেন\nHow = কীভাবে বা কেমন\nনিয়ম: wh-word সবার আগে, তারপর helping verb, তারপর subject, তারপর মূল verb।\nWhere + do + the potters + sit? → Where do the potters sit?\nWhen + will + you + come? → When will you come?\nএকটি ব্যতিক্রম মনে রাখো: Who নিজেই যখন কাজটি কে করল জানতে চায়, তখন do বা did লাগে না: Who made these bright pots?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Where you are going?",
+        "why": "wh-question-এ wh-word-এর পরেই helping verb বসে, তারপর subject। এখানে are বসেছে you-এর পরে, তাই এটি প্রশ্নের মতো শোনায় না।",
+        "fix": "লেখো: Where are you going? (Where + are + you + going)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "গাছ, মাছ আর গোলাপ নিয়ে লেখা নিচের তিনটি শব্দের দলের মধ্যে কোনটি পুরো অর্থ দেয়, মানে একটি sentence?",
+            "options": [
+              {
+                "text": "under the old mango tree",
+                "correct": false,
+                "feedback": "এটি শুধু একটি জায়গা বলছে। গাছের নিচে কে কী করল, তা বলা নেই, তাই অর্থ পুরো হয়নি।"
+              },
+              {
+                "text": "a basket of fresh fish",
+                "correct": false,
+                "feedback": "এটি শুধু একটি জিনিসের নাম। মাছের ঝুড়ি নিয়ে কী হলো, তা বলা নেই।"
+              },
+              {
+                "text": "Shapla waters the roses every evening.",
+                "correct": true,
+                "feedback": "ঠিক! কে (Shapla) কী করে (waters the roses), দুটিই আছে। তাই অর্থ পুরো, এটি sentence।"
+              }
+            ],
+            "explain": "sentence-এ কার কথা আর তার সম্পর্কে কী বলা হলো, দুটিই থাকে, তাই পুরো অর্থ দেয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "বাক্যের শেষে কোন চিহ্ন বসবে? Has the school van come yet",
+            "options": [
+              {
+                "text": "?",
+                "correct": true,
+                "feedback": "ঠিক! বাক্যটি Has দিয়ে শুরু হয়ে কিছু জানতে চাইছে, তাই এটি interrogative। শেষে question mark।"
+              },
+              {
+                "text": ".",
+                "correct": false,
+                "feedback": "full stop বসে কিছু জানানোর বাক্যে। খেয়াল করো, helping verb Has বাক্যের একেবারে শুরুতে, মানে এটি প্রশ্ন।"
+              }
+            ],
+            "explain": "helping verb বা wh-word দিয়ে শুরু হওয়া প্রশ্নের শেষে question mark (?) বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma can draw a boat. বাক্যটিকে Yes/No প্রশ্ন বানালে কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Toma can draw a boat?",
+                "correct": false,
+                "feedback": "শুধু শেষে ? বসালেই প্রশ্ন হয় না। helping verb can-কে Toma-র আগে আনতে হবে।"
+              },
+              {
+                "text": "Does Toma can draw a boat?",
+                "correct": false,
+                "feedback": "বাক্যে আগে থেকেই helping verb can আছে, তাই আর Does লাগবে না।"
+              },
+              {
+                "text": "Can Toma draw a boat?",
+                "correct": true,
+                "feedback": "ঠিক! helping verb can চলে গেছে subject Toma-র আগে।"
+              }
+            ],
+            "explain": "বাক্যে helping verb থাকলে সেটিকেই subject-এর আগে এনে প্রশ্ন বানাই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Arif went to Sylhet last week. বাক্যটি থেকে কোন প্রশ্নটি ঠিকভাবে বানানো হয়েছে?",
+            "options": [
+              {
+                "text": "Did Arif went to Sylhet last week?",
+                "correct": false,
+                "feedback": "Did এলে verb মূল রূপে ফিরে যায়। went নয়, go হবে।"
+              },
+              {
+                "text": "Did Arif go to Sylhet last week?",
+                "correct": true,
+                "feedback": "ঠিক! অতীতের কথা, তাই Did, আর তার পরে verb-এর মূল রূপ go।"
+              },
+              {
+                "text": "Went Arif to Sylhet last week?",
+                "correct": false,
+                "feedback": "went মূল verb, এটিকে সামনে আনা যায় না। Arif-এর বাক্যে helping verb নেই, তাই Did আনতে হবে।"
+              }
+            ],
+            "explain": "helping verb না থাকলে do, does বা did আনি, আর verb-কে মূল রূপে লিখি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima জানতে চায় ট্রেন কয়টায় ছাড়বে। ফাঁকা ঘরে কোন wh-word বসবে? ___ does the train leave for Khulna?",
+            "options": [
+              {
+                "text": "Where",
+                "correct": false,
+                "feedback": "Where জানতে চায় জায়গা, যেমন ট্রেন কোন স্টেশন থেকে ছাড়ে। কিন্তু Lima জানতে চাইছে সময়।"
+              },
+              {
+                "text": "Who",
+                "correct": false,
+                "feedback": "Who জানতে চায় মানুষ। Lima-র প্রশ্ন সময় নিয়ে।"
+              },
+              {
+                "text": "When",
+                "correct": true,
+                "feedback": "ঠিক! When মানে কখন, আর Lima সময় জানতে চাইছে।"
+              }
+            ],
+            "explain": "সময় জানতে When, জায়গা জানতে Where, মানুষ জানতে Who ব্যবহার করি।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় কয়টি interrogative sentence আছে? Babu has a new kite. Is it red? No, it is blue. Where will he fly it? He will fly it on the roof. Can I come too?",
+            "answer": "3",
+            "hint": "যে বাক্যগুলো কিছু জানতে চায় আর শেষে ? আছে, শুধু সেগুলো গোনো।",
+            "explain": "প্রশ্ন তিনটি: Is it red? Where will he fly it? Can I come too? বাকি তিনটি কিছু জানায়, তাই assertive।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "শেষের Can I come too? বাক্যটিও খেয়াল করো। এটিও কিছু জানতে চায়।"
+              },
+              {
+                "value": "6",
+                "feedback": "তুমি সব বাক্য গুনেছ। শুধু প্রশ্নগুলো গোনো, যেগুলোর শেষে ? আছে।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "sentence হলো শব্দের দল, যা পুরো অর্থ দেয় আর capital letter দিয়ে শুরু হয়।",
+          "assertive sentence কিছু জানায়, শেষে full stop (.)।",
+          "interrogative sentence কিছু জানতে চায়, শেষে question mark (?)।",
+          "Yes/No প্রশ্নে helping verb যায় subject-এর আগে: Is the fair open? helping verb না থাকলে Do, Does, Did আনি।",
+          "wh-question: wh-word + helping verb + subject + verb: Where do the potters sit?"
+        ]
+      }
+    }
+  ]
+}

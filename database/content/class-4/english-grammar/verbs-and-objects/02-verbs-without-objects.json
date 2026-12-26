@@ -1,0 +1,227 @@
+{
+  "title": "Verbs Without an Object",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "intransitive verb (অকর্মক ক্রিয়া) চিনতে পারব, যার কোনো object নেই।",
+          "where?, when?, how?-এর উত্তর যে object নয়, তা বুঝতে পারব।",
+          "একই verb কখন transitive আর কখন intransitive, তা বলতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "The sun sets slowly over the river. The birds fly home. Some ducks swim near the bank.\nIn the yard, the baby sleeps peacefully. Grandmother sits on her mat and smiles.\nArif and Lima play football. Arif kicks the ball hard, and Lima laughs loudly.\nThen the wind blows, and rain falls. Everyone runs inside.\nFather is a farmer. He looks tired, but he is happy.\nSoon the rain stops, and the frogs sing all night."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু verb-এর কাজ কারো ওপর গিয়ে পড়ে না, subject-এর কাছেই থেকে যায়। The baby sleeps. ঘুমানোর কাজটি শুধু শিশুর নিজের। প্রশ্ন করো sleeps what? কোনো উত্তর নেই।\nযে verb-এর কোনো object নেই, তাকে বলে intransitive verb (অকর্মক ক্রিয়া)। যেমন: sleep, smile, laugh, come, go, fall, arrive।\nintransitive verb-এর পরে আরও শব্দ থাকতে পারে। কিন্তু এগুলো where? (কোথায়), when? (কখন) বা how? (কীভাবে)-এর উত্তর দেয়, তাই এগুলো object নয়:\nSome ducks swim near the bank. → where?\nSoon the rain stops. → when?\nLima laughs loudly. → how?",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Lima laughs loudly. বাক্যের verb-টি transitive না intransitive?",
+        "steps": [
+          {
+            "text": "verb হলো laughs।",
+            "math": "laughs"
+          },
+          {
+            "text": "প্রশ্ন করি: laughs what? কোনো উত্তর নেই।"
+          },
+          {
+            "text": "loudly বলছে কীভাবে হাসল, মানে how?-এর উত্তর, তাই এটি object নয়। object নেই বলে laughs এখানে intransitive।"
+          }
+        ],
+        "answer": "intransitive (কোনো object নেই)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "অনেক verb দুই রকমভাবেই বসে। object থাকলে transitive, না থাকলে intransitive:\nLima sings. (intransitive) / Lima sings a song. (transitive)\nThe children play in the yard. (intransitive) / Arif and Lima play football. (transitive)\nতাই verb দেখে নয়, বাক্যটি দেখে ঠিক করো object আছে কি না।\nআরেকটি কথা মনে রাখো: is, am, are, was, were, become, look, seem যখন বাক্যের মূল verb, তখন এদের পরের শব্দ object নয়। এই শব্দটি subject সম্পর্কে কিছু বলে: Father is a farmer. (Father কে?) He looks tired. (তাঁকে কেমন দেখায়?) এখানে কেউ কারো ওপর কোনো কাজ করছে না।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "দুটি বাক্য তুলনা করো: Toma reads. / Toma reads a storybook.",
+        "steps": [
+          {
+            "text": "প্রথম বাক্য: reads what? কোনো উত্তর নেই। তাই এখানে reads intransitive।",
+            "math": "Toma reads."
+          },
+          {
+            "text": "দ্বিতীয় বাক্য: reads what? a storybook। object আছে, তাই এখানে reads transitive।",
+            "math": "Toma reads a storybook."
+          }
+        ],
+        "answer": "Toma reads. → intransitive; Toma reads a storybook. → transitive",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল, Some ducks swim near the bank. বাক্যের object হলো the bank।",
+        "why": "near the bank বলছে হাঁসগুলো কোথায় সাঁতার কাটে, মানে where?-এর উত্তর। হাঁসেরা তীরের ওপর কোনো কাজ করছে না।",
+        "fix": "প্রশ্ন করো swim what? কোনো উত্তর নেই। তাই এই বাক্যে কোনো object নেই, swim এখানে intransitive।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "বিড়ালছানাটির কোন বাক্যে verb-টি intransitive?",
+            "options": [
+              {
+                "text": "The kitten drank some milk.",
+                "correct": false,
+                "feedback": "drank what? some milk। object আছে, তাই এখানে verb transitive।"
+              },
+              {
+                "text": "The kitten chased a paper ball.",
+                "correct": false,
+                "feedback": "chased what? a paper ball। object আছে, তাই এটি transitive।"
+              },
+              {
+                "text": "The kitten slept under the bed.",
+                "correct": true,
+                "feedback": "ঠিক! slept what? কোনো উত্তর নেই। under the bed বলছে কোথায়, এটি object নয়।"
+              }
+            ],
+            "explain": "what? বা whom?-এর উত্তর না থাকলে verb intransitive।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu waited at the bus stop for an hour. এই বাক্য নিয়ে কোন কথাটি ঠিক?",
+            "options": [
+              {
+                "text": "the bus stop হলো object।",
+                "correct": false,
+                "feedback": "at the bus stop বলছে Dipu কোথায় অপেক্ষা করল। এটি where?-এর উত্তর, object নয়।"
+              },
+              {
+                "text": "কোনো object নেই, waited এখানে intransitive।",
+                "correct": true,
+                "feedback": "ঠিক! waited what? কোনো উত্তর নেই। বাকি শব্দগুলো বলছে কোথায় আর কতক্ষণ।"
+              },
+              {
+                "text": "an hour হলো object।",
+                "correct": false,
+                "feedback": "for an hour বলছে Dipu কতক্ষণ অপেক্ষা করল। এটি সময়ের কথা, object নয়।"
+              }
+            ],
+            "explain": "কোথায়, কখন, কতক্ষণ বা কীভাবে বলা শব্দ object নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যে grows-এর একটি object আছে?",
+            "options": [
+              {
+                "text": "Uncle Jamal grows rice and jute.",
+                "correct": true,
+                "feedback": "ঠিক! grows what? rice and jute। তাই এখানে grows transitive।"
+              },
+              {
+                "text": "The baby grows fast.",
+                "correct": false,
+                "feedback": "grows what? কোনো উত্তর নেই। fast বলছে কীভাবে বড় হয়।"
+              },
+              {
+                "text": "Grass grows everywhere in the rainy season.",
+                "correct": false,
+                "feedback": "grows what? কোনো উত্তর নেই। everywhere বলছে কোথায়, in the rainy season বলছে কখন।"
+              }
+            ],
+            "explain": "একই verb কখনো transitive, কখনো intransitive। object আছে কি না দেখে ঠিক করি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "The new classroom looks bright. এখানে bright শব্দটি কী কাজ করছে?",
+            "options": [
+              {
+                "text": "এটি looks-এর object।",
+                "correct": false,
+                "feedback": "classroom কোনো কিছুর দিকে তাকাচ্ছে না। looks-এর পরের শব্দ object হয় না।"
+              },
+              {
+                "text": "এটি subject।",
+                "correct": false,
+                "feedback": "subject হলো The new classroom, যার কথা বলা হচ্ছে। bright আছে verb-এর পরে।"
+              },
+              {
+                "text": "এটি subject সম্পর্কে বলছে, classroom-টিকে কেমন দেখায়।",
+                "correct": true,
+                "feedback": "ঠিক! looks-এর পরের bright বলছে classroom কেমন। এটি object নয়।"
+              }
+            ],
+            "explain": "is, was, become, look, seem-এর পরের শব্দ subject সম্পর্কে বলে, object নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan-এর কোন বাক্যে sang-এর কোনো object নেই?",
+            "options": [
+              {
+                "text": "Hasan sang a folk song.",
+                "correct": false,
+                "feedback": "sang what? a folk song। object আছে, তাই এখানে sang transitive।"
+              },
+              {
+                "text": "Hasan sang loudly at the concert.",
+                "correct": true,
+                "feedback": "ঠিক! sang what? কোনো উত্তর নেই। loudly বলছে কীভাবে, at the concert বলছে কোথায়।"
+              },
+              {
+                "text": "Hasan sang the national anthem.",
+                "correct": false,
+                "feedback": "sang what? the national anthem। এটি object, তাই এখানে sang transitive।"
+              }
+            ],
+            "explain": "sing-এর মতো verb object নিয়েও বসে, object ছাড়াও বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "টিফিনের সময়ের এই লেখায় কয়টি intransitive verb আছে? The bell rang. The children ran outside. Rumi opened her lunch box. Nila sat under the tree and sang.",
+            "answer": "4",
+            "hint": "প্রতিটি verb-এর পরে what? প্রশ্ন করো। যেগুলোর উত্তর নেই, সেগুলো গোনো।",
+            "explain": "rang, ran, sat আর sang, এই চারটির কোনো object নেই। opened-এর object আছে: her lunch box।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "opened what? her lunch box। opened-এর object আছে, তাই এটি transitive, বাদ দাও।"
+              },
+              {
+                "value": "3",
+                "feedback": "শেষের sang-ও খেয়াল করো। sang what? কোনো উত্তর নেই, তাই এটিও intransitive।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "যে verb-এর কোনো object নেই, তা intransitive verb (অকর্মক ক্রিয়া): The baby sleeps.",
+          "where?, when?, how?-এর উত্তর object নয়: Lima laughs loudly.",
+          "অনেক verb দুই রকমই হয়: She sings. / She sings a song.",
+          "is, am, are, was, become, look, seem-এর পরের শব্দ subject সম্পর্কে বলে, object নয়: He looks tired."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "title": "From Outline to Story",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "outline (গল্পের কাঠামো) আর পুরো গল্পের পার্থক্য বলতে পারব।",
+          "outline-এর present tense-এর নোট past tense-এর পুরো বাক্যে বদলাতে পারব।",
+          "গল্পের beginning, middle আর end চিনতে পারব, আর গল্পের জন্য ভালো title বাছতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "The Squirrel and the Duck\nOnce there was a little squirrel. She lived in a mango tree beside a river. All summer, she stored nuts in a hole near the water.\nOne evening, heavy rain began. The river rose, and water filled the hole. The squirrel's nuts started to float away. She could not swim, so she sat on a branch and cried.\nA duck was swimming nearby. \"Don't cry,\" she said. \"I can swim, and you can climb. Let's work together.\" The duck caught the floating nuts in her beak and brought them to the tree. The squirrel carried them up to a dry hollow. Before long, every nut was safe.\nFrom then on, the squirrel kept her nuts high up in the tree. She and the duck became best friends.\nMoral: Friends can do together what one cannot do alone."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "গল্প লেখার আগে থাকে একটি outline (গল্পের কাঠামো)। এতে শুধু মূল কথাগুলো থাকে, ছোট নোটে, প্রায়ই present tense-এ। ওপরের গল্পটির outline:\na squirrel stores nuts near a river — heavy rain comes — water fills the hole — a duck catches the nuts — the squirrel carries them up the tree — every nut is safe — moral\nগল্পে এই নোটগুলো হয়ে যায় past tense-এর পুরো বাক্য, সাথে আরও খুঁটিনাটি: stores → stored, comes → came (গল্পে began), fills → filled।\nগল্পের তিনটি অংশ:\nbeginning (শুরু): কে, কোথায়, কখন। Once there was a little squirrel. She lived in a mango tree beside a river.\nmiddle (মাঝের অংশ): একটি সমস্যা আসে। বৃষ্টিতে বাদামগুলো ভেসে যাচ্ছিল।\nend (শেষ): সমস্যার সমাধান হয়। হাঁস আর কাঠবিড়ালি মিলে বাদাম বাঁচাল।\nশেষে একটি moral (নীতিকথা) থাকতে পারে, যা গল্প থেকে শেখা কথাটি বলে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "outline-এর এই অংশটি গল্পের বাক্যে বদলাও: heavy rain comes — water fills the hole",
+        "steps": [
+          {
+            "text": "গল্প অতীতের ঘটনা, তাই verb-গুলো past tense-এ যাবে: comes → came, fills → filled। rain-এর সাথে began-ও খুব মানায়।"
+          },
+          {
+            "text": "কখন ঘটল, তা বলে একটি পুরো বাক্য বানাই।",
+            "math": "One evening, heavy rain began."
+          },
+          {
+            "text": "একটু খুঁটিনাটি যোগ করি: আগে নদী ফুলে উঠল, তারপর গর্তে পানি ঢুকল।",
+            "math": "The river rose, and water filled the hole."
+          }
+        ],
+        "answer": "One evening, heavy rain began. The river rose, and water filled the hole.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "গল্পটির জন্য title লেখো। ভাবনা: the squirrel and the duck",
+        "steps": [
+          {
+            "text": "title ছোট হবে আর গল্পের সাথে মিলবে। গল্পের দুই প্রধান চরিত্র কাঠবিড়ালি আর হাঁস, তাই এই নামটি মানায়।"
+          },
+          {
+            "text": "title-এর গুরুত্বপূর্ণ শব্দগুলো capital letter দিয়ে শুরু হয়। the, and-এর মতো ছোট শব্দ মাঝে থাকলে ছোট হাতের থাকে, কিন্তু প্রথম শব্দটি সবসময় capital।",
+            "math": "The Squirrel and the Duck"
+          }
+        ],
+        "answer": "The Squirrel and the Duck",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: The river rose, and water fills the hole.",
+        "why": "বাক্যের প্রথম অংশ past tense-এ (rose), কিন্তু দ্বিতীয় অংশ present tense-এ (fills)। outline-এর নোট থেকে fills হুবহু চলে এসেছে।",
+        "fix": "গল্পে সব ঘটনা past tense-এ রাখো: The river rose, and water filled the hole.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Outline: Dipu finds a lost water bottle — takes it to Mr Karim। গল্পে কোন লেখাটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "Dipu finds a lost water bottle and takes it to Mr Karim.",
+                "correct": false,
+                "feedback": "কথাটি ঠিক, কিন্তু এটি এখনো outline-এর মতো present tense-এ। Dipu-র গল্প past tense-এ হবে।"
+              },
+              {
+                "text": "One morning, Dipu found a lost water bottle under a bench. He took it to Mr Karim at once.",
+                "correct": true,
+                "feedback": "ঠিক! past tense (found, took), পুরো বাক্য, আর কখন ও কোথায়, সেই খুঁটিনাটিও আছে।"
+              },
+              {
+                "text": "Dipu found bottle, took Mr Karim.",
+                "correct": false,
+                "feedback": "verb past tense-এ গেছে, কিন্তু এটি এখনো নোটের মতো ভাঙা। Dipu-র গল্পে পুরো বাক্য লাগবে।"
+              }
+            ],
+            "explain": "outline-এর নোটকে past tense-এর পুরো বাক্যে বদলাই, আর একটু খুঁটিনাটি যোগ করি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon-এর হারিয়ে যাওয়া ছাগল খুঁজে পাওয়ার গল্পের জন্য কোন title-টি ঠিকভাবে লেখা আর মানানসই?",
+            "options": [
+              {
+                "text": "the lost goat",
+                "correct": false,
+                "feedback": "নামটি Sumon-এর গল্পের সাথে মেলে, কিন্তু title-এর গুরুত্বপূর্ণ শব্দগুলো capital letter দিয়ে শুরু হয়নি।"
+              },
+              {
+                "text": "The Day Sumon Went to School and Then Came Home",
+                "correct": false,
+                "feedback": "এটি অনেক লম্বা, আর Sumon-এর গল্পটি তো ছাগল খোঁজা নিয়ে, স্কুল নিয়ে নয়।"
+              },
+              {
+                "text": "The Lost Goat",
+                "correct": true,
+                "feedback": "ঠিক! ছোট, Sumon-এর গল্পের সাথে মেলে, আর গুরুত্বপূর্ণ শব্দগুলো capital letter দিয়ে শুরু।"
+              }
+            ],
+            "explain": "ভালো title ছোট, গল্পের সাথে মেলে, আর এর গুরুত্বপূর্ণ শব্দগুলো capital letter দিয়ে শুরু হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "নৌকায় নদী পার হওয়ার একটি গল্পের কোন অংশে এই বাক্যটি বসবে? Suddenly, the boat began to leak.",
+            "options": [
+              {
+                "text": "middle",
+                "correct": true,
+                "feedback": "ঠিক! নৌকায় পানি ঢোকা একটি সমস্যা। গল্পের মাঝখানে সমস্যা আসে।"
+              },
+              {
+                "text": "beginning",
+                "correct": false,
+                "feedback": "beginning-এ থাকে কে, কোথায়, কখন। নৌকায় পানি ঢোকা একটি সমস্যা, যা পরে আসে।"
+              },
+              {
+                "text": "end",
+                "correct": false,
+                "feedback": "end-এ সমস্যার সমাধান হয়। এই বাক্যে সমস্যাটি সবে শুরু হলো।"
+              }
+            ],
+            "explain": "beginning পরিচয় দেয়, middle-এ সমস্যা আসে, end-এ সমাধান হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "একটি শিয়ালের গল্পের beginning-এর জন্য কোন বাক্যটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "At last, the fox said sorry to the hen.",
+                "correct": false,
+                "feedback": "At last দিয়ে গল্প শেষের দিকে যায়। এটি end-এর বাক্য।"
+              },
+              {
+                "text": "Long ago, a clever fox lived at the edge of a forest.",
+                "correct": true,
+                "feedback": "ঠিক! কে (a clever fox), কোথায় (at the edge of a forest), কখন (long ago), তিনটিই আছে।"
+              },
+              {
+                "text": "The fox was very hungry and very angry.",
+                "correct": false,
+                "feedback": "এতে শিয়ালের অবস্থা আছে, কিন্তু কোথায় আর কখন, তা নেই। গল্প এভাবে শুরু করলে পাঠক কিছুই জানে না।"
+              }
+            ],
+            "explain": "beginning বলে কে, কোথায় আর কখন।"
+          },
+          {
+            "kind": "number",
+            "prompt": "গল্প লিখতে এই outline-এর কয়টি verb past tense-এ বদলাতে হবে? Lima plants a seed — waters it every day — a small green plant grows",
+            "answer": "3",
+            "hint": "কাজ বোঝায় এমন শব্দগুলো খোঁজো। seed, plant (গাছ) এখানে noun।",
+            "explain": "verb তিনটি: plants → planted, waters → watered, grows → grew। শেষের plant শব্দটি গাছ বোঝায়, তাই এটি noun।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "শেষের plant মানে গাছ, এটি noun, কাজ নয়। Lima-র কাজগুলো আবার গোনো।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি verb বাদ পড়েছে। শেষের grows-ও একটি কাজ: গাছটি বড় হয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "এই ছোট গল্পটির সাথে কোন moral মেলে? A young crow did not want to learn to build a nest. \"I will learn it later,\" he said. Then the rainy season came, and he had no home.",
+            "options": [
+              {
+                "text": "Crows are black birds.",
+                "correct": false,
+                "feedback": "এটি একটি সাধারণ তথ্য। কাকের গল্প থেকে কী শেখার আছে, তা এতে নেই।"
+              },
+              {
+                "text": "Rain is good for the crops.",
+                "correct": false,
+                "feedback": "কথাটি সত্যি, কিন্তু কাকের গল্পটি ফসল নিয়ে নয়। গল্পটি কাজ পিছিয়ে রাখা নিয়ে।"
+              },
+              {
+                "text": "Learn useful things in good time.",
+                "correct": true,
+                "feedback": "ঠিক! কাকটি দরকারি কাজ শিখতে দেরি করল, তাই বর্ষায় তার ঘর ছিল না।"
+              }
+            ],
+            "explain": "moral হলো গল্প থেকে শেখা কথা, কোনো সাধারণ তথ্য নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "outline-এ মূল কথাগুলো ছোট নোটে থাকে, প্রায়ই present tense-এ।",
+          "গল্প লেখা হয় past tense-এ, পুরো বাক্যে আর খুঁটিনাটি দিয়ে।",
+          "beginning: কে, কোথায়, কখন। middle: একটি সমস্যা। end: সমাধান।",
+          "শেষে একটি moral থাকতে পারে।",
+          "title ছোট আর গল্পের সাথে মানানসই; গুরুত্বপূর্ণ শব্দ capital letter দিয়ে শুরু।"
+        ]
+      }
+    }
+  ]
+}

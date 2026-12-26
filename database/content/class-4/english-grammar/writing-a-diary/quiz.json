@@ -1,0 +1,127 @@
+{
+  "title": "Unit 22 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Priya বুধবার, ১৪ এপ্রিল ২০২৭, পহেলা বৈশাখে diary লিখছে। কোন শুরুটি ঠিক? (/ চিহ্ন মানে নতুন লাইন)",
+            "options": [
+              {
+                "text": "Wednesday, 14 April 2027 / Dear Diary,",
+                "correct": true,
+                "feedback": "ঠিক! Priya বার, comma, তারিখ মাস বছর লিখেছে, তার নিচে Dear Diary আর comma।"
+              },
+              {
+                "text": "Wednesday, 14 april 2027 / dear diary",
+                "correct": false,
+                "feedback": "মাসের নাম April আর Dear Diary capital letter দিয়ে শুরু হয়। Dear Diary-র পরে comma-ও লাগবে।"
+              },
+              {
+                "text": "Dear Diary, Wednesday 14 April 2027.",
+                "correct": false,
+                "feedback": "Priya-কে তারিখ আলাদা লাইনে সবার ওপরে লিখতে হবে, বারের পরে comma দিয়ে।"
+              },
+              {
+                "text": "14 April 2027, Wednesday / Dear Diary.",
+                "correct": false,
+                "feedback": "বার আগে, তারপর তারিখ। আর Dear Diary-র পরে full stop নয়, comma বসে।"
+              }
+            ],
+            "explain": "প্রথম লাইনে বার আর তারিখ (Wednesday, 14 April 2027), তার নিচের লাইনে Dear Diary আর একটি comma। বার আর মাস capital letter দিয়ে শুরু হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Joy নিজের diary-তে লিখেছে: Joy felt nervous before the football match. diary-র জন্য বাক্যটি কীভাবে ঠিক হবে?",
+            "options": [
+              {
+                "text": "Joy feels nervous before the football match.",
+                "correct": false,
+                "feedback": "এখানে tense বদলেছে, কিন্তু Joy এখনো নিজের নাম লিখেছে। নিজের diary-তে Joy লিখবে I।"
+              },
+              {
+                "text": "He felt nervous before the football match.",
+                "correct": false,
+                "feedback": "He দিয়ে অন্য কারো কথা বলা হয়। Joy নিজের কথা লিখছে, তাই I লাগবে।"
+              },
+              {
+                "text": "I felt nervous before the football match.",
+                "correct": true,
+                "feedback": "ঠিক! Joy first person I লিখেছে আর past tense felt রেখেছে।"
+              }
+            ],
+            "explain": "নিজের diary-তে নিজের নাম বা he, she নয়, লিখি I। আজকের ঘটনা past tense-এ থাকে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Bithi-র entry পড়ো (/ চিহ্ন মানে নতুন লাইন): Thursday, 28 January 2027 / Dear Diary, / Today our class cleaned the school garden. We pulled out weeds and planted marigolds. Tomorrow I will water them. Bithi-র entry-তে কোন অংশটি নেই?",
+            "options": [
+              {
+                "text": "বার আর তারিখ",
+                "correct": false,
+                "feedback": "Bithi ওপরে Thursday, 28 January 2027 লিখেছে, তাই এটি আছে।"
+              },
+              {
+                "text": "কেমন লাগল, সেই অনুভূতি",
+                "correct": true,
+                "feedback": "ঠিক! Bithi কী করেছে আর কাল কী করবে লিখেছে, কিন্তু তার কেমন লেগেছে তা লেখেনি, যেমন I felt happy."
+              },
+              {
+                "text": "কী ঘটল",
+                "correct": false,
+                "feedback": "বাগান পরিষ্কার আর গাঁদা ফুল লাগানোর কথা Bithi লিখেছে, তাই ঘটনা আছে।"
+              },
+              {
+                "text": "closing thought",
+                "correct": false,
+                "feedback": "Tomorrow I will water them হলো Bithi-র শেষ ভাবনা, তাই এটি আছে।"
+              }
+            ],
+            "explain": "একটি ভালো entry-তে থাকে তারিখ, ঘটনা, অনুভূতি আর closing thought।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Ratul-এর diary-র এই অংশে past tense-এ কয়টি verb আছে? Today I woke up early. I helped Grandpa feed the ducks, and then I ran to school. Tomorrow I will feed them again.",
+            "answer": "3",
+            "hint": "শুধু অতীতের রূপগুলো গোনো। will-এর পরের verb আর helped-এর পরের feed মূল রূপে আছে।",
+            "explain": "past tense verb তিনটি: woke, helped আর ran। helped Grandpa feed-এ feed মূল রূপ, আর will feed কালকের কথা।",
+            "mistakes": [
+              {
+                "value": "4",
+                "feedback": "Ratul লিখেছে helped Grandpa feed। এখানে feed মূল রূপ, অতীতের রূপ নয়। শুধু woke, helped, ran গোনো।"
+              },
+              {
+                "value": "5",
+                "feedback": "feed শব্দটি দুবার এসেছে, কিন্তু দুবারই মূল রূপে। Ratul-এর লেখায় past tense শুধু woke, helped আর ran।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "diary নিয়ে কোন কথাটি সত্যি?",
+            "options": [
+              {
+                "text": "A diary entry must be long and very formal, like a letter to the headmaster.",
+                "correct": false,
+                "feedback": "diary-র লেখা ছোট, ভাষা ঘরোয়া। তবে যত্ন করে, ঠিক বানানে লিখি।"
+              },
+              {
+                "text": "We write a diary about other people, so we use he and she.",
+                "correct": false,
+                "feedback": "diary-তে নিজের কথা লিখি, তাই first person I আর we ব্যবহার করি।"
+              },
+              {
+                "text": "A diary is private, so we read someone else's only with permission.",
+                "correct": true,
+                "feedback": "ঠিক! diary নিজের গোপন খাতা। অন্যের diary পড়তে তার অনুমতি লাগে।"
+              }
+            ],
+            "explain": "diary ছোট, ঘরোয়া, first person-এ লেখা, আর private।"
+          }
+        ]
+      }
+    }
+  ]
+}

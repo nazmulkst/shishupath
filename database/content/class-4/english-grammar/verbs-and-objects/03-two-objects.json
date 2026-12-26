@@ -1,0 +1,228 @@
+{
+  "title": "Two Objects",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কোন verb দুটি object নিতে পারে, তা চিনতে পারব: give, send, show, tell, buy, bring, lend, teach, make।",
+          "direct object (মুখ্য কর্ম) আর indirect object (গৌণ কর্ম) আলাদা করতে পারব।",
+          "একই কথা to বা for দিয়ে অন্যভাবে লিখতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Today is Joy's tenth birthday.\nIn the morning, Mother gives Joy a blue shirt. Last week, Father bought him a cricket bat.\nGrandmother tells Joy a funny story from her childhood.\nHis friend Anik brings a card for him. Anik made it himself.\nJoy shows his friends the new bat. Then he lends Anik his old bat.\nIn the evening, Joy sends his cousin in Khulna a photo of the cake.\nMother made a big cake for everyone."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "কিছু verb একসাথে দুটি object নিতে পারে: give, send, show, tell, buy, bring, lend, teach, make।\nMother gives Joy a blue shirt.\ngives what? a blue shirt। এটি জিনিস, একে বলে direct object (মুখ্য কর্ম)।\ngives to whom? Joy। যে মানুষ জিনিসটি পায়, তাকে বলে indirect object (গৌণ কর্ম)।\nএই ধাঁচে মানুষ আগে, জিনিস পরে বসে, আর মাঝে to বা for লাগে না:\nverb + মানুষ + জিনিস → Joy shows his friends the new bat.\nমানুষকে পরে নিতে চাইলে জিনিস আগে বসাই, আর মানুষের আগে to বা for বসাই:\nverb + জিনিস + to বা for + মানুষ → Joy shows the new bat to his friends.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Ms Dola showed the class a map. বাক্যের দুটি object খুঁজে বের করো, তারপর to দিয়ে আবার লেখো।",
+        "steps": [
+          {
+            "text": "showed what? a map। এটি direct object।",
+            "math": "a map"
+          },
+          {
+            "text": "showed to whom? the class। এটি indirect object।",
+            "math": "the class"
+          },
+          {
+            "text": "জিনিস আগে বসাই, তারপর to + মানুষ।",
+            "math": "Ms Dola showed a map to the class."
+          }
+        ],
+        "answer": "Ms Dola showed a map to the class.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "to না for, কোনটি বসবে?\nজিনিসটি কারো কাছে পৌঁছে দিলে বা জানালে to: give, send, show, tell, lend, teach।\nMother gave a pen to Rumi. Grandmother tells a story to Joy.\nকারো জন্য কিছু কিনলে বা বানালে for: buy, make।\nFather bought a kite for me. Mother made a big cake for everyone.\nbring-এর পরে to বা for দুটিই চলে: Anik brings a card for him.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Father bought me a kite. বাক্যটি for দিয়ে আবার লেখো।",
+        "steps": [
+          {
+            "text": "bought what? a kite (direct object)। bought for whom? me (indirect object)।"
+          },
+          {
+            "text": "buy কেনার কাজ, তাই for বসবে। জিনিস আগে, তারপর for + মানুষ।",
+            "math": "Father bought a kite for me."
+          }
+        ],
+        "answer": "Father bought a kite for me.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Mother gave to Rumi a pen.",
+        "why": "মানুষ যখন জিনিসের আগে বসে, তখন to লাগে না। to বসে শুধু তখন, যখন মানুষ জিনিসের পরে আসে।",
+        "fix": "লেখো: Mother gave Rumi a pen. অথবা Mother gave a pen to Rumi.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Grandfather told us a story about his school days. এই বাক্যের direct object কোনটি?",
+            "options": [
+              {
+                "text": "us",
+                "correct": false,
+                "feedback": "us হলো যারা গল্পটি শুনল, মানে indirect object। told what?-এর উত্তর খোঁজো।"
+              },
+              {
+                "text": "a story about his school days",
+                "correct": true,
+                "feedback": "ঠিক! told what? a story about his school days। এটিই জিনিস, মানে direct object।"
+              },
+              {
+                "text": "Grandfather",
+                "correct": false,
+                "feedback": "Grandfather নিজে গল্প বলছেন, তাই তিনি subject।"
+              }
+            ],
+            "explain": "direct object হলো what?-এর উত্তর, মানে যে জিনিসটি দেওয়া বা বলা হলো।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni sent her aunt a long letter. এই বাক্যের indirect object কোনটি?",
+            "options": [
+              {
+                "text": "a long letter",
+                "correct": false,
+                "feedback": "a long letter হলো যে জিনিসটি পাঠানো হলো, মানে direct object। Moni কাকে পাঠাল?"
+              },
+              {
+                "text": "Moni",
+                "correct": false,
+                "feedback": "Moni নিজে চিঠিটি পাঠাচ্ছে, তাই সে subject।"
+              },
+              {
+                "text": "her aunt",
+                "correct": true,
+                "feedback": "ঠিক! sent to whom? her aunt। যে চিঠিটি পায়, সেই indirect object।"
+              }
+            ],
+            "explain": "indirect object হলো সেই মানুষ, যে জিনিসটি পায়: to whom? বা for whom?"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya lent Bithi her red pen. বাক্যটি to দিয়ে লিখলে কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Priya lent to Bithi her red pen.",
+                "correct": false,
+                "feedback": "Bithi এখনো জিনিসের আগে বসেছে। to বসাতে হলে আগে জিনিস her red pen, তারপর to Bithi।"
+              },
+              {
+                "text": "Priya lent her red pen to Bithi.",
+                "correct": true,
+                "feedback": "ঠিক! জিনিস আগে, তারপর to + মানুষ।"
+              },
+              {
+                "text": "Priya lent her red pen for Bithi.",
+                "correct": false,
+                "feedback": "lend মানে কাউকে কিছু ধার দেওয়া, জিনিসটি Bithi-র কাছে যায়। তাই for নয়, to।"
+              }
+            ],
+            "explain": "জিনিস আগে বসালে মানুষের আগে to বা for লাগে; lend-এর সাথে to।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Uncle made a wooden boat ___ Ratul.",
+            "options": [
+              {
+                "text": "to",
+                "correct": false,
+                "feedback": "make মানে বানানো। Uncle নৌকাটি Ratul-এর জন্য বানিয়েছেন, তাই to নয়।"
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "at জায়গা বা সময় বোঝায়। Ratul-এর জন্য বানানো বোঝাতে অন্য শব্দ লাগবে।"
+              },
+              {
+                "text": "for",
+                "correct": true,
+                "feedback": "ঠিক! কারো জন্য কিছু বানালে for: a wooden boat for Ratul।"
+              }
+            ],
+            "explain": "buy আর make-এর সাথে for বসে: made a boat for Ratul।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Mr Karim-এর কোন বাক্যে verb-এর দুটি object আছে?",
+            "options": [
+              {
+                "text": "Mr Karim walks to school every day.",
+                "correct": false,
+                "feedback": "walks what? কোনো উত্তর নেই। এখানে walks intransitive, কোনো object নেই।"
+              },
+              {
+                "text": "Mr Karim teaches us English.",
+                "correct": true,
+                "feedback": "ঠিক! teaches what? English (direct object); teaches whom? us (indirect object)।"
+              },
+              {
+                "text": "Mr Karim is very tall.",
+                "correct": false,
+                "feedback": "is-এর পরের শব্দ object নয়। tall বলছে Mr Karim কেমন।"
+              }
+            ],
+            "explain": "teach, give, show-এর মতো verb মানুষ আর জিনিস, দুটি object নিতে পারে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই বাক্যে মোট কয়টি object আছে? Sumon gave his sister a mango, and she gave him a hug.",
+            "answer": "4",
+            "hint": "দুটি gave-এর প্রতিটির জন্য what? আর to whom? প্রশ্ন করো।",
+            "explain": "প্রথম gave: his sister (indirect), a mango (direct)। দ্বিতীয় gave: him (indirect), a hug (direct)। মোট চারটি।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "তুমি হয়তো শুধু জিনিস (a mango, a hug) গুনেছ। যারা পেল, his sister আর him, তারাও object।"
+              },
+              {
+                "value": "3",
+                "feedback": "আরেকবার দেখো। object pronoun him-ও একটি object।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "give, send, show, tell, buy, bring, lend, teach, make দুটি object নিতে পারে।",
+          "direct object (মুখ্য কর্ম) জিনিস, what?-এর উত্তর; indirect object (গৌণ কর্ম) যে পায়, to whom? বা for whom?-এর উত্তর।",
+          "মানুষ আগে বসলে to বা for লাগে না: Mother gave Rumi a pen.",
+          "জিনিস আগে বসলে to বা for + মানুষ: Mother gave a pen to Rumi. Father bought a kite for me."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "title": "From Points to Paragraphs",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "রচনা লেখার আগে point (নোট) লিখে পরিকল্পনা করতে পারব।",
+          "point-গুলো introduction, body আর conclusion-এ সাজাতে পারব, আর বিষয়ের বাইরের point বাদ দিতে পারব।",
+          "first, also, then, because, so, finally দিয়ে বাক্য জুড়ে অনুচ্ছেদ বানাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "The Rainy Season\nThe rainy season is my favourite season. In Bangladesh, it comes after the hot summer, in June, July and August.\nFirst, the rain makes everything fresh and green. It washes the dust off the leaves, and the ponds and rivers fill up. Frogs sing all night.\nAlso, the rain is fun for children. We fold paper boats, and then we float them in the water. Sometimes we play football in the rain because the wet field is soft.\nThe rainy season has some problems too. The roads become muddy, so we walk carefully. On some days the rain does not stop, so we stay at home.\nFinally, I think the rainy season is a gift. It brings water for the crops and joy for us. I wait for the first rain every year."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "ভালো রচনা লেখার আগে একটু পরিকল্পনা (plan) করি:\n১. point লেখো: বিষয়টি নিয়ে যা মনে আসে, ছোট ছোট নোটে লেখো। যেমন: trees green, paper boats, muddy roads।\n২. বাদ দাও: যে point বিষয়ের সাথে মেলে না, তা কেটে দাও।\n৩. সাজাও: কোন point introduction-এ, কোনগুলো body-তে, কোনটি conclusion-এ যাবে, ঠিক করো। একই ভাবনার point একসাথে রাখো।\n৪. লেখো: প্রতিটি point-কে পুরো বাক্যে বদলাও। বাক্য শুরু হয় capital letter দিয়ে, শেষ হয় full stop দিয়ে।\nপ্রতিটি অনুচ্ছেদ একটি ভাবনা নিয়ে, আর নতুন অনুচ্ছেদ শুরু হয় নতুন লাইনে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "The Rainy Season রচনার একটি point থেকে অনুচ্ছেদ বানাও। Point: fun for children; paper boats; football in the rain",
+        "steps": [
+          {
+            "text": "অনুচ্ছেদের ভাবনাটি প্রথম বাক্যে বলি। আগের অনুচ্ছেদের পরে আরেকটি ভালো দিক, তাই শুরুতে Also।",
+            "math": "Also, the rain is fun for children."
+          },
+          {
+            "text": "paper boats নোটটিকে পুরো বাক্য বানাই। দুটি কাজ পরপর হয়, তাই then দিয়ে জুড়ি।",
+            "math": "We fold paper boats, and then we float them in the water."
+          },
+          {
+            "text": "football নোটটির সাথে একটি কারণ যোগ করি। কারণ বলতে because।",
+            "math": "Sometimes we play football in the rain because the wet field is soft."
+          }
+        ],
+        "answer": "Also, the rain is fun for children. We fold paper boats, and then we float them in the water. Sometimes we play football in the rain because the wet field is soft.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Our School Garden রচনার point-গুলো সাজাও: we grow beans and spinach / my cousin lives in Khulna / our school has a small garden / Class Four waters the plants / I feel proud of our garden",
+        "steps": [
+          {
+            "text": "প্রথমে দেখি কোন point বিষয়ের বাইরে। cousin কোথায় থাকে, তা বাগানের কথা নয়। এটি বাদ।"
+          },
+          {
+            "text": "কোন point বিষয়টি সোজাসুজি বলে? সেটি introduction।",
+            "math": "Introduction: Our school has a small garden."
+          },
+          {
+            "text": "খুঁটিনাটি কাজের কথাগুলো body-তে যাবে।",
+            "math": "Body: We grow beans and spinach. Class Four waters the plants."
+          },
+          {
+            "text": "অনুভূতির point-টি শেষে, conclusion-এ।",
+            "math": "Conclusion: I feel proud of our garden."
+          }
+        ],
+        "answer": "Our school has a small garden. / We grow beans and spinach. Class Four waters the plants. / I feel proud of our garden.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "joining words বাক্যগুলোকে সুন্দর করে জোড়ে আর লেখাকে এগিয়ে নেয়:\nfirst (প্রথমত): প্রথম কথাটি শুরু করে।\nalso (এ ছাড়াও): আরেকটি কথা যোগ করে।\nthen (তারপর): পরের কাজটি বলে।\nbecause (কারণ): কারণ বলে।\nso (তাই): ফল বলে।\nfinally (শেষে): শেষ কথাটি আনে।\nবাক্যের শুরুতে First, Also, Finally বসলে তার পরে comma দিই: Finally, I think the rainy season is a gift.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ রচনায় নোটগুলো হুবহু লিখে দিল: Rainy season. Trees green. Paper boats. Muddy roads.",
+        "why": "এগুলো point, পুরো বাক্য নয়। এতে কে কী করে, কেমন লাগে, তা বোঝা যায় না। point শুধু পরিকল্পনার জন্য, রচনায় পুরো বাক্য লিখতে হয়।",
+        "fix": "প্রতিটি point-কে পুরো বাক্যে বদলাও: The rain makes the trees fresh and green. We float paper boats in the water.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "The Rainy Season রচনার পরিকল্পনায় কোন point-টি বাদ দিতে হবে?",
+            "options": [
+              {
+                "text": "paper boats in the water",
+                "correct": false,
+                "feedback": "কাগজের নৌকা ভাসানো বর্ষার মজার একটি দিক। এটি বিষয়ের সাথে মেলে।"
+              },
+              {
+                "text": "muddy roads",
+                "correct": false,
+                "feedback": "কাদা রাস্তা বর্ষার একটি অসুবিধা। এটিও বিষয়ের মধ্যে পড়ে।"
+              },
+              {
+                "text": "my uncle's new bicycle",
+                "correct": true,
+                "feedback": "ঠিক! চাচার নতুন সাইকেলের সাথে বর্ষাকালের কোনো সম্পর্ক নেই, তাই বাদ।"
+              }
+            ],
+            "explain": "যে point রচনার বিষয়ের সাথে মেলে না, পরিকল্পনার সময়েই তা বাদ দিই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন joining word বসবে? The path to school was muddy, ___ we walked slowly.",
+            "options": [
+              {
+                "text": "because",
+                "correct": false,
+                "feedback": "because কারণ বলে। এখানে ধীরে হাঁটা হলো কাদার ফল, কারণ নয়।"
+              },
+              {
+                "text": "so",
+                "correct": true,
+                "feedback": "ঠিক! রাস্তা কাদা ছিল, তার ফলে আমরা ধীরে হাঁটলাম। ফল বলতে so।"
+              },
+              {
+                "text": "first",
+                "correct": false,
+                "feedback": "first দিয়ে প্রথম কথা শুরু হয়। দুটি বাক্যের মাঝে ফল বোঝাতে এটি বসে না।"
+              }
+            ],
+            "explain": "আগের কথার ফল বলতে so বসে, কারণ বলতে because।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Point: mango tree; cool shade in summer। এই point থেকে রচনার জন্য কোন বাক্যটি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "Mango tree cool shade summer.",
+                "correct": false,
+                "feedback": "এটি এখনো একটি নোট। এতে কে কী দেয়, তা পুরো বাক্যে বলা নেই।"
+              },
+              {
+                "text": "our mango tree gives us cool shade in summer",
+                "correct": false,
+                "feedback": "কথাটি ঠিক, কিন্তু শুরুতে capital letter আর শেষে full stop নেই।"
+              },
+              {
+                "text": "Our mango tree gives us cool shade in summer.",
+                "correct": true,
+                "feedback": "ঠিক! পুরো বাক্য, শুরুতে capital letter, শেষে full stop।"
+              }
+            ],
+            "explain": "point-কে পুরো বাক্যে বদলাই, capital letter দিয়ে শুরু আর full stop দিয়ে শেষ করি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "গ্রামের মেলা নিয়ে লেখা একটি রচনার জন্য কোন title-টি সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "The Village Fair",
+                "correct": true,
+                "feedback": "ঠিক! ছোট, বিষয়ের সাথে মেলে, আর গুরুত্বপূর্ণ শব্দগুলো capital letter দিয়ে শুরু।"
+              },
+              {
+                "text": "A Day When I Went With My Father And My Sister To The Big Fair Near Our Village",
+                "correct": false,
+                "feedback": "এটি অনেক লম্বা, প্রায় একটি গল্পের বাক্য। title ছোট হয়।"
+              },
+              {
+                "text": "Fun",
+                "correct": false,
+                "feedback": "খুব ছোট, কিন্তু কী নিয়ে লেখা, তা বোঝা যায় না। title দেখেই বিষয় বোঝা উচিত।"
+              }
+            ],
+            "explain": "ভালো title ছোট হয় আর রচনার বিষয়টি পরিষ্কার বলে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "My Pet Cat রচনার জন্য এই point-গুলোর কয়টি বিষয়ের সাথে মেলে? soft white fur / chases a paper ball / my aunt's new car / sleeps on my bed / the price of rice",
+            "answer": "3",
+            "hint": "প্রতিটি point পড়ে নিজেকে প্রশ্ন করো: এটা কি বিড়ালটির কথা?",
+            "explain": "বিড়ালের কথা তিনটি: soft white fur, chases a paper ball, sleeps on my bed। খালার গাড়ি আর চালের দাম বিষয়ের বাইরে, তাই বাদ।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "সবগুলো মেলে না। খালার নতুন গাড়ি আর চালের দাম কি বিড়ালের কথা?"
+              },
+              {
+                "value": "4",
+                "feedback": "আরেকবার দেখো। খালার গাড়ি আর চালের দাম, দুটোই বিড়ালের সাথে মেলে না।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "The Rainy Season রচনার কোন অনুচ্ছেদ Finally দিয়ে শুরু হওয়া সবচেয়ে মানানসই?",
+            "options": [
+              {
+                "text": "introduction",
+                "correct": false,
+                "feedback": "introduction রচনার শুরু। Finally মানে শেষে, তাই শুরুতে এটি মানায় না।"
+              },
+              {
+                "text": "conclusion",
+                "correct": true,
+                "feedback": "ঠিক! Finally শেষ কথাটি আনে, তাই এটি conclusion-এর শুরুতে মানায়।"
+              },
+              {
+                "text": "body-র প্রথম অনুচ্ছেদ",
+                "correct": false,
+                "feedback": "body-র প্রথম অনুচ্ছেদ First দিয়ে শুরু হতে পারে। Finally আসে একদম শেষে।"
+              }
+            ],
+            "explain": "First আসে প্রথম ভাবনার শুরুতে, Finally আসে শেষ অনুচ্ছেদে।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "লেখার আগে plan: point লেখো, বাইরের point বাদ দাও, তারপর তিন অংশে সাজাও।",
+          "প্রতিটি point-কে পুরো বাক্যে বদলাও: capital letter দিয়ে শুরু, full stop দিয়ে শেষ।",
+          "একটি অনুচ্ছেদে একটি ভাবনা; নতুন অনুচ্ছেদ নতুন লাইনে।",
+          "first, also, then, because, so, finally দিয়ে লেখা জোড়ো আর এগিয়ে নাও।",
+          "title ছোট রাখো, আর তা যেন বিষয়টি বলে।"
+        ]
+      }
+    }
+  ]
+}

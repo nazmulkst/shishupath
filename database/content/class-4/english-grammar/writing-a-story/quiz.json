@@ -1,0 +1,117 @@
+{
+  "title": "Unit 21 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Outline: Keya's kitten climbs a tall coconut tree — cannot come down। কোন বাক্যটি গল্পের middle-এর সমস্যাটি ঠিক tense-এ বলে?",
+            "options": [
+              {
+                "text": "Keya's kitten climbs a tall coconut tree, but it cannot come down.",
+                "correct": false,
+                "feedback": "সমস্যাটি ঠিক আছে, কিন্তু Keya-র গল্পে এটি outline-এর মতো present tense-এ রয়ে গেছে।"
+              },
+              {
+                "text": "Keya's kitten climbed a tall coconut tree, but it could not come down.",
+                "correct": true,
+                "feedback": "ঠিক! climbed আর could not, দুটোই past tense, আর বিড়ালছানার সমস্যাটিও পরিষ্কার।"
+              },
+              {
+                "text": "Keya's kitten climbed a tall coconut tree, but it cannot come down.",
+                "correct": false,
+                "feedback": "প্রথম অংশ past (climbed), কিন্তু দ্বিতীয় অংশ present (cannot)। Keya-র গল্পে দুটোই past হবে: could not।"
+              }
+            ],
+            "explain": "গল্পে outline-এর সব verb past tense-এ যায়: climbs → climbed, cannot → could not।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Hasan-এর খুশির চিৎকার কোন বাক্যে ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "Hasan shouted, \"We won the match\"!",
+                "correct": false,
+                "feedback": "Hasan-এর কথার ! বসেছে speech marks-এর বাইরে। এটি ভেতরে থাকবে।"
+              },
+              {
+                "text": "Hasan shouted \"we won the match!\"",
+                "correct": false,
+                "feedback": "shouted-এর পরে comma নেই, আর Hasan-এর কথার প্রথম শব্দ we ছোট হাতের।"
+              },
+              {
+                "text": "Hasan shouted, \"We won the match!\"",
+                "correct": true,
+                "feedback": "ঠিক! shouted-এর পরে comma, প্রথম শব্দ capital, আর ! speech marks-এর ভেতরে।"
+              }
+            ],
+            "explain": "said বা shouted-এর পরে comma, কথার প্রথম শব্দ capital, আর শেষের ! বা ? closing speech mark-এর আগে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "একটি গল্পে এই তিনটি time word কোন ক্রমে আসা সবচেয়ে মানানসই: One day, Suddenly, At last?",
+            "options": [
+              {
+                "text": "One day → Suddenly → At last",
+                "correct": true,
+                "feedback": "ঠিক! One day দিয়ে শুরু, Suddenly-তে হঠাৎ সমস্যা, At last-এ সমাধান।"
+              },
+              {
+                "text": "At last → One day → Suddenly",
+                "correct": false,
+                "feedback": "At last মানে শেষমেশ। এটি দিয়ে গল্প শুরু হয় না, শেষের দিকে আসে।"
+              },
+              {
+                "text": "Suddenly → At last → One day",
+                "correct": false,
+                "feedback": "One day সাধারণত গল্পের শুরুতে বসে, শেষে নয়।"
+              }
+            ],
+            "explain": "One day শুরু করে, Suddenly সমস্যা আনে, At last সমাধানে নিয়ে যায়।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই গল্পের অংশে কয়টি verb ভুল করে present tense-এ আছে? Ratul went to the river. He sees a big fish. He tried to catch it, but it swims away. Ratul laughed.",
+            "answer": "2",
+            "hint": "প্রতিটি বাক্যের verb খোঁজো। গল্পটি past tense-এ, তাই যেগুলো past নয়, সেগুলো গোনো।",
+            "explain": "দুটি verb present tense-এ: sees (হবে saw) আর swims (হবে swam)। went, tried আর laughed ঠিকই past tense-এ আছে।",
+            "mistakes": [
+              {
+                "value": "1",
+                "feedback": "আরেকটি আছে। তৃতীয় বাক্যের শেষ অংশে মাছটি কী করল, দেখো: swims।"
+              },
+              {
+                "value": "4",
+                "feedback": "went, tried, laughed past tense-এ আছে। শুধু যেগুলো present, সেগুলো গোনো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "গল্পের middle: Babu's kite got stuck on a high branch of a tree। কোন বাক্যটি এই গল্পের end হিসেবে সমস্যার সমাধান করে?",
+            "options": [
+              {
+                "text": "Babu's kite was red and yellow.",
+                "correct": false,
+                "feedback": "এটি ঘুড়ির বর্ণনা। Babu-র ঘুড়ি গাছ থেকে নামল কি না, তা বলে না।"
+              },
+              {
+                "text": "At last, Babu's father brought a long stick, and they freed the kite together.",
+                "correct": true,
+                "feedback": "ঠিক! At last দিয়ে শেষের দিকে আসা, আর Babu-র ঘুড়ি ছাড়ানোর মাধ্যমে সমস্যার সমাধান।"
+              },
+              {
+                "text": "One day, Babu went to the field with his kite.",
+                "correct": false,
+                "feedback": "One day দিয়ে গল্প শুরু হয়। এটি beginning-এর বাক্য, Babu-র সমস্যার সমাধান নয়।"
+              }
+            ],
+            "explain": "end-এ middle-এর সমস্যাটির সমাধান হয়।"
+          }
+        ]
+      }
+    }
+  ]
+}

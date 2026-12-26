@@ -1,0 +1,127 @@
+{
+  "title": "Unit 18 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "স্টেশনে লম্বা ট্রেন দেখে Tisha অবাক হয়ে খাতায় লিখল। কোন লাইনে সব ঠিক আছে?",
+            "options": [
+              {
+                "text": "What a long train this is?",
+                "correct": false,
+                "feedback": "Tisha প্রশ্ন করছে না, অবাক হয়ে বলছে। What a দিয়ে শুরু হওয়া বিস্ময়ের বাক্যে ? বসে না।"
+              },
+              {
+                "text": "what a long train this is!",
+                "correct": false,
+                "feedback": "end mark ঠিক, কিন্তু Tisha-র বাক্যের প্রথম শব্দ What বড় হাতের W দিয়ে শুরু হবে।"
+              },
+              {
+                "text": "What a long train this is!!",
+                "correct": false,
+                "feedback": "Tisha দুটি ! দিয়েছে। একটি বাক্যে একটিই end mark।"
+              },
+              {
+                "text": "What a long train this is!",
+                "correct": true,
+                "feedback": "ঠিক! Tisha-র বাক্য বড় হাতের What দিয়ে শুরু, শেষে একটি !"
+              }
+            ],
+            "explain": "What a + adjective + noun দিয়ে বিস্ময়ের বাক্য; প্রথম অক্ষর বড় হাতের, শেষে একটিমাত্র !"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola-র ক্লাসের pen friend কোথায় থাকে, তা বোর্ডে লেখা হলো। কোন বাক্যে comma ঠিক?",
+            "options": [
+              {
+                "text": "Our pen friend lives in, Thimphu Bhutan.",
+                "correct": false,
+                "feedback": "in-এর পরে থামা নেই। comma বসবে শহর Thimphu আর দেশ Bhutan-এর মাঝে।"
+              },
+              {
+                "text": "Our pen friend lives in Thimphu, Bhutan.",
+                "correct": true,
+                "feedback": "ঠিক! শহর আর দেশের মাঝে comma: Thimphu, Bhutan।"
+              },
+              {
+                "text": "Our pen friend lives, in Thimphu Bhutan.",
+                "correct": false,
+                "feedback": "lives আর in-এর মাঝে comma লাগে না। শহর আর দেশের মাঝে comma বাদ পড়েছে।"
+              }
+            ],
+            "explain": "শহর আর দেশের নামের মাঝে comma বসে: Khulna, Bangladesh।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sumon দাদাকে ঈদের ছুটির খবর দিচ্ছে। কোন বাক্যে capital letter আর comma দুটিই ঠিক?",
+            "options": [
+              {
+                "text": "grandpa, the eid holiday starts on monday.",
+                "correct": false,
+                "feedback": "Sumon-এর বাক্যে comma ঠিক, কিন্তু বাক্যের শুরু, উৎসব Eid আর বার Monday তিনটিই বড় হাতের হবে।"
+              },
+              {
+                "text": "Grandpa the Eid holiday, starts on Monday.",
+                "correct": false,
+                "feedback": "Sumon দাদাকে ডাকছে, তাই comma বসবে Grandpa-র পরে। holiday-র পরে থামা নেই।"
+              },
+              {
+                "text": "Grandpa, the Eid holiday starts on Monday.",
+                "correct": true,
+                "feedback": "ঠিক! Sumon ডাকা নাম Grandpa-র পরে comma দিয়েছে, আর Eid আর Monday বড় হাতের।"
+              }
+            ],
+            "explain": "যাকে ডাকছি তার নামের পরে comma; উৎসব আর বারের নাম বড় হাতের।"
+          },
+          {
+            "kind": "number",
+            "prompt": "বাক্যটি ঠিক করে লিখতে কয়টি capital letter লাগবে, গুনে লেখো: yes ms dola we read the story the lost red kite in english class",
+            "answer": "8",
+            "hint": "বাক্যের শুরু, পদবি, নাম, গল্পের নামের গুরুত্বপূর্ণ শব্দ আর ভাষার নাম খোঁজো।",
+            "explain": "Yes, Ms Dola, we read the story The Lost Red Kite in English class. Y, M, D, T, L, R, K আর E, মোট ৮টি। we আর class ছোট হাতের থাকবে।",
+            "mistakes": [
+              {
+                "value": "7",
+                "feedback": "একটি বাদ পড়েছে। English একটি ভাষার নাম, তাই এর E-ও বড় হাতের।"
+              },
+              {
+                "value": "4",
+                "feedback": "গল্পের নামের প্রতিটি গুরুত্বপূর্ণ শব্দ The, Lost, Red, Kite বড় হাতের, সেগুলোও গোনো।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "বাস দেরিতে আসায় Anik হেঁটে স্কুলে গেল। কোন লেখাটি ঠিক?",
+            "options": [
+              {
+                "text": "The bus was late, we walked to school.",
+                "correct": false,
+                "feedback": "Anik দুটি পুরো বাক্য শুধু comma দিয়ে জুড়েছে। এভাবে জোড়া যায় না।"
+              },
+              {
+                "text": "The bus was late? We walked to school.",
+                "correct": false,
+                "feedback": "Anik কোনো প্রশ্ন করছে না, ঘটনা জানাচ্ছে। তাই প্রথম বাক্যের শেষে ? নয়।"
+              },
+              {
+                "text": "The bus was late we walked, to school.",
+                "correct": false,
+                "feedback": "দুটি বাক্য কোনো চিহ্ন ছাড়া মিশে গেছে, আর walked-এর পরে comma লাগে না।"
+              },
+              {
+                "text": "The bus was late. We walked to school.",
+                "correct": true,
+                "feedback": "ঠিক! Anik দুটি পুরো বাক্য full stop দিয়ে আলাদা করেছে।"
+              }
+            ],
+            "explain": "দুটি পুরো বাক্য full stop দিয়ে আলাদা করো, অথবা comma-র পরে and, but বা so দাও।"
+          }
+        ]
+      }
+    }
+  ]
+}

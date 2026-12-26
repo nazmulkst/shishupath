@@ -1,0 +1,117 @@
+{
+  "title": "Unit 19 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Hasan চাচাতো ভাই Joy-কে চিঠি লিখেছে। কোন closing আর নাম ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "Your's loving cousin, Hasan",
+                "correct": false,
+                "feedback": "Hasan-এর closing-এ Your's লেখা হয়েছে। এখানে শব্দটি Your, কোনো apostrophe নেই।"
+              },
+              {
+                "text": "your loving cousin. Hasan",
+                "correct": false,
+                "feedback": "Hasan-এর closing বড় হাতের অক্ষরে শুরু হবে, আর শেষে full stop নয়, comma বসবে।"
+              },
+              {
+                "text": "Your loving cousin, Hasan",
+                "correct": true,
+                "feedback": "ঠিক! Hasan-এর closing বড় হাতের Y দিয়ে শুরু, শেষে comma, তার পরে শুধু প্রথম নাম।"
+              }
+            ],
+            "explain": "closing-এর প্রথম অক্ষর বড় হাতের, শেষে comma; তার নিচে নিজের প্রথম নাম।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila বন্ধুদের বিজয় দিবসে ছবি আঁকার আসরে ডাকছে। কোন দাওয়াতের লাইনে কী, কখন আর কোথায় তিনটিই আছে?",
+            "options": [
+              {
+                "text": "Please come to our drawing morning on 16 December at 10 o'clock.",
+                "correct": false,
+                "feedback": "Nila কী আর কখন লিখেছে, কিন্তু কোথায় আসতে হবে, তা নেই।"
+              },
+              {
+                "text": "Please come to our drawing morning on 16 December at 10 o'clock, at our school hall.",
+                "correct": true,
+                "feedback": "ঠিক! Nila লিখেছে কী (drawing morning), কখন (16 December, 10 o'clock) আর কোথায় (our school hall)।"
+              },
+              {
+                "text": "Please come to our drawing morning at our school hall.",
+                "correct": false,
+                "feedback": "Nila কী আর কোথায় লিখেছে, কিন্তু কোন দিন বা কয়টায়, তা নেই।"
+              }
+            ],
+            "explain": "দাওয়াতের চিঠিতে কী, কখন, কোথায় তিনটি তথ্যই লাগে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Moni খালাকে হলুদ রেইনকোটের জন্য ধন্যবাদ দিচ্ছে। খালা সুস্থ আছেন। কোন লাইনটি এই চিঠিতে মানায় না?",
+            "options": [
+              {
+                "text": "Thank you for the yellow raincoat.",
+                "correct": false,
+                "feedback": "এটি Moni-র চিঠির মূল কথা, তাই অবশ্যই মানায়।"
+              },
+              {
+                "text": "I hope you get well soon.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! খালা অসুস্থ নন, তাই Moni-র ধন্যবাদের চিঠিতে এই লাইনটি মানায় না।"
+              },
+              {
+                "text": "I wore it to school in the rain yesterday.",
+                "correct": false,
+                "feedback": "উপহারটি কীভাবে কাজে লেগেছে, তা জানানো Moni-র ধন্যবাদের চিঠিতে খুব মানায়।"
+              }
+            ],
+            "explain": "body-তে শুধু চিঠির কারণের সাথে মেলে এমন কথা লিখি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul বন্ধু Lima-কে লেখা চিঠির উপরের অংশ লিখছে। কোনটি ঠিক ক্রমে আছে?",
+            "options": [
+              {
+                "text": "Dear Lima, / 4 Bakul Lane / Sylhet / 9 May 2027",
+                "correct": false,
+                "feedback": "Ratul greeting আগে লিখেছে। greeting বসে ঠিকানা আর তারিখের পরে।"
+              },
+              {
+                "text": "9 May 2027 / Dear Lima, / 4 Bakul Lane / Sylhet",
+                "correct": false,
+                "feedback": "Ratul-এর ঠিকানা সবার উপরে আসবে, তারিখ তার নিচে।"
+              },
+              {
+                "text": "4 Bakul Lane / Sylhet / 9 May 2027 / Dear Lima,",
+                "correct": true,
+                "feedback": "ঠিক! Ratul আগে নিজের ঠিকানা, তারপর তারিখ, তারপর greeting লিখেছে।"
+              }
+            ],
+            "explain": "চিঠির উপরে ক্রম: নিজের ঠিকানা, তারিখ, তারপর greeting।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Shapla-র চিঠির শুরু আর শেষের লাইনগুলোতে কয়টি ভুল আছে, গুনে লেখো: dear Toma / Your's friend / Shapla",
+            "answer": "4",
+            "hint": "Dear-এর অক্ষর, greeting আর closing-এর শেষের চিহ্ন আর Your শব্দটি দেখো।",
+            "explain": "ঠিক লেখা: Dear Toma, / Your friend, / Shapla। ভুল ৪টি: dear-এর ছোট d, Toma-র পরে comma নেই, Your's-এ বাড়তি 's, আর friend-এর পরে comma নেই।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "দুটি ভুল বাদ পড়েছে। greeting আর closing দুটির শেষেই comma লাগে, সেগুলো দেখো।"
+              },
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। dear-এর d, দুটি comma আর Your's, সব মিলিয়ে গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "title": "Making a Story Lively",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "describing words, feeling words আর কথাবার্তা দিয়ে গল্পকে প্রাণবন্ত করতে পারব।",
+          "speech marks (উদ্ধৃতিচিহ্ন), comma, ? আর ! ঠিক জায়গায় বসাতে পারব।",
+          "One day, Soon, Suddenly, At last-এর মতো time words দিয়ে গল্প এগিয়ে নিতে পারব, past tense ঠিক রেখে।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "The Big Puddle\nOne cloudy afternoon, Rumi and her little brother Babu were walking home from school. Dark clouds covered the sky.\nSuddenly, big drops began to fall. \"Run, Babu!\" Rumi shouted.\nThey ran past the busy tea stall and the old banyan tree. Babu was laughing, but Rumi was worried about her new schoolbag.\nSoon, they reached a wide, muddy puddle. Babu stopped. \"Can I jump in it?\" he asked with a big grin.\n\"No, Mother will be cross,\" said Rumi.\nJust then, their kind neighbour came along with a big black umbrella. \"Come under here, children,\" she said gently. She walked with them to their gate.\nAt last, they were home, wet but happy. Mother gave them dry towels and warm milk.\n\"Thank you, Aunty!\" Babu called."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "শুধু ঘটনা বললে গল্প সাদামাটা লাগে: Babu saw a puddle. গল্পকে প্রাণবন্ত করতে তিনটি জিনিস যোগ করি:\ndescribing words (বর্ণনার শব্দ): দেখতে, শুনতে কেমন। dark clouds, a wide, muddy puddle, a big black umbrella।\nfeeling words (অনুভূতির শব্দ): চরিত্রের মনে কী হচ্ছে। Rumi was worried. They were wet but happy.\nspeech (কথাবার্তা): চরিত্ররা নিজেরা কথা বলে। \"Can I jump in it?\" he asked.\ntime words গল্পকে সামনে এগিয়ে নেয়: One day বা One cloudy afternoon (শুরুতে), Suddenly (হঠাৎ কিছু ঘটলে), Soon, Just then (পরের ঘটনায়), At last (শেষে)। বাক্যের শুরুতে বসলে সাধারণত পরে comma দিই।\nগল্পের বর্ণনা past tense-এ থাকে। কিন্তু speech marks-এর ভেতরের কথা চরিত্রটি যেভাবে বলেছে, সেভাবেই থাকে, তাই সেখানে present tense হতে পারে: \"Can I jump in it?\"",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "speech marks (\" \") দিয়ে চরিত্রের মুখের কথা ঘিরে দিই। নিয়মগুলো:\n১. কথার প্রথম শব্দ capital letter দিয়ে শুরু: Rumi said, \"Look at the sky!\"\n২. said আগে থাকলে, তার পরে comma, তারপর speech marks খোলে: Rumi said, \"...\"\n৩. কথার শেষের comma, ? বা ! বসে closing speech mark-এর আগে, ভেতরে: \"No, Mother will be cross,\" said Rumi. \"Can I jump in it?\" he asked.\n৪. কথার পরে said, asked, shouted এলে কথার শেষে full stop নয়, comma বসে; কিন্তু ? আর ! যেমন আছে তেমনই থাকে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "সাদামাটা বাক্যটিকে প্রাণবন্ত করো: Babu saw a puddle.",
+        "steps": [
+          {
+            "text": "describing words যোগ করি: puddle-টি কেমন ছিল? বড় আর কাদাভরা।",
+            "math": "Babu saw a wide, muddy puddle."
+          },
+          {
+            "text": "একটি feeling যোগ করি: Babu-র কেমন লাগল?",
+            "math": "Babu saw a wide, muddy puddle, and his eyes shone with joy."
+          },
+          {
+            "text": "Babu-র মুখের কথা যোগ করি। প্রশ্ন, তাই ? বসে closing speech mark-এর আগে।",
+            "math": "\"Can I jump in it?\" he asked."
+          }
+        ],
+        "answer": "Babu saw a wide, muddy puddle, and his eyes shone with joy. \"Can I jump in it?\" he asked.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "যতিচিহ্ন বসিয়ে লেখো: Nila said look at the rainbow",
+        "steps": [
+          {
+            "text": "Nila-র মুখের কথা কোনটি? look at the rainbow। এটিকে speech marks দিয়ে ঘিরব।"
+          },
+          {
+            "text": "said আগে আছে, তাই said-এর পরে comma। কথার প্রথম শব্দ look হয়ে যায় Look।",
+            "math": "Nila said, \"Look"
+          },
+          {
+            "text": "Nila খুশিতে উত্তেজিত হয়ে বলছে, তাই শেষে !, আর সেটি closing speech mark-এর আগে।",
+            "math": "Nila said, \"Look at the rainbow!\""
+          }
+        ],
+        "answer": "Nila said, \"Look at the rainbow!\"",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: Rumi said, \"look at the sky\"!",
+        "why": "দুটি ভুল আছে। কথার প্রথম শব্দ look ছোট হাতের অক্ষরে শুরু হয়েছে, আর ! বসেছে closing speech mark-এর বাইরে।",
+        "fix": "লেখো: Rumi said, \"Look at the sky!\" কথার প্রথম শব্দ capital, আর ! থাকে speech marks-এর ভেতরে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Toma একটি পাখি দেখল। Toma-র গল্পের জন্য কোন বাক্যটি সবচেয়ে প্রাণবন্ত?",
+            "options": [
+              {
+                "text": "Toma saw a bird.",
+                "correct": false,
+                "feedback": "বাক্যটি ঠিক, কিন্তু সাদামাটা। পাখিটি কেমন, Toma-র কেমন লাগল, কিছুই নেই।"
+              },
+              {
+                "text": "Toma sees a tiny bird on the windowsill.",
+                "correct": false,
+                "feedback": "describing word (tiny) আছে, কিন্তু sees present tense। Toma-র গল্প past tense-এ।"
+              },
+              {
+                "text": "Toma saw a tiny yellow bird on the windowsill, and she smiled with joy.",
+                "correct": true,
+                "feedback": "ঠিক! describing words (tiny, yellow), feeling (smiled with joy), আর past tense, সবই আছে।"
+              }
+            ],
+            "explain": "describing words আর feeling words গল্পকে প্রাণবন্ত করে; বর্ণনা থাকে past tense-এ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik বন্ধুকে জিজ্ঞেস করল, সে তার সাথে আসবে কি না। কোন বাক্যটি ঠিকভাবে লেখা?",
+            "options": [
+              {
+                "text": "Anik asked, \"will you come with me?\"",
+                "correct": false,
+                "feedback": "speech marks আর ? ঠিক জায়গায় আছে, কিন্তু Anik-এর কথার প্রথম শব্দ will ছোট হাতের।"
+              },
+              {
+                "text": "Anik asked, \"Will you come with me?\"",
+                "correct": true,
+                "feedback": "ঠিক! asked-এর পরে comma, কথার প্রথম শব্দ capital, আর ? speech marks-এর ভেতরে।"
+              },
+              {
+                "text": "Anik asked \"Will you come with me\"?",
+                "correct": false,
+                "feedback": "asked-এর পরে comma নেই, আর Anik-এর প্রশ্নের ? বসেছে speech marks-এর বাইরে।"
+              }
+            ],
+            "explain": "said বা asked-এর পরে comma; কথার প্রথম শব্দ capital; ?, ! বা comma থাকে closing speech mark-এর আগে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোন time word বসবে? We waited and waited for the bus in the hot sun. ___, it came, and we all cheered.",
+            "options": [
+              {
+                "text": "One day",
+                "correct": false,
+                "feedback": "One day দিয়ে সাধারণত গল্প শুরু হয়। এখানে অনেক অপেক্ষার পরে বাস এল।"
+              },
+              {
+                "text": "First",
+                "correct": false,
+                "feedback": "First দিয়ে প্রথম কাজ বলা হয়। অপেক্ষার শেষে বাস আসা প্রথম কাজ নয়।"
+              },
+              {
+                "text": "At last",
+                "correct": true,
+                "feedback": "ঠিক! অনেকক্ষণ অপেক্ষার পরে শেষমেশ কিছু ঘটলে At last বসে।"
+              }
+            ],
+            "explain": "লম্বা অপেক্ষা বা চেষ্টার পরে কিছু ঘটলে At last বলি।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই অংশে কয়টি feeling word আছে? Priya was nervous before the race. When she won, she felt proud and happy. Her friend Keya was a little sad, but she smiled.",
+            "answer": "4",
+            "hint": "মনের অবস্থা বোঝায় এমন শব্দ খোঁজো। smiled একটি কাজ।",
+            "explain": "feeling word চারটি: nervous, proud, happy আর sad। smiled মুখের একটি কাজ, অনুভূতির শব্দ নয়।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "একটি বাদ পড়েছে। Priya-র জয়ের পরের বাক্যে দুটি feeling word আছে: proud আর happy।"
+              },
+              {
+                "value": "5",
+                "feedback": "smiled গুনেছ কি? এটি একটি কাজ (verb), অনুভূতির নাম নয়।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Jamal-এর কথাটি কোন লেখায় ঠিকভাবে যতিচিহ্ন বসানো? (Jamal বলল, তার খিদে পেয়েছে)",
+            "options": [
+              {
+                "text": "\"I am hungry,\" said Jamal.",
+                "correct": true,
+                "feedback": "ঠিক! কথার পরে said এসেছে, তাই কথার শেষে comma, আর সেটি speech marks-এর ভেতরে।"
+              },
+              {
+                "text": "\"I am hungry.\" said Jamal.",
+                "correct": false,
+                "feedback": "কথার পরে said Jamal আছে, তাই full stop নয়, comma বসবে। পুরো বাক্যের full stop বসবে একদম শেষে, said Jamal-এর পরে।"
+              },
+              {
+                "text": "\"I am, hungry\" said Jamal.",
+                "correct": false,
+                "feedback": "I am আর hungry-র মাঝে comma বসে না। Jamal-এর কথার শেষে, speech marks-এর ভেতরে comma লাগবে।"
+              }
+            ],
+            "explain": "কথার পরে said এলে কথার শেষে comma বসে, closing speech mark-এর আগে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima-র গল্পটি past tense-এ লেখা। কোন বাক্যটি Lima-র গল্পের সাথে মেলে?",
+            "options": [
+              {
+                "text": "Lima runs to the gate.",
+                "correct": false,
+                "feedback": "runs present tense। Lima-র গল্পের অন্য বাক্যগুলো past tense-এ, তাই এটি মেলে না।"
+              },
+              {
+                "text": "Lima is running to the gate.",
+                "correct": false,
+                "feedback": "is running এখন ঘটছে বোঝায়। Lima-র গল্প অতীতের ঘটনা বলে।"
+              },
+              {
+                "text": "Lima ran to the gate.",
+                "correct": true,
+                "feedback": "ঠিক! ran হলো run-এর past tense, তাই Lima-র গল্পের সাথে মেলে।"
+              }
+            ],
+            "explain": "গল্পের বর্ণনা শুরু থেকে শেষ পর্যন্ত past tense-এ থাকে।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "describing words, feeling words আর কথাবার্তা গল্পকে প্রাণবন্ত করে।",
+          "speech marks মুখের কথা ঘিরে রাখে; কথার প্রথম শব্দ capital letter দিয়ে শুরু।",
+          "Rumi said, \"Look!\" — said-এর পরে comma; কথার শেষের comma, ? বা ! থাকে closing speech mark-এর আগে।",
+          "One day, Suddenly, Soon, Just then, At last দিয়ে গল্প এগিয়ে নাও।",
+          "বর্ণনা past tense-এ রাখো; শুধু speech marks-এর ভেতরে চরিত্রের কথা যেমন বলা, তেমন থাকে।"
+        ]
+      }
+    }
+  ]
+}

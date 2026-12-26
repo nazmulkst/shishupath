@@ -1,0 +1,216 @@
+{
+  "title": "Writing a Diary Entry",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "একটি diary entry লেখার আগে ছোট পরিকল্পনা করতে পারব।",
+          "ঘটনাগুলো ঠিক ক্রমে সাজিয়ে লিখতে পারব।",
+          "কালকের কথা will বা am going to দিয়ে লিখতে পারব।",
+          "লেখা শেষে নিজের entry পরীক্ষা করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "Wednesday, 5 May 2027\nDear Diary,\nToday I had a quarrel with my best friend Nila. In the morning, she took my blue pen without asking. I was angry, and I shouted at her in class. She looked sad and did not sit with me at lunch.\nAll afternoon I felt sorry. After school, I went to her and said, \"I am sorry I shouted.\" Nila said, \"I am sorry too. I should have asked first.\" Then we shared my guavas on the way home and laughed together.\nI learned that a small thing can grow into a big quarrel. We can fix it with kind words. Tomorrow I am going to give Nila my new bookmark."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "character": "guide",
+        "text": "লেখার আগে মনে মনে বা খাতায় একটি ছোট plan (পরিকল্পনা) করো। একটি ভালো entry-তে থাকে:\n১. বার আর তারিখ, চাইলে Dear Diary,\n২. কী ঘটল, যে ক্রমে ঘটেছে সেই ক্রমে। সময়ের শব্দ সাহায্য করে: In the morning, After school, Then, At night।\n৩. আমার কেমন লাগল: I was angry. I felt sorry.\n৪. একটি closing thought (শেষ ভাবনা): কী শিখলাম, বা কাল কী করব।\nকালকের কথা লিখি will বা am going to দিয়ে, তারপর verb-এর মূল রূপ: Tomorrow I will water the plants. Tomorrow I am going to give Nila my bookmark.\nগল্পের entry-টি দেখো: আগে ঝগড়া, তারপর দুঃখ, তারপর sorry বলা, শেষে শিক্ষা আর কালকের পরিকল্পনা।"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "character": "guide",
+        "problem": "Hasan-এর plan থেকে diary entry বানাও। plan: prize day; morning, nervous; name called, first in spelling; Father clapped, proud; tomorrow, show certificate to Nanu.",
+        "steps": [
+          {
+            "text": "ওপরে বার আর তারিখ লিখি। তার নিচের লাইনে লিখি Dear Diary,",
+            "math": "Thursday, 18 November 2027"
+          },
+          {
+            "text": "প্রথম ঘটনা আর অনুভূতি past tense-এ লিখি।",
+            "math": "Today was prize day at school. In the morning I was nervous."
+          },
+          {
+            "text": "পরের ঘটনা ক্রমমতো, সাথে অনুভূতি।",
+            "math": "Then Mr Karim called my name. I came first in spelling! Father clapped, and I felt proud."
+          },
+          {
+            "text": "শেষে closing thought, কালকের কথা am going to দিয়ে।",
+            "math": "Tomorrow I am going to show my certificate to Nanu."
+          }
+        ],
+        "answer": "Thursday, 18 November 2027\nDear Diary,\nToday was prize day at school. In the morning I was nervous. Then Mr Karim called my name. I came first in spelling! Father clapped, and I felt proud. Tomorrow I am going to show my certificate to Nanu."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "character": "guide",
+        "text": "লেখা শেষ হলে নিজের entry একবার পরীক্ষা করো। পাঁচটি প্রশ্ন জিজ্ঞেস করো:\nবার আর তারিখ ওপরে আছে?\nI বা we দিয়ে লিখেছি?\nআজকের ঘটনা past tense-এ আছে?\nকেমন লেগেছে, তা লিখেছি?\nশেষে একটি closing thought আছে?\nসব উত্তর হ্যাঁ হলে তোমার entry তৈরি।"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "character": "guide",
+        "wrong": "কেউ entry-র শেষে লিখল: Tomorrow I went to the zoo with my uncle.",
+        "why": "Tomorrow মানে আগামীকাল, এখনো আসেনি। went হলো অতীতের রূপ, তাই Tomorrow-র সাথে মেলে না।",
+        "fix": "কালকের কথায় will বা am going to দাও: Tomorrow I will go to the zoo with my uncle. অথবা Tomorrow I am going to go to the zoo with my uncle."
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "একটি diary entry-র অংশগুলো কোন ক্রমে আসা সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "কী ঘটল, বার আর তারিখ, শেষ ভাবনা, অনুভূতি",
+                "correct": false,
+                "feedback": "বার আর তারিখ সবার ওপরে বসে, মাঝখানে নয়। আর শেষ ভাবনা আসে একদম শেষে।"
+              },
+              {
+                "text": "বার আর তারিখ, কী ঘটল, অনুভূতি, শেষ ভাবনা",
+                "correct": true,
+                "feedback": "ঠিক! ওপরে তারিখ, তারপর ঘটনা আর অনুভূতি, শেষে কী শিখলাম বা কাল কী করব।"
+              },
+              {
+                "text": "শেষ ভাবনা, অনুভূতি, কী ঘটল, বার আর তারিখ",
+                "correct": false,
+                "feedback": "এটি উল্টো ক্রম। বার আর তারিখ দিয়ে entry শুরু হয়।"
+              }
+            ],
+            "explain": "entry-র ক্রম: বার আর তারিখ, কী ঘটল, কেমন লাগল, শেষে closing thought।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "দৌড় প্রতিযোগিতায় হেরে যাওয়া নিয়ে Sabbir-এর entry। কোন বাক্যটি Sabbir-এর entry-র closing thought হিসেবে সবচেয়ে ভালো?",
+            "options": [
+              {
+                "text": "Tomorrow I am going to practise running again.",
+                "correct": true,
+                "feedback": "ঠিক! Sabbir কাল কী করবে তা বলে সুন্দরভাবে entry শেষ করেছে।"
+              },
+              {
+                "text": "In the morning I put on my running shoes.",
+                "correct": false,
+                "feedback": "এটি দিনের শুরুর ঘটনা। Sabbir-এর entry-র শুরুর দিকে এটি মানায়, শেষে নয়।"
+              },
+              {
+                "text": "The race started at ten o'clock.",
+                "correct": false,
+                "feedback": "এটি ঘটনার একটি তথ্য, মাঝখানে মানায়। closing thought-এ Sabbir বলবে কী শিখল বা কাল কী করবে।"
+              }
+            ],
+            "explain": "closing thought-এ থাকে কী শিখলাম বা কাল কী করব।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima কাল নানুর বাড়ি যাবে। Lima-র diary-র শেষ বাক্য কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Tomorrow I visited Nanu.",
+                "correct": false,
+                "feedback": "visited অতীতের রূপ। Lima এখনো যায়নি, তাই will visit লাগবে।"
+              },
+              {
+                "text": "Tomorrow I visiting Nanu.",
+                "correct": false,
+                "feedback": "am ছাড়া visiting একা verb হতে পারে না। কালকের কথায় Lima লিখবে Tomorrow I will visit Nanu."
+              },
+              {
+                "text": "Tomorrow I will visit Nanu.",
+                "correct": true,
+                "feedback": "ঠিক! কালকের কথায় Lima will আর verb-এর মূল রূপ visit লিখেছে।"
+              }
+            ],
+            "explain": "কালকের কথায় will বা am going to, তারপর verb-এর মূল রূপ।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Sumon-এর entry পড়ো: Today I go to the market with Father. We bought fish and rice. I carry the heavy bag. It was fun. Tomorrow I will help Mother cook. কয়টি বাক্যের verb ঠিক করে past tense করতে হবে?",
+            "answer": "2",
+            "hint": "আজ যা হয়ে গেছে তা past tense-এ থাকবে। কালকের কথার বাক্যটি আলাদা।",
+            "explain": "দুটি বাক্য ঠিক করতে হবে: go হবে went, carry হবে carried। Tomorrow I will help বাক্যটি কালকের কথা, তাই will ঠিক আছে।",
+            "mistakes": [
+              {
+                "value": "3",
+                "feedback": "Tomorrow I will help Mother cook বাক্যটি কালকের কথা, তাই এটি past tense হবে না। শুধু go আর carry ঠিক করতে হবে।"
+              },
+              {
+                "value": "1",
+                "feedback": "go আর carry দুটোই present tense। Sumon-এর দুটি বাক্যই ঠিক করতে হবে।"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "prompt": "Toma-র entry-র তিনটি শুরু দেখো (/ চিহ্ন মানে নতুন লাইন)। কোনটিতে বার আর তারিখ ঠিক জায়গায় আছে?",
+            "options": [
+              {
+                "text": "Dear Diary, / Today we planted trees. / Tuesday, 6 April 2027",
+                "correct": false,
+                "feedback": "এখানে তারিখ সবার শেষে। Toma-কে বার আর তারিখ একদম ওপরে লিখতে হবে।"
+              },
+              {
+                "text": "Dear Diary, / Tuesday, 6 April 2027 / Today we planted trees.",
+                "correct": false,
+                "feedback": "Dear Diary-র আগেই তারিখ আসে। Toma-র entry-তে তারিখ সবার ওপরে থাকবে।"
+              },
+              {
+                "text": "Tuesday, 6 April 2027 / Dear Diary, / Today we planted trees.",
+                "correct": true,
+                "feedback": "ঠিক! Toma প্রথমে বার আর তারিখ, তারপর Dear Diary, তারপর ঘটনা লিখেছে।"
+              }
+            ],
+            "explain": "বার আর তারিখ সবার ওপরে, তার নিচে Dear Diary, তারপর ঘটনা।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "নদীর ধারে পিকনিক নিয়ে Dipu-র entry। কোন বাক্যটি এই entry-তে মানায় না?",
+            "options": [
+              {
+                "text": "We sat under a big tree near the river.",
+                "correct": false,
+                "feedback": "এটি পিকনিকের ঘটনা, Dipu-র entry-তে মানায়।"
+              },
+              {
+                "text": "Our classroom has four fans.",
+                "correct": true,
+                "feedback": "ঠিক! ক্লাসরুমের পাখার কথা পিকনিকের দিনের ঘটনা নয়। Dipu-র entry-তে এটি মানায় না।"
+              },
+              {
+                "text": "I felt happy when we ate lunch together.",
+                "correct": false,
+                "feedback": "এটি পিকনিকে Dipu-র অনুভূতি, তাই entry-তে মানায়।"
+              }
+            ],
+            "explain": "entry-তে শুধু সেই দিনের ঘটনা আর অনুভূতি রাখি। বাইরের কথা বাদ দিই।"
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "লেখার আগে plan: কী ঘটল, কেমন লাগল, কী শিখলাম বা কাল কী করব।",
+          "ঘটনা ক্রমমতো লিখি, সময়ের শব্দ দিয়ে: In the morning, Then, After school।",
+          "কালকের কথা will বা am going to দিয়ে: Tomorrow I will go.",
+          "শেষে পরীক্ষা: তারিখ, I বা we, past tense, অনুভূতি, closing thought।"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "title": "Unit 17 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "The boat floated on the river, and the boatman rowed it slowly. এই বাক্যের কোন verb-টি transitive?",
+            "options": [
+              {
+                "text": "floated",
+                "correct": false,
+                "feedback": "floated what? কোনো উত্তর নেই। on the river বলছে কোথায় ভাসল, তাই floated intransitive।"
+              },
+              {
+                "text": "rowed",
+                "correct": true,
+                "feedback": "ঠিক! rowed what? it, মানে নৌকাটি। object আছে, তাই rowed transitive।"
+              },
+              {
+                "text": "দুটিই",
+                "correct": false,
+                "feedback": "rowed-এর object আছে (it), কিন্তু floated-এর নেই। নৌকা নিজে ভাসছে, কিছুকে ভাসাচ্ছে না।"
+              }
+            ],
+            "explain": "what? বা whom?-এর উত্তর পেলে verb transitive; না পেলে intransitive।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ms Dola gave the winners small prizes. এই বাক্যে direct object আর indirect object কোনগুলো?",
+            "options": [
+              {
+                "text": "direct: the winners, indirect: small prizes",
+                "correct": false,
+                "feedback": "উল্টো হয়ে গেছে। gave what? small prizes, এটি জিনিস, মানে direct object।"
+              },
+              {
+                "text": "direct: Ms Dola, indirect: the winners",
+                "correct": false,
+                "feedback": "Ms Dola নিজে পুরস্কার দিচ্ছেন, তাই তিনি subject, object নয়।"
+              },
+              {
+                "text": "direct: small prizes, indirect: the winners",
+                "correct": true,
+                "feedback": "ঠিক! gave what? small prizes (direct); gave to whom? the winners (indirect)।"
+              }
+            ],
+            "explain": "direct object জিনিস (what?), indirect object যে পায় (to whom?)।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "doctor শব্দটি আছে এমন কোন বাক্যে কোনো object নেই?",
+            "options": [
+              {
+                "text": "Rumi met a doctor at the hospital.",
+                "correct": false,
+                "feedback": "met whom? a doctor। এখানে doctor হলো object।"
+              },
+              {
+                "text": "Rumi became a doctor.",
+                "correct": true,
+                "feedback": "ঠিক! became-এর পরের a doctor বলছে Rumi কী হলো, মানে Rumi সম্পর্কে বলছে। এটি object নয়।"
+              },
+              {
+                "text": "Rumi called the doctor.",
+                "correct": false,
+                "feedback": "called whom? the doctor। ডাকার কাজটি doctor-এর ওপর পড়েছে, তাই এটি object।"
+              }
+            ],
+            "explain": "become, is, look, seem-এর পরের শব্দ subject সম্পর্কে বলে, এটি object নয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla bought her mother a shawl. বাক্যটি অন্যভাবে লিখলে কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Shapla bought a shawl to her mother.",
+                "correct": false,
+                "feedback": "buy মানে কেনা। Shapla মায়ের জন্য কিনেছে, তাই to নয়, for বসবে।"
+              },
+              {
+                "text": "Shapla bought for her mother a shawl.",
+                "correct": false,
+                "feedback": "for বসলে জিনিস আগে আসে, মানুষ পরে। a shawl আগে বসাতে হবে।"
+              },
+              {
+                "text": "Shapla bought a shawl for her mother.",
+                "correct": true,
+                "feedback": "ঠিক! জিনিস a shawl আগে, তারপর for + মানুষ her mother।"
+              }
+            ],
+            "explain": "buy আর make-এর সাথে: জিনিস + for + মানুষ।"
+          },
+          {
+            "kind": "number",
+            "prompt": "Hasan-এর সকালের এই লেখায় কয়টি transitive verb আছে? Hasan woke early. He fed the goats and milked the cow. Then he rested under a tree and read a book.",
+            "answer": "3",
+            "hint": "পাঁচটি verb আছে: woke, fed, milked, rested, read। প্রতিটির পরে what? প্রশ্ন করো।",
+            "explain": "fed (the goats), milked (the cow), read (a book), এই তিনটির object আছে। woke আর rested-এর কোনো object নেই, এগুলো intransitive।",
+            "mistakes": [
+              {
+                "value": "5",
+                "feedback": "তুমি সব verb গুনেছ। woke what? বা rested what?-এর কোনো উত্তর নেই, তাই এ দুটি intransitive।"
+              },
+              {
+                "value": "2",
+                "feedback": "শেষের read-ও দেখো: read what? a book। এটিও transitive।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

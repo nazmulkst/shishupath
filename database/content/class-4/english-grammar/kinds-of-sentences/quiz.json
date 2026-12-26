@@ -1,0 +1,132 @@
+{
+  "title": "Unit 16 Quiz",
+  "blocks": [
+    {
+      "type": "quiz",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "How neatly Bithi writes! এটি কোন ধরনের sentence?",
+            "options": [
+              {
+                "text": "interrogative",
+                "correct": false,
+                "feedback": "How দিয়ে শুরু হলেও বাক্যটি কিছু জানতে চাইছে না। শেষে ? নেই, আছে !, আর Bithi-র সুন্দর লেখা দেখে প্রশংসা করা হচ্ছে।"
+              },
+              {
+                "text": "exclamatory",
+                "correct": true,
+                "feedback": "ঠিক! How + adverb neatly + subject Bithi + verb writes, শেষে !। এটি Bithi-র লেখা দেখে মুগ্ধ হওয়ার অনুভূতি।"
+              },
+              {
+                "text": "imperative",
+                "correct": false,
+                "feedback": "বাক্যটি কাউকে কিছু করতে বলছে না। এটি Bithi-র লেখা নিয়ে একটি জোরালো অনুভূতি।"
+              },
+              {
+                "text": "assertive",
+                "correct": false,
+                "feedback": "শুধু খবর জানালে লিখতাম Bithi writes neatly. এখানে How আর ! দিয়ে অনুভূতি দেখানো হয়েছে।"
+              }
+            ],
+            "explain": "How দিয়ে শুরু হলেই প্রশ্ন নয়। How + adjective বা adverb + subject + verb, শেষে !, এটি exclamatory।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Sabbir goes to the library on Thursdays. এখানে on Thursdays জানতে চেয়ে কোন প্রশ্নটি ঠিক?",
+            "options": [
+              {
+                "text": "When Sabbir goes to the library?",
+                "correct": false,
+                "feedback": "wh-word-এর পরে helping verb লাগে। Sabbir-এর বাক্যে helping verb নেই, তাই does আনতে হবে।"
+              },
+              {
+                "text": "When does Sabbir goes to the library?",
+                "correct": false,
+                "feedback": "does এসেছে, ভালো। কিন্তু does-এর পরে verb মূল রূপে বসে: goes নয়, go।"
+              },
+              {
+                "text": "Where does Sabbir go on Thursdays?",
+                "correct": false,
+                "feedback": "এই প্রশ্নের উত্তর হবে to the library। কিন্তু আমরা জানতে চাই কখন, মানে on Thursdays।"
+              },
+              {
+                "text": "When does Sabbir go to the library?",
+                "correct": true,
+                "feedback": "ঠিক! When + does + Sabbir + go, আর উত্তর হবে On Thursdays।"
+              }
+            ],
+            "explain": "সময় জানতে When; তারপর helping verb, subject আর verb-এর মূল রূপ।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik did his homework. বাক্যটিকে negative question বানালে কোনটি ঠিক?",
+            "options": [
+              {
+                "text": "Didn't Anik do his homework?",
+                "correct": true,
+                "feedback": "ঠিক! Didn't এসেছে Anik-এর আগে, আর verb মূল রূপ do। শেষে ?।"
+              },
+              {
+                "text": "Didn't Anik did his homework?",
+                "correct": false,
+                "feedback": "Didn't-এর পরে verb মূল রূপে ফেরে। দ্বিতীয় did নয়, do।"
+              },
+              {
+                "text": "Anik didn't do his homework.",
+                "correct": false,
+                "feedback": "এটি negative ঠিকই, কিন্তু প্রশ্ন নয়। Anik-এর আগে Didn't আনতে হবে, আর শেষে ? বসবে।"
+              }
+            ],
+            "explain": "negative question: Didn't, Isn't, Can't-এর মতো রূপ subject-এর আগে, শেষে ?।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "কোন বাক্যের শেষের চিহ্নটি ভুল বসেছে? (sit down, crow, bag, late)",
+            "options": [
+              {
+                "text": "Please sit down.",
+                "correct": false,
+                "feedback": "এটি ভদ্র অনুরোধ, মানে imperative। শেষে full stop ঠিক আছে।"
+              },
+              {
+                "text": "What a noisy crow!",
+                "correct": false,
+                "feedback": "What a + adjective + noun, জোরালো অনুভূতি। শেষে ! ঠিক আছে।"
+              },
+              {
+                "text": "Where is my bag.",
+                "correct": true,
+                "feedback": "ঠিক ধরেছ! Where দিয়ে শুরু হয়ে বাক্যটি কিছু জানতে চাইছে, তাই শেষে ? বসবে: Where is my bag?"
+              },
+              {
+                "text": "We are late.",
+                "correct": false,
+                "feedback": "এটি একটি খবর জানায়, মানে assertive। শেষে full stop ঠিক আছে।"
+              }
+            ],
+            "explain": "assertive আর imperative-এর শেষে full stop, প্রশ্নের শেষে ?, জোরালো অনুভূতিতে !।"
+          },
+          {
+            "kind": "number",
+            "prompt": "ছাদে মা আর Dipu-র এই কথায় কয়টি exclamatory sentence আছে? Mother: Look at the moon. How round it is! Dipu: What a big moon! Can we stay here for a while? Mother: Yes, but don't run on the stairs. Dipu: What fun!",
+            "answer": "3",
+            "hint": "যে বাক্যগুলো জোরালো অনুভূতি দেখায় আর শেষে ! আছে, সেগুলো গোনো। ছোট বাক্যও বাদ দিও না।",
+            "explain": "exclamatory তিনটি: How round it is! / What a big moon! / What fun! Look at the moon. আর don't run on the stairs কিছু করতে বলে, তাই imperative; Can we stay here...? হলো interrogative।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "শেষের What fun!-ও গোনো। এতে verb নেই, তবু এটি জোরালো আনন্দ দেখায়, শেষে !।"
+              },
+              {
+                "value": "4",
+                "feedback": "Look at the moon. বা don't run on the stairs কাজ করতে বলে, এগুলো imperative। শুধু অনুভূতির বাক্য গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

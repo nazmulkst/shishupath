@@ -1,0 +1,221 @@
+{
+  "title": "Verbs That Need an Object",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "object (কর্ম) কী, তা বলতে পারব।",
+          "verb-এর পরে what? বা whom? প্রশ্ন করে object খুঁজে বের করতে পারব।",
+          "transitive verb (সকর্মক ক্রিয়া) চিনতে পারব, আর object হিসেবে me, him, her, us, them ঠিক বসাতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "On Saturday, Class Four cleaned the school garden.\nRumi picked up the dry leaves. Sabbir pulled the weeds. Toma watered the roses.\nMs Dola carried a big basket. She called me, and I helped her.\nJoy found a little frog under a pot. He showed it to us. Then he put it back gently.\nAt the end, Ms Dola thanked us all. We shared some bananas under the jackfruit tree.\nWe loved our garden day."
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "verb (ক্রিয়া) কাজ বোঝায়। অনেক কাজ কাউকে বা কিছুকে গিয়ে ছোঁয়। Sabbir pulled the weeds. টানার কাজটি গিয়ে পড়ল the weeds-এর ওপর।\nযে জিনিস বা মানুষের ওপর কাজটি গিয়ে পড়ে, তাকে বলে object (কর্ম)। যে verb-এর object আছে, তাকে বলে transitive verb (সকর্মক ক্রিয়া)।\nobject খোঁজার সহজ উপায়: verb-এর পরে প্রশ্ন করো what? (কী?) বা whom? (কাকে?)।\nToma watered the roses. → watered what? the roses। object: the roses।\nShe called me. → called whom? me। object: me।\nobject হতে পারে একটি noun (the roses, a big basket), বা একটি object pronoun: me, you, him, her, it, us, them। তাই লিখি I helped her, I helped she নয়।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "বাক্যের object খুঁজে বের করো: Joy found a little frog under a pot.",
+        "steps": [
+          {
+            "text": "আগে verb খুঁজি। কাজটি হলো found।",
+            "math": "found"
+          },
+          {
+            "text": "verb-এর পরে প্রশ্ন করি: found what? উত্তর a little frog। এটিই object।",
+            "math": "a little frog"
+          },
+          {
+            "text": "under a pot বলছে ব্যাঙটি কোথায় ছিল, এটি object নয়। found-এর object আছে, তাই found এখানে transitive verb।"
+          }
+        ],
+        "answer": "object: a little frog (verb found হলো transitive)",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ফাঁকা ঘরে ঠিক object pronoun বসাও: Ms Dola was happy with the children. She thanked ___.",
+        "steps": [
+          {
+            "text": "verb thanked। প্রশ্ন করি: thanked whom? উত্তর the children।"
+          },
+          {
+            "text": "the children অনেকজন। object হলে they-এর রূপ হয় them।",
+            "math": "She thanked them."
+          }
+        ],
+        "answer": "She thanked them.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ বলল, Toma watered the roses. বাক্যের object হলো Toma।",
+        "why": "Toma নিজে কাজটি করছে, তাই Toma হলো subject। object হলো সেই জিনিস, যার ওপর কাজটি গিয়ে পড়ে, আর এটি সাধারণত verb-এর পরে বসে।",
+        "fix": "প্রশ্ন করো watered what? উত্তর the roses। তাই object হলো the roses।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "এই বাক্যের object কোনটি? Grandmother cooked a fish curry in the morning.",
+            "options": [
+              {
+                "text": "Grandmother",
+                "correct": false,
+                "feedback": "Grandmother নিজে রান্নার কাজটি করছেন, তাই তিনি subject। object হলো যা রান্না হলো।"
+              },
+              {
+                "text": "a fish curry",
+                "correct": true,
+                "feedback": "ঠিক! cooked what? a fish curry। রান্নার কাজটি এর ওপরই পড়েছে।"
+              },
+              {
+                "text": "in the morning",
+                "correct": false,
+                "feedback": "in the morning বলছে কখন রান্না হলো। cooked what? প্রশ্নের উত্তর এটি নয়।"
+              }
+            ],
+            "explain": "verb-এর পরে what? বা whom? প্রশ্নের উত্তরই object।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Anik-এর কোন বাক্যে verb-এর একটি object আছে?",
+            "options": [
+              {
+                "text": "Anik ran fast.",
+                "correct": false,
+                "feedback": "ran what? এর কোনো উত্তর নেই। fast বলছে কীভাবে দৌড়াল, এটি object নয়।"
+              },
+              {
+                "text": "Anik laughed.",
+                "correct": false,
+                "feedback": "laughed what? এর কোনো উত্তর নেই। Anik-এর হাসির কাজ কারো ওপর গিয়ে পড়েনি।"
+              },
+              {
+                "text": "Anik bought a notebook.",
+                "correct": true,
+                "feedback": "ঠিক! bought what? a notebook। তাই bought এখানে transitive verb।"
+              }
+            ],
+            "explain": "যে verb-এর পরে what? বা whom?-এর উত্তর পাওয়া যায়, সেটি transitive।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "ফাঁকা ঘরে কোনটি বসবে? Hasan is my best friend. I meet ___ every day after school.",
+            "options": [
+              {
+                "text": "he",
+                "correct": false,
+                "feedback": "he বসে বাক্যের শুরুতে, যখন Hasan নিজে কাজ করে। এখানে meet-এর পরে object লাগবে।"
+              },
+              {
+                "text": "his",
+                "correct": false,
+                "feedback": "his বসে কোনো জিনিসের আগে, যেমন his bag। Hasan-এর বাক্যে meet-এর পরে আর কিছু নেই।"
+              },
+              {
+                "text": "him",
+                "correct": true,
+                "feedback": "ঠিক! meet whom? Hasan-কে। object হলে he-এর রূপ him।"
+              }
+            ],
+            "explain": "object হিসেবে বসে me, you, him, her, it, us, them।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu kicked the ball into the pond. এই বাক্যের object কোনটি?",
+            "options": [
+              {
+                "text": "the pond",
+                "correct": false,
+                "feedback": "into the pond বলছে বলটি কোথায় গেল। Babu পুকুরে লাথি মারেনি, মেরেছে বলে।"
+              },
+              {
+                "text": "the ball",
+                "correct": true,
+                "feedback": "ঠিক! kicked what? the ball। লাথির কাজটি বলের ওপরই পড়েছে।"
+              },
+              {
+                "text": "Babu",
+                "correct": false,
+                "feedback": "Babu কাজটি করছে, তাই সে subject। object থাকে verb kicked-এর পরে।"
+              }
+            ],
+            "explain": "where?-এর উত্তর (into the pond) object নয়; what?-এর উত্তর (the ball) object।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Lima hugged her grandmother. এখানে object খুঁজতে hugged-এর পরে কোন প্রশ্নটি করবে?",
+            "options": [
+              {
+                "text": "hugged when?",
+                "correct": false,
+                "feedback": "when? দিয়ে সময় পাওয়া যায়, object নয়। Lima কাকে জড়িয়ে ধরল, তা জানতে হবে।"
+              },
+              {
+                "text": "hugged whom?",
+                "correct": true,
+                "feedback": "ঠিক! মানুষ হলে whom? hugged whom? her grandmother, এটিই object।"
+              },
+              {
+                "text": "hugged where?",
+                "correct": false,
+                "feedback": "where? দিয়ে জায়গা পাওয়া যায়, object নয়। Lima-র বাক্যে জানতে হবে কাকে।"
+              }
+            ],
+            "explain": "জিনিস হলে what?, মানুষ হলে whom? প্রশ্ন করে object খুঁজি।"
+          },
+          {
+            "kind": "number",
+            "prompt": "এই লেখায় মোট কয়টি object আছে? Keya washed the plates, and Arif dried them. Then they swept the floor together.",
+            "answer": "3",
+            "hint": "প্রতিটি verb (washed, dried, swept)-এর পরে what? প্রশ্ন করো।",
+            "explain": "washed what? the plates; dried what? them; swept what? the floor। তাই object তিনটি। together বলছে কীভাবে, এটি object নয়।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "dried what? them। object pronoun them-ও একটি object।"
+              },
+              {
+                "value": "4",
+                "feedback": "together বলছে কীভাবে কাজটি হলো, এটি what?-এর উত্তর নয়। তাই এটি object নয়।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "যে জিনিস বা মানুষের ওপর verb-এর কাজ গিয়ে পড়ে, তা object (কর্ম)।",
+          "object খুঁজতে verb-এর পরে প্রশ্ন করো what? বা whom?",
+          "যে verb-এর object আছে, তা transitive verb (সকর্মক ক্রিয়া)।",
+          "object হতে পারে noun (the roses) বা object pronoun (me, him, her, us, them)।",
+          "where?, when?, how?-এর উত্তর object নয়।"
+        ]
+      }
+    }
+  ]
+}

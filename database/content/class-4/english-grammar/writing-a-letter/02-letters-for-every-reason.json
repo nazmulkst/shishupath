@@ -1,0 +1,215 @@
+{
+  "title": "Letters for Every Reason",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "কেন চিঠি লিখছি (ধন্যবাদ, দাওয়াত, দাওয়াতের উত্তর, দুঃখপ্রকাশ, সুস্থতা কামনা, শুভেচ্ছা) তা দেখে body সাজাতে পারব।",
+          "যাকে লিখছি তার সাথে মিলিয়ে greeting আর closing বাছতে পারব।",
+          "চিঠিতে ভদ্র কথা (Thank you, Please, I hope ...) ব্যবহার করতে পারব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "7 Lake Road\nShantipur\nSylhet\n3 February 2027\nDear Grandpa,\nI hope you and Grandma are well. Thank you very much for the lovely book of birds. It came on my birthday, and I was so happy.\nEvery evening, I read a page. Yesterday I saw a kingfisher by our pond, and I found its picture in the book! Now I know its name in English.\nPlease come and visit us in the summer holiday. We can watch the birds together.\nYour loving grandson,\nSabbir"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "চিঠির কারণ (purpose) দেখে body-র মাঝের অনুচ্ছেদ বদলায়:\nধন্যবাদ: কী পেয়েছি আর কেন ভালো লেগেছে: Thank you very much for the lovely book.\nদাওয়াত (invitation): কী অনুষ্ঠান, কখন, কোথায়, তিনটিই লিখি: Please come to my birthday party on Saturday, 5 June, at 4 o'clock, at our house.\nদাওয়াতের উত্তর: Thank you for inviting me. I will be happy to come. যেতে না পারলে ভদ্রভাবে কারণ বলি: I am sorry I cannot come.\nদুঃখপ্রকাশ: I am sorry that I lost your pencil.\nসুস্থতা কামনা: I am sorry to hear that you have a bad cold. I hope you get well soon.\nশুভেচ্ছা: Good luck in your exams! Happy birthday!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "Toma বন্ধু Nila-কে জন্মদিনে দাওয়াত দেবে। পরিকল্পনা: কী: birthday party; কখন: Saturday, 5 June, 4 o'clock; কোথায়: 8 Kadam Lane।",
+        "steps": [
+          {
+            "text": "কী অনুষ্ঠান, তা দিয়ে শুরু করি।",
+            "math": "I am having a birthday party."
+          },
+          {
+            "text": "কখন, বার আর তারিখ আর সময় দিয়ে।",
+            "math": "It is on Saturday, 5 June, at 4 o'clock."
+          },
+          {
+            "text": "কোথায়, একটি বানানো ঠিকানা।",
+            "math": "It is at our house, 8 Kadam Lane."
+          },
+          {
+            "text": "ভদ্রভাবে আসতে বলি।",
+            "math": "Please come and bring your little brother too."
+          }
+        ],
+        "answer": "I am having a birthday party. It is on Saturday, 5 June, at 4 o'clock. It is at our house, 8 Kadam Lane. Please come and bring your little brother too.",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "যাকে লিখছি, তার সাথে মিলিয়ে greeting আর closing বাছি:\nদাদা বা নানা: Dear Grandpa, ... Your loving grandson, (মেয়ে হলে Your loving granddaughter,)\nখালা বা ফুপু: Dear Aunty, ... With love,\nবন্ধু: Dear Toma, ... Your friend,\nশিক্ষক: Dear Ms Dola, ... Your student,\nভদ্র কথা চিঠিকে সুন্দর করে: Thank you, Please, I hope ..., Give my love to ...",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "Sabbir দাদাকে লেখা চিঠি শেষ করল এভাবে: Your friend, Sabbir",
+        "why": "দাদা Sabbir-এর বন্ধু নন, পরিবারের বড় মানুষ। closing যাকে লিখছি তার সাথে মিলতে হয়।",
+        "fix": "লেখো: Your loving grandson, তার নিচে Sabbir।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Lima-র চিঠির মাঝের অনুচ্ছেদে আছে: I am sorry to hear that you have a bad cold. এটি কোন ধরনের চিঠি?",
+            "options": [
+              {
+                "text": "ধন্যবাদের চিঠি",
+                "correct": false,
+                "feedback": "Lima কিছু পাওয়ার জন্য ধন্যবাদ দিচ্ছে না। সে কারো অসুখের খবর শুনে দুঃখ পেয়েছে।"
+              },
+              {
+                "text": "দাওয়াতের চিঠি",
+                "correct": false,
+                "feedback": "Lima-র লাইনে কোনো অনুষ্ঠান, সময় বা জায়গার কথা নেই।"
+              },
+              {
+                "text": "সুস্থতা কামনার চিঠি",
+                "correct": true,
+                "feedback": "ঠিক! Lima ঠান্ডা লাগার খবর শুনে লিখছে। এর পরে সে লিখবে I hope you get well soon."
+              }
+            ],
+            "explain": "চিঠির কারণ দেখে body সাজাই। অসুখের খবর শুনে লিখি সুস্থতা কামনার চিঠি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Ratul বন্ধুকে দাওয়াত দিয়ে লিখল: Please come to our house for the Eid lunch. কোন তথ্যটি বাদ পড়েছে?",
+            "options": [
+              {
+                "text": "কখন",
+                "correct": true,
+                "feedback": "ঠিক! Ratul কী (Eid lunch) আর কোথায় (our house) লিখেছে, কিন্তু কোন দিন বা কয়টায়, তা লেখেনি।"
+              },
+              {
+                "text": "কোথায়",
+                "correct": false,
+                "feedback": "Ratul লিখেছে our house, তাই জায়গা আছে। আর কী বাদ পড়েছে, দেখো।"
+              },
+              {
+                "text": "কী অনুষ্ঠান",
+                "correct": false,
+                "feedback": "Ratul লিখেছে the Eid lunch, তাই অনুষ্ঠানের নাম আছে।"
+              }
+            ],
+            "explain": "দাওয়াতের চিঠিতে তিনটি তথ্য লাগে: কী, কখন, কোথায়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Priya তার খালাকে (aunt) চিঠি লিখছে। কোন greeting আর closing একসাথে মানায়?",
+            "options": [
+              {
+                "text": "Dear Aunty, ... Your friend,",
+                "correct": false,
+                "feedback": "greeting ঠিক, কিন্তু খালা Priya-র বন্ধু নন। closing পরিবারের মানুষের সাথে মেলেনি।"
+              },
+              {
+                "text": "Dear Aunty, ... With love,",
+                "correct": true,
+                "feedback": "ঠিক! Priya পরিবারের প্রিয় মানুষকে লিখছে, তাই Dear Aunty, আর With love,"
+              },
+              {
+                "text": "Dear Friend, ... With love,",
+                "correct": false,
+                "feedback": "closing ঠিক আছে, কিন্তু Priya খালাকে লিখছে, বন্ধুকে নয়। greeting-এ খালাকেই ডাকতে হবে: Dear Aunty,"
+              }
+            ],
+            "explain": "greeting আর closing দুটিই যাকে লিখছি তার সাথে মেলাতে হয়।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Dipu বন্ধু Anik-এর জন্মদিনের দাওয়াতে যেতে পারবে না। উত্তরের চিঠিতে কোন লাইনটি সবচেয়ে ভদ্র?",
+            "options": [
+              {
+                "text": "I will not come to your party.",
+                "correct": false,
+                "feedback": "Dipu-র এই কথায় ধন্যবাদ বা দুঃখপ্রকাশ নেই। Anik মন খারাপ করতে পারে।"
+              },
+              {
+                "text": "Your party is on a bad day.",
+                "correct": false,
+                "feedback": "এভাবে বললে Anik-এর অনুষ্ঠানকে দোষ দেওয়া হয়। Dipu-র উচিত ধন্যবাদ দিয়ে নরমভাবে কারণ বলা।"
+              },
+              {
+                "text": "Thank you for inviting me, but I am sorry I cannot come. We are visiting Grandma that day.",
+                "correct": true,
+                "feedback": "ঠিক! Dipu ধন্যবাদ দিয়েছে, দুঃখ জানিয়েছে আর কারণও বলেছে।"
+              }
+            ],
+            "explain": "দাওয়াতে যেতে না পারলে ধন্যবাদ দিই, দুঃখ জানাই আর ছোট করে কারণ বলি।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Keya-র বড় ভাইয়ের সামনের সপ্তাহে পরীক্ষা। Keya-র চিঠির শেষ অনুচ্ছেদে কোন লাইনটি মানাবে?",
+            "options": [
+              {
+                "text": "Thank you for the lovely gift.",
+                "correct": false,
+                "feedback": "Keya-র ভাই কোনো উপহার পাঠাননি। এই চিঠির কারণ পরীক্ষার শুভেচ্ছা।"
+              },
+              {
+                "text": "I am sorry I broke your pen.",
+                "correct": false,
+                "feedback": "এটি দুঃখপ্রকাশের চিঠির কথা। Keya তার ভাইকে পরীক্ষার জন্য শুভেচ্ছা জানাতে চায়।"
+              },
+              {
+                "text": "Good luck in your exams! I know you will do well.",
+                "correct": true,
+                "feedback": "ঠিক! Keya তার ভাইকে পরীক্ষার শুভেচ্ছা জানাচ্ছে।"
+              }
+            ],
+            "explain": "পরীক্ষার আগে লিখি Good luck in your exams!"
+          },
+          {
+            "kind": "number",
+            "prompt": "Sabbir দাদাকে যে চিঠি লিখেছে, তার body-তে কয়টি অনুচ্ছেদ আছে?",
+            "answer": "3",
+            "hint": "Dear Grandpa, আর Your loving grandson,-এর মাঝের অংশ গোনো।",
+            "explain": "৩টি: প্রথমটিতে কুশল আর ধন্যবাদ, দ্বিতীয়টিতে পাখির বই পড়া আর মাছরাঙা দেখার কথা, তৃতীয়টিতে বেড়াতে আসার অনুরোধ।",
+            "mistakes": [
+              {
+                "value": "2",
+                "feedback": "একটি বাদ পড়েছে। শেষের Please come and visit us ... অনুচ্ছেদটিও গোনো।"
+              },
+              {
+                "value": "4",
+                "feedback": "Dear Grandpa, আর closing body-র অংশ নয়। শুধু মাঝের অনুচ্ছেদগুলো গোনো।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "চিঠির কারণ দেখে body সাজাও: ধন্যবাদ, দাওয়াত, উত্তর, দুঃখপ্রকাশ, সুস্থতা কামনা, শুভেচ্ছা।",
+          "দাওয়াতে কী, কখন, কোথায় তিনটিই লেখো।",
+          "যেতে না পারলে ধন্যবাদ দিয়ে ভদ্রভাবে কারণ বলো।",
+          "greeting আর closing যাকে লিখছ তার সাথে মেলাও: Dear Grandpa, ... Your loving grandson,"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "title": "Ending a Sentence Well",
+  "blocks": [
+    {
+      "type": "objectives",
+      "content": {
+        "items": [
+          "punctuation (যতিচিহ্ন) কী, আর বাক্যের শেষে কোন তিনটি চিহ্ন বসে, তা বলতে পারব।",
+          "বর্ণনামূলক বাক্য, প্রশ্ন, আদেশ বা অনুরোধ আর জোরালো অনুভূতির বাক্যের শেষে ঠিক চিহ্ন বসাতে পারব।",
+          "একটি বাক্যের শেষে একটিমাত্র চিহ্ন দেব, আর Mr, Ms, Dr-এর পরে full stop লাগে না, তা মনে রাখব।"
+        ]
+      }
+    },
+    {
+      "type": "story",
+      "content": {
+        "text": "It was the morning of the school fair.\nJoy: Ms Dola, where shall we put the juice table?\nMs Dola: Put it near the gate, please.\nLima: Look at all these balloons!\nBabu: How many balloons do we have?\nMs Dola: We have fifty. Tie them to the fence.\nJoy: Oh no, the wind is blowing them away!\nMr Karim: Hold the strings tightly.\nLima: What a colourful fair this is!"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "লেখায় যে ছোট ছোট চিহ্ন পাঠককে থামতে আর বুঝতে সাহায্য করে, তাদের বলে punctuation (যতিচিহ্ন)। প্রতিটি বাক্যের শেষে একটি end mark (বাক্যের শেষের চিহ্ন) বসে। end mark তিনটি:\n১. full stop (.), বাংলার দাঁড়ির মতো: কিছু জানায় এমন বর্ণনামূলক বাক্যের শেষে বসে। We have fifty.\nআদেশ বা অনুরোধের বাক্যের শেষেও সাধারণত full stop: Put it near the gate, please.\n২. question mark (?), প্রশ্নবোধক চিহ্ন: প্রশ্নের শেষে বসে। How many balloons do we have?\n৩. exclamation mark (!), বিস্ময়সূচক চিহ্ন: জোরালো অনুভূতি (আনন্দ, অবাক হওয়া, ভয়) বোঝাতে, আর খুব জোরালো আদেশে বসে। Look at all these balloons! Stop!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "steps",
+      "content": {
+        "problem": "ঠিক end mark বসাও: how heavy this box is",
+        "steps": [
+          {
+            "text": "শব্দের ক্রম দেখি। How heavy-র পরে আগে subject this box, তারপর verb is। প্রশ্নে verb আগে আসত: How heavy is this box?"
+          },
+          {
+            "text": "এখানে কেউ কিছু জানতে চাইছে না, ভারী বাক্স তুলে অবাক হয়ে বলছে। তাই এটি বিস্ময়সূচক বাক্য।"
+          },
+          {
+            "text": "বাক্যের প্রথম অক্ষর capital, শেষে exclamation mark বসাই।",
+            "math": "How heavy this box is!"
+          }
+        ],
+        "answer": "How heavy this box is!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "explanation",
+      "content": {
+        "text": "আরও তিনটি নিয়ম মনে রাখো:\n১. বাক্যের শেষে একটিমাত্র end mark। ?! বা !!! বা .. লিখি না। একটি ! দিলেই অনুভূতি বোঝা যায়।\n২. কেউ কী জানতে চেয়েছিল, তা জানালে বাক্যটি নিজে প্রশ্ন নয়। তাই শেষে full stop: Joy asked where the table was.\n৩. British নিয়মে Mr, Ms, Dr-এর পরে full stop দিই না: Mr Karim, Ms Dola। full stop শুধু বাক্যের শেষে বসে।",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "mistake",
+      "content": {
+        "wrong": "কেউ লিখল: We won the match!!!",
+        "why": "একটি বাক্যের শেষে একটিই end mark বসে। তিনটি ! দিলে আনন্দ বাড়ে না, লেখাটি অগোছালো দেখায়।",
+        "fix": "একটি ! দাও: We won the match!",
+        "character": "guide"
+      }
+    },
+    {
+      "type": "practice",
+      "content": {
+        "questions": [
+          {
+            "kind": "choice",
+            "prompt": "Bithi বন্ধুর কাছে নরম সুরে একটি রং চাইছে। বাক্যের শেষে কোন চিহ্ন বসবে? Please pass me the red crayon",
+            "options": [
+              {
+                "text": "question mark (?)",
+                "correct": false,
+                "feedback": "Bithi কিছু জানতে চাইছে না, একটি অনুরোধ করছে। প্রশ্ন না হলে ? বসে না।"
+              },
+              {
+                "text": "full stop (.)",
+                "correct": true,
+                "feedback": "ঠিক! Bithi-র কথাটি নরম অনুরোধ, তাই শেষে full stop।"
+              },
+              {
+                "text": "comma (,)",
+                "correct": false,
+                "feedback": "comma বসে বাক্যের ভেতরে। Bithi-র বাক্য শেষ হলে comma দিয়ে থামানো যায় না।"
+              }
+            ],
+            "explain": "Please দিয়ে নরম অনুরোধের বাক্যের শেষে সাধারণত full stop বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Babu স্কুলের ঘণ্টার কথা লিখল। কোন লাইনে end mark ঠিক আছে? (Mr Karim, bell)",
+            "options": [
+              {
+                "text": "Mr Karim rang the bell?",
+                "correct": false,
+                "feedback": "Babu কিছু জিজ্ঞেস করছে না, শুধু একটি ঘটনা জানাচ্ছে। তাই ? বসবে না।"
+              },
+              {
+                "text": "Mr Karim rang the bell.!",
+                "correct": false,
+                "feedback": "Babu-র লাইনে দুটি end mark বসেছে। একটি বাক্যে একটিই end mark।"
+              },
+              {
+                "text": "Mr Karim rang the bell.",
+                "correct": true,
+                "feedback": "ঠিক! Babu একটি ঘটনা জানাচ্ছে, তাই শেষে full stop। Mr-এর পরে full stop লাগেনি।"
+              }
+            ],
+            "explain": "বর্ণনামূলক বাক্যের শেষে একটি full stop। British নিয়মে Mr-এর পরে full stop নেই।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Shapla পাকা আম খেয়ে খুব খুশি হয়ে বলল। শেষে কোন চিহ্ন বসবে? How sweet this mango is",
+            "options": [
+              {
+                "text": "exclamation mark (!)",
+                "correct": true,
+                "feedback": "ঠিক! Shapla প্রশ্ন করছে না, আনন্দে অবাক হয়ে বলছে। তাই !"
+              },
+              {
+                "text": "question mark (?)",
+                "correct": false,
+                "feedback": "খেয়াল করো, this mango আগে, is পরে। প্রশ্ন হলে হতো How sweet is this mango? Shapla এখানে প্রশ্ন করছে না।"
+              },
+              {
+                "text": "full stop (.)",
+                "correct": false,
+                "feedback": "Shapla-র কথায় জোরালো আনন্দ আছে। শুধু full stop দিলে সেই অনুভূতি বোঝা যায় না।"
+              }
+            ],
+            "explain": "How বা What দিয়ে শুরু হওয়া বিস্ময়ের বাক্যে শব্দের ক্রম প্রশ্নের মতো নয়, আর শেষে ! বসে।"
+          },
+          {
+            "kind": "choice",
+            "prompt": "Nila লিখছে, মেলার দিন নিয়ে Joy কী জানতে চেয়েছিল। কোন বাক্যটি ঠিক?",
+            "options": [
+              {
+                "text": "Joy asked if the fair was on Thursday?",
+                "correct": false,
+                "feedback": "Nila নিজে প্রশ্ন করছে না, Joy-এর প্রশ্নের খবর দিচ্ছে। তাই ? বসবে না।"
+              },
+              {
+                "text": "Joy asked if the fair was on Thursday.",
+                "correct": true,
+                "feedback": "ঠিক! Nila শুধু জানাচ্ছে Joy কী জানতে চেয়েছিল। বাক্যটি বর্ণনামূলক, তাই full stop।"
+              },
+              {
+                "text": "joy asked if the fair was on Thursday.",
+                "correct": false,
+                "feedback": "end mark ঠিক আছে, কিন্তু Nila-র বাক্যের প্রথম শব্দ আর নাম Joy বড় হাতের J দিয়ে লিখতে হবে।"
+              }
+            ],
+            "explain": "কেউ কী জানতে চেয়েছিল তা জানালে বাক্যটি নিজে প্রশ্ন নয়, শেষে full stop বসে।"
+          },
+          {
+            "kind": "number",
+            "prompt": "ঠিক করে লিখলে এই লেখায় কয়টি end mark লাগবে, গুনে লেখো: what is your name my name is Moni how lovely your garden is",
+            "answer": "3",
+            "hint": "কয়টি আলাদা বাক্য আছে খোঁজো। প্রতিটি বাক্যের শেষে একটি end mark।",
+            "explain": "What is your name? My name is Moni. How lovely your garden is! এখানে তিনটি বাক্য, তাই ৩টি end mark: ?, . আর !",
+            "mistakes": [
+              {
+                "value": "1",
+                "feedback": "শুধু শেষে একটি চিহ্ন দিলে তিনটি বাক্য এক হয়ে যায়। প্রতিটি বাক্যের শেষে আলাদা end mark লাগে।"
+              },
+              {
+                "value": "2",
+                "feedback": "একটি বাক্য বাদ পড়েছে। name-এর পরে প্রশ্ন শেষ, Moni-র পরে আরেকটি বাক্য শেষ, garden is-এর পরে তৃতীয়টি।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "summary",
+      "content": {
+        "items": [
+          "full stop (.) বসে বর্ণনামূলক বাক্য আর সাধারণ আদেশ বা অনুরোধের শেষে।",
+          "question mark (?) বসে প্রশ্নের শেষে। কেউ কী জানতে চেয়েছিল তা জানালে full stop।",
+          "exclamation mark (!) বসে জোরালো অনুভূতি আর জোরালো আদেশের শেষে: What a colourful fair this is! Stop!",
+          "একটি বাক্যে একটিই end mark। Mr, Ms, Dr-এর পরে full stop নেই।"
+        ]
+      }
+    }
+  ]
+}
