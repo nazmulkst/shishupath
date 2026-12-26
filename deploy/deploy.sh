@@ -106,7 +106,9 @@ list_releases() {
 rollback() {
     local live previous
     live="$(basename "$(readlink -f "$CURRENT_LINK")")"
-    previous="$(ls -1 "$RELEASES_DIR" | sort -r | grep -v -x "$live" | head -1 || true)"
+    # The newest release OLDER than the live one (names sort by time). Never a newer one: after a
+    # rollback, the newer releases are the ones that were rolled back from.
+    previous="$(ls -1 "$RELEASES_DIR" | sort | awk -v live="$live" '$0 < live' | tail -1)"
     [[ -n "$previous" ]] || die "No earlier release to roll back to."
 
     say "Rolling back $live -> $previous"
@@ -218,7 +220,9 @@ else
         recompile_views "$PREVIOUS"
         switch_to "$PREVIOUS"
         (cd "$PREVIOUS" && after_switch)
-        die "Switched back to $(basename "$PREVIOUS"). Check $SHARED_DIR/storage/logs/. Migrations from this release were NOT reversed."
+        # Remove the broken release, so a later rollback can never switch to it
+        rm -rf "$RELEASE_DIR"
+        die "Switched back to $(basename "$PREVIOUS") and removed release $RELEASE. Check $SHARED_DIR/storage/logs/. Migrations from this release were NOT reversed."
     fi
     die "No previous release to switch back to. Check $SHARED_DIR/storage/logs/."
 fi
