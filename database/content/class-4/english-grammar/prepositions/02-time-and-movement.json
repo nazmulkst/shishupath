@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "in the morning",
+            "bn": "সকালে"
+          },
+          {
+            "en": "at night",
+            "bn": "রাতে"
+          },
+          {
+            "en": "On Friday, Jamal's family went to the river.",
+            "bn": "শুক্রবার Jamal-এর পরিবার নদীর ধারে গেল।"
+          },
+          {
+            "en": "They left home at seven o'clock in the morning.",
+            "bn": "তারা সকাল সাতটায় বাড়ি থেকে বের হলো।"
+          },
+          {
+            "en": "The fair opens at ten o'clock on Sunday.",
+            "bn": "মেলা রবিবার দশটায় খোলে।"
+          },
+          {
+            "en": "Ratul has waited at the bus stop for twenty minutes.",
+            "bn": "Ratul বিশ মিনিট ধরে বাসস্টপে অপেক্ষা করছে।"
+          },
+          {
+            "en": "Jamal stepped into a small boat.",
+            "bn": "Jamal একটি ছোট নৌকায় উঠল।"
+          },
+          {
+            "en": "The boatman rowed them across the river.",
+            "bn": "মাঝি তাদের নৌকায় করে নদী পার করে দিলেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ফাঁকা ঘরে at, on বা in বসাও: The fair opens ___ ten o'clock ___ Sunday and closes ___ the evening.",

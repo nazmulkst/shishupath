@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "a sleeping dog",
+            "bn": "একটি ঘুমন্ত কুকুর"
+          },
+          {
+            "en": "running water",
+            "bn": "বয়ে চলা পানি"
+          },
+          {
+            "en": "The boatman had a smiling face.",
+            "bn": "মাঝির মুখ ছিল হাসিমাখা।"
+          },
+          {
+            "en": "Shapla saw a flying kite.",
+            "bn": "Shapla একটি উড়ন্ত ঘুড়ি দেখল।"
+          },
+          {
+            "en": "The barking dog woke up the baby.",
+            "bn": "ঘেউঘেউ করা কুকুরটি শিশুটিকে জাগিয়ে দিল।"
+          },
+          {
+            "en": "The smiling girl gave me a flower.",
+            "bn": "হাসিমুখের মেয়েটি আমাকে একটি ফুল দিল।"
+          },
+          {
+            "en": "The game is exciting.",
+            "bn": "খেলাটি খুব মজার।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "The barking dog woke up the baby. এখানে barking কী কাজ করছে?",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Shapla is a good cook.",
+            "bn": "Shapla একজন ভালো রাঁধুনি।"
+          },
+          {
+            "en": "Her rice is better than Sumon's rice.",
+            "bn": "তার রান্না ভাত Sumon-এর ভাতের চেয়ে ভালো।"
+          },
+          {
+            "en": "Grandmother makes the best pitha in the village.",
+            "bn": "দাদি গ্রামের সবচেয়ে ভালো পিঠা বানান।"
+          },
+          {
+            "en": "Tuesday was worse.",
+            "bn": "মঙ্গলবার আরও খারাপ ছিল।"
+          },
+          {
+            "en": "Wednesday was the worst day of all.",
+            "bn": "বুধবার ছিল সবচেয়ে খারাপ দিন।"
+          },
+          {
+            "en": "Sumon is now as tall as Shapla.",
+            "bn": "Sumon এখন Shapla-র সমান লম্বা।"
+          },
+          {
+            "en": "Shapla is older than Sumon.",
+            "bn": "Shapla, Sumon-এর চেয়ে বয়সে বড়।"
+          },
+          {
+            "en": "Toma's handwriting is better than mine.",
+            "bn": "Toma-র হাতের লেখা আমার চেয়ে ভালো।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বন্ধনীর শব্দের ঠিক রূপ বসাও: Toma's handwriting is ___ than mine. (good)",

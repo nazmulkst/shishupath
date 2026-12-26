@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "helping verb",
+            "bn": "সাহায্যকারী ক্রিয়া"
+          },
+          {
+            "en": "main verb",
+            "bn": "মূল ক্রিয়া"
+          },
+          {
+            "en": "I am picking beans in the garden.",
+            "bn": "আমি বাগানে শিম তুলছি।"
+          },
+          {
+            "en": "It is raining here in Sylhet.",
+            "bn": "এখানে Sylhet-এ বৃষ্টি হচ্ছে।"
+          },
+          {
+            "en": "He is sleeping.",
+            "bn": "সে ঘুমাচ্ছে।"
+          },
+          {
+            "en": "He was running around all morning.",
+            "bn": "সে সারা সকাল ছোটাছুটি করছিল।"
+          },
+          {
+            "en": "Are the ducks swimming in the pond?",
+            "bn": "হাঁসগুলো কি পুকুরে সাঁতার কাটছে?"
+          },
+          {
+            "en": "I will be waiting at the gate.",
+            "bn": "আমি গেটে অপেক্ষা করতে থাকব।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যটি ঠিক করো: She running to the bus stop.",

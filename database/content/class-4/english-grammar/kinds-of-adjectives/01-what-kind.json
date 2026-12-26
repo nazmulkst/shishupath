@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "adjective",
+            "bn": "বিশেষণ"
+          },
+          {
+            "en": "a tall coconut tree",
+            "bn": "একটি লম্বা নারকেল গাছ"
+          },
+          {
+            "en": "a round pond",
+            "bn": "একটি গোল পুকুর"
+          },
+          {
+            "en": "Red and yellow flowers grow near the gate.",
+            "bn": "গেটের কাছে লাল আর হলুদ ফুল ফোটে।"
+          },
+          {
+            "en": "These guavas are sweet!",
+            "bn": "এই পেয়ারাগুলো মিষ্টি!"
+          },
+          {
+            "en": "A small brown goat sleeps in the shade.",
+            "bn": "একটি ছোট বাদামি ছাগল ছায়ায় ঘুমায়।"
+          },
+          {
+            "en": "The afternoon is quiet and cool.",
+            "bn": "বিকেলটি শান্ত আর ঠান্ডা।"
+          },
+          {
+            "en": "Lima has a new blue bag.",
+            "bn": "Lima-র একটি নতুন নীল ব্যাগ আছে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "এই বাক্যের adjective দুটি খুঁজে বের করো: Lima has a new blue bag.",

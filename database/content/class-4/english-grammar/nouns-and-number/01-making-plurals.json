@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "singular",
+            "bn": "একবচন"
+          },
+          {
+            "en": "plural",
+            "bn": "বহুবচন"
+          },
+          {
+            "en": "They bought six potatoes and four tomatoes.",
+            "bn": "তারা ছয়টি আলু আর চারটি টমেটো কিনল।"
+          },
+          {
+            "en": "Two women sold fresh fish.",
+            "bn": "দুজন মহিলা তাজা মাছ বিক্রি করলেন।"
+          },
+          {
+            "en": "The children played under the trees.",
+            "bn": "শিশুরা গাছের নিচে খেলল।"
+          },
+          {
+            "en": "Dry leaves crunched under their feet.",
+            "bn": "শুকনো পাতা তাদের পায়ের নিচে মচমচ করে উঠল।"
+          },
+          {
+            "en": "Babu saw three sheep near the pond.",
+            "bn": "Babu পুকুরের কাছে তিনটি ভেড়া দেখল।"
+          },
+          {
+            "en": "I brush my teeth every night.",
+            "bn": "আমি প্রতি রাতে দাঁত মাজি।"
+          }
+        ]
+      }
+    },
+    {
       "type": "explanation",
       "content": {
         "text": "শেষে f বা fe থাকলে সাধারণত সেটি বদলে -ves হয়:\nleaf → leaves, knife → knives, wife → wives, half → halves, shelf → shelves\nকিন্তু কিছু শব্দে শুধু -s বসে: roof → roofs, chief → chiefs\nকিছু plural কোনো নিয়ম মানে না। এদের বলে irregular plural, মুখস্থ রাখতে হয়:\nman → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice\nকিছু শব্দ singular আর plural-এ একই থাকে:\none sheep, three sheep; one deer, five deer; one fish, many fish; one aircraft, two aircraft",

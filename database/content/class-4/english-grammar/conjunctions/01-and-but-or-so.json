@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "conjunction",
+            "bn": "সংযোজক অব্যয়"
+          },
+          {
+            "en": "Joy and his grandfather went to the market.",
+            "bn": "Joy আর তার দাদা বাজারে গেল।"
+          },
+          {
+            "en": "Grandfather wanted a big fish, but the fish seller had only small ones.",
+            "bn": "দাদা একটি বড় মাছ চাইলেন, কিন্তু মাছওয়ালার কাছে শুধু ছোট মাছ ছিল।"
+          },
+          {
+            "en": "Shall we buy small fish or come back tomorrow?",
+            "bn": "আমরা কি ছোট মাছ কিনব, নাকি কাল আবার আসব?"
+          },
+          {
+            "en": "He was thirsty, so he drank a glass of cold water.",
+            "bn": "তার তেষ্টা পেয়েছিল, তাই সে এক গ্লাস ঠান্ডা পানি খেল।"
+          },
+          {
+            "en": "It was raining, so we stayed at home.",
+            "bn": "বৃষ্টি হচ্ছিল, তাই আমরা বাড়িতে থাকলাম।"
+          },
+          {
+            "en": "Nila likes mangoes, but she does not like bananas.",
+            "bn": "Nila আম পছন্দ করে, কিন্তু কলা পছন্দ করে না।"
+          },
+          {
+            "en": "Ratul was tired, so he went to bed early.",
+            "bn": "Ratul ক্লান্ত ছিল, তাই সে তাড়াতাড়ি ঘুমাতে গেল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "দুটি বাক্য একটি conjunction দিয়ে জোড়া লাগাও: It was raining. We stayed at home.",

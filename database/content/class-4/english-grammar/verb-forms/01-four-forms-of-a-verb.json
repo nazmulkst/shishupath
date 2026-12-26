@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "verb",
+            "bn": "ক্রিয়া"
+          },
+          {
+            "en": "Babu goes to the market every Friday.",
+            "bn": "Babu প্রতি শুক্রবার বাজারে যায়।"
+          },
+          {
+            "en": "Babu carries the bag.",
+            "bn": "Babu ব্যাগটি বয়ে নেয়।"
+          },
+          {
+            "en": "Last Friday, it rained hard.",
+            "bn": "গত শুক্রবার জোরে বৃষ্টি হয়েছিল।"
+          },
+          {
+            "en": "Babu watched the raindrops on the river.",
+            "bn": "Babu নদীর ওপর বৃষ্টির ফোঁটা দেখল।"
+          },
+          {
+            "en": "Grandfather is looking for the big umbrella.",
+            "bn": "দাদা বড় ছাতাটি খুঁজছেন।"
+          },
+          {
+            "en": "Tisha studies every evening.",
+            "bn": "Tisha প্রতি সন্ধ্যায় পড়াশোনা করে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "carry শব্দটির চারটি রূপ লেখো।",

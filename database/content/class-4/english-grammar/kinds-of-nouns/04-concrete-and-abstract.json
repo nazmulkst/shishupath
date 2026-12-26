@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "concrete noun",
+            "bn": "মূর্ত বিশেষ্য"
+          },
+          {
+            "en": "abstract noun",
+            "bn": "ভাববাচক বিশেষ্য"
+          },
+          {
+            "en": "honesty",
+            "bn": "সততা"
+          },
+          {
+            "en": "Shapla found a purse near the market.",
+            "bn": "Shapla বাজারের কাছে একটি মানিব্যাগ পেল।"
+          },
+          {
+            "en": "His face was full of joy.",
+            "bn": "তাঁর মুখ আনন্দে ভরে গেল।"
+          },
+          {
+            "en": "Thank you for your honesty.",
+            "bn": "তোমার সততার জন্য ধন্যবাদ।"
+          },
+          {
+            "en": "Honesty is better than gold.",
+            "bn": "সততা সোনার চেয়েও ভালো।"
+          },
+          {
+            "en": "Everyone praised Sabbir for his bravery.",
+            "bn": "সবাই Sabbir-এর সাহসের প্রশংসা করল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "brave শব্দটির abstract noun বসিয়ে বাক্যটি পূর্ণ করো: Everyone praised Sabbir for his ___.",

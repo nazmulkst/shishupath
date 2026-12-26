@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "subject",
+            "bn": "কর্তা"
+          },
+          {
+            "en": "object",
+            "bn": "কর্ম"
+          },
+          {
+            "en": "My sister Keya and I went to the river.",
+            "bn": "আমার বোন Keya আর আমি নদীতে গেলাম।"
+          },
+          {
+            "en": "She paid for a boat ride for us.",
+            "bn": "তিনি আমাদের নৌকা ভ্রমণের টাকা দিলেন।"
+          },
+          {
+            "en": "We thanked him.",
+            "bn": "আমরা তাকে ধন্যবাদ দিলাম।"
+          },
+          {
+            "en": "We laughed with her.",
+            "bn": "আমরা তার সাথে হাসলাম।"
+          },
+          {
+            "en": "Grandmother told Keya and me a story.",
+            "bn": "দাদি Keya আর আমাকে একটি গল্প বললেন।"
+          },
+          {
+            "en": "Mr Karim gave us a new football.",
+            "bn": "Mr Karim আমাদের একটি নতুন ফুটবল দিলেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঠিক রূপটি বেছে নাও: Mr Karim gave (we / us) a new football.",

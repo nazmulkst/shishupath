@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "How many children are coming to the picnic?",
+            "bn": "কতজন শিশু পিকনিকে আসছে?"
+          },
+          {
+            "en": "How much rice do we have?",
+            "bn": "আমাদের কাছে কতটা চাল আছে?"
+          },
+          {
+            "en": "We need a lot of rice.",
+            "bn": "আমাদের অনেক চাল দরকার।"
+          },
+          {
+            "en": "There is very little rice in the bag.",
+            "bn": "ব্যাগে খুব অল্প চাল আছে।"
+          },
+          {
+            "en": "We have many plates, but we don't have any spoons.",
+            "bn": "আমাদের অনেক প্লেট আছে, কিন্তু কোনো চামচ নেই।"
+          },
+          {
+            "en": "There is no water.",
+            "bn": "একটুও পানি নেই।"
+          },
+          {
+            "en": "All the bottles are empty.",
+            "bn": "সব বোতল খালি।"
+          },
+          {
+            "en": "Would you like some tea?",
+            "bn": "তুমি কি একটু চা খাবে?"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ঠিক শব্দ বেছে Anik-এর প্রশ্ন দুটি পূর্ণ করো: How ___ mangoes did you buy? How ___ sugar is in the jar?",

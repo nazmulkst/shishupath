@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Dear Grandpa,",
+            "bn": "প্রিয় দাদু,"
+          },
+          {
+            "en": "Thank you very much for the lovely book of birds.",
+            "bn": "পাখির সুন্দর বইটির জন্য তোমাকে অনেক ধন্যবাদ।"
+          },
+          {
+            "en": "Please come and visit us in the summer holiday.",
+            "bn": "গ্রীষ্মের ছুটিতে আমাদের বাড়ি বেড়াতে এসো।"
+          },
+          {
+            "en": "Your loving grandson,",
+            "bn": "তোমার স্নেহের নাতি,"
+          },
+          {
+            "en": "Thank you for inviting me.",
+            "bn": "আমাকে দাওয়াত দেওয়ার জন্য ধন্যবাদ।"
+          },
+          {
+            "en": "I am sorry I cannot come.",
+            "bn": "দুঃখিত, আমি আসতে পারব না।"
+          },
+          {
+            "en": "I hope you get well soon.",
+            "bn": "আশা করি তুমি তাড়াতাড়ি সেরে উঠবে।"
+          },
+          {
+            "en": "Good luck in your exams!",
+            "bn": "পরীক্ষার জন্য শুভকামনা!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Toma বন্ধু Nila-কে জন্মদিনে দাওয়াত দেবে। পরিকল্পনা: কী: birthday party; কখন: Saturday, 5 June, 4 o'clock; কোথায়: 8 Kadam Lane।",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "intransitive verb",
+            "bn": "অকর্মক ক্রিয়া"
+          },
+          {
+            "en": "The baby sleeps peacefully.",
+            "bn": "শিশুটি শান্তিতে ঘুমায়।"
+          },
+          {
+            "en": "The birds fly home.",
+            "bn": "পাখিরা নীড়ে ফিরে যায়।"
+          },
+          {
+            "en": "Some ducks swim near the bank.",
+            "bn": "কয়েকটি হাঁস তীরের কাছে সাঁতার কাটে।"
+          },
+          {
+            "en": "Lima laughs loudly.",
+            "bn": "Lima জোরে হাসে।"
+          },
+          {
+            "en": "Lima sings a song.",
+            "bn": "Lima একটি গান গায়।"
+          },
+          {
+            "en": "Father is a farmer.",
+            "bn": "বাবা একজন কৃষক।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Lima laughs loudly. বাক্যের verb-টি transitive না intransitive?",

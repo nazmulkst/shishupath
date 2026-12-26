@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "affirmative",
+            "bn": "হ্যাঁ-বাচক"
+          },
+          {
+            "en": "negative",
+            "bn": "না-বাচক"
+          },
+          {
+            "en": "The sky is not clear yet.",
+            "bn": "আকাশ এখনো পরিষ্কার হয়নি।"
+          },
+          {
+            "en": "We didn't finish our puzzle yesterday.",
+            "bn": "গতকাল আমরা ধাঁধাটা শেষ করিনি।"
+          },
+          {
+            "en": "Tisha doesn't like milk.",
+            "bn": "Tisha দুধ পছন্দ করে না।"
+          },
+          {
+            "en": "Babu does not play cricket after school.",
+            "bn": "Babu স্কুলের পরে ক্রিকেট খেলে না।"
+          },
+          {
+            "en": "Isn't the rain going to stop?",
+            "bn": "বৃষ্টি কি থামবে না?"
+          },
+          {
+            "en": "Do not touch the stove.",
+            "bn": "চুলায় হাত দিয়ো না।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যটিকে negative বানাও: Babu plays cricket after school.",

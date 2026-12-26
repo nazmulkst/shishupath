@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "preposition",
+            "bn": "পদান্বয়ী অব্যয়"
+          },
+          {
+            "en": "in front of",
+            "bn": "সামনে"
+          },
+          {
+            "en": "She looked under the bed and behind the door.",
+            "bn": "সে খাটের নিচে আর দরজার পেছনে খুঁজল।"
+          },
+          {
+            "en": "Ratul was sitting near the window.",
+            "bn": "Ratul জানালার কাছে বসে ছিল।"
+          },
+          {
+            "en": "A fan was turning above him.",
+            "bn": "তার ওপরে একটি পাখা ঘুরছিল।"
+          },
+          {
+            "en": "Is it among those books?",
+            "bn": "এটা কি ওই বইগুলোর মধ্যে আছে?"
+          },
+          {
+            "en": "The cat is sleeping between the two chairs.",
+            "bn": "দুটি চেয়ারের মাঝখানে বিড়ালটি ঘুমাচ্ছে।"
+          },
+          {
+            "en": "The van is waiting in front of our house.",
+            "bn": "ভ্যানটি আমাদের বাড়ির সামনে অপেক্ষা করছে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ফাঁকা ঘরে ঠিক preposition বসাও। দুটি চেয়ারের মাঝখানে একটি বিড়াল ঘুমাচ্ছে: The cat is sleeping ___ the two chairs.",

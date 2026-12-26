@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Anik and Sumon played football after school.",
+            "bn": "Anik আর Sumon স্কুলের পরে ফুটবল খেলল।"
+          },
+          {
+            "en": "Sumon fell down.",
+            "bn": "Sumon পড়ে গেল।"
+          },
+          {
+            "en": "Anik helped him up.",
+            "bn": "Anik তাকে উঠতে সাহায্য করল।"
+          },
+          {
+            "en": "Yes, he is fine.",
+            "bn": "হ্যাঁ, সে ভালো আছে।"
+          },
+          {
+            "en": "Anik took it home.",
+            "bn": "Anik সেটি বাড়ি নিয়ে গেল।"
+          },
+          {
+            "en": "He will bring it back tomorrow.",
+            "bn": "সে আগামীকাল সেটি ফেরত আনবে।"
+          },
+          {
+            "en": "My shoes are very old. They are torn.",
+            "bn": "আমার জুতা খুব পুরোনো। সেগুলো ছেঁড়া।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "কথাটি পরিষ্কার করো। নতুন ফিতা কিনেছে Bithi: Bithi and Nila went to the market. She bought a red ribbon.",

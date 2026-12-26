@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Our teacher wants a picture of a boat.",
+            "bn": "আমাদের শিক্ষক একটি নৌকার ছবি চান।"
+          },
+          {
+            "en": "My friends wait for me at the gate.",
+            "bn": "আমার বন্ধুরা গেটে আমার জন্য অপেক্ষা করে।"
+          },
+          {
+            "en": "Tisha watches birds every morning.",
+            "bn": "Tisha প্রতিদিন সকালে পাখি দেখে।"
+          },
+          {
+            "en": "Keya goes to school by rickshaw.",
+            "bn": "Keya রিকশায় করে স্কুলে যায়।"
+          },
+          {
+            "en": "Your brother has it.",
+            "bn": "ওটা তোমার ভাইয়ের কাছে আছে।"
+          },
+          {
+            "en": "Does Nila want my pencil too?",
+            "bn": "Nila কি আমার পেনসিলও চায়?"
+          },
+          {
+            "en": "Babu, you are my best friend.",
+            "bn": "Babu, তুমি আমার সবচেয়ে ভালো বন্ধু।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "ফাঁকা ঘরে watch-এর ঠিক রূপ বসাও: Tisha ___ birds every morning.",

@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "interjection",
+            "bn": "আবেগসূচক অব্যয়"
+          },
+          {
+            "en": "Hurray! Tisha is first!",
+            "bn": "হুররে! Tisha প্রথম হয়েছে!"
+          },
+          {
+            "en": "Phew! That was a long race.",
+            "bn": "উফ! দৌড়টা অনেক লম্বা ছিল।"
+          },
+          {
+            "en": "Well done, Tisha!",
+            "bn": "শাবাশ, Tisha!"
+          },
+          {
+            "en": "Ouch! My knee!",
+            "bn": "উহ! আমার হাঁটু!"
+          },
+          {
+            "en": "Oh no! Are you hurt?",
+            "bn": "হায় হায়! তুমি কি ব্যথা পেয়েছ?"
+          },
+          {
+            "en": "Wow! A rainbow!",
+            "bn": "বাহ! একটা রংধনু!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যে interjection খুঁজে বের করো, আর বলো কোন অনুভূতি বোঝায়: Wow! What a big fish!",

@@ -26,6 +26,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Today I had a quarrel with my best friend Nila.",
+            "bn": "আজ আমার প্রিয় বন্ধু Nila-র সাথে ঝগড়া হলো।"
+          },
+          {
+            "en": "I was angry, and I shouted at her in class.",
+            "bn": "আমি রেগে গিয়ে ক্লাসে তার সাথে চিৎকার করলাম।"
+          },
+          {
+            "en": "All afternoon I felt sorry.",
+            "bn": "সারা বিকেল আমার খারাপ লাগল।"
+          },
+          {
+            "en": "I am sorry I shouted.",
+            "bn": "চিৎকার করেছি বলে আমি দুঃখিত।"
+          },
+          {
+            "en": "Then we shared my guavas on the way home.",
+            "bn": "তারপর বাড়ি ফেরার পথে আমরা আমার পেয়ারাগুলো ভাগ করে খেলাম।"
+          },
+          {
+            "en": "In the morning I was nervous.",
+            "bn": "সকালে আমার ভয় ভয় লাগছিল।"
+          },
+          {
+            "en": "Tomorrow I will water the plants.",
+            "bn": "কাল আমি গাছে পানি দেব।"
+          },
+          {
+            "en": "Tomorrow I am going to give Nila my new bookmark.",
+            "bn": "কাল আমি Nila-কে আমার নতুন বুকমার্কটি দেব।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "character": "guide",

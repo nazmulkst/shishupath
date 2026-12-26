@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "first person",
+            "bn": "উত্তম পুরুষ"
+          },
+          {
+            "en": "second person",
+            "bn": "মধ্যম পুরুষ"
+          },
+          {
+            "en": "third person",
+            "bn": "নাম পুরুষ"
+          },
+          {
+            "en": "Can I play too?",
+            "bn": "আমিও কি খেলতে পারি?"
+          },
+          {
+            "en": "Yes, you can.",
+            "bn": "হ্যাঁ, তুমি পারো।"
+          },
+          {
+            "en": "Lima and I are in Team A. We are ready!",
+            "bn": "Lima আর আমি Team A-তে। আমরা তৈরি!"
+          },
+          {
+            "en": "He is very fast.",
+            "bn": "সে খুব দ্রুত।"
+          },
+          {
+            "en": "They are smiling already!",
+            "bn": "তারা এর মধ্যেই হাসছে!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "প্রতিটি pronoun কোন person আর কোন number, বলো: You and I will help them.",

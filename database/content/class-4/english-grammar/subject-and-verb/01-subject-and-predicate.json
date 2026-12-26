@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "subject",
+            "bn": "উদ্দেশ্য"
+          },
+          {
+            "en": "predicate",
+            "bn": "বিধেয়"
+          },
+          {
+            "en": "Grandfather feeds the hens near the gate.",
+            "bn": "দাদা গেটের কাছে মুরগিদের খাবার দেন।"
+          },
+          {
+            "en": "The hens cluck happily.",
+            "bn": "মুরগিগুলো খুশিমনে ডাকে।"
+          },
+          {
+            "en": "My little brother wakes up late.",
+            "bn": "আমার ছোট ভাই দেরিতে ঘুম থেকে ওঠে।"
+          },
+          {
+            "en": "A small boat moves slowly down the river.",
+            "bn": "একটি ছোট নৌকা ধীরে ধীরে নদী বেয়ে চলে।"
+          },
+          {
+            "en": "The old boatman sings a song.",
+            "bn": "বুড়ো মাঝি একটি গান গায়।"
+          },
+          {
+            "en": "Sit down, please.",
+            "bn": "দয়া করে বসো।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "এই বাক্যটিকে subject আর predicate-এ ভাগ করো: The old boatman sings a song.",

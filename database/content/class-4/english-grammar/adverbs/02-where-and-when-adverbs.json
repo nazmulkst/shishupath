@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Yesterday it rained all day.",
+            "bn": "গতকাল সারাদিন বৃষ্টি হয়েছিল।"
+          },
+          {
+            "en": "Come here, you two!",
+            "bn": "তোমরা দুজন এখানে এসো!"
+          },
+          {
+            "en": "Moni ran upstairs.",
+            "bn": "Moni দৌড়ে ওপরতলায় গেল।"
+          },
+          {
+            "en": "We will visit Grandmother tomorrow.",
+            "bn": "আমরা আগামীকাল দাদির বাড়ি যাব।"
+          },
+          {
+            "en": "Get up early.",
+            "bn": "ভোরে ওঠো।"
+          },
+          {
+            "en": "Sabbir looked everywhere for his red cap.",
+            "bn": "Sabbir তার লাল টুপিটি সব জায়গায় খুঁজল।"
+          },
+          {
+            "en": "I am ready now!",
+            "bn": "আমি এখন তৈরি!"
+          },
+          {
+            "en": "The children played outside yesterday.",
+            "bn": "শিশুরা গতকাল বাইরে খেলেছিল।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "এই বাক্য থেকে verb, adverb of place আর adverb of time খুঁজে বের করো: The children played outside yesterday.",

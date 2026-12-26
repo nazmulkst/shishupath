@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "imperative sentence",
+            "bn": "আদেশ বা অনুরোধসূচক বাক্য"
+          },
+          {
+            "en": "exclamatory sentence",
+            "bn": "বিস্ময়সূচক বাক্য"
+          },
+          {
+            "en": "Stand in a line, everyone.",
+            "bn": "সবাই এক লাইনে দাঁড়াও।"
+          },
+          {
+            "en": "Please tie your shoelaces.",
+            "bn": "দয়া করে জুতার ফিতা বাঁধো।"
+          },
+          {
+            "en": "Be careful on the stairs.",
+            "bn": "সিঁড়িতে সাবধানে চলো।"
+          },
+          {
+            "en": "Please close the window.",
+            "bn": "দয়া করে জানালাটা বন্ধ করো।"
+          },
+          {
+            "en": "What a close race!",
+            "bn": "কী হাড্ডাহাড্ডি দৌড়!"
+          },
+          {
+            "en": "How fast Ratul runs!",
+            "bn": "Ratul কী জোরে দৌড়ায়!"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "বাক্যটিকে ভদ্র অনুরোধ বানাও: You close the window.",

@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Whose are they?",
+            "bn": "এগুলো কার?"
+          },
+          {
+            "en": "That green pencil is mine.",
+            "bn": "ওই সবুজ পেনসিলটি আমার।"
+          },
+          {
+            "en": "My name is on it.",
+            "bn": "এতে আমার নাম লেখা আছে।"
+          },
+          {
+            "en": "The bottle is hers.",
+            "bn": "বোতলটি তার।"
+          },
+          {
+            "en": "Its lid is broken.",
+            "bn": "এর ঢাকনাটি ভাঙা।"
+          },
+          {
+            "en": "The caps are theirs.",
+            "bn": "টুপিগুলো তাদের।"
+          },
+          {
+            "en": "This big umbrella is ours.",
+            "bn": "এই বড় ছাতাটি আমাদের।"
+          },
+          {
+            "en": "This book is mine.",
+            "bn": "এই বইটি আমার।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "noun আবার না বলে লেখো: This is my book.",

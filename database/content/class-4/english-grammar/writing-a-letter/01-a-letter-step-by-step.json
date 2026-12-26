@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Dear Babu,",
+            "bn": "প্রিয় Babu,"
+          },
+          {
+            "en": "How are you?",
+            "bn": "তুমি কেমন আছ?"
+          },
+          {
+            "en": "I hope you and your family are well.",
+            "bn": "আশা করি তুমি আর তোমার পরিবার ভালো আছ।"
+          },
+          {
+            "en": "I miss our games of cricket in the lane.",
+            "bn": "গলিতে আমাদের ক্রিকেট খেলার কথা খুব মনে পড়ে।"
+          },
+          {
+            "en": "Please write and tell me about your new school.",
+            "bn": "তোমার নতুন স্কুলের কথা লিখে জানিয়ো।"
+          },
+          {
+            "en": "Give my love to your little sister.",
+            "bn": "তোমার ছোট বোনকে আমার ভালোবাসা দিয়ো।"
+          },
+          {
+            "en": "Your friend,",
+            "bn": "তোমার বন্ধু,"
+          },
+          {
+            "en": "With love,",
+            "bn": "ভালোবাসা সহ,"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Joy মামাতো বোন Tisha-কে তাদের নতুন বাছুরের খবর দেবে। Joy-এর পরিকল্পনা: শুরু: কুশল জানতে চাওয়া; মাঝ: বাছুরের খবর; শেষ: একটি শুভেচ্ছা।",

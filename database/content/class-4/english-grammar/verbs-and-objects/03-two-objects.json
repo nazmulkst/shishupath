@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "direct object",
+            "bn": "মুখ্য কর্ম"
+          },
+          {
+            "en": "indirect object",
+            "bn": "গৌণ কর্ম"
+          },
+          {
+            "en": "Mother gives Joy a blue shirt.",
+            "bn": "মা Joy-কে একটি নীল শার্ট দেন।"
+          },
+          {
+            "en": "Grandmother tells Joy a funny story.",
+            "bn": "দাদি Joy-কে একটি মজার গল্প বলেন।"
+          },
+          {
+            "en": "Joy shows his friends the new bat.",
+            "bn": "Joy তার বন্ধুদের নতুন ব্যাটটি দেখায়।"
+          },
+          {
+            "en": "Joy shows the new bat to his friends.",
+            "bn": "Joy নতুন ব্যাটটি তার বন্ধুদের দেখায়।"
+          },
+          {
+            "en": "Father bought a kite for me.",
+            "bn": "বাবা আমার জন্য একটি ঘুড়ি কিনলেন।"
+          },
+          {
+            "en": "Mother made a big cake for everyone.",
+            "bn": "মা সবার জন্য একটি বড় কেক বানালেন।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "Ms Dola showed the class a map. বাক্যের দুটি object খুঁজে বের করো, তারপর to দিয়ে আবার লেখো।",

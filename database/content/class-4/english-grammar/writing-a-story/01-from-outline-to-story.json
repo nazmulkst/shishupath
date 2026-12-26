@@ -25,6 +25,45 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "outline",
+            "bn": "গল্পের কাঠামো"
+          },
+          {
+            "en": "moral",
+            "bn": "নীতিকথা"
+          },
+          {
+            "en": "Once there was a little squirrel.",
+            "bn": "একসময় একটি ছোট্ট কাঠবিড়ালি ছিল।"
+          },
+          {
+            "en": "She lived in a mango tree beside a river.",
+            "bn": "সে নদীর ধারে একটি আমগাছে থাকত।"
+          },
+          {
+            "en": "One evening, heavy rain began.",
+            "bn": "এক সন্ধ্যায় ভারী বৃষ্টি শুরু হলো।"
+          },
+          {
+            "en": "The river rose, and water filled the hole.",
+            "bn": "নদী ফুলে উঠল, আর গর্তে পানি ঢুকে গেল।"
+          },
+          {
+            "en": "Before long, every nut was safe.",
+            "bn": "অল্প সময়ের মধ্যেই সব বাদাম নিরাপদ হলো।"
+          },
+          {
+            "en": "Friends can do together what one cannot do alone.",
+            "bn": "একা যা পারা যায় না, বন্ধুরা মিলে তা করতে পারে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "outline-এর এই অংশটি গল্পের বাক্যে বদলাও: heavy rain comes — water fills the hole",

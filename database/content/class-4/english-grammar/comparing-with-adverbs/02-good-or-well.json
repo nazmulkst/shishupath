@@ -25,6 +25,41 @@
       }
     },
     {
+      "type": "audio",
+      "content": {
+        "lines": [
+          {
+            "en": "Shapla, you sang well today.",
+            "bn": "Shapla, আজ তুমি ভালো গেয়েছ।"
+          },
+          {
+            "en": "You are a good singer.",
+            "bn": "তুমি একজন ভালো গায়ক।"
+          },
+          {
+            "en": "You sang better than last week.",
+            "bn": "তুমি গত সপ্তাহের চেয়ে ভালো গেয়েছ।"
+          },
+          {
+            "en": "Priya sang best today.",
+            "bn": "আজ Priya সবচেয়ে ভালো গেয়েছে।"
+          },
+          {
+            "en": "Next week I will sing well too!",
+            "bn": "আগামী সপ্তাহে আমিও ভালো গাইব!"
+          },
+          {
+            "en": "Rumi plays the flute well.",
+            "bn": "Rumi ভালো বাঁশি বাজায়।"
+          },
+          {
+            "en": "Hasan did well in the test.",
+            "bn": "Hasan পরীক্ষায় ভালো করেছে।"
+          }
+        ]
+      }
+    },
+    {
       "type": "steps",
       "content": {
         "problem": "good না well? ফাঁকা ঘর পূরণ করো: Rumi plays the flute ___.",
