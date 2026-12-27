@@ -140,6 +140,8 @@ sudo -iu shishupath nano /var/www/shishupath/shared/.env
 | `MAIL_HOST`, `MAIL_USERNAME`, `MAIL_PASSWORD` | your SMTP details |
 | `MAIL_FROM_ADDRESS` | a sender the SMTP account may use (with SPF/DKIM for its domain) |
 
+An admin can instead set the mail server in the admin panel, under **সেটিংস → ইমেইল (SMTP)**: choose Brevo or another service, enter the SMTP login and key, save, then use **টেস্ট ইমেইল পাঠান**. A server saved there replaces the `MAIL_*` settings; leave its Server box empty to use `.env` again. The key is stored encrypted with `APP_KEY`, so keep `APP_KEY` unchanged or the key must be entered again.
+
 Leave these as they are:
 
 - `SEARCH_INDEXING=false`: every page tells search engines not to index the test site.
@@ -448,7 +450,7 @@ free -h && df -h /
 | **500 error** | App error | Read the newest file in `shared/storage/logs/` |
 | **Page has no styles** | The front-end build failed | Deploy again and read the `npm` output |
 | **419 Page expired** | Old cookie or stale session | Confirm `SESSION_DOMAIN=null` and no `SESSION_COOKIE` line; apply `.env` |
-| **No emails** | SMTP settings | Check `MAIL_*`, then the log |
+| **No emails** | SMTP settings | Open **সেটিংস → ইমেইল (SMTP)**: its status line says which server is used. Send a test email there; it shows the server's error. If it uses `.env`, check `MAIL_*` |
 | **No SMS codes** | Driver, key or balance | Section 7 |
 | **`.env` change ignored** | Config is cached | Apply it (section 6) |
 | **Certificate renewal fails** | Port 80 busy, or DNS changed | `sudo certbot renew --dry-run` (stops Nginx briefly); `sudo tail /var/log/letsencrypt/letsencrypt.log` |

@@ -6,9 +6,11 @@ use App\Models\Chapter;
 use App\Models\Lesson;
 use App\Models\LessonBlock;
 use App\Models\LessonVersion;
+use App\Models\MailSetting;
 use App\Models\User;
 use App\Observers\AuditObserver;
 use App\Support\FreshSignIn;
+use App\Support\Mail\MailSettings;
 use App\Support\MathText;
 use App\Support\Phone\PhoneNumber;
 use App\Support\Sms\Sms;
@@ -33,6 +35,9 @@ class AppServiceProvider extends ServiceProvider
         ini_set('zend.exception_ignore_args', '1');
 
         $this->app->singleton(SmsSender::class, fn (): SmsSender => Sms::make());
+
+        // The mail server saved in the admin panel, read only when mail is sent.
+        $this->app->afterResolving('mail.manager', fn () => MailSettings::apply());
     }
 
     /**
@@ -40,7 +45,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        foreach ([Chapter::class, Lesson::class, LessonBlock::class, LessonVersion::class, User::class] as $model) {
+        foreach ([Chapter::class, Lesson::class, LessonBlock::class, LessonVersion::class, MailSetting::class, User::class] as $model) {
             $model::observe(AuditObserver::class);
         }
 
