@@ -108,7 +108,7 @@
     {
       "type": "explanation",
       "content": {
-        "text": "এবার the। the বসে নির্দিষ্ট কোনো জিনিসের আগে, যেটির কথা বলছি তা সবাই চেনে। যেমন: Bring the first aid box. মানে আমাদের ক্লাসের ওই বাক্সটি।\nযে জিনিস একটিই আছে, তার আগেও the বসে: the sun, the moon, the sky।\nপ্রথমবার কোনো জিনিসের কথা বললে a বা an বসে। পরে সেই জিনিসের কথা আবার বললে বসে the: Toma has a notebook. The notebook is blue.",
+        "text": "এবার the। the বসে নির্দিষ্ট কোনো জিনিসের আগে, যেটির কথা বলছি তা সবাই চেনে। যেমন: Bring the first aid box. মানে আমাদের ক্লাসের ওই বাক্সটি।\nযে জিনিস একটিই আছে, তার আগেও the বসে: the sun, the moon, the sky।\nদেশের পুরো নাম বা পদের নামের আগেও the বসে: the People's Republic of Bangladesh, the Prime Minister।\nপ্রথমবার কোনো জিনিসের কথা বললে a বা an বসে। পরে সেই জিনিসের কথা আবার বললে বসে the: Toma has a notebook. The notebook is blue.",
         "character": "guide"
       }
     },
@@ -230,7 +230,8 @@
           "a বা an বেছে নিতে পরের শব্দটি মুখে বলে শুরুর ধ্বনি শুনি।",
           "স্বরধ্বনির আগে an: an egg, an umbrella, an hour।",
           "অন্য ধ্বনির আগে a: a banana, a cap, a uniform।",
-          "নির্দিষ্ট জিনিস বা একটিমাত্র জিনিসের আগে the: the first aid box, the sun।"
+          "নির্দিষ্ট জিনিস বা একটিমাত্র জিনিসের আগে the: the first aid box, the sun।",
+          "দেশের পুরো নাম বা পদের নামের আগে the: the People's Republic of Bangladesh।"
         ]
       }
     }

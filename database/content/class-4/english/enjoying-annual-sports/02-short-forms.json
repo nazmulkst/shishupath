@@ -5,7 +5,7 @@
       "type": "objectives",
       "content": {
         "items": [
-          "কথা বলার সময় ব্যবহার করা ছোট রূপ, যেমন I'm, it's, let's চিনতে পারব।",
+          "বন্ধুদের সাথে অনানুষ্ঠানিক (informal) কথায় ব্যবহার করা ছোট রূপ, যেমন I'm, it's, let's চিনতে পারব।",
           "কোন ছোট রূপের পুরো রূপ কী, বলতে পারব: I'm = I am।",
           "apostrophe (') চিহ্নটি ঠিক জায়গায় বসাতে পারব।"
         ]
@@ -20,7 +20,7 @@
     {
       "type": "explanation",
       "content": {
-        "text": "কথা বলার সময় দুটি শব্দ জুড়ে ছোট করে বলি। বাদ পড়া অক্ষরের জায়গায় বসে apostrophe (')।\nI am → I'm, you are → you're, he is → he's, she is → she's, it is → it's।\nwe are → we're, they are → they're।\nI will → I'll, we will → we'll, we have → we've।\nhow is → how's, what is → what's, let us → let's।\nযেমন I am-এ a বাদ পড়েছে, তাই সেখানে ' বসে: I'm।",
+        "text": "বন্ধু বা পরিবারের সাথে অনানুষ্ঠানিক (informal) কথায় দুটি শব্দ জুড়ে ছোট করে বলি। অফিসের চিঠির মতো আনুষ্ঠানিক লেখায় সাধারণত পুরো রূপ লিখি। বাদ পড়া অক্ষরের জায়গায় বসে apostrophe (')।\nI am → I'm, you are → you're, he is → he's, she is → she's, it is → it's।\nwe are → we're, they are → they're।\nI will → I'll, we will → we'll, we have → we've।\nhow is → how's, what is → what's, let us → let's।\nযেমন I am-এ a বাদ পড়েছে, তাই সেখানে ' বসে: I'm।",
         "character": "guide"
       }
     },
@@ -239,6 +239,7 @@
       "type": "summary",
       "content": {
         "items": [
+          "অনানুষ্ঠানিক (informal) কথায় ছোট রূপ বলি, যেমন I'm, let's।",
           "ছোট রূপে বাদ পড়া অক্ষরের জায়গায় বসে '।",
           "I'm, you're, he's, she's, it's, we're, they're: am / is / are-এর ছোট রূপ।",
           "I'll, we'll = will; we've = we have; let's = let us।",
