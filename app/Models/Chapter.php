@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-#[Fillable(['course_id', 'slug', 'title', 'summary', 'position'])]
+#[Fillable(['course_id', 'slug', 'title', 'title_en', 'summary', 'position'])]
 class Chapter extends Model
 {
     /** @use HasFactory<ChapterFactory> */

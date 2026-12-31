@@ -10,6 +10,9 @@
     ]" />
     <p class="font-semibold text-emerald-700">{{ $number }}</p>
     <h1 class="text-3xl font-bold text-emerald-800"@langOf($chapter->title)>{{ $chapter->title }}</h1>
+    @if ($chapter->title_en)
+        <p lang="en" class="mt-1 text-lg font-semibold text-emerald-700">{{ $chapter->title_en }}</p>
+    @endif
     @if ($chapter->summary)
         <div class="mt-4 flex items-start gap-3">
             <x-baghu />
