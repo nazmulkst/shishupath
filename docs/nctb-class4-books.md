@@ -2,7 +2,7 @@
 
 Checked 2026-12-25 on nctb.gov.bd. Checked again later that day, before Phase 10a: still no 2027 books. Sites offering a "2027" Class 4 Math PDF link to the 2026 file. The site's certificate fails strict TLS checks, so pages were fetched with curl `-k`.
 
-## Edition status: 2026 is the newest edition online (no 2027 edition yet)
+## Edition status: the 2027 Math book is in hand (section 1a); English is still 2026
 
 - The nctb.gov.bd textbook menu lists "২০২৬ শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক" as the newest entry. There is **no 2027 textbook page**, and the word "2027" does not appear on the home page or the 2026 list page.
 - News reports (unofficial, not on nctb.gov.bd) say two **new** Class 4 books are coming for the 2027 academic year: খেলাধুলা and বাংলাদেশের সংস্কৃতি. These reports do not mention new Math or English books. Whether the 2027 Math and English books will match the 2026 ones is **unverified**. They are probably revisions of the same 2025-revised curriculum.
@@ -88,6 +88,29 @@ Our lessons use the same terms and layouts, with our own words, stories and numb
 - **Triangles:** by sides সমবাহু, সমদ্বিবাহু, বিষমবাহু; by angles সূক্ষ্মকোণী, সমকোণী, স্থূলকোণী. That the angles add up to 180° is not taught. Drawn with a strip of card with holes, not a compass.
 - **আয়ত ও বর্গ:** a বর্গ is an আয়ত with four equal sides.
 - **Data:** ট্যালি চিহ্ন, সারণি, স্তম্ভলেখ with a title, a scale and a name on both axes.
+
+---
+
+## 1a. প্রাথমিক গণিত, Class 4, 2027 edition (Phase 20)
+
+- **PDF (Google Drive, shared by the owner on 2027-01-01):** https://drive.google.com/file/d/1ghqNHohlxkOJwUkipP8lmcYT10VHhIgF/view. On 2026-12-26 nctb.gov.bd still listed only the 2026 books.
+- File facts: 51.9 MB, 182 PDF pages, the same 174 printed pages. The credits page reads "প্রথম মুদ্রণ: সেপ্টেম্বর ২০২৫, পরিমার্জিত সংস্করণ: জুলাই ২০২৬", every page margin is stamped ২০২৭, and the back cover reads শিক্ষাবর্ষ ২০২৭. The preface (July 2026) says subject committees revised the books for 2027 to remove errors and update facts. Inner pages are now US Letter size (612 × 792 pt; 2026 was 522 × 684), so the pages are re-laid out. Book page N is still PDF page N+7.
+- **Same 11 chapters on the same pages**, with the same topics in the same order. Our lessons follow topics, not the book's text or exercises, so changed exercise numbers in the book do not matter to us.
+- **New in every chapter:** an English title under the Bangla one (shown on the site from Phase 20: `chapters.title_en`), and the end test is numbered "নিজে করি-১" to "নিজে করি-১১".
+
+| অধ্যায় | English title in the book | Changes that touch our lessons (Phase 20) |
+|---|---|---|
+| ১ | Numbers and Place Value | Place charts and commas now practised in both systems. Lesson 02 gets two questions. |
+| ২ | Addition and Subtraction | The worked 6-digit sum shows the carry into the lakh place. Lesson 01 gets such a question. The book now calls a written calculation "গাণিতিক রাশি" in worked examples. |
+| ৩ | Multiplication | None. |
+| ৪ | Division | An exact division is worded "ভাগশেষ থাকে না". A mixed × ÷ calculation is a "গাণিতিক রাশি". Lessons 01 and 05 reworded. |
+| ৫ | Mathematical Sentence | "গাণিতিক রাশি" (no relation sign) vs "গাণিতিক বাক্য" (with =, <, >, ≠) applied more consistently. Lessons 02 and 04 reworded. |
+| ৬ | Multiples and Factors | Prime: exactly 2 factors; composite: more than 2. Our lesson 03 already says this. |
+| ৭ | Common Fractions | None. |
+| ৮ | Decimal Fractions | None. |
+| ৯ | Measurement | Perimeter formulas: আয়ত = ২ × দৈর্ঘ্য + ২ × প্রস্থ, বর্গ = ৪ × দৈর্ঘ্য (lesson 02). A new multi-step problem mixing days, hours, ml and litres (lesson 04 gets an original one). |
+| ১০ | Geometry | Acute angle: greater than 0° and less than 90°; 90° = 1 right angle. Lesson 02 reworded. |
+| ১১ | Data Collection and Arrangement | None. |
 
 ---
 

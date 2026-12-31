@@ -78,6 +78,10 @@ class ChapterResource extends Resource
                     ->label(__('admin.chapters.title'))
                     ->required()
                     ->maxLength(255),
+                TextInput::make('title_en')
+                    ->label(__('admin.chapters.title_en'))
+                    ->helperText(__('admin.chapters.title_en_help'))
+                    ->maxLength(255),
                 TextInput::make('slug')
                     ->label(__('admin.chapters.slug'))
                     ->required()
