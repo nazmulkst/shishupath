@@ -2,7 +2,7 @@
 
 Checked 2026-12-25 on nctb.gov.bd. Checked again later that day, before Phase 10a: still no 2027 books. Sites offering a "2027" Class 4 Math PDF link to the 2026 file. The site's certificate fails strict TLS checks, so pages were fetched with curl `-k`.
 
-## Edition status: the 2027 Math book is in hand (section 1a); English is still 2026
+## Edition status: the 2027 Math and English books are in hand (sections 1a and 2a)
 
 - The nctb.gov.bd textbook menu lists "২০২৬ শিক্ষাবর্ষের সকল স্তরের পাঠ্যপুস্তক" as the newest entry. There is **no 2027 textbook page**, and the word "2027" does not appear on the home page or the 2026 list page.
 - News reports (unofficial, not on nctb.gov.bd) say two **new** Class 4 books are coming for the 2027 academic year: খেলাধুলা and বাংলাদেশের সংস্কৃতি. These reports do not mention new Math or English books. Whether the 2027 Math and English books will match the 2026 ones is **unverified**. They are probably revisions of the same 2025-revised curriculum.
@@ -180,6 +180,28 @@ Headings are quoted; everything else is our summary. Our lessons follow these to
 - **17 The Land of Mountains (p77–81):** a description of Nepal's peaks, lakes, forests and temples. **Language Focus: Use of Punctuation Marks** (capitals, full stop, comma in lists, question mark). Writing about tourist places in Bangladesh.
 - **18 Caring for Others (p82–91):** a dialogue about helping people on the street, and a retold folk tale about a water jug and kindness. **Language Focus: Past Continuous Tense.**
 - Our lessons use our own poem ("Our Green Home"), our own kindness story (no folk tale), a village pond instead of a city river, a Nepali visitor to Bangladesh instead of a trip to Nepal, and other places: Lumbini and Tihar in Nepal; Paharpur, Sreemangal, Kuakata and Ratargul in Bangladesh.
+
+---
+
+## 2a. English for Today, Class Four, 2027 edition (Phase 21)
+
+- **PDF (Google Drive, shared by the owner on 2027-01-01):** https://drive.google.com/file/d/1nQnzWj3eV94ezAvUQWunxr_511WQyKfr/view
+- File facts: 66.7 MB, 98 PDF pages, the same 91 printed pages. The credits page adds "Revised print: July 2026", and the back cover reads "Academic Year 2027". The preface has the same note as the Math book (books revised for 2027 to remove errors). Book page N is still PDF page N+6.
+- **Same 18 units on the same pages**, with the same activities, readings, Language Focus topics and writing tasks. Most changes are rewording, renamed characters (Biraj → Viraj, Razib → Rajib, Tarek → Tareq) and swapped exercise items. Our lessons use their own stories, names and examples, so these do not touch them.
+- **Grammar tables** now name the columns Subject / Auxiliary verb / Main verb / Complement, and writing tasks say "paragraph" instead of "short composition".
+
+| Unit | Change in the 2027 book | Our lessons (Phase 21) |
+|---|---|---|
+| 3 | Assembly steps reordered: flag salute first | Our own assembly story; no change |
+| 4 | Short forms are for informal talk | Lesson 02 says so |
+| 5 | Could is the more polite request form (2026: for an unknown person). "the" examples add a country's full name and a title | Lessons 04 and 02 updated |
+| 10 | Write to your own friend; address both sides of an envelope, with a model envelope and post codes | Our lessons already do this |
+| 11 | The letter tells the trip in the simple past; present perfect for things done since | Our own dialogue; no change |
+| 12 | Language Focus renamed "Different forms of expressions" | Our lesson titles do not use the old name |
+| 13 | Title "Planning to Visit **a** Book Fair"; forms say "Present Address" | Unit renamed (seeder and a migration) |
+| 14 | New rhyme examples | Our own examples; no change |
+| 16 | WH-question answers "require information" | Our lesson already says this |
+| 18 | The story's ending and moral changed | Our own story; no change |
 
 ---
 

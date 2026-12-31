@@ -114,7 +114,7 @@
     {
       "type": "explanation",
       "content": {
-        "text": "Can না Could? দুটো দিয়েই অনুরোধ করা যায়।\nবন্ধু, ভাইবোন বা পরিবারের মতো খুব চেনা মানুষকে বলি Can: Ma, can I have some water?\nআরও ভদ্রভাবে বলতে, অচেনা কাউকে বা বয়সে বড় কাউকে বলি Could: Could I come in, sir? Could you show me the way, please?\nplease যোগ করলে অনুরোধ আরও সুন্দর শোনায়।\nরাজি হলে উত্তর দিই: Sure. অথবা Of course.\nরাজি হতে না পারলে নরম করে বলি: Sorry, I can't.",
+        "text": "Can না Could? দুটো দিয়েই অনুরোধ করা যায়।\nবন্ধু, ভাইবোন বা পরিবারের মতো চেনা মানুষকে সাধারণত বলি Can: Ma, can I have some water?\nCould হলো অনুরোধের আরও ভদ্র (polite) রূপ। শিক্ষক, বয়সে বড় কেউ বা অচেনা কাউকে ভদ্রভাবে বলতে Could বলি: Could I come in, sir? Could you show me the way, please?\nplease যোগ করলে অনুরোধ আরও সুন্দর শোনায়।\nরাজি হলে উত্তর দিই: Sure. অথবা Of course.\nরাজি হতে না পারলে নরম করে বলি: Sorry, I can't.",
         "character": "guide"
       }
     },
@@ -245,7 +245,7 @@
         "items": [
           "নিজের জন্য অনুমতি চাইতে Can I ...? বা Could I ...?",
           "অন্যকে কিছু করে দিতে বলতে Can you ...? বা Could you ...?",
-          "চেনা মানুষকে Can, অচেনা বা বয়সে বড় কাউকে আরও ভদ্রভাবে Could বলি।",
+          "চেনা মানুষকে সাধারণত Can বলি। Could আরও ভদ্র রূপ, তাই বড়দের বা অচেনা কাউকে Could বলি।",
           "Can বা Could-এর পরে verb মূল রূপে থাকে, আর শেষে please দিলে আরও সুন্দর শোনায়।",
           "রাজি হলে Sure. বা Of course., না পারলে Sorry, I can't."
         ]

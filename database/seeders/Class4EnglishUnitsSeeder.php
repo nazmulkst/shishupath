@@ -26,7 +26,7 @@ class Class4EnglishUnitsSeeder extends Seeder
         10 => ['a-letter-to-a-friend', 'A Letter to a Friend'],
         11 => ['a-holiday-trip', 'A Holiday Trip'],
         12 => ['making-friends', 'Making Friends'],
-        13 => ['visiting-the-book-fair', 'Planning to Visit the Book Fair'],
+        13 => ['visiting-the-book-fair', 'Planning to Visit a Book Fair'],
         14 => ['tears-of-the-earth', 'Poem: Tears of the Earth'],
         15 => ['environment-pollution', 'Environment Pollution'],
         16 => ['talking-with-a-nepalese-boy', 'Talking with a Nepalese Boy'],
